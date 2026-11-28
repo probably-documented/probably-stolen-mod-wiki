@@ -36,7 +36,7 @@ const path = require('node:path');
 /** The one top-level dist tree that is not the site's own. Matched case-insensitively: on win32 `ADMIN/` is `admin/`. */
 const SKIPPED_TOP_LEVEL = 'admin';
 
-const HTML_REF_RE = /\b(?:href|src)\s*=\s*["']([^"']*)["']/gi;
+const HTML_REF_RE = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)')/gi;
 const CSS_URL_RE = /url\(\s*["']?([^"')]*)["']?\s*\)/g;
 /** Has a scheme (http:, mailto:, data:, javascript: …), or is root-/protocol-relative, or a bare fragment. */
 const NOT_A_SITE_FILE_RE = /^(?:[a-z][a-z0-9+.-]*:|\/|#)/i;
@@ -109,7 +109,7 @@ async function listSiteFiles(dir, isRoot = true) {
  */
 async function refsOf(file) {
   if (/\.html$/i.test(file)) {
-    return [...blankRenderedCode(await fs.readFile(file, 'utf8')).matchAll(HTML_REF_RE)].map((m) => m[1]);
+    return [...blankRenderedCode(await fs.readFile(file, 'utf8')).matchAll(HTML_REF_RE)].map((m) => m[1] ?? m[2]);
   }
   if (/\.css$/i.test(file)) {
     return [...(await fs.readFile(file, 'utf8')).matchAll(CSS_URL_RE)].map((m) => m[1]);

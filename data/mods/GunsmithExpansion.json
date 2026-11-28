@@ -1,0 +1,6562 @@
+{
+  "id": "GunsmithExpansion",
+  "name": "枪匠拓展（预览版） Gunsmith Expansion (Preview)",
+  "version": "0.8.2",
+  "author": "dwqadad123",
+  "prerequisites": [
+    "CorpPresence",
+    "vanilla_chem_ext"
+  ],
+  "description": "把当铺开成枪匠铺：127 把新枪和 72 个枪械配件，修枪、改枪、打印枪，走访林肯军火行，接下层居民、佣兵、上层收藏家和治安部的订单。支持中、英、俄、法、日五种语言。Turn your pawn shop into a gunsmith's: 127 new guns and 72 gun mods; repair, modify and print guns, visit Lincoln Arms, and take orders from Lower Level residents, mercenaries, Upper Level collectors and Security. Supports Chinese, English, Russian, French and Japanese. Превратите ломбард в оружейную мастерскую: 127 новых образцов оружия и 72 оружейных модуля; чините, модифицируйте и печатайте оружие, посещайте «Оружейную Линкольна», берите заказы у жителей Нижних уровней, наёмников, коллекционеров с Верхних уровней и Службы безопасности. Поддерживаются китайский, английский, русский, французский и японский языки.",
+  "itemCount": 205,
+  "items": [
+    {
+      "id": "gse_w001",
+      "aliases": [],
+      "name": "“冰原”精确步枪",
+      "mod": "GunsmithExpansion",
+      "price": 960,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w001.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米精确步枪。沙色金属底盘配长开孔护木，方形弹匣位于握把前方，骨架枪托装有可调贴腮板，粗枪管前端带大型制退器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:9",
+        "price": "declared:GunsmithExpansion/Catalog.cs:9",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:254",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:9"
+      }
+    },
+    {
+      "id": "gse_w002",
+      "aliases": [],
+      "name": "“峡湾”战斗步枪",
+      "mod": "GunsmithExpansion",
+      "price": 970,
+      "shape": [
+        10,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w002.png",
+      "categories": [
+        "全威力步枪"
+      ],
+      "tags": [],
+      "description": "滚柱延迟反冲的 7.62 毫米战斗步枪。钢板冲压机匣又长又直，拉机柄位于护木左上方的长管内，枪托和护木是塑料，枪口带消焰器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:10",
+        "price": "declared:GunsmithExpansion/Catalog.cs:10",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:258",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:10",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:10"
+      }
+    },
+    {
+      "id": "gse_w003",
+      "aliases": [],
+      "name": "“渡鸦”乙型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w003.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米半自动手枪。低矮钢制套筒前后刻有斜向防滑槽，聚合物握把后缘高高伸出，扳机护圈方正，套筒座前端带短导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:11",
+        "price": "declared:GunsmithExpansion/Catalog.cs:11",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:262",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:11",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:11"
+      }
+    },
+    {
+      "id": "gse_w004",
+      "aliases": [],
+      "name": "“远岸”轻型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 210,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w004.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米轻型手枪。修长套筒上缘有连续斜面，聚合物握把表面覆盖细密颗粒，扳机带联动保险片，枪身前部设有附件导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:12",
+        "price": "declared:GunsmithExpansion/Catalog.cs:12",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:266",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:12",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:12"
+      }
+    },
+    {
+      "id": "gse_w005",
+      "aliases": [],
+      "name": "“禁酒令”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 600,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w005.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": ".45 口径自由枪机冲锋枪。铣削钢机匣配胡桃木枪托和前握把，枪管带散热片，枪口有防跳器，弹鼓或长弹匣插在机匣下方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:13",
+        "price": "declared:GunsmithExpansion/Catalog.cs:13",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:270",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:13",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:13"
+      }
+    },
+    {
+      "id": "gse_w007",
+      "aliases": [],
+      "name": "“多膛”狙击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 960,
+      "shape": [
+        12,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w007.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米狙击步枪。灰色铝合金上机匣与长护木连为一体，粗枪管外露，侧折骨架枪托带独立贴腮板，枪机柄位于宽大的抛壳口后方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:14",
+        "price": "declared:GunsmithExpansion/Catalog.cs:14",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:274",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:14",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:14"
+      }
+    },
+    {
+      "id": "gse_w008",
+      "aliases": [],
+      "name": "“破门”半自动霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 500,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w008.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "双活塞导气的 12 号半自动霰弹枪。黑色机匣顶部带短导轨，聚合物护木包住枪管下方，独立手枪式握把连接固定枪托，管式弹仓与枪管平行。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:15",
+        "price": "declared:GunsmithExpansion/Catalog.cs:15",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:278",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:15",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:15"
+      }
+    },
+    {
+      "id": "gse_w009",
+      "aliases": [],
+      "name": "“彗尾”泵动霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 530,
+      "shape": [
+        13,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w009.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "12 号泵动霰弹枪。黑色聚合物枪身搭配长枪管，枪托侧面嵌有斜向缓冲结构，宽护木带斜纹，枪管上方的通风瞄准肋一直延伸到准星。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:16",
+        "price": "declared:GunsmithExpansion/Catalog.cs:16",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:282",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:16",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:16"
+      }
+    },
+    {
+      "id": "gse_w010",
+      "aliases": [],
+      "name": "“疾雷”战术霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 550,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w010.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "导气式 12 号半自动霰弹枪。短机匣顶部设导轨与环形后照门，拉机柄圆头较大，聚合物护木表面粗糙，固定枪托通过弯曲握把过渡到枪身。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:17",
+        "price": "declared:GunsmithExpansion/Catalog.cs:17",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:286",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:17",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:17"
+      }
+    },
+    {
+      "id": "gse_w011",
+      "aliases": [],
+      "name": "“长街”标准型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w011.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "枪管短后坐、卡铁闭锁的 10 毫米半自动手枪。开放式套筒露出枪管上半部，铝合金套筒座搭配双排弹匣，外露击锤与套筒侧面的保险清晰可见。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:18",
+        "price": "declared:GunsmithExpansion/Catalog.cs:18",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:290",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:18",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:18"
+      }
+    },
+    {
+      "id": "gse_w012",
+      "aliases": [],
+      "name": "“棱镜”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 880,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w012.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米步枪。沙色聚合物机匣轮廓厚实，两侧各设抛壳口，短护木带有散热孔，折叠枪托与机匣颜色一致。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:19",
+        "price": "declared:GunsmithExpansion/Catalog.cs:19",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:294",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:19",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:19"
+      }
+    },
+    {
+      "id": "gse_w013",
+      "aliases": [],
+      "name": "“云层”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 510,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w013.png",
+      "categories": [
+        "手枪口径卡宾"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米卡宾枪。圆润聚合物外壳把枪托、握把和护圈连成整体，大拇指孔位于握把后方，弹匣藏在握把内，细长枪管从前端伸出。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:20",
+        "price": "declared:GunsmithExpansion/Catalog.cs:20",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:298",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:20",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:20"
+      }
+    },
+    {
+      "id": "gse_w014",
+      "aliases": [],
+      "name": "“飞碟”竞技霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w014.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "上下双管的 12 号竞技霰弹枪。长枪管顶部有高通风瞄准肋，银色机匣接深色木枪托，宽护木沿下管延伸，握把弧度明显，整体面向飞碟射击。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:21",
+        "price": "declared:GunsmithExpansion/Catalog.cs:21",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:302",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:21",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:21"
+      }
+    },
+    {
+      "id": "gse_w015",
+      "aliases": [],
+      "name": "“迅疾”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 490,
+      "shape": [
+        7,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w015.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "闭膛待击、自由枪机的 10 毫米冲锋枪。聚合物枪身短而紧凑，顶部是整根导轨，枪托可以向右折叠，左右两侧都能操作。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:22",
+        "price": "declared:GunsmithExpansion/Catalog.cs:22",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:306",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:22",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:22"
+      }
+    },
+    {
+      "id": "gse_w016",
+      "aliases": [],
+      "name": "“旋锁”紧凑型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w016.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "枪管回转闭锁的 10 毫米半自动手枪。钢制套筒顶部圆润，聚合物套筒座向前收窄，外露击锤下方连接弧形握把，套筒两侧设低矮拨片。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:23",
+        "price": "declared:GunsmithExpansion/Catalog.cs:23",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:310",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:23",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:23"
+      }
+    },
+    {
+      "id": "gse_w017",
+      "aliases": [],
+      "name": "“潜行者”精确步枪",
+      "mod": "GunsmithExpansion",
+      "price": 970,
+      "shape": [
+        12,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w017.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米精确步枪。棕色合成枪托表面带深色斑点，宽护木与近乎直立的握把相连，贴腮板独立抬起，盒式弹匣从枪身下方突出。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:24",
+        "price": "declared:GunsmithExpansion/Catalog.cs:24",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:314",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:24"
+      }
+    },
+    {
+      "id": "gse_w018",
+      "aliases": [],
+      "name": "“直拉”猎用步枪",
+      "mod": "GunsmithExpansion",
+      "price": 560,
+      "shape": [
+        12,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w018.png",
+      "categories": [
+        "狩猎步枪"
+      ],
+      "tags": [],
+      "description": "直拉式 7.62 毫米狩猎步枪。合成枪托带宽大的拇指孔，握把与护木嵌有深色防滑面，枪机柄紧靠扳机上方，细长枪管从短机匣前端伸出。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:25",
+        "price": "declared:GunsmithExpansion/Catalog.cs:25",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:318",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:25",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:25"
+      }
+    },
+    {
+      "id": "gse_w021",
+      "aliases": [],
+      "name": "“候鸟”猎用霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 510,
+      "shape": [
+        14,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w021.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "惯性式 12 号半自动猎用霰弹枪。机匣后上缘方正隆起，胡桃木枪托和护木表面明亮，长枪管上方带通风瞄准肋，圆滑握把保留传统猎枪轮廓。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:26",
+        "price": "declared:GunsmithExpansion/Catalog.cs:26",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:322",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:26",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:26"
+      }
+    },
+    {
+      "id": "gse_w022",
+      "aliases": [],
+      "name": "“林道”半自动猎枪",
+      "mod": "GunsmithExpansion",
+      "price": 580,
+      "shape": [
+        13,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w022.png",
+      "categories": [
+        "狩猎步枪"
+      ],
+      "tags": [],
+      "description": "导气式 7.62 毫米半自动猎枪。银色合金机匣侧面刻有花纹，胡桃木枪托与修长护木前后衔接，深色枪管上方轮廓平直，弹匣底板接近枪身下缘。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:27",
+        "price": "declared:GunsmithExpansion/Catalog.cs:27",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:326",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:27",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:27"
+      }
+    },
+    {
+      "id": "gse_w023",
+      "aliases": [],
+      "name": "“野兔”.22 运动手枪",
+      "mod": "GunsmithExpansion",
+      "price": 210,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w023.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 口径运动手枪。细长重型枪管上方有瞄准导轨，木质握把带指槽，枪机后部露出横向抓握面，前端准星内嵌彩色导光条。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:28",
+        "price": "declared:GunsmithExpansion/Catalog.cs:28",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:330",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:28"
+      }
+    },
+    {
+      "id": "gse_w025",
+      "aliases": [],
+      "name": "“钢框”长型卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 490,
+      "shape": [
+        7,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w025.png",
+      "categories": [
+        "手枪口径卡宾"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米卡宾枪。铝合金上机匣细长平直，透明直弹匣位于握把前方，短护木侧面有散热孔，金属框架枪托只保留细杆与托底。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:29",
+        "price": "declared:GunsmithExpansion/Catalog.cs:29",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:334",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:29",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:29"
+      }
+    },
+    {
+      "id": "gse_w026",
+      "aliases": [],
+      "name": "“蜂刺”微型冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 550,
+      "shape": [
+        9,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w026.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "枪管回转闭锁、闭膛待击的 10 毫米微型冲锋枪。全枪只比手枪略大，弹匣插在握把内，枪管下方带前握把，枪托折叠后贴在右侧。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:30",
+        "price": "declared:GunsmithExpansion/Catalog.cs:30",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:338",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:30",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:30"
+      }
+    },
+    {
+      "id": "gse_w027",
+      "aliases": [],
+      "name": "“螺旋”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 560,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w027.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "滚柱延迟反冲的 10 毫米冲锋枪。圆筒形螺旋弹仓横卧机匣顶部，枪身下方留有抛壳口，前握把与后方握把分离，细长枪托采用金属支架。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:31",
+        "price": "declared:GunsmithExpansion/Catalog.cs:31",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:342",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:31",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:31"
+      }
+    },
+    {
+      "id": "gse_w028",
+      "aliases": [],
+      "name": "“远雷”狙击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 1060,
+      "shape": [
+        16,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w028.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米狙击步枪。长枪管穿过圆筒护套，机匣前下方设提把，伸缩枪托由细杆连接宽托底，后方单脚架与前部两脚架相对布置。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:32",
+        "price": "declared:GunsmithExpansion/Catalog.cs:32",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:346",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:32",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:32"
+      }
+    },
+    {
+      "id": "gse_w029",
+      "aliases": [],
+      "name": "“杠杆”霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 460,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w029.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "杠杆式 12 号霰弹枪。弧面钢机匣接短木握把，枪身没有肩托，大型杠杆环位于扳机下方，枪管与下方管式弹仓平行，短护木覆盖弹仓后段。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:33",
+        "price": "declared:GunsmithExpansion/Catalog.cs:33",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:350",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:33"
+      }
+    },
+    {
+      "id": "gse_w030",
+      "aliases": [],
+      "name": "“背包”折叠步枪",
+      "mod": "GunsmithExpansion",
+      "price": 250,
+      "shape": [
+        10,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w030.png",
+      "categories": [
+        "小口径步枪"
+      ],
+      "tags": [],
+      "description": "折开式单发 .22 步枪。钢制枪管与细杆骨架枪托组成简洁轮廓，外露击锤位于机匣后方，枪托侧面带备用弹收纳架，枪管根部有折叠铰链。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:34",
+        "price": "declared:GunsmithExpansion/Catalog.cs:34",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:354",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:34",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:34"
+      }
+    },
+    {
+      "id": "gse_w031",
+      "aliases": [],
+      "name": "“俯冲”低轴左轮",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w031.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "低枪管轴线的 .45 口径左轮。枪管对应转轮最下方的弹巢，转轮外缘削成平面，长枪管外壳带通风开孔，顶部瞄准线明显高于枪管。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:35",
+        "price": "declared:GunsmithExpansion/Catalog.cs:35",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:358",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:35",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:35"
+      }
+    },
+    {
+      "id": "gse_w032",
+      "aliases": [],
+      "name": "“荒原”单发步枪",
+      "mod": "GunsmithExpansion",
+      "price": 280,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w032.png",
+      "categories": [
+        "老式与古董"
+      ],
+      "tags": [],
+      "description": "垂直滑动枪闩的 7.62 毫米单发步枪。钢制机匣表面有彩色淬火纹，右侧外露击锤，扳机护圈与下方杠杆连成整体，短木护木配直握把枪托。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:36",
+        "price": "declared:GunsmithExpansion/Catalog.cs:36",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:362",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:36",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:36"
+      }
+    },
+    {
+      "id": "gse_w033",
+      "aliases": [],
+      "name": "“响尾”左轮手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w033.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "双动 .45 口径左轮。枪管上方有一条开孔的通风肋，下方是通到枪口的全长护筒，不锈钢表面打磨光亮，枪身沉重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:37",
+        "price": "declared:GunsmithExpansion/Catalog.cs:37",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:366",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:37"
+      }
+    },
+    {
+      "id": "gse_w034",
+      "aliases": [],
+      "name": "“蛰针”冲锋手枪",
+      "mod": "GunsmithExpansion",
+      "price": 530,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w034.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米冲锋手枪。小型钢制机匣下接木质握把，弧形弹匣位于扳机前方，两侧设圆钮状拉机柄，折叠钢丝枪托贴着机匣顶部。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:38",
+        "price": "declared:GunsmithExpansion/Catalog.cs:38",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:370",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:38",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:38"
+      }
+    },
+    {
+      "id": "gse_w036",
+      "aliases": [],
+      "name": "“渡河”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 820,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w036.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米卡宾枪。铝合金上机匣搭配聚合物下机匣，护木侧面分布长条开孔，枪托带有侧折铰链和镂空支架。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:39",
+        "price": "declared:GunsmithExpansion/Catalog.cs:39",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:374",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:39",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:39"
+      }
+    },
+    {
+      "id": "gse_w037",
+      "aliases": [],
+      "name": "“暗巷”全尺寸手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w037.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "外露击锤的 10 毫米全尺寸手枪。深色套筒上密布斜向防滑槽，聚合物握把前后覆盖粗纹，扳机护圈前缘平直，套筒座下方设长附件导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:40",
+        "price": "declared:GunsmithExpansion/Catalog.cs:40",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:378",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:40"
+      }
+    },
+    {
+      "id": "gse_w038",
+      "aliases": [],
+      "name": "“毒尾”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 430,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w038.png",
+      "categories": [
+        "手枪口径卡宾"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米卡宾枪。聚合物机匣棱角分明，长护木上分布矩形开槽，弧形弹匣紧靠扳机护圈，侧折枪托中部镂空，前端枪管较长。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:41",
+        "price": "declared:GunsmithExpansion/Catalog.cs:41",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:382",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:41",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:41"
+      }
+    },
+    {
+      "id": "gse_w040",
+      "aliases": [],
+      "name": "“基线”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 850,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w040.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "导气管直吹、枪机旋转闭锁的 5.56 毫米卡宾枪。铝合金上下机匣由两根销钉连接，细长的开槽护木几乎通到枪口，枪托可以伸缩。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:42",
+        "price": "declared:GunsmithExpansion/Catalog.cs:42",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:386",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:42",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:42"
+      }
+    },
+    {
+      "id": "gse_w041",
+      "aliases": [],
+      "name": "“潮汐”手枪",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w041.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米手枪。低矮套筒配铝合金框架，平直扳机位于方形护圈内，枪管下方的前端外壳明显加深，细长握把接近直立。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:43",
+        "price": "declared:GunsmithExpansion/Catalog.cs:43",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:390",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:43",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:43"
+      }
+    },
+    {
+      "id": "gse_w042",
+      "aliases": [],
+      "name": "“影匣”无托狙击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 970,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w042.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米无托狙击步枪。弹匣和枪机柄集中在握把后方，聚合物外壳后部宽厚，短开槽护木紧贴前端，顶部导轨沿机匣连续延伸。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:44",
+        "price": "declared:GunsmithExpansion/Catalog.cs:44",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:394",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:44",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:44"
+      }
+    },
+    {
+      "id": "gse_w044",
+      "aliases": [],
+      "name": "“短吻”泵动霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 540,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w044.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "12 号泵动霰弹枪。短枪管前端带多孔枪口装置，长导轨横跨机匣与护木，斜纹前护木配独立握把，镂空聚合物枪托通过侧折铰链连接。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:45",
+        "price": "declared:GunsmithExpansion/Catalog.cs:45",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:398",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:45",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:45"
+      }
+    },
+    {
+      "id": "gse_w046",
+      "aliases": [],
+      "name": "“锋线”战术手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w046.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "外露击锤的 10 毫米大型手枪。长套筒搭配宽厚聚合物套筒座，枪管下方外壳呈方盒状，扳机护圈较小，握把前缘与框架之间留有明显凹口。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:46",
+        "price": "declared:GunsmithExpansion/Catalog.cs:46",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:402",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:46",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:46"
+      }
+    },
+    {
+      "id": "gse_w047",
+      "aliases": [],
+      "name": "“轻羽”轻机枪",
+      "mod": "GunsmithExpansion",
+      "price": 820,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w047.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 7.62 毫米轻机枪。沙色机匣顶部导轨连续平直，侧面布置弹链供弹口，开孔护木较长，折叠枪托与短握把分开排列。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:47",
+        "price": "declared:GunsmithExpansion/Catalog.cs:47",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:406",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:47"
+      }
+    },
+    {
+      "id": "gse_w048",
+      "aliases": [],
+      "name": "“方舟”无托步枪",
+      "mod": "GunsmithExpansion",
+      "price": 850,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w048.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "导气式 5.56 毫米无托步枪。聚合物外壳宽厚圆润，握把与护圈连为一体，弹匣位于枪身后部，前抛壳导管沿枪管一侧延伸。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:48",
+        "price": "declared:GunsmithExpansion/Catalog.cs:48",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:410",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:48",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:48"
+      }
+    },
+    {
+      "id": "gse_w049",
+      "aliases": [],
+      "name": "“旗手”战斗步枪",
+      "mod": "GunsmithExpansion",
+      "price": 920,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w049.png",
+      "categories": [
+        "全威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 7.62 毫米战斗步枪。钢制机匣狭长，枪管上方布置导气管，长护木前端露出调节环，直形弹匣与独立握把前后排列。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:49",
+        "price": "declared:GunsmithExpansion/Catalog.cs:49",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:414",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:49",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:49"
+      }
+    },
+    {
+      "id": "gse_w050",
+      "aliases": [],
+      "name": "“穿针”高速手枪",
+      "mod": "GunsmithExpansion",
+      "price": 250,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w050.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "聚合物套筒座的 10 毫米半自动手枪。高套筒外缘棱角分明，握把前后较宽，扳机前方布置双侧保险，枪管下方设导轨，整体表面为深色涂层。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:50",
+        "price": "declared:GunsmithExpansion/Catalog.cs:50",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:418",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:50"
+      }
+    },
+    {
+      "id": "gse_w051",
+      "aliases": [],
+      "name": "“北海”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 910,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w051.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米突击步枪。钢板冲压的上机匣配铝合金下机匣，塑料护木短而粗，管状枪托可以向右折叠。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:51",
+        "price": "declared:GunsmithExpansion/Catalog.cs:51",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:422",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:51",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:51"
+      }
+    },
+    {
+      "id": "gse_w052",
+      "aliases": [],
+      "name": "“城墙”重机枪",
+      "mod": "GunsmithExpansion",
+      "price": 1470,
+      "shape": [
+        17,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w052.png",
+      "categories": [
+        "重机枪"
+      ],
+      "tags": [],
+      "description": "枪管短后坐、弹链供弹的 12.7 毫米重机枪。方形钢制机匣连接长重枪管，枪管根部有开孔护套，后端双握把之间设拇指扳机，下方带枪架接口。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:52",
+        "price": "declared:GunsmithExpansion/Catalog.cs:52",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:426",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:52",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:52"
+      }
+    },
+    {
+      "id": "gse_w053",
+      "aliases": [],
+      "name": "“重负”通用机枪",
+      "mod": "GunsmithExpansion",
+      "price": 850,
+      "shape": [
+        13,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w053.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 7.62 毫米通用机枪。铆接钢制机匣宽厚，枪管上方设折叠提把，下方导气筒与枪管平行，前置两脚架和聚合物枪托分列两端。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:53",
+        "price": "declared:GunsmithExpansion/Catalog.cs:53",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:430",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:53"
+      }
+    },
+    {
+      "id": "gse_w054",
+      "aliases": [],
+      "name": "“碎步”轻机枪",
+      "mod": "GunsmithExpansion",
+      "price": 840,
+      "shape": [
+        11,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w054.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米轻机枪。弹链供弹盖位于机匣顶部，枪管侧上方设提把，护木带附件导轨，伸缩枪托配宽贴腮板，前端装两脚架。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:54",
+        "price": "declared:GunsmithExpansion/Catalog.cs:54",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:434",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:54"
+      }
+    },
+    {
+      "id": "gse_w055",
+      "aliases": [],
+      "name": "“环抱”个人防卫武器",
+      "mod": "GunsmithExpansion",
+      "price": 580,
+      "shape": [
+        9,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w055.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "自由枪机、无托结构的 10 毫米个人防卫武器。半透明长弹匣沿枪身顶部水平安放，向下抛壳，聚合物枪身把握把和拇指孔做成一体。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:55",
+        "price": "declared:GunsmithExpansion/Catalog.cs:55",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:438",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:55",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:55"
+      }
+    },
+    {
+      "id": "gse_w056",
+      "aliases": [],
+      "name": "“边锋”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 820,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w056.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米突击步枪。铝合金上机匣平直宽厚，短护木四周设有导轨，侧折伸缩枪托带抬高的贴腮板，枪管外露段较短。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:56",
+        "price": "declared:GunsmithExpansion/Catalog.cs:56",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:442",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:56",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:56"
+      }
+    },
+    {
+      "id": "gse_w058",
+      "aliases": [],
+      "name": "“守夜人”紧凑型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w058.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米紧凑型手枪。聚合物套筒座搭配方正钢制套筒，枪身没有外露击锤，扳机中央设联动保险片，握把前缘平直，表面带颗粒纹。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:57",
+        "price": "declared:GunsmithExpansion/Catalog.cs:57",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:446",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:57",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:57"
+      }
+    },
+    {
+      "id": "gse_w059",
+      "aliases": [],
+      "name": "“灰狼”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 490,
+      "shape": [
+        7,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w059.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "滚柱延迟反冲的 10 毫米冲锋枪。聚合物下机匣配铝合金上机匣，半透明长弹匣插在扳机前方，顶部和护木上都有导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:58",
+        "price": "declared:GunsmithExpansion/Catalog.cs:58",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:450",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:58",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:58"
+      }
+    },
+    {
+      "id": "gse_w060",
+      "aliases": [],
+      "name": "“漂流者”求生步枪",
+      "mod": "GunsmithExpansion",
+      "price": 280,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w060.png",
+      "categories": [
+        "小口径步枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 半自动求生步枪。细长枪管连接小型机匣，黑色聚合物枪托宽厚，内部设有部件收纳空间，短弹匣几乎藏在机匣下方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:59",
+        "price": "declared:GunsmithExpansion/Catalog.cs:59",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:454",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:59",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:59"
+      }
+    },
+    {
+      "id": "gse_w061",
+      "aliases": [],
+      "name": "“黄铜”杠杆步枪",
+      "mod": "GunsmithExpansion",
+      "price": 560,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w061.png",
+      "categories": [
+        "杠杆步枪"
+      ],
+      "tags": [],
+      "description": ".45 口径杠杆步枪。黄铜机匣搭配胡桃木枪托与短护木，八角形枪管下方并行管式弹仓，外露击锤位于后上方，椭圆杠杆环包围扳机。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:60",
+        "price": "declared:GunsmithExpansion/Catalog.cs:60",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:458",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:60",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:60"
+      }
+    },
+    {
+      "id": "gse_w062",
+      "aliases": [],
+      "name": "“警哨”无托霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w062.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "导气式 12 号无托霰弹枪。深色外壳包住后部机匣与弹仓，握把位于枪身前半段，顶部一体提把形成长孔，尾部弧形托底与宽厚枪身相接。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:61",
+        "price": "declared:GunsmithExpansion/Catalog.cs:61",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:462",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:61",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:61"
+      }
+    },
+    {
+      "id": "gse_w063",
+      "aliases": [],
+      "name": "“琥珀”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 840,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w063.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米突击步枪。机匣和提把由玻纤增强聚合物制成，提把内置光学瞄具，半透明弹匣能看到余弹，镂空枪托可以侧折。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:62",
+        "price": "declared:GunsmithExpansion/Catalog.cs:62",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:466",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:62",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:62"
+      }
+    },
+    {
+      "id": "gse_w064",
+      "aliases": [],
+      "name": "“铁链”通用机枪",
+      "mod": "GunsmithExpansion",
+      "price": 840,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w064.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 7.62 毫米通用机枪。沙色机匣设宽大的顶部供弹盖，粗枪管上方带提把，护木有成排散热孔，后方枪托配抬高的贴腮板。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:63",
+        "price": "declared:GunsmithExpansion/Catalog.cs:63",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:470",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:63",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:63"
+      }
+    },
+    {
+      "id": "gse_w065",
+      "aliases": [],
+      "name": "“卫队”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 460,
+      "shape": [
+        7,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w065.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "滚柱延迟反冲、闭膛待击的 10 毫米冲锋枪。钢板冲压机匣接弧形弹匣，拉机柄位于护木左上方的长管内，准星带圆形护圈，后照门呈圆筒状。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:64",
+        "price": "declared:GunsmithExpansion/Catalog.cs:64",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:474",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:64"
+      }
+    },
+    {
+      "id": "gse_w066",
+      "aliases": [],
+      "name": "“针鼹”个人防卫武器",
+      "mod": "GunsmithExpansion",
+      "price": 630,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w066.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 10 毫米个人防卫武器。弹匣容纳于握把内，聚合物枪身窄而高，折叠前握把位于短枪管下方，伸缩枪托沿机匣两侧延伸。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:65",
+        "price": "declared:GunsmithExpansion/Catalog.cs:65",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:478",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:65",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:65"
+      }
+    },
+    {
+      "id": "gse_w067",
+      "aliases": [],
+      "name": "“方块”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        9,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w067.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "闭膛待击、自由枪机的 10 毫米冲锋枪。聚合物机匣外形方正，护木侧面排列长形散热孔，镂空枪托带侧折铰链，弹匣位于独立握把前方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:66",
+        "price": "declared:GunsmithExpansion/Catalog.cs:66",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:482",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:66",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:66"
+      }
+    },
+    {
+      "id": "gse_w068",
+      "aliases": [],
+      "name": "“警戒”制式手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w068.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "外露击锤的 10 毫米制式手枪。钢制套筒宽厚，后段有斜向防滑槽，聚合物握把表面布满细纹，方形护圈内侧宽敞，前方导轨与套筒座连为一体。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:67",
+        "price": "declared:GunsmithExpansion/Catalog.cs:67",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:486",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:67",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:67"
+      }
+    },
+    {
+      "id": "gse_w069",
+      "aliases": [],
+      "name": "“圆筒”榴弹发射器",
+      "mod": "GunsmithExpansion",
+      "price": 1420,
+      "shape": [
+        5,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w069.png",
+      "categories": [
+        "榴弹发射器"
+      ],
+      "tags": [],
+      "description": "单发式 40 毫米榴弹发射器。粗短发射管带横向防滑纹，上方装有翻折标尺瞄具，聚合物握把与伸缩肩托分开布置，侧面铰链位于管体后缘。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:68",
+        "price": "declared:GunsmithExpansion/Catalog.cs:68",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:490",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:68",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:68"
+      }
+    },
+    {
+      "id": "gse_w070",
+      "aliases": [],
+      "name": "“新纪元”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 880,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w070.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米突击步枪。铝合金上机匣顶部是整根导轨，操作件左右对称，枪托可伸缩也可侧折。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:69",
+        "price": "declared:GunsmithExpansion/Catalog.cs:69",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:494",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:69",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:69"
+      }
+    },
+    {
+      "id": "gse_w071",
+      "aliases": [],
+      "name": "“后勤”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 840,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w071.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米卡宾枪。胡桃木枪托和短护木围住机匣，细长枪管大半外露，直形盒式弹匣位于扳机前方，整体轮廓窄长。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:70",
+        "price": "declared:GunsmithExpansion/Catalog.cs:70",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:498",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:70",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:70"
+      }
+    },
+    {
+      "id": "gse_w073",
+      "aliases": [],
+      "name": "“转塔”无托霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        10,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w073.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "导气式 12 号无托霰弹枪。宽厚聚合物枪身内排列三根旋转管式弹仓，握把前缘带大护圈，短护木侧面布有斜向开孔，顶部导轨平直连续。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:71",
+        "price": "declared:GunsmithExpansion/Catalog.cs:71",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:502",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:71",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:71"
+      }
+    },
+    {
+      "id": "gse_w074",
+      "aliases": [],
+      "name": "“沙暴”紧凑冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 480,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w074.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "套筒式枪机的 10 毫米紧凑冲锋枪。枪机包覆枪管后段，弹匣位于握把内，方形钢制上机匣配聚合物下机匣，短前握把上方设有侧面导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:72",
+        "price": "declared:GunsmithExpansion/Catalog.cs:72",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:506",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:72",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:72"
+      }
+    },
+    {
+      "id": "gse_w075",
+      "aliases": [],
+      "name": "“沙丘”无托步枪",
+      "mod": "GunsmithExpansion",
+      "price": 850,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w075.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气、无托结构的 5.56 毫米步枪。聚合物枪身短而厚，顶部是平直的长导轨，弹匣插在握把后方，前方只留一截短护木。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:73",
+        "price": "declared:GunsmithExpansion/Catalog.cs:73",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:510",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:73"
+      }
+    },
+    {
+      "id": "gse_w076",
+      "aliases": [],
+      "name": "“口袋星”.22 手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w076.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 口径手枪。细长上机匣顶部铺满导轨，开槽护木围住枪管，透明弹匣容纳于长握把内，后端拉机柄呈横向伸出的耳状。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:74",
+        "price": "declared:GunsmithExpansion/Catalog.cs:74",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:514",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:74",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:74"
+      }
+    },
+    {
+      "id": "gse_w077",
+      "aliases": [],
+      "name": "“长弹仓”手枪",
+      "mod": "GunsmithExpansion",
+      "price": 280,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w077.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米大型手枪。水平长弹匣位于枪管下方，握把与扳机集中在后部，细长机匣侧面有成排圆孔，顶部导轨几乎贯穿全长。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:75",
+        "price": "declared:GunsmithExpansion/Catalog.cs:75",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:518",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:75",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:75"
+      }
+    },
+    {
+      "id": "gse_w078",
+      "aliases": [],
+      "name": "“单管仓”无托霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 510,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w078.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "泵动式 12 号无托霰弹枪。单根管式弹仓沿枪管下方布置，黑色聚合物枪身窄长，顶部为平直导轨，前护木表面带横纹，抛壳口位于枪身下方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:76",
+        "price": "declared:GunsmithExpansion/Catalog.cs:76",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:522",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:76",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:76"
+      }
+    },
+    {
+      "id": "gse_w079",
+      "aliases": [],
+      "name": "“前抛”无托步枪",
+      "mod": "GunsmithExpansion",
+      "price": 940,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w079.png",
+      "categories": [
+        "全威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 7.62 毫米无托步枪。钢制机匣外覆聚合物，弹匣位于握把后方，前抛壳导管沿枪管上方布置，短护木与厚实托底形成紧凑外形。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:77",
+        "price": "declared:GunsmithExpansion/Catalog.cs:77",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:526",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:77",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:77"
+      }
+    },
+    {
+      "id": "gse_w080",
+      "aliases": [],
+      "name": "“折臂”步枪",
+      "mod": "GunsmithExpansion",
+      "price": 900,
+      "shape": [
+        11,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w080.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米轻型步枪。聚合物枪身配细长钢枪管，枪托底部有折叠铰链，备用弹匣收纳在托内，分瓣护木兼作两脚架。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:78",
+        "price": "declared:GunsmithExpansion/Catalog.cs:78",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:530",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:78",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:78"
+      }
+    },
+    {
+      "id": "gse_w081",
+      "aliases": [],
+      "name": "“折页”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 530,
+      "shape": [
+        10,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w081.png",
+      "categories": [
+        "手枪口径卡宾"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米折叠卡宾枪。圆管状机匣向后延伸至托底，弹匣位于握把内，长护木表面密布开槽，枪管根部的铰链构成明显分界。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:79",
+        "price": "declared:GunsmithExpansion/Catalog.cs:79",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:534",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:79",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:79"
+      }
+    },
+    {
+      "id": "gse_w082",
+      "aliases": [],
+      "name": "“折返”冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 460,
+      "shape": [
+        7,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w082.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "延迟反冲式 .45 口径冲锋枪。枪管轴线很低，枪机下方的滑块容纳在向下凸出的机匣内，弹匣紧邻扳机护圈，枪身前部高而宽厚。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:80",
+        "price": "declared:GunsmithExpansion/Catalog.cs:80",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:538",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:80",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:80"
+      }
+    },
+    {
+      "id": "gse_w083",
+      "aliases": [],
+      "name": "“异客”竞速手枪",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w083.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "气体延迟反冲的 10 毫米竞赛手枪。枪管位置很低，固定的顶部瞄准座与两侧套筒分开，金属握把后缘向上伸出，枪身前部密布斜向开槽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:81",
+        "price": "declared:GunsmithExpansion/Catalog.cs:81",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:542",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:81",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:81"
+      }
+    },
+    {
+      "id": "gse_w084",
+      "aliases": [],
+      "name": "“帝国”栓动步枪",
+      "mod": "GunsmithExpansion",
+      "price": 310,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w084.png",
+      "categories": [
+        "老式与古董"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米军用步枪。木质护木几乎包至枪口，前端金属鼻帽围住准星根部，弧形盒式弹匣向下突出，短枪机柄紧靠扳机上方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:82",
+        "price": "declared:GunsmithExpansion/Catalog.cs:82",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:546",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:82",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:82"
+      }
+    },
+    {
+      "id": "gse_w086",
+      "aliases": [],
+      "name": "“单兵”榴弹发射器",
+      "mod": "GunsmithExpansion",
+      "price": 1420,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w086.png",
+      "categories": [
+        "榴弹发射器"
+      ],
+      "tags": [],
+      "description": "单发式 40 毫米榴弹发射器。圆筒形枪管下包带横纹的护罩，独立握把连接金属支架，伸缩肩托位于后方，上部标尺瞄具高出管体。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:83",
+        "price": "declared:GunsmithExpansion/Catalog.cs:83",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:550",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:83",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:83"
+      }
+    },
+    {
+      "id": "gse_w087",
+      "aliases": [],
+      "name": "“老兵”半自动步枪",
+      "mod": "GunsmithExpansion",
+      "price": 910,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w087.png",
+      "categories": [
+        "全威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 7.62 毫米半自动步枪。胡桃木枪托延伸至长护木，机匣顶部敞开，内置弹仓采用漏夹供弹，枪管下方可见导气筒。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:84",
+        "price": "declared:GunsmithExpansion/Catalog.cs:84",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:554",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:84",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:84"
+      }
+    },
+    {
+      "id": "gse_w088",
+      "aliases": [],
+      "name": "“雷鸣”重型手枪",
+      "mod": "GunsmithExpansion",
+      "price": 250,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w088.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "导气式、旋转枪机闭锁的 .45 口径重型手枪。固定枪管外形粗大，套筒后部带斜向防滑槽，钢制框架配宽握把，明亮金属表面与黑色握把片分界清楚。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:85",
+        "price": "declared:GunsmithExpansion/Catalog.cs:85",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:558",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:85",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:85"
+      }
+    },
+    {
+      "id": "gse_w089",
+      "aliases": [],
+      "name": "“熊径”杠杆步枪",
+      "mod": "GunsmithExpansion",
+      "price": 570,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w089.png",
+      "categories": [
+        "杠杆步枪"
+      ],
+      "tags": [],
+      "description": "7.62 毫米杠杆步枪。抛光不锈钢机匣配灰色层压木枪托，杠杆环宽大，顶部导轨一直伸向护木，枪管与管式弹仓上下平行排列。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:86",
+        "price": "declared:GunsmithExpansion/Catalog.cs:86",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:562",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:86",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:86"
+      }
+    },
+    {
+      "id": "gse_w090",
+      "aliases": [],
+      "name": "“老林”栓动猎枪",
+      "mod": "GunsmithExpansion",
+      "price": 570,
+      "shape": [
+        11,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w090.png",
+      "categories": [
+        "狩猎步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米猎枪。层压木枪托带大型拇指孔，宽护木沿枪管下方延伸，圆球状枪机柄位于右侧，黑色托底与层状木纹形成清晰分界。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:87",
+        "price": "declared:GunsmithExpansion/Catalog.cs:87",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:566",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:87",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:87"
+      }
+    },
+    {
+      "id": "gse_w091",
+      "aliases": [],
+      "name": "“锯齿”通用机枪",
+      "mod": "GunsmithExpansion",
+      "price": 860,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w091.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "枪管短后坐的 7.62 毫米通用机枪。冲压钢制枪管护套侧面排列长形开孔，前端带粗大的枪口装置，机匣采用弹链供弹，木质枪托向后收窄。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:88",
+        "price": "declared:GunsmithExpansion/Catalog.cs:88",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:570",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:88",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:88"
+      }
+    },
+    {
+      "id": "gse_w092",
+      "aliases": [],
+      "name": "“冻原”栓动步枪",
+      "mod": "GunsmithExpansion",
+      "price": 380,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w092.png",
+      "categories": [
+        "老式与古董"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米军用步枪。细长木枪托配钢制机匣，内置弹仓底部突出，枪管护木由金属箍固定，枪机柄向下弯曲，整体保留狭长的步兵步枪轮廓。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:89",
+        "price": "declared:GunsmithExpansion/Catalog.cs:89",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:574",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:89",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:89"
+      }
+    },
+    {
+      "id": "gse_w093",
+      "aliases": [],
+      "name": "“门槛”短管霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 480,
+      "shape": [
+        10,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w093.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "12 号短管泵动霰弹枪。弯曲的聚合物后握把没有肩托，前护木密布横向凹槽并带手带，枪管与下方弹仓前端接近齐平，整枪轮廓短而低。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:90",
+        "price": "declared:GunsmithExpansion/Catalog.cs:90",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:578",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:90",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:90"
+      }
+    },
+    {
+      "id": "gse_w094",
+      "aliases": [],
+      "name": "“袖珍”迷你左轮",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w094.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "单动式 .22 口径迷你左轮。小型不锈钢框架配木质握把片，转轮与外露击锤占据枪身大部，短扳机直接伸出框架，周围没有扳机护圈。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:91",
+        "price": "declared:GunsmithExpansion/Catalog.cs:91",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:582",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:91"
+      }
+    },
+    {
+      "id": "gse_w095",
+      "aliases": [],
+      "name": "“靶心”.22 比赛手枪",
+      "mod": "GunsmithExpansion",
+      "price": 260,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w095.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 口径比赛手枪。贴合手形的木质握把带宽托掌，弹匣位于扳机前方，枪管外包长方形配重护罩，低矮准星与后照门前后分列。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:92",
+        "price": "declared:GunsmithExpansion/Catalog.cs:92",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:586",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:92",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:92"
+      }
+    },
+    {
+      "id": "gse_w096",
+      "aliases": [],
+      "name": "“拓荒者”燧发长枪",
+      "mod": "GunsmithExpansion",
+      "price": 290,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w096.png",
+      "categories": [
+        "老式与古董"
+      ],
+      "tags": [],
+      "description": "7.62 毫米燧发长枪。细长木枪托沿八角形枪管延伸，右侧燧发锁外露，黄铜护圈与弯曲托底表面明亮，枪管下方平行收纳一根通条。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:93",
+        "price": "declared:GunsmithExpansion/Catalog.cs:93",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:590",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:93",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:93"
+      }
+    },
+    {
+      "id": "gse_w097",
+      "aliases": [],
+      "name": "“远钉”反器材步枪",
+      "mod": "GunsmithExpansion",
+      "price": 1900,
+      "shape": [
+        16,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w097.png",
+      "categories": [
+        "反器材步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 12.7 毫米反器材步枪。长枪管配大型制退器，钢制机匣架在铝合金底盘上，提把位于枪身中部，前方两脚架与托底单脚架构成支撑。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:94",
+        "price": "declared:GunsmithExpansion/Catalog.cs:94",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:594",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:94",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:94"
+      }
+    },
+    {
+      "id": "gse_w098",
+      "aliases": [],
+      "name": "“冬线”鼓盘冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 480,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w098.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "开膛待击、自由枪机的 10 毫米冲锋枪。冲压钢机匣嵌在木质枪托内，枪管护套布满散热孔，前端呈斜切形，下方弹鼓使枪身中段明显加宽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:95",
+        "price": "declared:GunsmithExpansion/Catalog.cs:95",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:598",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:95",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:95"
+      }
+    },
+    {
+      "id": "gse_w099",
+      "aliases": [],
+      "name": "“校准”轻型步枪",
+      "mod": "GunsmithExpansion",
+      "price": 960,
+      "shape": [
+        9,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w099.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米轻型步枪。浅色金属机匣配细长开槽护木，弹匣位于独立握把前方，骨架枪托轮廓纤细，蓝色连接件点缀在枪托两端。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:96",
+        "price": "declared:GunsmithExpansion/Catalog.cs:96",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:602",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:96",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:96"
+      }
+    },
+    {
+      "id": "gse_w100",
+      "aliases": [],
+      "name": "“转轮”左轮卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 290,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w100.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "转轮供弹的 12 号卡宾枪。木质长枪托连接钢制框架，转轮两侧设有挡气护片，长枪管下方带短护木，外露击锤位于转轮后方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:97",
+        "price": "declared:GunsmithExpansion/Catalog.cs:97",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:606",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:97",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:97"
+      }
+    },
+    {
+      "id": "gse_w101",
+      "aliases": [],
+      "name": "“农场”.22 步枪",
+      "mod": "GunsmithExpansion",
+      "price": 290,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w101.png",
+      "categories": [
+        "小口径步枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 半自动步枪。胡桃木枪托搭配铝合金机匣，短护木前端围着金属箍，旋转式弹匣嵌在枪身下方，底部与枪托轮廓基本齐平。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:98",
+        "price": "declared:GunsmithExpansion/Catalog.cs:98",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:610",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:98",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:98"
+      }
+    },
+    {
+      "id": "gse_w102",
+      "aliases": [],
+      "name": "“猎隼”.22 靶用手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w102.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 口径靶用手枪。粗圆枪管与管状机匣连成直线，枪机后端左右突出，握把明显向后倾斜，顶端设可调后照门，外观细长。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:99",
+        "price": "declared:GunsmithExpansion/Catalog.cs:99",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:614",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:99",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:99"
+      }
+    },
+    {
+      "id": "gse_w103",
+      "aliases": [],
+      "name": "“围栏”步枪",
+      "mod": "GunsmithExpansion",
+      "price": 920,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w103.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "导气式 5.56 毫米半自动步枪。硬木枪托搭配深色钢制机匣，枪管上方盖着短护罩，右侧导杆与拉机柄外露，盒式弹匣位于扳机前方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:100",
+        "price": "declared:GunsmithExpansion/Catalog.cs:100",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:618",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:100",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:100"
+      }
+    },
+    {
+      "id": "gse_w104",
+      "aliases": [],
+      "name": "“哨站”卡宾枪",
+      "mod": "GunsmithExpansion",
+      "price": 510,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w104.png",
+      "categories": [
+        "手枪口径卡宾"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米卡宾枪。黑色合成枪托采用传统猎枪轮廓，短弹匣位于扳机前方，枪管带纵向凹槽，机匣与护木之间有明显的分体接缝。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:101",
+        "price": "declared:GunsmithExpansion/Catalog.cs:101",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:622",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:101",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:101"
+      }
+    },
+    {
+      "id": "gse_w105",
+      "aliases": [],
+      "name": "“基准台”精确步枪",
+      "mod": "GunsmithExpansion",
+      "price": 870,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w105.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米精确步枪。青铜色金属底盘连接长开槽护木，枪托与枪管大致同轴，镂空托架带可调贴腮板，独立握把后方留有较大空隙。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:102",
+        "price": "declared:GunsmithExpansion/Catalog.cs:102",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:626",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:102",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:102"
+      }
+    },
+    {
+      "id": "gse_w106",
+      "aliases": [],
+      "name": "“秋原”双管猎枪",
+      "mod": "GunsmithExpansion",
+      "price": 530,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w106.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "上下双管的 12 号猎用霰弹枪。深色金属机匣搭配胡桃木枪托，窄护木包住下管，顶部通风瞄准肋沿枪管延伸，单扳机位于椭圆形护圈内。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:103",
+        "price": "declared:GunsmithExpansion/Catalog.cs:103",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:630",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:103",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:103"
+      }
+    },
+    {
+      "id": "gse_w107",
+      "aliases": [],
+      "name": "“铁砧”重型左轮",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w107.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "双动式 .45 口径重型左轮。钢制枪管护筒带成排通风孔，转轮表面有长条减重槽，黑色握把嵌着木质侧片，顶部后照门独立突出。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:104",
+        "price": "declared:GunsmithExpansion/Catalog.cs:104",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:634",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:104",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:104"
+      }
+    },
+    {
+      "id": "gse_w108",
+      "aliases": [],
+      "name": "“冬眠”狙击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 950,
+      "shape": [
+        11,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w108.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米狙击步枪。黑色金属底盘配长开孔护木，枪托中段镂空，宽贴腮板独立悬置于上方，粗枪机柄伸向握把，弹匣口与护圈紧邻。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:105",
+        "price": "declared:GunsmithExpansion/Catalog.cs:105",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:638",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:105",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:105"
+      }
+    },
+    {
+      "id": "gse_w109",
+      "aliases": [],
+      "name": "“鹿角”栓动猎枪",
+      "mod": "GunsmithExpansion",
+      "price": 570,
+      "shape": [
+        11,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w109.png",
+      "categories": [
+        "狩猎步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米猎枪。带拇指孔的木枪托纹理连续，纤细护木包住枪管后段下方，机匣表面深暗平滑，枪机柄末端为较大的圆形握球。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:106",
+        "price": "declared:GunsmithExpansion/Catalog.cs:106",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:642",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:106"
+      }
+    },
+    {
+      "id": "gse_w110",
+      "aliases": [],
+      "name": "“长缨”步枪",
+      "mod": "GunsmithExpansion",
+      "price": 830,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w110.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米步枪。铝合金机匣接细长开槽护木，上方导轨连续平直，纤细的金属枪托带侧折铰链，枪身两侧均有操作件。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:107",
+        "price": "declared:GunsmithExpansion/Catalog.cs:107",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:646",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:107",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:107"
+      }
+    },
+    {
+      "id": "gse_w111",
+      "aliases": [],
+      "name": "“雪线”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 930,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w111.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米步枪。钢板冲压机匣搭配聚合物护木，半透明弹匣侧面带连接凸榫，护木下方收纳两脚架，枪托呈镂空框架状。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:108",
+        "price": "declared:GunsmithExpansion/Catalog.cs:108",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:650",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:108",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:108"
+      }
+    },
+    {
+      "id": "gse_w112",
+      "aliases": [],
+      "name": "“双子”无托霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 510,
+      "shape": [
+        9,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w112.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "泵动式 12 号无托霰弹枪。两根管式弹仓并列在枪管下方，聚合物枪身宽厚方正，顶部导轨较长，前护木带垂直握把，抛壳口位于后部下方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:109",
+        "price": "declared:GunsmithExpansion/Catalog.cs:109",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:654",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:109",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:109"
+      }
+    },
+    {
+      "id": "gse_w113",
+      "aliases": [],
+      "name": "“半岛”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 870,
+      "shape": [
+        13,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w113.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米突击步枪。机匣顶部较平，前端准星带圆形护圈，短聚合物护木表面有散热孔，实心枪托通过侧面铰链连接。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:110",
+        "price": "declared:GunsmithExpansion/Catalog.cs:110",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:658",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:110",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:110"
+      }
+    },
+    {
+      "id": "gse_w114",
+      "aliases": [],
+      "name": "“低语”微声冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 590,
+      "shape": [
+        11,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w114.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 10 毫米微声冲锋枪。一体式消音器占据枪身前部，圆筒外表平滑，后方钢制机匣配独立握把，金属伸缩枪托沿两侧收纳。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:111",
+        "price": "declared:GunsmithExpansion/Catalog.cs:111",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:662",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:111",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:111"
+      }
+    },
+    {
+      "id": "gse_w115",
+      "aliases": [],
+      "name": "“拼装”模块化手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w115.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米模块化手枪。钢制击发组件位于聚合物握把框架内，套筒前后设深防滑槽，尾部稍向外扩，扳机护圈下缘有指位凹槽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:112",
+        "price": "declared:GunsmithExpansion/Catalog.cs:112",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:666",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:112",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:112"
+      }
+    },
+    {
+      "id": "gse_w116",
+      "aliases": [],
+      "name": "“炽羽”无托步枪",
+      "mod": "GunsmithExpansion",
+      "price": 880,
+      "shape": [
+        10,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w116.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "导气式 5.56 毫米无托步枪。聚合物枪身棱角分明，弹匣位于握把后方，中央拉机柄藏在高架导轨下，枪身两侧各有一处抛壳口盖板。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:113",
+        "price": "declared:GunsmithExpansion/Catalog.cs:113",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:670",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:113",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:113"
+      }
+    },
+    {
+      "id": "gse_w117",
+      "aliases": [],
+      "name": "“野战”战斗步枪",
+      "mod": "GunsmithExpansion",
+      "price": 900,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w117.png",
+      "categories": [
+        "全威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 7.62 毫米半自动步枪。胡桃木枪托搭配钢制机匣，枪机顶部外露，长盒式弹匣向下突出，枪口装有带纵向开槽的消焰器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:114",
+        "price": "declared:GunsmithExpansion/Catalog.cs:114",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:674",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:114",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:114"
+      }
+    },
+    {
+      "id": "gse_w118",
+      "aliases": [],
+      "name": "“转轮仓”霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 590,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w118.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "滚柱延迟反冲的 12 号半自动霰弹枪。四根弹仓管组成可转动的筒状组件，位于枪管下方，短机匣接直线枪托，顶部与两侧导轨围住前部。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:115",
+        "price": "declared:GunsmithExpansion/Catalog.cs:115",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:678",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:115",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:115"
+      }
+    },
+    {
+      "id": "gse_w119",
+      "aliases": [],
+      "name": "“双击”泵动霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 540,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w119.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "并列双管的 12 号泵动霰弹枪。两根管式弹仓布置在枪管下方，无托枪身宽厚，前护木带垂直握把，顶部导轨跨过机匣，后部配宽大的托底。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:116",
+        "price": "declared:GunsmithExpansion/Catalog.cs:116",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:682",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:116",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:116"
+      }
+    },
+    {
+      "id": "gse_w120",
+      "aliases": [],
+      "name": "“双响”双管左轮",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w120.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "并列双管的 .22 口径左轮。宽厚框架内装大直径转轮，短枪管在前端并排外露，宽扳机带有联动保险片，黑色握把表面分布指槽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:117",
+        "price": "declared:GunsmithExpansion/Catalog.cs:117",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:686",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:117",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:117"
+      }
+    },
+    {
+      "id": "gse_w121",
+      "aliases": [],
+      "name": "“车间”简易冲锋枪",
+      "mod": "GunsmithExpansion",
+      "price": 490,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w121.png",
+      "categories": [
+        "冲锋枪"
+      ],
+      "tags": [],
+      "description": "开膛待击、自由枪机的 10 毫米冲锋枪。钢管机匣外形平直，弹匣座横置于左侧，短枪管护套留有开孔，枪托由细长金属支架与平直托底组成。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:118",
+        "price": "declared:GunsmithExpansion/Catalog.cs:118",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:690",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:118",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:118"
+      }
+    },
+    {
+      "id": "gse_w123",
+      "aliases": [],
+      "name": "“远航”无托步枪",
+      "mod": "GunsmithExpansion",
+      "price": 940,
+      "shape": [
+        10,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w123.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "短行程活塞导气的 5.56 毫米无托步枪。聚合物枪身后部宽厚，半透明弹匣紧靠托底，前握把位于外露枪管下方，扳机护圈与握把底部相连。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:119",
+        "price": "declared:GunsmithExpansion/Catalog.cs:119",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:694",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:119",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:119"
+      }
+    },
+    {
+      "id": "gse_w124",
+      "aliases": [],
+      "name": "“铁闸”反器材步枪",
+      "mod": "GunsmithExpansion",
+      "price": 1860,
+      "shape": [
+        17,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w124.png",
+      "categories": [
+        "反器材步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 12.7 毫米反器材步枪。重型长枪管带多孔制退器，机匣顶部铺设长导轨，盒式弹匣从左侧突出，金属枪托带贴腮板，前方设两脚架。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:120",
+        "price": "declared:GunsmithExpansion/Catalog.cs:120",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:698",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:120",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:120"
+      }
+    },
+    {
+      "id": "gse_w125",
+      "aliases": [],
+      "name": "“低轴”手枪",
+      "mod": "GunsmithExpansion",
+      "price": 220,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w125.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "低枪管轴线的 10 毫米手枪。套筒较长且上缘倾斜，聚合物握把大幅后倾，前后表面带方格防滑纹，宽护圈与套筒座衔接处留有明显凹槽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:121",
+        "price": "declared:GunsmithExpansion/Catalog.cs:121",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:702",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:121",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:121"
+      }
+    },
+    {
+      "id": "gse_w126",
+      "aliases": [],
+      "name": "“游骑”轻型步枪",
+      "mod": "GunsmithExpansion",
+      "price": 990,
+      "shape": [
+        13,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w126.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米轻型步枪。合成枪托外形低矮，长导轨向护木前方延伸，折叠两脚架收纳在护木两侧，托底前方另有备用弹匣收纳位。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:122",
+        "price": "declared:GunsmithExpansion/Catalog.cs:122",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:706",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:122",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:122"
+      }
+    },
+    {
+      "id": "gse_w127",
+      "aliases": [],
+      "name": "“雪鸮”狙击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 940,
+      "shape": [
+        13,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w127.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米狙击步枪。灰色金属底盘配短开孔护木，长枪管大半外露，折叠枪托带厚贴腮板和宽托底，前方两脚架接在护木下缘。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:123",
+        "price": "declared:GunsmithExpansion/Catalog.cs:123",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:710",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:123",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:123"
+      }
+    },
+    {
+      "id": "gse_w128",
+      "aliases": [],
+      "name": "“驿车”双管霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        12,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w128.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "并列双管的 12 号短霰弹枪。深色双枪管与胡桃木枪托形成传统外形，短护木紧贴枪管下方，椭圆护圈内前后排列双扳机，机匣顶部设开锁杆。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:124",
+        "price": "declared:GunsmithExpansion/Catalog.cs:124",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:714",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:124",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:124"
+      }
+    },
+    {
+      "id": "gse_w129",
+      "aliases": [],
+      "name": "“八发”左轮手枪",
+      "mod": "GunsmithExpansion",
+      "price": 240,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w129.png",
+      "categories": [
+        "左轮（含左轮卡宾）"
+      ],
+      "tags": [],
+      "description": "双动式 .45 口径左轮。轻合金框架搭配深色转轮，直线形枪管护筒上下设有导轨，前端准星独立竖起，橡胶握把表面带细密防滑纹。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:125",
+        "price": "declared:GunsmithExpansion/Catalog.cs:125",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:718",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:125",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:125"
+      }
+    },
+    {
+      "id": "gse_w130",
+      "aliases": [],
+      "name": "“领奖台”竞赛手枪",
+      "mod": "GunsmithExpansion",
+      "price": 270,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w130.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "外露击锤的 10 毫米竞赛手枪。长套筒前段开有成排减重孔，钢制框架下缘平直，红色握把片与深色枪身相接，后照门高于套筒表面。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:126",
+        "price": "declared:GunsmithExpansion/Catalog.cs:126",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:722",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:126",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:126"
+      }
+    },
+    {
+      "id": "gse_w131",
+      "aliases": [],
+      "name": "“北林”战术步枪",
+      "mod": "GunsmithExpansion",
+      "price": 940,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w131.png",
+      "categories": [
+        "精确步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米战术步枪。黑色铝合金底盘配长护木，矩形开槽沿两侧排列，盒式弹匣位于独立握把前方，侧折枪托设有平直贴腮板和宽托底。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:127",
+        "price": "declared:GunsmithExpansion/Catalog.cs:127",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:726",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:127",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:127"
+      }
+    },
+    {
+      "id": "gse_w133",
+      "aliases": [],
+      "name": "“重锤”通用机枪",
+      "mod": "GunsmithExpansion",
+      "price": 840,
+      "shape": [
+        14,
+        4
+      ],
+      "icon": "items/GunsmithExpansion/gse_w133.png",
+      "categories": [
+        "机枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 7.62 毫米通用机枪。机匣低矮宽长，顶部设弹链供弹盖，枪管侧上方带提把，短护木下接前握把，两脚架固定在前端支架上。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:128",
+        "price": "declared:GunsmithExpansion/Catalog.cs:128",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:730",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:128",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:128"
+      }
+    },
+    {
+      "id": "gse_w134",
+      "aliases": [],
+      "name": "“潮涌”无托霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 560,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w134.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "泵动式 12 号无托霰弹枪。两根管式弹仓并列在枪管上方，聚合物外壳高而方正，侧面带观察开口，独立握把位于中段，前护木宽厚。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:129",
+        "price": "declared:GunsmithExpansion/Catalog.cs:129",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:734",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:129",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:129"
+      }
+    },
+    {
+      "id": "gse_w135",
+      "aliases": [],
+      "name": "“静息”.22 比赛手枪",
+      "mod": "GunsmithExpansion",
+      "price": 260,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w135.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "自由枪机的 .22 口径比赛手枪。蓝色层压木握把带托掌板，弹匣位于扳机前方，枪管前段包着蓝色方形护罩，枪机侧面露出银色金属表面。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:130",
+        "price": "declared:GunsmithExpansion/Catalog.cs:130",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:738",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:130",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:130"
+      }
+    },
+    {
+      "id": "gse_w137",
+      "aliases": [],
+      "name": "“值勤”全尺寸手枪",
+      "mod": "GunsmithExpansion",
+      "price": 230,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w137.png",
+      "categories": [
+        "手枪"
+      ],
+      "tags": [],
+      "description": "击针击发的 10 毫米全尺寸手枪。高而方正的钢制套筒刻有宽深防滑槽，聚合物握把后缘弧度明显，表面覆盖颗粒纹，枪管下方设长段导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:131",
+        "price": "declared:GunsmithExpansion/Catalog.cs:131",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:742",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:131"
+      }
+    },
+    {
+      "id": "gse_w138",
+      "aliases": [],
+      "name": "“远望”长程猎枪",
+      "mod": "GunsmithExpansion",
+      "price": 570,
+      "shape": [
+        13,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_w138.png",
+      "categories": [
+        "狩猎步枪"
+      ],
+      "tags": [],
+      "description": "栓动式 7.62 毫米长程猎枪。黑色合成枪托表面带浅色网纹，贴腮处抬高，长枪管开有纵向凹槽，前端设制退器，枪机表面可见螺旋槽。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:132",
+        "price": "declared:GunsmithExpansion/Catalog.cs:132",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:746",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:132",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:132"
+      }
+    },
+    {
+      "id": "gse_w139",
+      "aliases": [],
+      "name": "“旧世纪”杠杆步枪",
+      "mod": "GunsmithExpansion",
+      "price": 570,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w139.png",
+      "categories": [
+        "杠杆步枪"
+      ],
+      "tags": [],
+      "description": "7.62 毫米杠杆步枪。深色钢制机匣配直握把木枪托，短护木前端带金属箍，管式弹仓紧贴枪管下方，外露击锤与窄杠杆环保持传统布局。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:133",
+        "price": "declared:GunsmithExpansion/Catalog.cs:133",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:750",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:133",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:133"
+      }
+    },
+    {
+      "id": "gse_w140",
+      "aliases": [],
+      "name": "“海员”泵动霰弹枪",
+      "mod": "GunsmithExpansion",
+      "price": 520,
+      "shape": [
+        14,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w140.png",
+      "categories": [
+        "霰弹枪"
+      ],
+      "tags": [],
+      "description": "12 号泵动霰弹枪。枪管与管式弹仓呈银灰色，黑色合成枪托接深色机匣，短护木刻有密集横纹，枪口上方设低矮准星，整体面向潮湿环境使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:134",
+        "price": "declared:GunsmithExpansion/Catalog.cs:134",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:754",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:134",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:134"
+      }
+    },
+    {
+      "id": "gse_w141",
+      "aliases": [],
+      "name": "“荒漠”突击步枪",
+      "mod": "GunsmithExpansion",
+      "price": 950,
+      "shape": [
+        11,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_w141.png",
+      "categories": [
+        "中间威力步枪"
+      ],
+      "tags": [],
+      "description": "长行程活塞导气的 5.56 毫米步枪。钢制机匣搭配胡桃木枪托，木护木侧面有三道散热缝，机匣前部带加厚凸起，弧形弹匣位于枪身下方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:135",
+        "price": "declared:GunsmithExpansion/Catalog.cs:135",
+        "icon": "declared:GunsmithExpansion/Items.cs:92",
+        "description": "declared:GunsmithExpansion/Catalog.cs:758",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:135",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:135"
+      }
+    },
+    {
+      "id": "gse_a005",
+      "aliases": [],
+      "name": "“闭窗”红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a005.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:140",
+        "price": "declared:GunsmithExpansion/Catalog.cs:140",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:140",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:140"
+      }
+    },
+    {
+      "id": "gse_a006",
+      "aliases": [],
+      "name": "“基准”红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a006.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:141",
+        "price": "declared:GunsmithExpansion/Catalog.cs:141",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:141",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:141"
+      }
+    },
+    {
+      "id": "gse_a007",
+      "aliases": [],
+      "name": "“微点”红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a007.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:142",
+        "price": "declared:GunsmithExpansion/Catalog.cs:142",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:142",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:142"
+      }
+    },
+    {
+      "id": "gse_a008",
+      "aliases": [],
+      "name": "“宽口”枪口制退器",
+      "mod": "GunsmithExpansion",
+      "price": 50,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a008.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:143",
+        "price": "declared:GunsmithExpansion/Catalog.cs:143",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:143",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:143"
+      }
+    },
+    {
+      "id": "gse_a009",
+      "aliases": [],
+      "name": "“烈焰”比赛制退器",
+      "mod": "GunsmithExpansion",
+      "price": 45,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a009.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:144",
+        "price": "declared:GunsmithExpansion/Catalog.cs:144",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:144",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:144"
+      }
+    },
+    {
+      "id": "gse_a010",
+      "aliases": [],
+      "name": "止手挡块",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a010.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:145",
+        "price": "declared:GunsmithExpansion/Catalog.cs:145",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:145",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:145"
+      }
+    },
+    {
+      "id": "gse_a011",
+      "aliases": [],
+      "name": "偏置镜座",
+      "mod": "GunsmithExpansion",
+      "price": 25,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a011.png",
+      "categories": [
+        "镜桥与底座"
+      ],
+      "tags": [],
+      "description": "用来安装瞄具的底座。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:146",
+        "price": "declared:GunsmithExpansion/Catalog.cs:146",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:854",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:146",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:146"
+      }
+    },
+    {
+      "id": "gse_a012",
+      "aliases": [],
+      "name": "“双膛”步枪消音器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a012.png",
+      "categories": [
+        "消音器"
+      ],
+      "tags": [],
+      "description": "降低枪声，略微增加长度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:147",
+        "price": "declared:GunsmithExpansion/Catalog.cs:147",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:858",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:147",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:147"
+      }
+    },
+    {
+      "id": "gse_a013",
+      "aliases": [],
+      "name": "“静流”消音器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a013.png",
+      "categories": [
+        "消音器"
+      ],
+      "tags": [],
+      "description": "降低枪声，略微增加长度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:148",
+        "price": "declared:GunsmithExpansion/Catalog.cs:148",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:858",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:148"
+      }
+    },
+    {
+      "id": "gse_a014",
+      "aliases": [],
+      "name": "“天顶”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 85,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a014.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:149",
+        "price": "declared:GunsmithExpansion/Catalog.cs:149",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:149",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:149"
+      }
+    },
+    {
+      "id": "gse_a016",
+      "aliases": [],
+      "name": "伸缩战术枪托",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a016.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:150",
+        "price": "declared:GunsmithExpansion/Catalog.cs:150",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:150",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:150"
+      }
+    },
+    {
+      "id": "gse_a017",
+      "aliases": [],
+      "name": "短护木",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a017.png",
+      "categories": [
+        "护木"
+      ],
+      "tags": [],
+      "description": "包住枪管的护木，带安装导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:151",
+        "price": "declared:GunsmithExpansion/Catalog.cs:151",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:890",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:151",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:151"
+      }
+    },
+    {
+      "id": "gse_a018",
+      "aliases": [],
+      "name": "手枪握把",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a018.png",
+      "categories": [
+        "握把"
+      ],
+      "tags": [],
+      "description": "更换握把，改善手感。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:152",
+        "price": "declared:GunsmithExpansion/Catalog.cs:152",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:894",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:152",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:152"
+      }
+    },
+    {
+      "id": "gse_a019",
+      "aliases": [],
+      "name": "垂直前握把",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a019.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:153",
+        "price": "declared:GunsmithExpansion/Catalog.cs:153",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:153",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:153"
+      }
+    },
+    {
+      "id": "gse_a020",
+      "aliases": [],
+      "name": "斜角前握把",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a020.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:154",
+        "price": "declared:GunsmithExpansion/Catalog.cs:154",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:154",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:154"
+      }
+    },
+    {
+      "id": "gse_a021",
+      "aliases": [],
+      "name": "长护木",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a021.png",
+      "categories": [
+        "护木"
+      ],
+      "tags": [],
+      "description": "包住枪管的护木，带安装导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:155",
+        "price": "declared:GunsmithExpansion/Catalog.cs:155",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:890",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:155",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:155"
+      }
+    },
+    {
+      "id": "gse_a023",
+      "aliases": [],
+      "name": ".22 手枪弹匣",
+      "mod": "GunsmithExpansion",
+      "price": 30,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a023.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:156",
+        "price": "declared:GunsmithExpansion/Catalog.cs:156",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:156",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:156"
+      }
+    },
+    {
+      "id": "gse_a025",
+      "aliases": [],
+      "name": "“变焦”低倍率瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a025.png",
+      "categories": [
+        "中倍率瞄具"
+      ],
+      "tags": [],
+      "description": "中等倍率的瞄具，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:157",
+        "price": "declared:GunsmithExpansion/Catalog.cs:157",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:842",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:157",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:157"
+      }
+    },
+    {
+      "id": "gse_a027",
+      "aliases": [],
+      "name": "导轨护木",
+      "mod": "GunsmithExpansion",
+      "price": 50,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a027.png",
+      "categories": [
+        "护木"
+      ],
+      "tags": [],
+      "description": "包住枪管的护木，带安装导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:158",
+        "price": "declared:GunsmithExpansion/Catalog.cs:158",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:890",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:158",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:158"
+      }
+    },
+    {
+      "id": "gse_a028",
+      "aliases": [],
+      "name": "“落沙”步枪消音器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a028.png",
+      "categories": [
+        "消音器"
+      ],
+      "tags": [],
+      "description": "降低枪声，略微增加长度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:159",
+        "price": "declared:GunsmithExpansion/Catalog.cs:159",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:858",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:159",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:159"
+      }
+    },
+    {
+      "id": "gse_a030",
+      "aliases": [],
+      "name": "拇指挡块",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a030.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:160",
+        "price": "declared:GunsmithExpansion/Catalog.cs:160",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:160",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:160"
+      }
+    },
+    {
+      "id": "gse_a031",
+      "aliases": [],
+      "name": "“光栅”全息瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a031.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:161",
+        "price": "declared:GunsmithExpansion/Catalog.cs:161",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:161",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:161"
+      }
+    },
+    {
+      "id": "gse_a033",
+      "aliases": [],
+      "name": "人体工学握把",
+      "mod": "GunsmithExpansion",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a033.png",
+      "categories": [
+        "握把"
+      ],
+      "tags": [],
+      "description": "更换握把，改善手感。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:162",
+        "price": "declared:GunsmithExpansion/Catalog.cs:162",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:894",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:162",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:162"
+      }
+    },
+    {
+      "id": "gse_a035",
+      "aliases": [],
+      "name": "握把式两脚架",
+      "mod": "GunsmithExpansion",
+      "price": 45,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a035.png",
+      "categories": [
+        "两脚架与单脚架"
+      ],
+      "tags": [],
+      "description": "架起来射击时更稳。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:163",
+        "price": "declared:GunsmithExpansion/Catalog.cs:163",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:870",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:163",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:163"
+      }
+    },
+    {
+      "id": "gse_a037",
+      "aliases": [],
+      "name": "短垂直前握把",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a037.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:164",
+        "price": "declared:GunsmithExpansion/Catalog.cs:164",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:164",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:164"
+      }
+    },
+    {
+      "id": "gse_a040",
+      "aliases": [],
+      "name": "“弧线”前握把",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a040.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:165",
+        "price": "declared:GunsmithExpansion/Catalog.cs:165",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:165",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:165"
+      }
+    },
+    {
+      "id": "gse_a044",
+      "aliases": [],
+      "name": "“流线”钛合金消音器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a044.png",
+      "categories": [
+        "消音器"
+      ],
+      "tags": [],
+      "description": "降低枪声，略微增加长度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:166",
+        "price": "declared:GunsmithExpansion/Catalog.cs:166",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:858",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:166",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:166"
+      }
+    },
+    {
+      "id": "gse_a045",
+      "aliases": [],
+      "name": "武器战术灯",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a045.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:167",
+        "price": "declared:GunsmithExpansion/Catalog.cs:167",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:167",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:167"
+      }
+    },
+    {
+      "id": "gse_a046",
+      "aliases": [],
+      "name": "“雪峰”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 80,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a046.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:168",
+        "price": "declared:GunsmithExpansion/Catalog.cs:168",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:168"
+      }
+    },
+    {
+      "id": "gse_a048",
+      "aliases": [],
+      "name": "30 发步枪弹匣",
+      "mod": "GunsmithExpansion",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a048.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:169",
+        "price": "declared:GunsmithExpansion/Catalog.cs:169",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:169",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:169"
+      }
+    },
+    {
+      "id": "gse_a049",
+      "aliases": [],
+      "name": "镂空护木",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a049.png",
+      "categories": [
+        "护木"
+      ],
+      "tags": [],
+      "description": "包住枪管的护木，带安装导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:170",
+        "price": "declared:GunsmithExpansion/Catalog.cs:170",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:890",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:170",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:170"
+      }
+    },
+    {
+      "id": "gse_a050",
+      "aliases": [],
+      "name": "“前哨”手枪红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a050.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:171",
+        "price": "declared:GunsmithExpansion/Catalog.cs:171",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:171"
+      }
+    },
+    {
+      "id": "gse_a051",
+      "aliases": [],
+      "name": "“长焦”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 80,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a051.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:172",
+        "price": "declared:GunsmithExpansion/Catalog.cs:172",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:172",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:172"
+      }
+    },
+    {
+      "id": "gse_a052",
+      "aliases": [],
+      "name": "折叠精确枪托",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a052.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:173",
+        "price": "declared:GunsmithExpansion/Catalog.cs:173",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:173",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:173"
+      }
+    },
+    {
+      "id": "gse_a054",
+      "aliases": [],
+      "name": "“转角”斜握把",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a054.png",
+      "categories": [
+        "前握把与止手"
+      ],
+      "tags": [],
+      "description": "装在下导轨，便于控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:174",
+        "price": "declared:GunsmithExpansion/Catalog.cs:174",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:866",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:174",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:174"
+      }
+    },
+    {
+      "id": "gse_a055",
+      "aliases": [],
+      "name": "轻型两脚架",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a055.png",
+      "categories": [
+        "两脚架与单脚架"
+      ],
+      "tags": [],
+      "description": "架起来射击时更稳。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:175",
+        "price": "declared:GunsmithExpansion/Catalog.cs:175",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:870",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:175",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:175"
+      }
+    },
+    {
+      "id": "gse_a056",
+      "aliases": [],
+      "name": "折叠后备照门",
+      "mod": "GunsmithExpansion",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a056.png",
+      "categories": [
+        "机械瞄具"
+      ],
+      "tags": [],
+      "description": "备用的机械瞄具。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:176",
+        "price": "declared:GunsmithExpansion/Catalog.cs:176",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:850",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:176",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:176"
+      }
+    },
+    {
+      "id": "gse_a057",
+      "aliases": [],
+      "name": "60 发弹鼓",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a057.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:177",
+        "price": "declared:GunsmithExpansion/Catalog.cs:177",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:177",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:177"
+      }
+    },
+    {
+      "id": "gse_a058",
+      "aliases": [],
+      "name": "可调精确枪托",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a058.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:178",
+        "price": "declared:GunsmithExpansion/Catalog.cs:178",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:178",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:178"
+      }
+    },
+    {
+      "id": "gse_a059",
+      "aliases": [],
+      "name": "霰弹枪枪托",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a059.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:179",
+        "price": "declared:GunsmithExpansion/Catalog.cs:179",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:179",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:179"
+      }
+    },
+    {
+      "id": "gse_a060",
+      "aliases": [],
+      "name": "通用可调枪托",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a060.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:180",
+        "price": "declared:GunsmithExpansion/Catalog.cs:180",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:180",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:180"
+      }
+    },
+    {
+      "id": "gse_a061",
+      "aliases": [],
+      "name": "“极远”高倍瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 90,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a061.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:181",
+        "price": "declared:GunsmithExpansion/Catalog.cs:181",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:181",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:181"
+      }
+    },
+    {
+      "id": "gse_a063",
+      "aliases": [],
+      "name": "精确步枪弹匣",
+      "mod": "GunsmithExpansion",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a063.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:182",
+        "price": "declared:GunsmithExpansion/Catalog.cs:182",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:182",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:182"
+      }
+    },
+    {
+      "id": "gse_a064",
+      "aliases": [],
+      "name": "底盘后托",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a064.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:183",
+        "price": "declared:GunsmithExpansion/Catalog.cs:183",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:183",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:183"
+      }
+    },
+    {
+      "id": "gse_a065",
+      "aliases": [],
+      "name": "底盘握把",
+      "mod": "GunsmithExpansion",
+      "price": 45,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a065.png",
+      "categories": [
+        "握把"
+      ],
+      "tags": [],
+      "description": "更换握把，改善手感。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:184",
+        "price": "declared:GunsmithExpansion/Catalog.cs:184",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:894",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:184",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:184"
+      }
+    },
+    {
+      "id": "gse_a067",
+      "aliases": [],
+      "name": "“镜面”反射瞄具",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a067.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:185",
+        "price": "declared:GunsmithExpansion/Catalog.cs:185",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:185",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:185"
+      }
+    },
+    {
+      "id": "gse_a070",
+      "aliases": [],
+      "name": "极简枪托",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a070.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:186",
+        "price": "declared:GunsmithExpansion/Catalog.cs:186",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:186",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:186"
+      }
+    },
+    {
+      "id": "gse_a072",
+      "aliases": [],
+      "name": "“夜行”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 90,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a072.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:187",
+        "price": "declared:GunsmithExpansion/Catalog.cs:187",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:187",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:187"
+      }
+    },
+    {
+      "id": "gse_a073",
+      "aliases": [],
+      "name": "左轮握把",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a073.png",
+      "categories": [
+        "握把"
+      ],
+      "tags": [],
+      "description": "更换握把，改善手感。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:188",
+        "price": "declared:GunsmithExpansion/Catalog.cs:188",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:894",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:188",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:188"
+      }
+    },
+    {
+      "id": "gse_a074",
+      "aliases": [],
+      "name": "“细口”补偿器",
+      "mod": "GunsmithExpansion",
+      "price": 50,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a074.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:189",
+        "price": "declared:GunsmithExpansion/Catalog.cs:189",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:189",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:189"
+      }
+    },
+    {
+      "id": "gse_a075",
+      "aliases": [],
+      "name": "“棱面”1 倍棱镜瞄具",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a075.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:190",
+        "price": "declared:GunsmithExpansion/Catalog.cs:190",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:190",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:190"
+      }
+    },
+    {
+      "id": "gse_a077",
+      "aliases": [],
+      "name": "手枪支撑托",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a077.png",
+      "categories": [
+        "枪托与底盘"
+      ],
+      "tags": [],
+      "description": "抵肩更稳，减小后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:191",
+        "price": "declared:GunsmithExpansion/Catalog.cs:191",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:878",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:191",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:191"
+      }
+    },
+    {
+      "id": "gse_a078",
+      "aliases": [],
+      "name": "折叠后备准星",
+      "mod": "GunsmithExpansion",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a078.png",
+      "categories": [
+        "机械瞄具"
+      ],
+      "tags": [],
+      "description": "备用的机械瞄具。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:192",
+        "price": "declared:GunsmithExpansion/Catalog.cs:192",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:850",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:192",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:192"
+      }
+    },
+    {
+      "id": "gse_a079",
+      "aliases": [],
+      "name": "60 发长弹匣",
+      "mod": "GunsmithExpansion",
+      "price": 35,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/GunsmithExpansion/gse_a079.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:193",
+        "price": "declared:GunsmithExpansion/Catalog.cs:193",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:193"
+      }
+    },
+    {
+      "id": "gse_a080",
+      "aliases": [],
+      "name": "“精工”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 90,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a080.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:194",
+        "price": "declared:GunsmithExpansion/Catalog.cs:194",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:194",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:194"
+      }
+    },
+    {
+      "id": "gse_a082",
+      "aliases": [],
+      "name": "“潜鸟”手枪消音器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a082.png",
+      "categories": [
+        "消音器"
+      ],
+      "tags": [],
+      "description": "降低枪声，略微增加长度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:195",
+        "price": "declared:GunsmithExpansion/Catalog.cs:195",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:858",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:195",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:195"
+      }
+    },
+    {
+      "id": "gse_a086",
+      "aliases": [],
+      "name": "“沙色”手枪红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a086.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:196",
+        "price": "declared:GunsmithExpansion/Catalog.cs:196",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:196",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:196"
+      }
+    },
+    {
+      "id": "gse_a087",
+      "aliases": [],
+      "name": "轻量护木",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a087.png",
+      "categories": [
+        "护木"
+      ],
+      "tags": [],
+      "description": "包住枪管的护木，带安装导轨。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:197",
+        "price": "declared:GunsmithExpansion/Catalog.cs:197",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:890",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:197",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:197"
+      }
+    },
+    {
+      "id": "gse_a088",
+      "aliases": [],
+      "name": "手枪战术灯",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a088.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:198",
+        "price": "declared:GunsmithExpansion/Catalog.cs:198",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:198",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:198"
+      }
+    },
+    {
+      "id": "gse_a089",
+      "aliases": [],
+      "name": "“闷音”枪口装置",
+      "mod": "GunsmithExpansion",
+      "price": 45,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a089.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:199",
+        "price": "declared:GunsmithExpansion/Catalog.cs:199",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:199",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:199"
+      }
+    },
+    {
+      "id": "gse_a090",
+      "aliases": [],
+      "name": "侦察战术灯",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a090.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:200",
+        "price": "declared:GunsmithExpansion/Catalog.cs:200",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:200"
+      }
+    },
+    {
+      "id": "gse_a092",
+      "aliases": [],
+      "name": "“三叉”消焰补偿器",
+      "mod": "GunsmithExpansion",
+      "price": 50,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a092.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:201",
+        "price": "declared:GunsmithExpansion/Catalog.cs:201",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:201",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:201"
+      }
+    },
+    {
+      "id": "gse_a093",
+      "aliases": [],
+      "name": "“白光”手枪战术灯",
+      "mod": "GunsmithExpansion",
+      "price": 60,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a093.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:202",
+        "price": "declared:GunsmithExpansion/Catalog.cs:202",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:202",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:202"
+      }
+    },
+    {
+      "id": "gse_a095",
+      "aliases": [],
+      "name": "“瞭望”棱镜瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a095.png",
+      "categories": [
+        "中倍率瞄具"
+      ],
+      "tags": [],
+      "description": "中等倍率的瞄具，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:203",
+        "price": "declared:GunsmithExpansion/Catalog.cs:203",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:842",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:203",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:203"
+      }
+    },
+    {
+      "id": "gse_a096",
+      "aliases": [],
+      "name": "“硬壳”手枪红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a096.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:204",
+        "price": "declared:GunsmithExpansion/Catalog.cs:204",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:204",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:204"
+      }
+    },
+    {
+      "id": "gse_a097",
+      "aliases": [],
+      "name": "“开阔”手枪红点镜",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a097.png",
+      "categories": [
+        "红点与全息"
+      ],
+      "tags": [],
+      "description": "近距离瞄具，装在上导轨，提高精度。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:205",
+        "price": "declared:GunsmithExpansion/Catalog.cs:205",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:834",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:205",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:205"
+      }
+    },
+    {
+      "id": "gse_a100",
+      "aliases": [],
+      "name": "“星芒”消焰器",
+      "mod": "GunsmithExpansion",
+      "price": 55,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a100.png",
+      "categories": [
+        "枪口装置"
+      ],
+      "tags": [],
+      "description": "减小后坐力和枪口焰。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:206",
+        "price": "declared:GunsmithExpansion/Catalog.cs:206",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:862",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:206",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:206"
+      }
+    },
+    {
+      "id": "gse_a101",
+      "aliases": [],
+      "name": "增高镜座",
+      "mod": "GunsmithExpansion",
+      "price": 20,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a101.png",
+      "categories": [
+        "镜桥与底座"
+      ],
+      "tags": [],
+      "description": "用来安装瞄具的底座。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:207",
+        "price": "declared:GunsmithExpansion/Catalog.cs:207",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:854",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:207",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:207"
+      }
+    },
+    {
+      "id": "gse_a103",
+      "aliases": [],
+      "name": "灯光激光组合",
+      "mod": "GunsmithExpansion",
+      "price": 65,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a103.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:208",
+        "price": "declared:GunsmithExpansion/Catalog.cs:208",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:208",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:208"
+      }
+    },
+    {
+      "id": "gse_a107",
+      "aliases": [],
+      "name": "瞄准照明模块",
+      "mod": "GunsmithExpansion",
+      "price": 50,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a107.png",
+      "categories": [
+        "战术灯与激光"
+      ],
+      "tags": [],
+      "description": "照明或指示目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:209",
+        "price": "declared:GunsmithExpansion/Catalog.cs:209",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:874",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:209",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:209"
+      }
+    },
+    {
+      "id": "gse_a109",
+      "aliases": [],
+      "name": "50 发弹鼓",
+      "mod": "GunsmithExpansion",
+      "price": 40,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/GunsmithExpansion/gse_a109.png",
+      "categories": [
+        "弹匣与弹鼓"
+      ],
+      "tags": [],
+      "description": "增加装弹量。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:210",
+        "price": "declared:GunsmithExpansion/Catalog.cs:210",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:886",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:210",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:210"
+      }
+    },
+    {
+      "id": "gse_a110",
+      "aliases": [],
+      "name": "“零点”远距瞄准镜",
+      "mod": "GunsmithExpansion",
+      "price": 90,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/gse_a110.png",
+      "categories": [
+        "远距瞄准镜"
+      ],
+      "tags": [],
+      "description": "高倍率瞄准镜，远距离精度高，较重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Catalog.cs:211",
+        "price": "declared:GunsmithExpansion/Catalog.cs:211",
+        "icon": "declared:GunsmithExpansion/Items.cs:195",
+        "description": "declared:GunsmithExpansion/Catalog.cs:846",
+        "categories": "declared:GunsmithExpansion/Catalog.cs:211",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/Catalog.cs:211"
+      }
+    },
+    {
+      "id": "gse_ammo_12",
+      "aliases": [],
+      "name": "12 号霰弹",
+      "mod": "GunsmithExpansion",
+      "price": 46,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_12.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:44",
+        "price": "declared:GunsmithExpansion/Catalog.cs:218",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:42",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:24"
+      }
+    },
+    {
+      "id": "gse_ammo_556",
+      "aliases": [],
+      "name": "中间威力步枪弹",
+      "mod": "GunsmithExpansion",
+      "price": 49,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_556.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:52",
+        "price": "declared:GunsmithExpansion/Catalog.cs:222",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:40"
+      }
+    },
+    {
+      "id": "gse_ammo_762",
+      "aliases": [],
+      "name": "全威力步枪弹",
+      "mod": "GunsmithExpansion",
+      "price": 46,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_762.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:60",
+        "price": "declared:GunsmithExpansion/Catalog.cs:226",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:58",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:44"
+      }
+    },
+    {
+      "id": "gse_ammo_50",
+      "aliases": [],
+      "name": "重型弹",
+      "mod": "GunsmithExpansion",
+      "price": 66,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_50.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:68",
+        "price": "declared:GunsmithExpansion/Catalog.cs:230",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:66",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:36"
+      }
+    },
+    {
+      "id": "gse_ammo_40",
+      "aliases": [],
+      "name": "40 毫米榴弹",
+      "mod": "GunsmithExpansion",
+      "price": 91,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_40.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:77",
+        "price": "declared:GunsmithExpansion/Catalog.cs:234",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:75",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:28"
+      }
+    },
+    {
+      "id": "gse_ammo_45",
+      "aliases": [],
+      "name": ".45 手枪弹",
+      "mod": "GunsmithExpansion",
+      "price": 32,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/GunsmithExpansion/ammo_45.png",
+      "categories": [
+        "弹药"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:GunsmithExpansion/Ammo.cs:86",
+        "price": "declared:GunsmithExpansion/Catalog.cs:238",
+        "icon": "declared:GunsmithExpansion/Ammo.cs:84",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/ItemShapes.cs:32"
+      }
+    }
+  ]
+}

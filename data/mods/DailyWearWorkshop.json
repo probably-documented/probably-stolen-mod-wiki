@@ -1,0 +1,3791 @@
+{
+  "id": "DailyWearWorkshop",
+  "name": "起飞攻速装",
+  "version": "1.1.1",
+  "author": "牧羊人771",
+  "prerequisites": [],
+  "description": "新增鞋袜、砧板制作、丝袜大盗供货、折叠衣柜、枕头与盲盒，以及各种交易增益。",
+  "itemCount": 114,
+  "items": [
+    {
+      "id": "dw_shoe_0",
+      "aliases": [],
+      "name": "女式凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_shoe_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双采用了古老流行款式的女士凉鞋，被可爱的图案装饰着，其上的图案是各类人们在母星曾经栽培的植物的花朵，发散着浓郁的青春活力",
+      "flavor": "虽然不适宜空间站的恒温环境和恶劣条件，因其阳光的风格和对穿戴者个性的大胆表露，受到下层区居民的宠爱，然而她们很难负担起它的售价，因此，谁能拥有这样一双鞋，那她将是下层区里最靓的仔。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:7",
+        "price": "declared:DailyWear/Catalog.cs:120",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:196",
+        "flavor": "declared:DailyWear/ItemText.cs:385",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_shoe_1",
+      "aliases": [],
+      "name": "红底高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_shoe_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双经典款式的女士高跟鞋，被人用鞋油擦拭的闪亮，制作时搭配了更舒适的先进材质和更科学的人体工学设计，黑色尖头红底的设计很有压迫感，充满诱惑力",
+      "flavor": "上层区女强人们强迫式的追求这样一双“战靴”，用于在交涉工作时凸显出自己的独特魅力，同时能用来踩在某些不长眼的人脸上，多亏了现代的人体工程设计，完全不担心崴脚",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:11",
+        "price": "declared:DailyWear/Catalog.cs:120",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:200",
+        "flavor": "declared:DailyWear/ItemText.cs:389",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_shoe_2",
+      "aliases": [],
+      "name": "布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 280,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_shoe_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双布鞋，款式本身十分久远，使用了现代的合成材料通过工匠的技术纯手工进行复原，其上的纹样是开放的葱兰花，象征着初恋与纯洁的爱情，从精美的工艺制作到外形、纹样、形制的设计，无疑体现了工匠的匠心和精湛技艺，每一双是独一无二的珍惜收藏品",
+      "flavor": "纯手工制作，每一双都是独一无二的，这样的鞋更多作为藏品，很少有人真的穿戴，但是穿戴时，十分舒适的同时又兼顾着纯粹的美感，有着特定文化背景的女性尤其喜爱",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:15",
+        "price": "declared:DailyWear/Catalog.cs:120",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:204",
+        "flavor": "declared:DailyWear/ItemText.cs:393",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_0",
+      "aliases": [],
+      "name": "白色短丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的白色短丝袜",
+      "flavor": "常见的白色短丝袜，衬托穿着者可爱纯洁的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:19",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:208",
+        "flavor": "declared:DailyWear/ItemText.cs:397",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_1",
+      "aliases": [],
+      "name": "肉色短丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的肉色短丝袜",
+      "flavor": "常见的肉色短丝袜，衬托穿着者温和内敛的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:23",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:212",
+        "flavor": "declared:DailyWear/ItemText.cs:401",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_2",
+      "aliases": [],
+      "name": "白色过膝丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的白色过膝丝袜",
+      "flavor": "常见的白色过膝丝袜，衬托穿着者纯真浪漫的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:31",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:220",
+        "flavor": "declared:DailyWear/ItemText.cs:409",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_3",
+      "aliases": [],
+      "name": "肉色过膝丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的肉色过膝丝袜",
+      "flavor": "常见的肉色过膝丝袜，衬托穿着者细腻柔和的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:35",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:224",
+        "flavor": "declared:DailyWear/ItemText.cs:413",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_4",
+      "aliases": [],
+      "name": "黑色过膝丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的黑色过膝丝袜",
+      "flavor": "常见的黑色过膝丝袜，衬托穿着者灵动时尚的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:39",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:228",
+        "flavor": "declared:DailyWear/ItemText.cs:417",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_5",
+      "aliases": [],
+      "name": "白色连裤丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_5.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的白色连裤丝袜",
+      "flavor": "常见的白色连裤丝袜，衬托穿着者干净柔和的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:43",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:232",
+        "flavor": "declared:DailyWear/ItemText.cs:421",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_6",
+      "aliases": [],
+      "name": "肉色连裤丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_6.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的肉色连裤丝袜",
+      "flavor": "常见的肉色连裤丝袜，衬托穿着者温柔克制的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:47",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:236",
+        "flavor": "declared:DailyWear/ItemText.cs:425",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_7",
+      "aliases": [],
+      "name": "黑色连裤丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_7.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的黑色连裤丝袜",
+      "flavor": "常见的黑色连裤丝袜，衬托穿着者成熟性感的特质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:51",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:240",
+        "flavor": "declared:DailyWear/ItemText.cs:429",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_sock_8",
+      "aliases": [],
+      "name": "黑色短丝袜",
+      "mod": "DailyWearWorkshop",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_sock_8.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一双常见的黑色短丝袜",
+      "flavor": "常见的黑色短丝袜，衬托穿着者利落灵动的气质",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:27",
+        "price": "declared:DailyWear/Catalog.cs:133",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:216",
+        "flavor": "declared:DailyWear/ItemText.cs:405",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_0",
+      "aliases": [],
+      "name": "白色短丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双白色的短丝袜，搭配的很好",
+      "flavor": "一双凉鞋上放了一双白色短丝袜，仿佛能看到干净素雅的少女沐浴在星光之中，嬉戏奔跑，让人心中感到愉悦",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:55",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:244",
+        "flavor": "declared:DailyWear/ItemText.cs:433",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_1",
+      "aliases": [],
+      "name": "肉色短丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 143,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双肉色的短丝袜，搭配的一般",
+      "flavor": "一双凉鞋上放了一双肉色短丝袜，搭配起来太过生活化，有些许的陈旧感",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:59",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:248",
+        "flavor": "declared:DailyWear/ItemText.cs:437",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_2",
+      "aliases": [],
+      "name": "白色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 173,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双白色的过膝丝袜，搭配的很好",
+      "flavor": "一双凉鞋上放了一双白色过膝丝袜，能想象到鞋袜的主人，一个可爱的女生在街道上雀跃的奔跑着，玩闹着，让人心中感到幸福",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:63",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:252",
+        "flavor": "declared:DailyWear/ItemText.cs:441",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_3",
+      "aliases": [],
+      "name": "肉色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 165,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双肉色的过膝丝袜，搭配的一般",
+      "flavor": "一双凉鞋上放了一双肉色过膝丝袜，搭配起来有点奇怪，有种莫名的时代气息",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:67",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:256",
+        "flavor": "declared:DailyWear/ItemText.cs:445",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_4",
+      "aliases": [],
+      "name": "黑色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双黑色的过膝丝袜，搭配的一般",
+      "flavor": "一双凉鞋上放了一双黑色过膝丝袜，搭配起来虽然初看似乎别有一番风味，但还是略显奇怪",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:71",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:260",
+        "flavor": "declared:DailyWear/ItemText.cs:449",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_5",
+      "aliases": [],
+      "name": "白色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 253,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_5.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双白色的连裤丝袜，搭配的很好",
+      "flavor": "一双凉鞋上放了一双白色连裤丝袜，眼前近乎真实的浮现出年轻而含蓄的少女的羞涩神情和纯真的笑容绽放，让人心中感到悸动",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:75",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:264",
+        "flavor": "declared:DailyWear/ItemText.cs:453",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_6",
+      "aliases": [],
+      "name": "肉色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 242,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_6.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双肉色连裤丝袜，搭配的一般",
+      "flavor": "一双凉鞋上放了一双肉色连裤丝袜，看起来很奇怪，成熟的穿搭",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:79",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:268",
+        "flavor": "declared:DailyWear/ItemText.cs:457",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_0_7",
+      "aliases": [],
+      "name": "黑色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 220,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_0_7.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款女式凉鞋上放了一双黑色的连裤丝袜，搭配的一般",
+      "flavor": "一双凉鞋上放了一双黑色连裤丝袜，奇怪的搭配，很有反差感，但是还是有点奇怪",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:83",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:272",
+        "flavor": "declared:DailyWear/ItemText.cs:461",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_1",
+      "aliases": [],
+      "name": "肉色短丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 357,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女式高跟鞋上放了一双肉色短丝袜，搭配的很好",
+      "flavor": "一双高跟鞋上放了一双肉色短丝袜，让你不禁想到忙碌的女同事专注的工作状态和成熟稳重的性格，令人心中感到踏实",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:87",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:276",
+        "flavor": "declared:DailyWear/ItemText.cs:465",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_3",
+      "aliases": [],
+      "name": "肉色过膝丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 379,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款红底高跟鞋上有一双肉色过膝丝袜，搭配的很好",
+      "flavor": "一双高跟鞋上放了一双肉色过膝丝袜，让你想到了西装笔挺的女同事，身姿飒爽，眼神明亮，胸有成竹，令人心中感到欣慰",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:95",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:284",
+        "flavor": "declared:DailyWear/ItemText.cs:473",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_4",
+      "aliases": [],
+      "name": "黑色过膝丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 363,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款红底高跟鞋上放了一双黑色过膝丝袜，搭配的一般",
+      "flavor": "一双高跟鞋上放了一双黑色过膝丝袜，搭配的并不协调，有点难想象",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:99",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:288",
+        "flavor": "declared:DailyWear/ItemText.cs:477",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_6",
+      "aliases": [],
+      "name": "肉色连裤丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 460,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_6.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款红底高跟鞋上放了一双肉色连裤丝袜，搭配的很好",
+      "flavor": "一双高跟鞋上放了一双肉色连裤丝袜，代表着专业又温柔的女性领袖人物，想到她们传来的鼓励的目光和肯定的神情，让人心中感到安全",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:103",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:292",
+        "flavor": "declared:DailyWear/ItemText.cs:481",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_7",
+      "aliases": [],
+      "name": "黑色连裤丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 440,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_7.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款红底高跟鞋上放了一双黑色连裤丝袜，搭配的一般",
+      "flavor": "一双高跟鞋上放了一双黑色连裤袜，看起来有点过于魅惑，反倒显得有点俗气",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:107",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:296",
+        "flavor": "declared:DailyWear/ItemText.cs:485",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_1_8",
+      "aliases": [],
+      "name": "黑色短丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 341,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_1_8.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一款红底高跟鞋上放了一双黑色短丝袜，搭配的一般",
+      "flavor": "一双高跟鞋鞋上放了一双黑色短丝袜，看起来似乎性感，但是真正穿搭起来太偏向公务了，没什么特别的",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:91",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:280",
+        "flavor": "declared:DailyWear/ItemText.cs:469",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_2_0",
+      "aliases": [],
+      "name": "白色短丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 334,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_2_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女士绿色布鞋上放着一双白色短丝袜，搭配的很好",
+      "flavor": "一双女士布鞋上放了一双白色短袜，犹如置身世外，有一位活泼开朗又腹有诗书的女青年对你温柔一笑，让人心中感到轻松",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:111",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:300",
+        "flavor": "declared:DailyWear/ItemText.cs:489",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_2_2",
+      "aliases": [],
+      "name": "白色过膝丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 357,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_2_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女士绿色布鞋上有一双白色过膝丝袜，搭配的很好",
+      "flavor": "一款女士布鞋上有一双白色过膝丝袜，你的眼前出现一副画面：跑跳着前去买零食的贪吃丫头满足的眯眼，让人心中感到快乐",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:115",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:304",
+        "flavor": "declared:DailyWear/ItemText.cs:493",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_pair_2_5",
+      "aliases": [],
+      "name": "白色连裤丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 437,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_pair_2_5.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一款女士绿色布鞋上有一双白色连裤丝袜，搭配的很好",
+      "flavor": "一款女士布鞋上有一双白色连裤丝袜，就好似一位青涩懵懂的少女羞涩的一笑后跑开，让人心中感到开心",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:119",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:308",
+        "flavor": "declared:DailyWear/ItemText.cs:497",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_0_1",
+      "aliases": [],
+      "name": "粘稠肉色短丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 143,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_0_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "生命的起源是什么？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:127",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:316",
+        "flavor": "declared:DailyWear/ItemText.cs:505",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_0_3",
+      "aliases": [],
+      "name": "粘稠肉色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 165,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_0_3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "暗物质到底是什么东西？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:135",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:324",
+        "flavor": "declared:DailyWear/ItemText.cs:513",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_0_4",
+      "aliases": [],
+      "name": "粘稠黑色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_0_4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "太阳磁场是怎么产生的？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:139",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:328",
+        "flavor": "declared:DailyWear/ItemText.cs:517",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_0_6",
+      "aliases": [],
+      "name": "粘稠肉色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 242,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_0_6.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "波函数\"坍缩\"是物理过程还是视角更新？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:147",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:336",
+        "flavor": "declared:DailyWear/ItemText.cs:525",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_0_7",
+      "aliases": [],
+      "name": "粘稠黑色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 220,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_0_7.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "如何验证哥德巴赫猜想？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:151",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:340",
+        "flavor": "declared:DailyWear/ItemText.cs:529",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_1_4",
+      "aliases": [],
+      "name": "粘稠黑色过膝丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 363,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_1_4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "梦境到底是什么？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:167",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:356",
+        "flavor": "declared:DailyWear/ItemText.cs:545",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_1_7",
+      "aliases": [],
+      "name": "粘稠黑色连裤丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 440,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_1_7.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "摩尔定律的终极形态是什么？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:175",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:364",
+        "flavor": "declared:DailyWear/ItemText.cs:553",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_yogurt_1_8",
+      "aliases": [],
+      "name": "粘稠黑色短丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 341,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_yogurt_1_8.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "语言是何时产生的？手势先还是语言先？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:159",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:348",
+        "flavor": "declared:DailyWear/ItemText.cs:537",
+        "categories": "declared:DailyWear/Items.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_0_0",
+      "aliases": [],
+      "name": "粘稠白色短丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_0_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "宇宙的尽头是什么？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:123",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:312",
+        "flavor": "declared:DailyWear/ItemText.cs:501",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_0_2",
+      "aliases": [],
+      "name": "粘稠白色过膝丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 173,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_0_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "尼曼猜想该怎么证明？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:131",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:320",
+        "flavor": "declared:DailyWear/ItemText.cs:509",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_0_5",
+      "aliases": [],
+      "name": "粘稠白色连裤丝袜与凉鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 253,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_0_5.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "生物为什么会老去？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:143",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:332",
+        "flavor": "declared:DailyWear/ItemText.cs:521",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_1_1",
+      "aliases": [],
+      "name": "粘稠肉色短丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 357,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_1_1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "地球板块的构造是何时产生的？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:155",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:344",
+        "flavor": "declared:DailyWear/ItemText.cs:533",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_1_3",
+      "aliases": [],
+      "name": "粘稠肉色过膝丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 379,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_1_3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "先有鸡还是先有蛋？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:163",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:352",
+        "flavor": "declared:DailyWear/ItemText.cs:541",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_1_6",
+      "aliases": [],
+      "name": "粘稠肉色连裤丝袜与高跟鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 460,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_1_6.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "朊病毒为什么只靠一个纯蛋白质构象就能传染并复制？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:171",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:360",
+        "flavor": "declared:DailyWear/ItemText.cs:549",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_2_0",
+      "aliases": [],
+      "name": "粘稠白色短丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 334,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_2_0.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "室温超导该怎么实现？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:179",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:368",
+        "flavor": "declared:DailyWear/ItemText.cs:557",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_2_2",
+      "aliases": [],
+      "name": "粘稠白色过膝丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 357,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_2_2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "普朗克尺度下有多少奥秘？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:183",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:372",
+        "flavor": "declared:DailyWear/ItemText.cs:561",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dw_spray_2_5",
+      "aliases": [],
+      "name": "粘稠白色连裤丝袜与布鞋",
+      "mod": "DailyWearWorkshop",
+      "price": 437,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dw_spray_2_5.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "宇宙中存在其他生命星球吗？",
+      "flavor": "额……这是酸奶？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWear/ItemText.cs:187",
+        "price": "declared:DailyWear/Catalog.cs:167",
+        "icon": "declared:DailyWear/Items.cs:165",
+        "description": "declared:DailyWear/ItemText.cs:376",
+        "flavor": "declared:DailyWear/ItemText.cs:565",
+        "categories": "declared:DailyWear/Items.cs:168,171",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWear/Items.cs:166"
+      }
+    },
+    {
+      "id": "dwk_cup",
+      "aliases": [],
+      "name": "塑料杯",
+      "mod": "DailyWearWorkshop",
+      "price": 10,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_cup.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一个普通的塑料杯",
+      "flavor": "一个奇怪的雪人图案",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:73",
+        "price": "declared:DailyWearKitchen/Catalog.cs:73",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:73",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:73",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:73"
+      }
+    },
+    {
+      "id": "dwk_mug",
+      "aliases": [],
+      "name": "茶杯",
+      "mod": "DailyWearWorkshop",
+      "price": 5,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_mug.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一个瓷质马克杯。",
+      "flavor": "有容奶大。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:74",
+        "price": "declared:DailyWearKitchen/Catalog.cs:74",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:74",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:74",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:74",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:74"
+      }
+    },
+    {
+      "id": "dwk_board",
+      "aliases": [],
+      "name": "砧板",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/tray.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "用来制作美味且散发着银色光辉的物品。",
+      "flavor": "介就是个托盘。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:75",
+        "price": "declared:DailyWearKitchen/Catalog.cs:75",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:75",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:75",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:75",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:75"
+      }
+    },
+    {
+      "id": "dwk_guide",
+      "aliases": [],
+      "name": "使用指南",
+      "mod": "DailyWearWorkshop",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "砧板的使用方法。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:76",
+        "price": "declared:DailyWearKitchen/Catalog.cs:76",
+        "icon": "vanilla-sprite:tutorial_page",
+        "description": "declared:DailyWearKitchen/Catalog.cs:76",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:76",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:76",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:76"
+      }
+    },
+    {
+      "id": "dwk_drink_guide",
+      "aliases": [],
+      "name": "饮品制作指南",
+      "mod": "DailyWearWorkshop",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "饮品的制作方法。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:77",
+        "price": "declared:DailyWearKitchen/Catalog.cs:77",
+        "icon": "vanilla-sprite:tutorial_page",
+        "description": "declared:DailyWearKitchen/Catalog.cs:77",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:77",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:77",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:77"
+      }
+    },
+    {
+      "id": "dwk_stick",
+      "aliases": [],
+      "name": "搅拌杵（模型）",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_stick.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "奇怪的塑料棍子模型。",
+      "flavor": "软软的、香香的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:78",
+        "price": "declared:DailyWearKitchen/Catalog.cs:78",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:78",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:78",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:78",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:78"
+      }
+    },
+    {
+      "id": "dwk_white",
+      "aliases": [],
+      "name": "白色搅拌杵（模型）",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_white.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "奇怪的白色塑料棍子模型。",
+      "flavor": "牛奶雪糕味的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:79",
+        "price": "declared:DailyWearKitchen/Catalog.cs:79",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:79",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:79",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:79",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:79"
+      }
+    },
+    {
+      "id": "dwk_black",
+      "aliases": [],
+      "name": "黑色搅拌杵（模型）",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_black.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "奇怪的黑色塑料棍子模型。",
+      "flavor": "巧克力雪糕味的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:80",
+        "price": "declared:DailyWearKitchen/Catalog.cs:80",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:80",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:80",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:80",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:80"
+      }
+    },
+    {
+      "id": "dwk_brown",
+      "aliases": [],
+      "name": "棕色搅拌杵（模型）",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_brown.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "奇怪的棕色塑料棍子模型。",
+      "flavor": "燕麦雪糕味的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:81",
+        "price": "declared:DailyWearKitchen/Catalog.cs:81",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:81",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:81",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:81",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:81"
+      }
+    },
+    {
+      "id": "dwk_snow",
+      "aliases": [],
+      "name": "雪花冰城",
+      "mod": "DailyWearWorkshop",
+      "price": 666,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_snow.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "不是每一朵雪花都想勇闯天涯，这一朵想去冰城。使用后当前交易不增加罪证。",
+      "flavor": "奇怪的雪人图案。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:82",
+        "price": "declared:DailyWearKitchen/Catalog.cs:82",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:82",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:82",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:82",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:82"
+      }
+    },
+    {
+      "id": "dwk_porridge",
+      "aliases": [],
+      "name": "牛奶燕麦粥",
+      "mod": "DailyWearWorkshop",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_porridge.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "浓稠的奶香加上烤过的燕麦，带着秋天成熟的味道，令人回味无穷。本次交易日用品类物品售卖收益增加30%，购买价格降低30%。效果可叠加，购买价格最低1信用点。",
+      "flavor": "合乎粥礼。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:83",
+        "price": "declared:DailyWearKitchen/Catalog.cs:83",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:83",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:83",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:83",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:83"
+      }
+    },
+    {
+      "id": "dwk_latte",
+      "aliases": [],
+      "name": "Latte",
+      "mod": "DailyWearWorkshop",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_latte.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "入口是苦，细品却有微酸，像旧日子里一场轻轻的想念。立即叫来丝袜大盗。",
+      "flavor": "豆子好像坏了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:84",
+        "price": "declared:DailyWearKitchen/Catalog.cs:84",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:84",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:84",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:84",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:84"
+      }
+    },
+    {
+      "id": "dwk_cutpepper",
+      "aliases": [],
+      "name": "切开的辣椒",
+      "mod": "DailyWearWorkshop",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_cutpepper.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "辣椒被切开后掏空了内部，不知道用来干什么的。",
+      "flavor": "隐隐发出火焰特效，偶尔蹦出一些火星。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:85",
+        "price": "declared:DailyWearKitchen/Catalog.cs:85",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:85",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:85",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:85",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:85"
+      }
+    },
+    {
+      "id": "dwk_oil",
+      "aliases": [],
+      "name": "风油精",
+      "mod": "DailyWearWorkshop",
+      "price": 8,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_oil.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一种淡绿色澄清油状液体，具有特殊香气，味凉而辣。缓解蚊虫叮咬，缓解头痛、头晕及晕车，消炎止痛。",
+      "flavor": "隐隐散发着冷气，偶尔冒出一片雪花。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:86",
+        "price": "declared:DailyWearKitchen/Catalog.cs:86",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:86",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:86",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:86",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:86"
+      }
+    },
+    {
+      "id": "dwk_icefire",
+      "aliases": [],
+      "name": "冰火两仪眼",
+      "mod": "DailyWearWorkshop",
+      "price": 38,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_icefire.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "散发着爆裂的火焰和寒冷的冰霜，在桌上剧烈地颤动。光是看到就让人心生畏惧，更别说拿起它。使用后进入重伤。",
+      "flavor": "勇者之证。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:87",
+        "price": "declared:DailyWearKitchen/Catalog.cs:87",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:87",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:87",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:87",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:87"
+      }
+    },
+    {
+      "id": "dwk_firstsnow",
+      "aliases": [],
+      "name": "初雪",
+      "mod": "DailyWearWorkshop",
+      "price": 555,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_firstsnow.png",
+      "categories": [
+        "ALCOHOL"
+      ],
+      "tags": [],
+      "description": "春观夜樱，夏望繁星，秋赏满月，冬会初雪——初雪。使用后向当前顾客售卖物品的收益将提升100%。",
+      "flavor": "淡淡的忧伤。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Catalog.cs:88",
+        "price": "declared:DailyWearKitchen/Catalog.cs:88",
+        "icon": "declared:DailyWearKitchen/Assets.cs:84",
+        "description": "declared:DailyWearKitchen/Catalog.cs:88",
+        "flavor": "declared:DailyWearKitchen/Catalog.cs:88",
+        "categories": "declared:DailyWearKitchen/Catalog.cs:88",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Catalog.cs:88"
+      }
+    },
+    {
+      "id": "dwk_clothing_white",
+      "aliases": [],
+      "name": "白色",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_white.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "白色的普通蕾丝内衣，可以穿在普通枕头上",
+      "flavor": "非常常见的普通蕾丝内衣，但是经典款也有一种美感，虽然面料相对一般，但是瑕不掩瑜",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:21",
+        "price": "declared:DailyWearKitchen/PillowData.cs:21",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:22",
+        "description": "declared:DailyWearKitchen/PillowData.cs:21",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:21",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:21",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:21"
+      }
+    },
+    {
+      "id": "dwk_clothing_gem",
+      "aliases": [],
+      "name": "宝石",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_gem.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "奢华的宝石吊坠，最尊贵的祖母绿遮盖最重要的部位，可以穿在普通枕头上",
+      "flavor": "难得一见的极奢侈的吊坠，时尚又美观，其它方面的考虑都要为此让步，当然，作为观赏者不需要考虑太多",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:23",
+        "price": "declared:DailyWearKitchen/PillowData.cs:23",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:24",
+        "description": "declared:DailyWearKitchen/PillowData.cs:23",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:23",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:23",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:23"
+      }
+    },
+    {
+      "id": "dwk_clothing_leopard",
+      "aliases": [],
+      "name": "豹纹",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_leopard.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "大胆野性的豹纹内衣，可以穿在普通枕头上",
+      "flavor": "经典中的经典，野性魅力四射，野性美的完美体现，仿佛与野兽共舞，完成自我探索",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:25",
+        "price": "declared:DailyWearKitchen/PillowData.cs:25",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:26",
+        "description": "declared:DailyWearKitchen/PillowData.cs:25",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:25",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:25",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:25"
+      }
+    },
+    {
+      "id": "dwk_clothing_dudou",
+      "aliases": [],
+      "name": "肚兜",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_dudou.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "传统的中式肚兜，可以穿在普通枕头上",
+      "flavor": "有着文化背景，但是不免让人感到意外的心动，因其与年龄的关联和大胆外形的反差，居然让人有十分丰富的感受",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:27",
+        "price": "declared:DailyWearKitchen/PillowData.cs:27",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:28",
+        "description": "declared:DailyWearKitchen/PillowData.cs:27",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:27",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:27",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:27"
+      }
+    },
+    {
+      "id": "dwk_clothing_black",
+      "aliases": [],
+      "name": "黑衣",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_black.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "外型图案非常美观时尚的内衣，可以穿在普通枕头上",
+      "flavor": "美妙的图案与蕾丝互相印衬，美妙绝伦仿佛一段悠扬婉转的旋律，不禁让人赞叹",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:29",
+        "price": "declared:DailyWearKitchen/PillowData.cs:29",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:30",
+        "description": "declared:DailyWearKitchen/PillowData.cs:29",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:29",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:29",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:29"
+      }
+    },
+    {
+      "id": "dwk_clothing_red_cherry",
+      "aliases": [],
+      "name": "红樱",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_red_cherry.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "外型似乎源自日系文化的内衣，可以穿在普通枕头上",
+      "flavor": "外型大胆而性感，仿佛欲拒还迎，鲜艳的颜色十分吸引目光，让人心动",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:31",
+        "price": "declared:DailyWearKitchen/PillowData.cs:31",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:32",
+        "description": "declared:DailyWearKitchen/PillowData.cs:31",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:31",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:31",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:31"
+      }
+    },
+    {
+      "id": "dwk_clothing_cheerleader",
+      "aliases": [],
+      "name": "拉拉队",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_cheerleader.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "粉色的拉拉队内衣，可以穿在普通枕头上",
+      "flavor": "比起真正的拉拉队服装，应该是拉拉队风味的内衣，不过还是让人心潮澎湃，不禁开始遐想",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:33",
+        "price": "declared:DailyWearKitchen/PillowData.cs:33",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:34",
+        "description": "declared:DailyWearKitchen/PillowData.cs:33",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:33",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:33"
+      }
+    },
+    {
+      "id": "dwk_clothing_lace_sleepwear",
+      "aliases": [],
+      "name": "蕾丝睡衣",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_lace_sleepwear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "系带式的蕾丝睡衣，材质柔软细腻光滑，可以穿在普通枕头上",
+      "flavor": "舒适美观的蕾丝睡衣，唯一的缺点就是系带略微麻烦，但是它的舒适显然值得",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:35",
+        "price": "declared:DailyWearKitchen/PillowData.cs:35",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:36",
+        "description": "declared:DailyWearKitchen/PillowData.cs:35",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:35",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:35",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:35"
+      }
+    },
+    {
+      "id": "dwk_clothing_formal",
+      "aliases": [],
+      "name": "礼装",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_formal.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "造型大胆而独特的礼装，可以穿在普通枕头上",
+      "flavor": "颜色鲜艳亮丽，端庄典雅又大胆而性感，时尚又不失美感，面料也丝毫不含糊",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:37",
+        "price": "declared:DailyWearKitchen/PillowData.cs:37",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:38",
+        "description": "declared:DailyWearKitchen/PillowData.cs:37",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:37",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:37"
+      }
+    },
+    {
+      "id": "dwk_clothing_green_formal",
+      "aliases": [],
+      "name": "绿色礼装",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_green_formal.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "造型独特时尚的礼装，可以穿在普通枕头上",
+      "flavor": "设计的美感从中体现出来，搭配上颜色，显得华美而不庸俗，质地细腻，是不可多得的精品",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:39",
+        "price": "declared:DailyWearKitchen/PillowData.cs:39",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:40",
+        "description": "declared:DailyWearKitchen/PillowData.cs:39",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:39",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:39",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:39"
+      }
+    },
+    {
+      "id": "dwk_clothing_ruqun",
+      "aliases": [],
+      "name": "襦裙",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_ruqun.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "花纹繁复华丽而精致的襦裙，可以穿在普通枕头上",
+      "flavor": "出自技艺高超的匠人之手的传统服装，华丽而精致的花纹显然是其技巧的体现，尽显美观",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:41",
+        "price": "declared:DailyWearKitchen/PillowData.cs:41",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:42",
+        "description": "declared:DailyWearKitchen/PillowData.cs:41",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:41",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:41",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:41"
+      }
+    },
+    {
+      "id": "dwk_clothing_sleepwear",
+      "aliases": [],
+      "name": "睡衣",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_sleepwear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "外型和颜色都很朴素的睡衣，可以穿在普通枕头上",
+      "flavor": "很常见的普通睡衣，有着蕾丝边缘点缀，居然意外的很让人感到温暖和安心",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:43",
+        "price": "declared:DailyWearKitchen/PillowData.cs:43",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:44",
+        "description": "declared:DailyWearKitchen/PillowData.cs:43",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:43",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:43",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:43"
+      }
+    },
+    {
+      "id": "dwk_clothing_miko",
+      "aliases": [],
+      "name": "巫女",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_miko.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "似乎参照了日系传统元素中巫女服装形象的睡衣，可以穿在普通枕头上",
+      "flavor": "尊从传统设计的睡衣，面料也是上乘，不禁让人感到一丝对魔法与传说的幻想的期待",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:45",
+        "price": "declared:DailyWearKitchen/PillowData.cs:45",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:46",
+        "description": "declared:DailyWearKitchen/PillowData.cs:45",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:45",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:45",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:45"
+      }
+    },
+    {
+      "id": "dwk_clothing_sportswear",
+      "aliases": [],
+      "name": "运动衣",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_sportswear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "白色吊带的粉色运动衣，内有软支撑，可以穿在普通枕头上",
+      "flavor": "方便运动的衣物，内部的软支撑增添了额外的舒适度，本身仿佛被汗水浸润过，令人遐想联翩",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:47",
+        "price": "declared:DailyWearKitchen/PillowData.cs:47",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:48",
+        "description": "declared:DailyWearKitchen/PillowData.cs:47",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:47",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:47"
+      }
+    },
+    {
+      "id": "dwk_clothing_pearl",
+      "aliases": [],
+      "name": "珍珠",
+      "mod": "DailyWearWorkshop",
+      "price": 150,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_pearl.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "似乎是适合配合枕头的珍珠挂坠，可以穿在普通枕头上",
+      "flavor": "奢华的装饰品，天然珍珠毫无疑问足够珍贵，版型相当大胆，几乎难以遮挡关键部位，但是睡起来真的会舒服吗",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:49",
+        "price": "declared:DailyWearKitchen/PillowData.cs:49",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:50",
+        "description": "declared:DailyWearKitchen/PillowData.cs:49",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:49",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:49",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:49"
+      }
+    },
+    {
+      "id": "dwk_clothing_purple_mood",
+      "aliases": [],
+      "name": "紫色心情",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_clothing_purple_mood.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "又紧又小的情趣内衣，甚至没法完全包裹，可以穿在普通枕头上",
+      "flavor": "除了有情调的颜色以外，其包裹程度也少得令人满意，没有多余的装饰，反而让人心动",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:51",
+        "price": "declared:DailyWearKitchen/PillowData.cs:51",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:52",
+        "description": "declared:DailyWearKitchen/PillowData.cs:51",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:51",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:51",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:51"
+      }
+    },
+    {
+      "id": "dwk_pillow_plain",
+      "aliases": [],
+      "name": "枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_plain.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "形状古怪的硅胶枕头，不过形状意外的符合人体工程学",
+      "flavor": "不知道具体是谁在生产这种东西，总之现在到了你的手上，那就好好使用、好好休息、睡个好觉吧",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:53",
+        "price": "declared:DailyWearKitchen/PillowData.cs:53",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:54",
+        "description": "declared:DailyWearKitchen/PillowData.cs:53",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:53",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:53"
+      }
+    },
+    {
+      "id": "dwk_pillow_white",
+      "aliases": [],
+      "name": "白色枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_white.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "套上白色内衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "毫无疑问的经典搭配，百看不腻，对于睡眠也很有帮助，面料几乎不影响触感，气味反倒让你安心",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:55",
+        "price": "declared:DailyWearKitchen/PillowData.cs:55",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:56",
+        "description": "declared:DailyWearKitchen/PillowData.cs:55",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:55",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:55",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:55"
+      }
+    },
+    {
+      "id": "dwk_pillow_gem",
+      "aliases": [],
+      "name": "宝石枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_gem.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了宝石吊坠的枕头，使用后第二天增加5%交易收益",
+      "flavor": "美轮美奂，交相呼应，宝石仿佛都被衬得更加耀眼，清晰的标记了重点，更好的是几乎不影响枕头本身的舒适度",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:58",
+        "price": "declared:DailyWearKitchen/PillowData.cs:58",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:59",
+        "description": "declared:DailyWearKitchen/PillowData.cs:58",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:58",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:58",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:58"
+      }
+    },
+    {
+      "id": "dwk_pillow_leopard",
+      "aliases": [],
+      "name": "豹纹枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_leopard.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了豹纹内衣的枕头，使用后第二天增加10%交易收益",
+      "flavor": "狂野的气息仿佛扑面而来，让人不禁想要臣服，随之而来的是满满的安全感，亦或者想要驯服野性的欲望，让你心潮澎湃，温暖的皮草也让你的睡眠质量提升了",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:61",
+        "price": "declared:DailyWearKitchen/PillowData.cs:61",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:62",
+        "description": "declared:DailyWearKitchen/PillowData.cs:61",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:61",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:61",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:61"
+      }
+    },
+    {
+      "id": "dwk_pillow_dudou",
+      "aliases": [],
+      "name": "肚兜枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_dudou.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了传统肚兜的枕头，使用后第二天增加5%交易收益",
+      "flavor": "大胆的创新，传统与流行的结合，其大小几乎难以遮挡全部，引人瞩目，缎面材质质量上乘，更好的帮助入眠",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:64",
+        "price": "declared:DailyWearKitchen/PillowData.cs:64",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:65",
+        "description": "declared:DailyWearKitchen/PillowData.cs:64",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:64",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:64"
+      }
+    },
+    {
+      "id": "dwk_pillow_black",
+      "aliases": [],
+      "name": "黑衣枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_black.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了黑色内衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "美丽动人，特征鲜明，既有温婉的气质，又有优雅的氛围，让你深陷其中，枕着它仿佛坠入美梦与爱河",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:67",
+        "price": "declared:DailyWearKitchen/PillowData.cs:67",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:68",
+        "description": "declared:DailyWearKitchen/PillowData.cs:67",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:67",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:67",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:67"
+      }
+    },
+    {
+      "id": "dwk_pillow_red_cherry",
+      "aliases": [],
+      "name": "红樱枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_red_cherry.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配红樱内衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "大胆热情似火，娇羞可爱似水，内涵丰富多样，让人心中升起偏爱之心，面料柔软也适合睡眠",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:70",
+        "price": "declared:DailyWearKitchen/PillowData.cs:70",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:71",
+        "description": "declared:DailyWearKitchen/PillowData.cs:70",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:70",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:70",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:70"
+      }
+    },
+    {
+      "id": "dwk_pillow_cheerleader",
+      "aliases": [],
+      "name": "拉拉队枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_cheerleader.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了拉拉队内衣的枕头，使用后第二天增加10%交易收益",
+      "flavor": "大胆开放，热情奔放，洋溢着青春的活力与朝气，躺在上面，仿佛能感受到年轻时的美好时光",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:73",
+        "price": "declared:DailyWearKitchen/PillowData.cs:73",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:74",
+        "description": "declared:DailyWearKitchen/PillowData.cs:73",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:73",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:73"
+      }
+    },
+    {
+      "id": "dwk_pillow_lace_sleepwear",
+      "aliases": [],
+      "name": "蕾丝睡衣枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_lace_sleepwear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了蕾丝睡衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "香香软软，纯洁美丽，有种悠闲自在于心中涌起，让人心生怜爱与幸福，对于睡眠有很大的帮助",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:76",
+        "price": "declared:DailyWearKitchen/PillowData.cs:76",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:77",
+        "description": "declared:DailyWearKitchen/PillowData.cs:76",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:76",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:76",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:76"
+      }
+    },
+    {
+      "id": "dwk_pillow_formal",
+      "aliases": [],
+      "name": "礼装枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_formal.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了红色礼装的枕头 使用后第二天增加10%交易收益",
+      "flavor": "端庄典雅又落落大方，时尚美观又实用舒适，毫无疑问让人感到美丽与魅力，面料柔软细腻，能提供更好的睡眠",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:79",
+        "price": "declared:DailyWearKitchen/PillowData.cs:79",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:80",
+        "description": "declared:DailyWearKitchen/PillowData.cs:79",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:79",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:79",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:79"
+      }
+    },
+    {
+      "id": "dwk_pillow_green_formal",
+      "aliases": [],
+      "name": "绿色礼装枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_green_formal.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了绿色礼装的枕头，使用后第二天增加10%交易收益",
+      "flavor": "枕头毫无疑问的撑住了大胆的款式，甚至更加丰富了美感，使人不禁多看几眼，代表着绝对的魅力，作为枕头甚至大材小用了，但是依旧舒适",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:82",
+        "price": "declared:DailyWearKitchen/PillowData.cs:82",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:83",
+        "description": "declared:DailyWearKitchen/PillowData.cs:82",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:82",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:82",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:82"
+      }
+    },
+    {
+      "id": "dwk_pillow_ruqun",
+      "aliases": [],
+      "name": "襦裙枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_ruqun.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了襦裙的枕头，使用后第二天增加5%交易收益",
+      "flavor": "传统之中透露大胆，类似抹胸的设计使其更具魅力和特色吸引力，作为枕头也能使睡眠感觉更加安定和舒适",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:85",
+        "price": "declared:DailyWearKitchen/PillowData.cs:85",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:86",
+        "description": "declared:DailyWearKitchen/PillowData.cs:85",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:85",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:85",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:85"
+      }
+    },
+    {
+      "id": "dwk_pillow_sleepwear",
+      "aliases": [],
+      "name": "睡衣枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_sleepwear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "套上了睡衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "朴素大方，简洁即是美，面料柔软舒适又细腻，还很透气，想必能让人睡个好觉",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:88",
+        "price": "declared:DailyWearKitchen/PillowData.cs:88",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:89",
+        "description": "declared:DailyWearKitchen/PillowData.cs:88",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:88",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:88",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:88"
+      }
+    },
+    {
+      "id": "dwk_pillow_miko",
+      "aliases": [],
+      "name": "巫女枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_miko.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "套上了巫女睡衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "利落大方又与传统的美完美结合，上乘的面料十分亲肤，也许能在梦中与巫女邂逅",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:91",
+        "price": "declared:DailyWearKitchen/PillowData.cs:91",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:92",
+        "description": "declared:DailyWearKitchen/PillowData.cs:91",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:91",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:91"
+      }
+    },
+    {
+      "id": "dwk_pillow_sportswear",
+      "aliases": [],
+      "name": "运动枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_sportswear.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了运动衣的枕头，使用后第二天增加5%交易收益",
+      "flavor": "搭配了带有软支撑的运动衣后，更能托起头颈，适配头型，还有若有若无的汗香味，能使睡眠质量倍增",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:94",
+        "price": "declared:DailyWearKitchen/PillowData.cs:94",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:95",
+        "description": "declared:DailyWearKitchen/PillowData.cs:94",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:94",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:94",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:94"
+      }
+    },
+    {
+      "id": "dwk_pillow_pearl",
+      "aliases": [],
+      "name": "珍珠枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_pearl.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了珍珠吊坠的枕头，使用后第二天增加10%交易收益",
+      "flavor": "奢华！华丽！优雅！毫无疑问的奢侈！至于对于睡眠，其实这些已经是次要的了，谁会不喜欢在一大堆信用点上睡呢",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:97",
+        "price": "declared:DailyWearKitchen/PillowData.cs:97",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:98",
+        "description": "declared:DailyWearKitchen/PillowData.cs:97",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:97",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:97",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:97"
+      }
+    },
+    {
+      "id": "dwk_pillow_purple_mood",
+      "aliases": [],
+      "name": "紫色心情枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_purple_mood.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "搭配了紫色心情的枕头，使用后第二天增加5%交易收益",
+      "flavor": "对于枕头来说，这种情趣内衣还是太紧绷了，这反倒成了一种别样的风景，呼之欲出的感觉令你印象深刻，如果枕着它，恐怕内心躁动的你是没法睡个好觉了",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:100",
+        "price": "declared:DailyWearKitchen/PillowData.cs:100",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:101",
+        "description": "declared:DailyWearKitchen/PillowData.cs:100",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:100",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:100",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:100"
+      }
+    },
+    {
+      "id": "dwk_pillow_blind_box",
+      "aliases": [],
+      "name": "枕头盲盒",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_blind_box.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "随机获得枕头套或枕头",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:103",
+        "price": "declared:DailyWearKitchen/PillowData.cs:103",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:104",
+        "description": "declared:DailyWearKitchen/PillowData.cs:103",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:103",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:103",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:103"
+      }
+    },
+    {
+      "id": "dwk_wardrobe",
+      "aliases": [],
+      "name": "折叠衣柜",
+      "mod": "DailyWearWorkshop",
+      "price": 750,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_wardrobe_folded.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放置衣服的区域。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/PillowData.cs:105",
+        "price": "declared:DailyWearKitchen/PillowData.cs:105",
+        "icon": "declared:DailyWearKitchen/PillowData.cs:122",
+        "description": "declared:DailyWearKitchen/PillowData.cs:105",
+        "flavor": "declared:DailyWearKitchen/PillowData.cs:105",
+        "categories": "declared:DailyWearKitchen/PillowData.cs:105",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/PillowData.cs:105"
+      }
+    },
+    {
+      "id": "dwk_doll_001",
+      "aliases": [],
+      "name": "鎏脂",
+      "mod": "DailyWearWorkshop",
+      "price": 1000,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_doll_001.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "收藏用娃娃。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "另有 49 种只是立绘不同的收藏娃娃, 数据相同",
+      "provenance": {
+        "name": "declared:DailyWearKitchen/DollContent.cs:10",
+        "price": "declared:DailyWearKitchen/DollContent.cs:10",
+        "icon": "declared:DailyWearKitchen/DollContent.cs:126",
+        "description": "declared:DailyWearKitchen/DollContent.cs:10",
+        "flavor": "declared:DailyWearKitchen/DollContent.cs:10",
+        "categories": "declared:DailyWearKitchen/DollContent.cs:10",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/DollContent.cs:10"
+      }
+    },
+    {
+      "id": "dwk_huigan_small",
+      "aliases": [],
+      "name": "回甘果（小）",
+      "mod": "DailyWearWorkshop",
+      "price": 8,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_huigan_sizes_v2.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "一种经基因改造的鼠李科植物的风干果实，虽然很难用来填饱肚子，但是回味甘甜，有一定的养生作用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:113",
+        "price": "declared:DailyWearKitchen/Plants.cs:113",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1023",
+        "description": "declared:DailyWearKitchen/Plants.cs:113",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:113",
+        "categories": "declared:DailyWearKitchen/Plants.cs:113",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:113"
+      }
+    },
+    {
+      "id": "dwk_huigan_large",
+      "aliases": [],
+      "name": "回甘果（大）",
+      "mod": "DailyWearWorkshop",
+      "price": 18,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_huigan_sizes_v2.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "一种经基因改造的鼠李科植物的风干果实，虽然很难用来填饱肚子，但是回味甘甜，有一定的养生作用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:114",
+        "price": "declared:DailyWearKitchen/Plants.cs:114",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1025",
+        "description": "declared:DailyWearKitchen/Plants.cs:114",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:114",
+        "categories": "declared:DailyWearKitchen/Plants.cs:114",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:114"
+      }
+    },
+    {
+      "id": "dwk_yangsheng_cup",
+      "aliases": [],
+      "name": "泡茶杯",
+      "mod": "DailyWearWorkshop",
+      "price": 10,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_art_cups.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "装入回甘果、养生果与水，可加入丝袜，浸泡一晚。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Tea.cs:40",
+        "price": "declared:DailyWearKitchen/Tea.cs:40",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1050",
+        "description": "declared:DailyWearKitchen/Tea.cs:40",
+        "flavor": "declared:DailyWearKitchen/Tea.cs:40",
+        "categories": "declared:DailyWearKitchen/Tea.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Tea.cs:40"
+      }
+    },
+    {
+      "id": "dwk_snake_oil",
+      "aliases": [],
+      "name": "蛇油",
+      "mod": "DailyWearWorkshop",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_snake_oil.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "使用后可使在某些你懂的方面获得更强的能力。重复使用刷新次数。",
+      "flavor": "神秘商人调制的强效药水，能增强XX能力。尽管属于违禁品，但它依然受到人们的极力追捧。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/MysteryGoods.cs:28",
+        "price": "declared:DailyWearKitchen/MysteryGoods.cs:28",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1021",
+        "description": "declared:DailyWearKitchen/MysteryGoods.cs:28",
+        "flavor": "declared:DailyWearKitchen/MysteryGoods.cs:28",
+        "categories": "declared:DailyWearKitchen/MysteryGoods.cs:28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/MysteryGoods.cs:28"
+      }
+    },
+    {
+      "id": "dwk_original_perfume",
+      "aliases": [],
+      "name": "原味香水",
+      "mod": "DailyWearWorkshop",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_original_perfume.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "可以对鞋袜使用，获得伪造的原味标签。",
+      "flavor": "神秘商人调制的香水，可以让某些衣物闻起来就像穿过很久一样。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/MysteryGoods.cs:29",
+        "price": "declared:DailyWearKitchen/MysteryGoods.cs:29",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1022",
+        "description": "declared:DailyWearKitchen/MysteryGoods.cs:29",
+        "flavor": "declared:DailyWearKitchen/MysteryGoods.cs:29",
+        "categories": "declared:DailyWearKitchen/MysteryGoods.cs:29",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/MysteryGoods.cs:29"
+      }
+    },
+    {
+      "id": "dwk_pillow_halloween",
+      "aliases": [],
+      "name": "万圣节枕头",
+      "mod": "DailyWearWorkshop",
+      "price": 600,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_pillow_halloween.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "只在万圣节售卖的独特枕头，将关键部位画上了万圣节南瓜，使用后在第二天增加10%交易增益。",
+      "flavor": "奇怪的节庆用品，除了更加松软如南瓜派的质地以外，还有一股独特的南瓜清香。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Halloween.cs:63",
+        "price": "declared:DailyWearKitchen/Halloween.cs:63",
+        "icon": "declared:DailyWearKitchen/Halloween.cs:64",
+        "description": "declared:DailyWearKitchen/Halloween.cs:63",
+        "flavor": "declared:DailyWearKitchen/Halloween.cs:63",
+        "categories": "declared:DailyWearKitchen/Halloween.cs:63",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Halloween.cs:63"
+      }
+    },
+    {
+      "id": "dwk_exhibition_key",
+      "aliases": [],
+      "name": "展览厅钥匙",
+      "mod": "DailyWearWorkshop",
+      "price": 1000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_exhibition_key.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "双击进入手办展览厅。钥匙可反复使用，同一存档共用展厅。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/ExhibitionContent.cs:15",
+        "price": "declared:DailyWearKitchen/ExhibitionContent.cs:15",
+        "icon": "declared:DailyWearKitchen/ExhibitionContent.cs:34",
+        "description": "declared:DailyWearKitchen/ExhibitionContent.cs:15",
+        "flavor": "declared:DailyWearKitchen/ExhibitionContent.cs:15",
+        "categories": "declared:DailyWearKitchen/ExhibitionContent.cs:15",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/ExhibitionContent.cs:15"
+      }
+    },
+    {
+      "id": "dwk_huigan_seed",
+      "aliases": [],
+      "name": "回甘果种子",
+      "mod": "DailyWearWorkshop",
+      "price": 20,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_art_trees.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "经过基因改造的鼠李科植物种子，使其变为灌木的大小且生长迅速，因此可以在水培箱中种植，其果实有一定养生效果。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:110",
+        "price": "declared:DailyWearKitchen/Plants.cs:110",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1029",
+        "description": "declared:DailyWearKitchen/Plants.cs:110",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:110",
+        "categories": "declared:DailyWearKitchen/Plants.cs:110",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:110"
+      }
+    },
+    {
+      "id": "dwk_huigan_medium",
+      "aliases": [],
+      "name": "回甘果（中）",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_huigan_sizes_v2.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "一种经基因改造的鼠李科植物的风干果实，虽然很难用来填饱肚子，但是回味甘甜，有一定的养生作用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:111",
+        "price": "declared:DailyWearKitchen/Plants.cs:111",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1024",
+        "description": "declared:DailyWearKitchen/Plants.cs:111",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:111",
+        "categories": "declared:DailyWearKitchen/Plants.cs:111",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:111"
+      }
+    },
+    {
+      "id": "dwk_yangsheng_seed",
+      "aliases": [],
+      "name": "养生果种子",
+      "mod": "DailyWearWorkshop",
+      "price": 20,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_seed_yang_v2.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "一种茄科灌木的种子，其果实含有丰富的各类营养素和矿物质，有一定的养生作用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:110",
+        "price": "declared:DailyWearKitchen/Plants.cs:110",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1030",
+        "description": "declared:DailyWearKitchen/Plants.cs:110",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:110",
+        "categories": "declared:DailyWearKitchen/Plants.cs:110",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:110"
+      }
+    },
+    {
+      "id": "dwk_yangsheng",
+      "aliases": [],
+      "name": "养生果",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_art_yangfruit.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "一种经过干燥的茄科灌木浆果，颜色鲜红，展示了它所富含的各类营养素和矿物质，有一定的养生作用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:111",
+        "price": "declared:DailyWearKitchen/Plants.cs:111",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1026",
+        "description": "declared:DailyWearKitchen/Plants.cs:111",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:111",
+        "categories": "declared:DailyWearKitchen/Plants.cs:111",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:111"
+      }
+    },
+    {
+      "id": "dwk_lieyan_seed",
+      "aliases": [],
+      "name": "烈焰角种子",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_seed_chili_v3.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "一种茄科浆果树种，结出的果实有着辣味物质，颜色也如烈火一般鲜红，不过反倒很能提振食欲。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:110",
+        "price": "declared:DailyWearKitchen/Plants.cs:110",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1031",
+        "description": "declared:DailyWearKitchen/Plants.cs:110",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:110",
+        "categories": "declared:DailyWearKitchen/Plants.cs:110",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:110"
+      }
+    },
+    {
+      "id": "dwk_lieyan",
+      "aliases": [],
+      "name": "烈焰角",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_chili_lemon_fruit_v2.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "有着大量脂溶性辣味物质的浆果，果实形态怪异，多为圆锥或长指形，属于高维生素蔬菜，但是辣味物质会刺激痛觉受体产生灼热感。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:111",
+        "price": "declared:DailyWearKitchen/Plants.cs:111",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1027",
+        "description": "declared:DailyWearKitchen/Plants.cs:111",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:111",
+        "categories": "declared:DailyWearKitchen/Plants.cs:111",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:111"
+      }
+    },
+    {
+      "id": "dwk_huangjin_seed",
+      "aliases": [],
+      "name": "黄金桃种子",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_seed_lemon_v2.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "一种经过基因改造的小体型乔木，可以通过水培箱种植，可以结出金黄的果实，含有丰富维生素。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:110",
+        "price": "declared:DailyWearKitchen/Plants.cs:110",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1032",
+        "description": "declared:DailyWearKitchen/Plants.cs:110",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:110",
+        "categories": "declared:DailyWearKitchen/Plants.cs:110",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:110"
+      }
+    },
+    {
+      "id": "dwk_huangjin",
+      "aliases": [],
+      "name": "黄金桃",
+      "mod": "DailyWearWorkshop",
+      "price": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DailyWearWorkshop/dwk_chili_lemon_fruit_v2.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "椭圆形两端收窄的果实，有着强酸性的果汁，然而由于空间站天然食物匮乏，连续十个共和国年被评为空间站最甜的天然植物。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Plants.cs:111",
+        "price": "declared:DailyWearKitchen/Plants.cs:111",
+        "icon": "declared:DailyWearKitchen/Assets.cs:1028",
+        "description": "declared:DailyWearKitchen/Plants.cs:111",
+        "flavor": "declared:DailyWearKitchen/Plants.cs:111",
+        "categories": "declared:DailyWearKitchen/Plants.cs:111",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Plants.cs:111"
+      }
+    },
+    {
+      "id": "dwk_halloween_candy_01",
+      "aliases": [],
+      "name": "南瓜笑脸糖",
+      "mod": "DailyWearWorkshop",
+      "price": 2,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/DailyWearWorkshop/runtime_dwk_halloween_candy_01.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "另有 23 种同系列糖果, 数据相同",
+      "provenance": {
+        "name": "declared:DailyWearKitchen/Halloween.cs:10",
+        "price": "declared:DailyWearKitchen/Halloween.cs:60",
+        "icon": "declared:DailyWearKitchen/Halloween.cs:61",
+        "description": "declared:DailyWearKitchen/Halloween.cs:60",
+        "flavor": "declared:DailyWearKitchen/Halloween.cs:60",
+        "categories": "declared:DailyWearKitchen/Halloween.cs:60",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DailyWearKitchen/Halloween.cs:60"
+      }
+    }
+  ]
+}

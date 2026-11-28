@@ -1,5 +1,6 @@
 ---
 title: 淫色深空系列
+order: 1
 mods:
   - lewd_meme
   - lewd_meme_remake

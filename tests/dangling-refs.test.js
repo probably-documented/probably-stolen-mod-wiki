@@ -274,3 +274,23 @@ test('a <pre> that holds real tags is not a code block: its references are check
 
   assert.deepEqual((await findDanglingRefs(dist)).dangling, [{ file: 'a.html', ref: 'nope.html' }]);
 });
+
+test("an apostrophe inside a double-quoted href stays part of the ref: item/Maid'sTail.html resolves", async (t) => {
+  // item ids come from the game and may carry an apostrophe (Maid'sTail).
+  // The renderer writes them into a double-quoted href, where the apostrophe
+  // is legal; the extractor must not treat it as the closing quote.
+  const dist = await tree(t, 'apostrophe', {
+    'mods/m.html': `<a href="../item/Maid'sTail.html">尾巴</a>`,
+    "item/Maid'sTail.html": null,
+  });
+
+  assert.deepEqual((await findDanglingRefs(dist)).dangling, []);
+});
+
+test("a real dangling ref with an apostrophe is still reported whole", async (t) => {
+  const dist = await tree(t, 'apostrophe-missing', {
+    'mods/m.html': `<a href="../item/Abyss'sFlower.html">花</a>`,
+  });
+
+  assert.deepEqual((await findDanglingRefs(dist)).dangling, [{ file: 'mods/m.html', ref: "item/Abyss'sFlower.html" }]);
+});

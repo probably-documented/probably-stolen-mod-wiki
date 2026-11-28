@@ -1,0 +1,1564 @@
+{
+  "id": "probably_adult_goods",
+  "name": "可能是成人用品/Probably Adult Goods",
+  "version": "1.1.3",
+  "author": "不问世事",
+  "prerequisites": [],
+  "description": "正式版 1.1.3：成人用品商店扩展——新道具、招牌客人、可升级收藏柜（8×4→24×12）、幻龙陈列盒（9 格收集）、模组设置（柜子上限/拾取倍率/奇珍开关）。Stable 1.1.3: adult goods shop expansion with new items, sign visitors, an upgradeable case, a nine-slot dragon display case, and mod settings.",
+  "itemCount": 43,
+  "items": [
+    {
+      "id": "condom_001",
+      "aliases": [],
+      "name": "避孕套(0.01)",
+      "mod": "probably_adult_goods",
+      "price": 50,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/condom_001.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奢侈品",
+        "避孕用品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_TAG"
+      ],
+      "description": "除两端外的实际厚度只有几层分子，无法阻拦水分子。标准的奢侈品，就和这个时代的爱情一样。",
+      "flavor": "纳米编织工艺，薄得只定向阻隔精子进出。星际旅行的工艺被用在了最原始的运动上，喜欢这样的反差吗？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "condom_002",
+      "aliases": [],
+      "name": "避孕套(0.02)",
+      "mod": "probably_adult_goods",
+      "price": 10,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/condom_002.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "避孕用品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_TAG"
+      ],
+      "description": "标准胶套，实际厚度约为0.5毫米。",
+      "flavor": "可以阻止体液的交换，但也会减少性爱的快感。安全而又无趣。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "condom_003",
+      "aliases": [],
+      "name": "避孕套(0.03)",
+      "mod": "probably_adult_goods",
+      "price": 6,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/condom_003.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "避孕用品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_TAG"
+      ],
+      "description": "超厚款胶套，实际厚度约为2毫米。",
+      "flavor": "这种厚度不常用于人类之间。偶尔会有上层区的人来特意寻找，他们改造过自己的身体吗？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "used_condom_001",
+      "aliases": [],
+      "name": "使用过的避孕套(0.01)",
+      "mod": "probably_adult_goods",
+      "price": 5,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/used_condom_001.png",
+      "categories": [
+        "垃圾",
+        "避孕用品"
+      ],
+      "tags": [],
+      "description": "垃圾。无法装回盒子。",
+      "flavor": "能在垃圾堆中得到它说明你的眼力已经超越了人类的极限。是极致的幸运吗？……只可惜用错了地方。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "used_condom_002",
+      "aliases": [],
+      "name": "使用过的避孕套(0.02)",
+      "mod": "probably_adult_goods",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/used_condom_002.png",
+      "categories": [
+        "垃圾",
+        "避孕用品"
+      ],
+      "tags": [],
+      "description": "垃圾。无法装回盒子。",
+      "flavor": "除了干燥后依旧柔韧外没什么特别的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "used_condom_003",
+      "aliases": [],
+      "name": "使用过的避孕套(0.03)",
+      "mod": "probably_adult_goods",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_adult_goods/used_condom_003.png",
+      "categories": [
+        "垃圾",
+        "避孕用品"
+      ],
+      "tags": [],
+      "description": "垃圾。无法装回盒子。",
+      "flavor": "无论是最狂野的回音还是最廉价的余韵都已留在过去，你眼前的只是实在的垃圾。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "dildo_red",
+      "aliases": [],
+      "name": "红色假阳具",
+      "mod": "probably_adult_goods",
+      "price": 38,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/probably_adult_goods/dildo_red.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "最细最小的标准品。",
+      "flavor": "只有未经初潮的女孩才会选择它。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "dildo_pink_slim",
+      "aliases": [],
+      "name": "粉色假阳具",
+      "mod": "probably_adult_goods",
+      "price": 52,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/probably_adult_goods/dildo_pink_slim.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "标准的粉色细长款。",
+      "flavor": "只适合腔室狭窄的萝莉。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "dildo_pink_thick",
+      "aliases": [],
+      "name": "粉色假阳具(粗)",
+      "mod": "probably_adult_goods",
+      "price": 80,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/dildo_pink_thick.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "粗一号的标准粉色玩具",
+      "flavor": "玩具中部带有几圈突起，刺激程度正好合适。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "dildo_purple",
+      "aliases": [],
+      "name": "紫色假阳具",
+      "mod": "probably_adult_goods",
+      "price": 108,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/dildo_purple.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "标准的深紫胶制玩具",
+      "flavor": "能想象到这些突起将带来的刺激。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_1",
+      "aliases": [],
+      "name": "幻龙Ⅰ型",
+      "mod": "probably_adult_goods",
+      "price": 180,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_1.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "经典的入门规格幻龙",
+      "flavor": "硅胶鳞片闪着梦幻般的光泽，粗壮的本体配合多层逆鳞能让女孩们在喘息之间潮吹。放进去只是开始，抽出来才算「入门」。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_2",
+      "aliases": [],
+      "name": "幻龙Ⅱ型",
+      "mod": "probably_adult_goods",
+      "price": 220,
+      "shape": [
+        3,
+        5
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_2.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "以人类母星的马为原型打造",
+      "flavor": "即使没见过真身，女孩们也能借此想象它们的雄壮。长度足以贯穿子宫，但独特的宽头设计只会让妄想吞没它的人收获隆起的小腹。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_3",
+      "aliases": [],
+      "name": "幻龙Ⅲ型",
+      "mod": "probably_adult_goods",
+      "price": 240,
+      "shape": [
+        3,
+        6
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_3.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "以人类母星的熊为原型打造。",
+      "flavor": "通常会在与Ⅱ型的对比中胜出，毕竟多一圈的突起就有多一种玩法。微微突起的宽头能勉强入侵子宫，前提是通过那两圈突起的考验。比起前者带来的快感而言，这不算什么难题。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_4",
+      "aliases": [],
+      "name": "幻龙Ⅳ型",
+      "mod": "probably_adult_goods",
+      "price": 188,
+      "shape": [
+        2,
+        6
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_4.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "以人类母星的海豚为原型打造。",
+      "flavor": "细长又略带弯曲的造型使它可以轻易进入腔室，独特的头部设计使其在刮过子宫口时带来强烈的刺激，底座的环状突起也能很好地摩擦腔室入口。此外，偶尔会有想要探索后穴的人专程购买，由细到粗的渐变可以很好地教人适应屁股的异感。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_5",
+      "aliases": [],
+      "name": "幻龙Ⅴ型",
+      "mod": "probably_adult_goods",
+      "price": 92,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_5.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "颜色特别的短粗款幻龙玩具。",
+      "flavor": "独特的头部设计专门用于进攻女孩们的G点，宽大的头部配合粗短的本体，即使在不额外使力的前提下也能轻易挖掘腔室里堆叠的软肉，适合想要试着喷泉的人。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_6",
+      "aliases": [],
+      "name": "幻龙Ⅵ型",
+      "mod": "probably_adult_goods",
+      "price": 136,
+      "shape": [
+        1,
+        6
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_6.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "以人类母星的鹿为原型打造。",
+      "flavor": "几乎只有一根柱体的极简模具，极为细长的本体可以轻松穿入子宫口，柔软圆润的头部设计语言旨在温柔地刮弄子宫内壁，这是不出血的前提下最棒的子宫调教工具，深受专业人士的喜爱。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_7",
+      "aliases": [],
+      "name": "幻龙Ⅶ型",
+      "mod": "probably_adult_goods",
+      "price": 144,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_7.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "短款触手幻龙。",
+      "flavor": "温柔的外阴底座包裹由粗到极细的本体。设计用于后穴入门，也可以放入喉咙用作口穴调教，可以获得阴唇的触感，相当性别友好。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_8",
+      "aliases": [],
+      "name": "幻龙Ⅷ型",
+      "mod": "probably_adult_goods",
+      "price": 178,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_8.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "以人类母星的章鱼为原型打造。",
+      "flavor": "捋直后极长的玩具，本体上随机分布的吸盘在刮过肉壁时会带来物理上的极致刺激。细长的前段足以探入子宫，但柔软的质地会让这一步极为困难。敬请享受鱼水之欢吧~",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "fantasy_dragon_9",
+      "aliases": [],
+      "name": "幻龙Ⅸ型",
+      "mod": "probably_adult_goods",
+      "price": 166,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/fantasy_dragon_9.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "假阳具",
+        "幻龙"
+      ],
+      "tags": [],
+      "description": "造型独特的款式。",
+      "flavor": "独特的分叉似乎是为了摩擦阴蒂，但行家的用法是将主干放入后穴，借胶质带来的弹力自然地扣弄G点。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "anal_beads",
+      "aliases": [],
+      "name": "肛珠",
+      "mod": "probably_adult_goods",
+      "price": 64,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/anal_beads.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "肛塞"
+      ],
+      "tags": [],
+      "description": "适合入门的简单款型。",
+      "flavor": "无论大小，第一颗珠子总是最重，这让保持夹住这样的指令更加友好了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "anal_beads_tail_cat",
+      "aliases": [],
+      "name": "猫尾肛塞",
+      "mod": "probably_adult_goods",
+      "price": 188,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_adult_goods/anal_beads_tail_cat.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "肛塞"
+      ],
+      "tags": [],
+      "description": "带着猫尾的肛珠。",
+      "flavor": "下层区的人们总是议论最后一颗珠子的独特大小。传说过去有位小女仆没能在宴会里保持优雅，而最后吃官司的却是生产玩具的厂商。这很没道理，但在这里是常事。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "anal_beads_tail_bunny",
+      "aliases": [],
+      "name": "兔尾肛塞",
+      "mod": "probably_adult_goods",
+      "price": 126,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/probably_adult_goods/anal_beads_tail_bunny.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "肛塞"
+      ],
+      "tags": [],
+      "description": "带着兔尾的小型肛塞。",
+      "flavor": "传说上层区的夜会里有这么一项娱乐赛事，比谁家的女仆能在灌入最多的润滑液后跳完一整支钢管舞，细小的塞头正是为了让女仆们较劲。一旦有润液漏出，管柱就无法提供足够的摩擦。真是好兴致……",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "anal_plug_fake_jewelry",
+      "aliases": [],
+      "name": "假宝石肛塞",
+      "mod": "probably_adult_goods",
+      "price": 36,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/anal_plug_fake_jewelry.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "肛塞"
+      ],
+      "tags": [],
+      "description": "廉价的矿石里掺着许多杂质，看不清内部的构造。",
+      "flavor": "下层区的女孩们拿着它，在昏暗的霓虹下假装自己是真正的珠宝。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "Amethyst'Heart",
+      "aliases": [],
+      "name": "紫水晶之心",
+      "mod": "probably_adult_goods",
+      "price": 90,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_adult_goods/Amethyst-Heart.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奇珍",
+        "肛塞",
+        "能量电池"
+      ],
+      "tags": [],
+      "description": "象征永恒的黄金被极致压缩成扣环，巨大的质量被水晶内部的引力场平衡，惯性成为了人们指尖的玩具。",
+      "flavor": "星系间最尖端的技术和最高的用料规格被无情地制作成一枚肛塞。生命的存在是世间的奇迹，而它则是属于人类的「奇迹」。即使宇宙冷寂，它也会永恒地散发温暖——直到内部小宇宙的物质完全耗尽。无论你如何延长自己的生命，它都可以作为电池永远陪伴着你。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "容量 1000 kJ，每日回复 1000 kJ",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/ItemSheet.cs:14",
+        "icon": "declared:ProbablyAdultGoods/AmethystHeartFactory.cs:16",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "Maid'sTail",
+      "aliases": [],
+      "name": "女仆之尾",
+      "mod": "probably_adult_goods",
+      "price": 48,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/probably_adult_goods/Maid-sTail.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奇珍",
+        "肛塞"
+      ],
+      "tags": [],
+      "description": "象征厄运的十三颗珠子被串在同一根细绳上，尾巴只是这场游戏的余兴。",
+      "flavor": "相传上层区某位大贵族喜欢看着他的女仆边走边挤出珠子。那些自信满满的女仆们会因为无论如何也摆脱不了最后一颗而受到惩罚——被她们的主人踩住尾巴。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/ItemSheet.cs:15",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "artificial_vagina_breasts_pussy",
+      "aliases": [],
+      "name": "插入式胶体乳房",
+      "mod": "probably_adult_goods",
+      "price": 240,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_adult_goods/artificial_vagina_breasts_pussy.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "飞机杯"
+      ],
+      "tags": [],
+      "description": "剑走偏锋的设计，在让人把玩胸部的同时满足插入的需要。",
+      "flavor": "带有小穴插入口的胸部倒模。根据用户的反馈，过于柔软的胸部材质导致插入后的感觉异常温润，无法提供强烈的刺激。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "artificial_vagina_breasts_pussy_inverted",
+      "aliases": [],
+      "name": "插入式胶体乳房(陷没款)",
+      "mod": "probably_adult_goods",
+      "price": 360,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_adult_goods/artificial_vagina_breasts_pussy_inverted.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奢侈品",
+        "飞机杯"
+      ],
+      "tags": [],
+      "description": "根据反馈设计的改进款，在让人把玩胸部的同时满足插入的需要。",
+      "flavor": "不仅带有小穴插入口，陷没款胸部倒模的乳头内另有通道，因而一共有三种通道可以使用。异种乳穴的设计带来特别的刺激，娇嫩的乳体配合持握可以提供绝对温柔的包裹感。胶体独特的材质在接触精液后会发生特殊反应，散发出乳液的香气，因而在精液溢出后会形成类似于乳液漏出的效果。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "artificial_vagina_pink",
+      "aliases": [],
+      "name": "粉色飞机杯",
+      "mod": "probably_adult_goods",
+      "price": 82,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_adult_goods/artificial_vagina_pink.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "飞机杯"
+      ],
+      "tags": [],
+      "description": "随机生成通道的粉红圆柱倒模，不同个体的使用体验差距很大。",
+      "flavor": "有传言说下层区的人在专门收集内壁独特的个体，真有这样的人吗？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "artificial_vagina_tenga",
+      "aliases": [],
+      "name": "Tenga飞机杯",
+      "mod": "probably_adult_goods",
+      "price": 118,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_adult_goods/artificial_vagina_tenga.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "飞机杯"
+      ],
+      "tags": [],
+      "description": "追求极致复古的特别款飞机杯，传闻设计源自于古老的人类母星。",
+      "flavor": "紧致管状内壁，使用时需要微微旋转以体验独特的肉壁触感，从收集的反馈数据可知这种刺激强于大部分情况下的性交体验。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "artificial_vagina_ass",
+      "aliases": [],
+      "name": "臀型倒模",
+      "mod": "probably_adult_goods",
+      "price": 180,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_adult_goods/artificial_vagina_ass.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "飞机杯"
+      ],
+      "tags": [],
+      "description": "后视躯干模具，包装上用三种语言写着「仅供成人」。",
+      "flavor": "质地柔软的倒模，两种通道内壁和分离材质设计。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "cock_ring",
+      "aliases": [],
+      "name": "锁精环",
+      "mod": "probably_adult_goods",
+      "price": 28,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/cock_ring.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "SM教具"
+      ],
+      "tags": [],
+      "description": "一枚有着金属光泽的橡胶环。",
+      "flavor": "适配人类尺寸的弹力环，需要在阴茎充血后套用。通过限制输精管的方式避免射精，不是那么有效。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "Abyss'sFlower",
+      "aliases": [],
+      "name": "深渊之花",
+      "mod": "probably_adult_goods",
+      "price": 320,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/probably_adult_goods/Abyss-sFlower.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奇珍",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "被改造的限制形活体异星生物，超越常理的生命形式，激活后具有极强的活性。",
+      "flavor": "一朵有些硬化的干枯触手花，触手表面角质膜可以单向吸收水分和营养物质，只需水蒸气和微量光照就能维持自身存活。在吸取营养液或人体体液后会在几分钟内恢复活性，水分足够的情况下会在体表排出具有润滑能力的无害代谢物。由于其方便的特性而受到各个世界的青睐，作为一种有趣的宇宙珍奇而闻名于上流社会。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/ItemSheet.cs:16",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:95,113,153",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "bullet_vibrator",
+      "aliases": [],
+      "name": "跳蛋",
+      "mod": "probably_adult_goods",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/bullet_vibrator.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "电动玩具"
+      ],
+      "tags": [],
+      "description": "常见的有线跳蛋。",
+      "flavor": "拇指大的嗡嗡弹，因为简单的结构而常见于各种场所。说不定今天的客人里就有在用的……嘘，你听见了吗？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/BulletVibratorFactory.cs:15",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "electric_dildo",
+      "aliases": [],
+      "name": "电动假阳具",
+      "mod": "probably_adult_goods",
+      "price": 320,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/electric_dildo.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奢侈品",
+        "电动玩具",
+        "假阳具"
+      ],
+      "tags": [
+        "IMPORTANT",
+        "CONTAINER",
+        "CONTAINER_TOOLTIP"
+      ],
+      "description": "可装入通用能量电池的电动玩具；带电出售时追加20%价值。",
+      "flavor": "底部带有电池仓的假阳具，具有加热，振动，摇摆等功能。没电时也可作为普通玩具使用，说明书还写着「欢迎在零重力舱内尝试」。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "空机价。带电出售=(本体+电池)×1.2",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ElectricDildoFactory.cs:29",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_electric_dildo",
+      "aliases": [],
+      "name": "盒装电动假阳具",
+      "mod": "probably_adult_goods",
+      "price": 384,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/probably_adult_goods/box_electric_dildo.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奢侈品",
+        "电动玩具",
+        "假阳具"
+      ],
+      "tags": [],
+      "description": "密封独立商品，不可打开、无电量显示。默认全新；相对裸机加价10%。",
+      "flavor": "未拆封电动款。盒子替你保守秘密，直到有人付钱。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "代码为裸机 320 加 20%。文案仍写加价 10%",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/SealedToyFactory.cs:25",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_bullet_vibrator",
+      "aliases": [],
+      "name": "盒装跳蛋",
+      "mod": "probably_adult_goods",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/box_bullet_vibrator.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "电动玩具"
+      ],
+      "tags": [],
+      "description": "密封独立商品，不可打开。默认全新；相对裸机加价10%。",
+      "flavor": "泡罩跳蛋。包装完整等于故事完整。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "代码为裸机 80 加 20%。文案仍写加价 10%",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/SealedToyFactory.cs:25",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_birth_control",
+      "aliases": [],
+      "name": "避孕药盒",
+      "mod": "probably_adult_goods",
+      "price": 8,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_adult_goods/box_birth_control.png",
+      "categories": [
+        "日用品",
+        "成人用品"
+      ],
+      "tags": [
+        "ADULT_PILL_BOX_TAG",
+        "PRE_CONTAINER",
+        "CONTAINER",
+        "CONTAINER_TOOLTIP",
+        "IMPORTANT"
+      ],
+      "description": "可打开药盒。只能放入避孕药（任意纯度）。",
+      "flavor": "老鸨，野鸡，又或是鸭子。今天谁进了你的门？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "空盒价。只收避孕药",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ContainerFactory.cs:105",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_condom_001",
+      "aliases": [],
+      "name": "避孕套盒Ⅰ型",
+      "mod": "probably_adult_goods",
+      "price": 100,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/probably_adult_goods/box_condom_001.png",
+      "categories": [
+        "日用品",
+        "成人用品",
+        "奢侈品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_BOX_TAG",
+        "PRE_CONTAINER",
+        "CONTAINER",
+        "CONTAINER_TOOLTIP",
+        "IMPORTANT"
+      ],
+      "description": "只能装入0.01规格避孕套。",
+      "flavor": "超薄宽避孕套的盒子，只用盒子就能买到下层人的一个夜晚。而她们也很乐意这样做，这可比彩票好多了。毕竟~万一中奖了呢？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "空盒价。装入后按内容加价。只收 0.01",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ContainerFactory.cs:75",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_condom_002",
+      "aliases": [],
+      "name": "避孕套盒Ⅱ型",
+      "mod": "probably_adult_goods",
+      "price": 4,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/probably_adult_goods/box_condom_002.png",
+      "categories": [
+        "日用品",
+        "成人用品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_BOX_TAG",
+        "PRE_CONTAINER",
+        "CONTAINER",
+        "CONTAINER_TOOLTIP",
+        "IMPORTANT"
+      ],
+      "description": "只能装入0.02规格避孕套。",
+      "flavor": "站内最常见的计生盒，见证人们交合的历史。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "空盒价。只收 0.02",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ContainerFactory.cs:75",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "box_condom_003",
+      "aliases": [],
+      "name": "避孕套盒Ⅲ型",
+      "mod": "probably_adult_goods",
+      "price": 4,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/probably_adult_goods/box_condom_003.png",
+      "categories": [
+        "日用品",
+        "成人用品"
+      ],
+      "tags": [
+        "ADULT_CONDOM_BOX_TAG",
+        "PRE_CONTAINER",
+        "CONTAINER",
+        "CONTAINER_TOOLTIP",
+        "IMPORTANT"
+      ],
+      "description": "只能装入0.03规格避孕套。",
+      "flavor": "通常人们不会选择这样的盒子，谁也不希望被掉色的油墨弄脏。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "空盒价。只收 0.03",
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "icon": "declared:ProbablyAdultGoods/ContainerFactory.cs:75",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "categories": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "tags": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "notes": "declared:ProbablyAdultGoods.Data.物品标签价格.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods.Data.物品标签价格.csv"
+      }
+    },
+    {
+      "id": "sign_adult_goods",
+      "aliases": [],
+      "name": "成人用品灯牌",
+      "mod": "probably_adult_goods",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_adult_goods/sign_adult_goods.png",
+      "categories": [],
+      "tags": [],
+      "description": "摆在展示柜里，会招来兜售成人用品的商人。",
+      "flavor": "\"一块发紫光的灯牌，本意是招来供货的商人,但实际上来的更多是莺莺燕燕。\"",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/ItemRegistry.cs:85",
+        "icon": "declared:ProbablyAdultGoods/ItemRegistry.cs:83",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods/AdultIds.cs:211 + ProbablyAdultGoods/ModSpriteHelper.cs:50-61,64-80 (嵌入贴图 32x32, 每格 16px, 按 16px/格推导)"
+      }
+    },
+    {
+      "id": "dragon_collection_case",
+      "aliases": [],
+      "name": "[成人用品]收藏柜",
+      "mod": "probably_adult_goods",
+      "price": 200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_adult_goods/dragon_collection_case.png",
+      "categories": [],
+      "tags": [],
+      "description": "可升级的收藏柜，收纳任意成人用品。",
+      "flavor": "定制的柜子，可以用于收纳某些「日」用品。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/ContainerFactory.cs:59",
+        "icon": "declared:ProbablyAdultGoods/ContainerFactory.cs:50",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods/AdultIds.cs:175,194 + ProbablyAdultGoods/ModSpriteHelper.cs:64-80 (嵌入贴图 144x144, 每格 48px)"
+      }
+    },
+    {
+      "id": "dragon_display_case",
+      "aliases": [],
+      "name": "[幻龙]陈列盒",
+      "mod": "probably_adult_goods",
+      "price": 300,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/probably_adult_goods/dragon_display_case.png",
+      "categories": [],
+      "tags": [],
+      "description": "对应型号的幻龙，允许放入任意品质。",
+      "flavor": "从Ⅰ到Ⅸ，每一支都能勾起看客的欲望。让好奇的女孩们瞻仰吧~",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "price": "declared:ProbablyAdultGoods/DragonDisplayCase.cs:98",
+        "icon": "declared:ProbablyAdultGoods/DragonDisplayCase.cs:90",
+        "description": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "flavor": "declared:ProbablyAdultGoods.Localization.zh.csv",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyAdultGoods/AdultIds.cs:175,194 + ProbablyAdultGoods/ModSpriteHelper.cs:64-80 (嵌入贴图 192x144, 每格 48px)"
+      }
+    }
+  ]
+}
