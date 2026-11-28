@@ -1,0 +1,31 @@
+---
+item_id: 'agri_fleece'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'harvest'
+    text: '卷绒兽每 3 个饱食的成年夜晚长出 1 捆卷绒;用采集剪点它收取,产物落进兽所在的物品栏,攒着不收的会在宰杀时一并掉出'
+    source: '据 AgriLivestockRules.cs:158-171;AgriLivestockRuntime.cs:191-209,521-538;AgriLivestockInteraction.cs:7-30'
+  - type: 'tailor'
+    text: '缝纫机装配工序的衬料:维修工 2、畜牧者 2、园艺师 2、安保人员 2、采购经理 4、化学家 2、枪匠 2,九套里有七套要用'
+    source: '据 AgriTailoringRules.cs:216-240'
+  - type: 'sell'
+    text: '商人按捆收购,基础价 90'
+    source: '据 AgriLivestockItems.cs:51'
+sources:
+  - source: '剪绒产出'
+    detail: '长绒进度只对成年、体型到第 3 档且饱食健康的卷绒兽累计,满 3 夜得 1 捆;死亡时按未收份数补掉（据 AgriLivestockRules.cs:158-171;AgriLivestockRuntime.cs:191-209,521-538）'
+  - source: '制衣材料'
+    detail: '2.0.12 把羊毛、羽毛、兽皮按职业用途加入九套制服的装配材料,卷绒是用得最广的一种（据 README.txt:4;AgriTailoringRules.cs:216-240）'
+  - source: '数据登记'
+    detail: '作为交易品登记,尺寸 2×2、基础价 90,带 AGRI_LIVESTOCK_TRADE 标记（据 AgriLivestockItems.cs:51,249-269）'
+related:
+  - 'agri_fleecebeast'
+  - 'agri_grainbird_feather'
+  - 'agri_shorthog_hide'
+  - 'agri_uniform_mechanic'
+  - 'agri_uniform_security'
+  - 'agri_uniform_buyer'
+  - 'agri_harvest_shears'
+notes: '不堆叠;属于制衣材料一类的交易品,不是食材。数据描述强调要保持干燥,源码里没有额外的受潮或变质规则（据 AgriLivestockItems.cs:51;AgriLivestockLabels.cs:114-118）。'
+---

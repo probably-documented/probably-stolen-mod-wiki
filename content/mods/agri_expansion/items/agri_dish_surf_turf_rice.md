@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_surf_turf_rice'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入肉、鱼、黄金穗、阔叶菜各 1 份,选中已学会的「双鲜烩饭」制作,即时出餐、不耗电;4 种配料属「奢华菜品」分类。「肉」认三种兽肉中的任意一种(穗羽鸟肉、短角豚肉、卷绒兽肉),鱼认任意鱼类'
+    source: '据 AgriCookingRules.cs:39、AgriCookingProduction.cs:12-70,139-157、AgriCookingMachine.cs:137-169'
+  - type: 'cook'
+    text: '品质取四种料规格系数均值(小 0.5、标准 1、大 2、巨大 3),双份概率按规格累计(小 −25、标准 0、大 +25、巨大 +50 个百分点,限 0—100%)。按配方做法:肉丁先煎,再下谷物焖熟,鱼肉后加、阔叶菜切碎拌入,收到湿润但不流汤'
+    source: '据 AgriCookingRules.cs:39,67-75、AgriCookingProduction.cs:169-180'
+  - type: 'eat'
+    text: '可直接食用。热量按投入食材累计;成品继承原料中最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44,112-124'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或整单交付阵营订单按总价值 1.5 倍结算、给 1—3 点阵营声望;带朊病毒标签的成品不能上架'
+    source: '据 AgriDelivery.cs:107,214-221,300-330'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;4 种配料各 1 份,售价由食材标准价值合计×1.2 加 100 再乘品质实时算出,不固定(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:189-196)'
+  - source: '小偷兜售食谱'
+    detail: '烹饪工艺解锁后,小偷被创建时按其对话结束有 30% 概率上架一张尚未学会的非初始食谱,这张在候选里随机抽出(据 AgriCookingThiefStockPatch.cs:10-13,31-39、AgriCookingAccess.cs:110-120)'
+    probability: '30% 上架一张,再在未学会的非初始食谱中随机'
+related:
+  - 'agri_recipe_surf_turf_rice'
+  - 'agri_grainbird_meat_m'
+  - 'golden_ear'
+  - 'broadleaf'
+  - 'agri_cooking_machine'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格且不堆叠,成品不能再当料理原料。鱼与肉两种主料都算,所以投入的鱼或肉哪一份带朊病毒标签,整盒都会带上。'
+---

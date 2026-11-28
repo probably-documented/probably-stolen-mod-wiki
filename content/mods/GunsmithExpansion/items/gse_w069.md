@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w069'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '高危级违禁品：第 4 级没有对应的武器许可证，出手时按 +150% 加价。它不在林肯军火行的常规货里，也不能被顾客预订，只能靠到店时偶尔摆出、赃物或物资箱拿到。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:481、Books/gse_manual_zh.json:562'
+  - type: 'order'
+    text: '革命军联络人的高危级合同要反器材步枪、榴弹发射器或重机枪，火力至少 95，单价 2020 信用点；它火力 100，能交这一份。治安部的合同与各类定制单都不收榴弹发射器。'
+    source: '据 Books/gse_manual_zh.json:611、Books/gse_manual_zh.json:665、Catalog.cs:68'
+  - type: 'combat'
+    text: '40 毫米榴弹发射器，用 40 毫米榴弹供弹；榴弹是第 3 级违禁弹药，林肯军火行不卖，只能从小偷或治安部物证柜拿到。人机工效只有 1，背在身上很占地方。'
+    source: '据 Catalog.cs:68、Books/gse_manual_zh.json:764、Books/gse_manual_zh.json:87'
+  - type: 'repair'
+    text: '可修复度 40，枪械零件翻新第一次 40%，失败一次加 40%，第三次才到 100%；带故障时同样要用放大镜与 X 射线扫描仪查表面、内部故障再修。'
+    source: '据 Catalog.cs:68、Books/gse_manual_zh.json:146、Books/gse_manual_zh.json:234-235'
+sources:
+  - source: '林肯军火行到店'
+    detail: '第 4 级的枪只在到店时额外摆一把：Lv.3 有 5%、Lv.4 有 8% 的概率，要 III 级武器许可证；电话订货不卖这一档。成色按所在等级，Lv.4 时按 Lv.3 算（据 LincolnGoods.cs:472-509、Books/gse_manual_zh.json:481、Books/gse_manual_zh.json:485）。'
+    probability: '到店 Lv.3 5%、Lv.4 8%，再在 5 种高危枪里等概率选，单看这一把约 1% 与 1.6%'
+  - source: '小偷与扒手'
+    detail: '小偷、扒手有 15% 的概率带一把完好的枪，等级在高于店里最高许可证的各级与高危级里等概率选；另有 25% 带一把有故障的枪，其中 10% 是高危级。赃枪装在枪械盒里卖，买前可用放大镜与 X 射线检查但不能取出（据 Books/gse_manual_zh.json:718-719、Books/gse_manual_zh.json:729、Books/gse_manual_zh.json:737）。'
+    probability: '完好枪 15%，带故障枪 25%，其中 10% 为高危级'
+  - source: '治安部物资箱与物证柜'
+    detail: '治安部物资箱有 20%、物证柜有 10% 的概率装有一把枪，等级选法同小偷，只装箱子放得下的枪（据 Books/gse_manual_zh.json:723）。'
+    probability: '物资箱 20%、物证柜 10%'
+related:
+  - 'gse_w086'
+  - 'gse_w097'
+  - 'gse_w124'
+  - 'gse_w052'
+  - 'gse_ammo_40'
+notes: '六项属性依次为火力 100、风格 74、可靠性 65、后坐力控制 85、人机工效 1、精准度 33；没有配件槽，连配件窗口都不开，不能加装任何东西（据 Items.cs:64-79）。属于「特殊」档，没有 3D 打印机芯片，不能测绘或打印，也不在枪械箱与预订的型号里（据 Production.cs:84-91、Books/gse_catalog_zh.json 第 1 章）。用螺丝刀拆解可得 11 个枪械零件（据 Repair.cs:111-139）。'
+---

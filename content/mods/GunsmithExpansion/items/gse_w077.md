@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w077'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一档枪在店里是低级违禁品：没有 I 级武器许可证时加价 +35%，有证时按 I 级管制品加价 +17%。摆进展示柜或枪柜后，由店里最高的许可证决定招来哪一层买枪的顾客。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '下层区公民的防身单要可靠性至少 40，它 47 能接；上层区公民的比赛单要精准度 39、人机工效 20，它 39 与 40 刚好压线。10 毫米的「同类最佳」下层区要 309，它六项合计正好 309 过线，雇佣兵与上层区的 419 则不够。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678、Catalog.cs:75'
+  - type: 'mod'
+    text: '只开顶部导轨槽与两个特殊槽，长机匣上几乎整条导轨，适合装导轨镜；原厂后坐力控制 66、人机工效 40，火力 53，靠配件补火力与精准的空间有限。'
+    source: '据 Fittings.cs:620-1018、Books/gse_catalog_zh.json 第 3 章、Catalog.cs:75'
+  - type: 'craft'
+    text: '可以测绘后打印：一级空白芯片配放大镜测绘，工作量 50，枪占 21 格用 4 份 3D 打印耗材，不要模组；机匣打出后拖一份枪械零件装成整枪，成色全新。'
+    source: '据 Books/gse_manual_zh.json:331-334、Books/gse_manual_zh.json:366、Books/gse_manual_zh.json:371-375、Books/gse_manual_zh.json:385'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.0 起上架一档枪，不要许可证；每天每种 1 把，价格为价值的 100%、115%、130% 或 145%（按难度），成色极佳再 +12%、全新 +25%（据 LincolnGoods.cs:112-129、Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479、Books/gse_manual_zh.json:487-488）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定手枪类，要店里有 I 级或更高的武器许可证；箱里的枪等级等于店里最高的许可证，普通难度 210 信用点（据 Books/gse_manual_zh.json:413、Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '顾客卖枪'
+    detail: '下层区公民与雇佣兵都只带一档枪，上层区公民在一档与二档里挑；每人摆一把，有时另带弹匣、配件与弹药（据 GunSellers.cs:30-48、Books/gse_manual_zh.json:711）。'
+    probability: '每个型号：下层区公民 2.6%、雇佣兵 2.6%、上层区公民 1.2%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪会列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位；没装 CorpPresence 时没有这条来路（据 CorpLink.cs:101-121）。'
+related:
+  - 'gse_w068'
+  - 'gse_w076'
+  - 'gse_w050'
+  - 'gse_w088'
+notes: '六项属性依次为火力 53、风格 64、可靠性 47、后坐力控制 66、人机工效 40、精准度 39；可修复度 70，枪械零件翻新第一次 70%，失败一次即到 100%。用螺丝刀拆解可得 2 个枪械零件（据 Catalog.cs:75、ModOrders.cs:19、Books/gse_manual_zh.json:235、Repair.cs:111-139）。'
+---

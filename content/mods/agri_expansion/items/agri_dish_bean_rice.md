@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_bean_rice'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)里投入厚荚豆、黄金穗各 1 份,选中已学会的「厚豆谷物饭」制作,即时出餐、不耗电;投料规格按小/标准/大/巨大分别计 0.5/1/2/3 的品质系数,成品品质取各料的均值'
+    source: '据 AgriCookingRules.cs:24、AgriCookingProduction.cs:129-199、AgriCookingMachine.cs:348-357'
+  - type: 'method'
+    text: '便签上的做法:豆子提前煮软,和黄金穗粒一起焖熟,没什么讲究,能填饱肚子——配料只有两样,属于料理机菜品单里的「普通菜品」'
+    source: '据 AgriCookingRules.cs:24、AgriCookingMachine.cs:137-169'
+  - type: 'eat'
+    text: '可直接食用,热量按投入食材累计;成品会继承原料中最新鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端,开门营业后逐步售出;也可把整张阵营订单一次交付,订单按总价值 1.5 倍结算并给 1—3 点下单阵营声望,未卖出的成品仍会变质'
+    source: '据 AgriDelivery.cs:107、AgriCommerceRules.cs:18-28'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会「厚豆谷物饭」食谱;2 种配料各 1 份,成品无固定售价,由食材标准价值×1.2 加 30 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '不是解锁赠送的三张起始食谱之一,只能从小偷处买到:普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_bean_rice'
+  - 'podbean'
+  - 'golden_ear'
+  - 'agri_cooking_machine'
+  - 'agri_dish_gourd_rice'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格,不能堆叠。双份概率按投料规格累计:小 −25、标准 0、大 +25、巨大 +50 个百分点,合计限制在 0—100%,两份标准料时为 0%;穿厨师制服另有 15%—30% 的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180)。'
+---

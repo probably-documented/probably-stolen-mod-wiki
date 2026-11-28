@@ -1,0 +1,38 @@
+---
+item_id: 'gse_w125'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一级管制手枪：店里没有 I 级武器许可证时按低级违禁品加价 +35%，有证时按 I 级管制品加价 +17%。I 级许可证摆进展示柜后，每天有 50% 的基础概率招来买枪的下层区公民。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:120'
+  - type: 'order'
+    text: '能交下层区的防身单（可靠性要求 40，它 44）与上层区的比赛单（精准度 39、人机工效 20，它 39 与 39 都刚好卡线）。10 毫米「同类最佳」六项合计 262，够不到下层区公民的 309。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678'
+  - type: 'craft'
+    text: '可测绘打印：一级空白芯片配放大镜测绘，芯片价值 524；占 4×3 共 12 格，打印工作量 50，用 2 份 3D 打印耗材，不要模组，装齐后 3 晚打完，得到机匣再拖一份枪械零件装成整枪。'
+    source: '据 Books/gse_manual_zh.json:331-335、Books/gse_manual_zh.json:362、Books/gse_manual_zh.json:366、Books/gse_manual_zh.json:371、Books/gse_manual_zh.json:385'
+  - type: 'mod'
+    text: '开导轨、枪管、下挂三个标准槽与两个特殊槽；按目录能装 1 至 4、10、28、47 至 49 号配件，手枪红点与 gse_a082 手枪消音器都在范围内。'
+    source: '据 Fittings.cs:971、Items.cs:64-68、Books/gse_catalog_zh.json:293'
+  - type: 'repair'
+    text: '可修复度 70：用枪械零件翻新第一次成功率 70%，失败一次加到 100%；维修证书 2、3、4 级另加 5、10、15 个百分点。带故障时可修表面与内部六类故障；拆解只得 1 个枪械零件。'
+    source: '据 Catalog.cs:121、Books/gse_manual_zh.json:234-236、Repair.cs:112-117'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.0 起上架一档枪，要 I 级武器许可证；每天每种 1 把，Lv.0 与 Lv.1 的到店成色都是良好，价格按难度为价值的 100%、115%、130%、145%（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定手枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 210 信用点，轻松 183、困难 237、赤字连连 265（据 Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: '下层区公民与雇佣兵只带一档枪，上层区公民带一档与二档，每个一档型号在各自的抽取里占 2.6%，在上层区卖家的抽取里占 1.2%（据 Books/gse_manual_zh.json:706-707、Books/gse_manual_zh.json:711）。'
+    probability: '每个一档型号：下层区与雇佣兵 2.6%，上层区 1.2%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪被列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位；没装 CorpPresence 时没有这条来路（据 CorpLink.cs:96-119）。'
+related:
+  - 'gse_w137'
+  - 'gse_w130'
+  - 'gse_w011'
+  - 'gse_w004'
+notes: '六项属性依次为火力 48、风格 44、可靠性 44、后坐力控制 39、人机工效 39、精准度 48（据 ModOrders.cs:19、Catalog.cs:121）。归手枪柜（据 Cabinets.cs:187-196）。'
+---

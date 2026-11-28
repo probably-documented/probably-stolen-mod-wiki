@@ -1,0 +1,33 @@
+---
+item_id: 'SnowKing_brewlink_drink_stardust_paste_small'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'process'
+    text: '不是直接调配出来的：双击 [[SnowKing_brewlink_drink_stardust_paste]] 大桶拆成 4 个小杯，每杯价值 = 大桶 ÷ 4，四杯合计与大桶相等；柜台放不下 4 个小杯时整次拆杯回滚'
+    source: '据 FruitIntoWaterDrink.cs:476、2536-2539、2627-2778；据 README:54、220'
+  - type: 'drag-target'
+    text: '把罐装糖拖到小杯上加糖，每次 +10¢、甜度提升一档，小杯只耗糖 1 次（大桶要 4 次），到全糖后不能再加'
+    source: '据 CannedSugar.cs:309-368；据 FruitIntoWaterDrink.cs:763-772'
+  - type: 'drag-target'
+    text: '把小料拖到小杯上加料，每种 +2¢、耗小料 1 次（大桶是 +8¢ / 4 次）；每杯至多 3 种，同种只能加一次。本款自己用的繁星果糊被刀切过后出的就是珍珠与芋圆'
+    source: '据 Topping.cs:35-43、465-513、600-667；据 README:133-136'
+  - type: 'sell'
+    text: '可作为订单交付物，小杯与大桶一样按件判定：一件小杯也只需自身满足订单的全部糖度、小料与品牌专属需求，结算按零售价乘 1.35～1.45'
+    source: '据 DeliveryOrder.cs:280-311、338-346、935-1018；据 README:195-209'
+  - type: 'showcase'
+    text: '摆进展示柜同样计入本 mod 饮品总值，会招来当天的奶茶 / 咖啡爱好者'
+    source: '据 IceCityFan.cs:25-38、90-130；据 README:161-167'
+sources:
+  - source: '拆杯产出'
+    detail: '大桶双击（或原版设置开了单击交互时单击）拆成 4 个小杯，代码里小杯固定按大桶价 ÷ 4 计价（据 FruitIntoWaterDrink.cs:476、2536-2539、2627-2778；据 README:54、229-231）'
+  - source: '酿酒拓展联动'
+    detail: '小杯与大桶同属一款联动奶茶，只有检测到 brewing_expansion 时才存在（据 BrewLinkGate.cs:41-48；据 README:269-271）'
+related:
+  - 'SnowKing_brewlink_drink_stardust_paste'
+  - 'SnowKing_canned_sugar'
+  - 'SnowKing_topping_taro'
+  - 'SnowKing_topping_pearl'
+  - 'SnowKing_brewlink_drink_bayberry_milk_small'
+notes: '占 1×2 格，大桶占 2×3 格（据数据）。小杯不能再往下拆（据 FruitIntoWaterDrink.cs:2642-2645）。本款无茶底、非热饮，订单里两边的专属需求都按「非红茶 / 非热饮」通过（据 DeliveryOrder.cs:300-311）。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'agri_fleecebeast_meat_m'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机里做认卷绒兽肉的菜谱:脂煎卷绒肉、赤汁卷绒焖瓜、脆瓜香煎卷绒肉、牧场三鲜烩各投 1 件;100 g 这块按标准档计,品质系数 1.0、不加不减双份概率'
+    source: '据 AgriLivestockCooking.cs:18,22,26,27;AgriCookingProduction.cs:134-180;AgriCookingRules.cs:72-75'
+  - type: 'cook'
+    text: '也能顶普通肉料,进营养果肉饼、菌菇焖肉、青菜肉饭、赤汁肉薯、豆香肉烩、菌菇肉焗饭、双鲜烩饭、赤汁双鲜锅这类只写「肉」的配方'
+    source: '据 AgriCookingProduction.cs:56-65;AgriCookingRules.cs:9-24'
+  - type: 'pack'
+    text: '手动食品打包台每类肉料至少 6 格,这块占 2 格,3 块凑够一份餐包的肉类门槛;和菜、鱼混搭时同样按格数累计'
+    source: '据 AgriFoodMachine.cs:164-166,283;AgriFoodItems.cs:51-63'
+sources:
+  - source: '屠宰产出'
+    detail: '遗体按体重切块:肉量向上取整到 50 g,再从 400/200/100/50 g 由大到小贪心分割;患病遗体肉量先乘 0.75（据 AgriLivestockRules.cs:69-94;AgriLivestockRuntime.cs:497-540）'
+  - source: '基础售价'
+    detail: '34 由基础肉价 30 乘 112% 后取整,四档 17/34/73/178 共用一张价目表（据 AgriLivestockRules.cs:36,79-82;AgriLivestockItems.cs:291-298）'
+  - source: '版本出处'
+    detail: '2.0.12 起三种兽肉按 50/100/200/400 g 分档,不同种类与规格各有独立贴图（据 README.txt:4-5）'
+related:
+  - 'agri_fleecebeast'
+  - 'agri_fleecebeast_meat_l'
+  - 'agri_dish_fat_fleecebeast'
+  - 'agri_dish_red_fleece_gourd'
+  - 'agri_dish_pasture_three_meats'
+  - 'agri_cooking_machine'
+notes: '不堆叠;热量每 100 g 210,这块 210 千卡。四种规格在配方里都只占一个投料位,标准档不改变品质系数与双份概率（据 AgriLivestockItems.cs:277-298;AgriLivestockCooking.cs:131-135）。'
+---

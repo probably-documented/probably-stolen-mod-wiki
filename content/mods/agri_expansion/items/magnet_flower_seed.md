@@ -1,0 +1,37 @@
+---
+item_id: 'magnet_flower_seed'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'plant'
+    text: '放进水培装置的种子位后按 28 点生长进度成熟,单轮产量 4;每轮耗水 75、养分 160(范围 75)、矿物质 45。磁流花只有小、普通、大三档,没有巨大株'
+    source: '据 AgriNextCatalog.cs:99-117;AgriNextCatalog.cs:319-364;AgriNextItems.cs:21-24'
+  - type: 'drag-target'
+    text: '种出的磁流花把带磁体基因:拖到液体容器上可吸走重金属,普通规格Ⅰ级吸 1 mL,吸收量随基因等级按 1+0.5×(等级−1) 放大、再乘规格系数;吸到金属后花变成满溢的磁流花,不能再净化'
+    source: '据 AgriNextEffects.cs:118-184;AgriTraitDescriptions.cs:12-16;AgriCropHandbook.cs:39'
+  - type: 'drag-target'
+    text: '把满溢的磁流花拖到大铁果或巨大铁果上,直接换得一块金属锭,不用设备和电力;花与铁果都被消耗'
+    source: '据 AgriNextEffects.cs:207-224;AgriCropHandbook.cs:39'
+  - type: 'scent'
+    text: '磁流花在香水线可做粉末、油膏或精华;按小/普通/大计 5/10/20 点,凑够 100 点出一份,油膏精加工还可用碱液调香'
+    source: '据 AgriPerfumeCatalog.cs:27-29;AgriPerfumeManualText.cs:40'
+sources:
+  - source: '退休农夫直售'
+    detail: '解锁水培(退休农夫)后,11 种新作物的种子一起进入商人的直售货单(据 AgriNextItems.cs:114-124)'
+  - source: '水培掉落表'
+    detail: '掉落表 agri_seeds 收录 12 种种子的等权条目(权重各 10),磁流花种子是其中之一(据 LootTables/agri_seeds.json)'
+  - source: '埃诺莉来访货单'
+    detail: '埃诺莉的货单从 23 种种子里按访问次数轮换,每次备 8 到 15 个(据 AgriEleanorStockRules.cs:10-15,50-53)'
+  - source: '收获增殖'
+    detail: '非多年生,每次收获固定返 1 颗种子;命中增殖时改返 2 颗,仍受返种基因影响(据 AgriSeedPropagation.cs:57-75;AgriSeedPropagationRules.cs:15,37-53)'
+    probability: '9%'
+related:
+  - 'magnet_flower'
+  - 'magnet_flower_s'
+  - 'magnet_flower_l'
+  - 'magnet_flower_full_l'
+  - 'iron_fruit_l'
+  - 'iron_fruit_xl'
+  - 'agri_scent_magnet_flower_powder'
+notes: '种子价格 48,占 1×1 格。作物初始基因磁体Ⅰ、强健Ⅰ;满溢的磁流花价格与贴图另算,普通满溢株售 22。'
+---

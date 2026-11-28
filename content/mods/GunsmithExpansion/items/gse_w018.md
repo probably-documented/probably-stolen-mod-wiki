@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w018'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二级管制狩猎步枪。II 级武器许可证摆进展示柜后,雇佣兵按 40% 的基础概率来买;帮派成员来卖枪时也会带二档枪'
+    source: '据 gse_manual_zh.json 第 2 章 p005-p006、GunSellers.cs:33-44'
+  - type: 'process'
+    text: '开导轨与枪管两个标准槽,共 19 件配件;枪管能上宽口枪口制退器、比赛制退器与三种消音器,导轨可装红点或远距瞄准镜;没有弹匣槽,弹匣不能换'
+    source: '据 Fittings.cs:675-678、Catalog.cs:140-211'
+  - type: 'sell'
+    text: '狩猎步枪类别,风格 92、后坐力控制 84,人机工效只有 4;改枪单可以点风格、后坐力控制或精准度,靠消音器与瞄准镜都推得上去'
+    source: '据 Catalog.cs:25、ModOrders.cs:112-148、183-203'
+  - type: 'process'
+    text: '762 口径用全威力步枪弹,复装机放 762 复装模具可自己复装'
+    source: '据 Ammo.cs:57-61、Reloader.cs:98-106'
+sources:
+  - source: '林肯军火行'
+    detail: '二档常规货要好感 Lv.1 与 II 级武器许可证才会开放,到店每天备货 1 把,电话同价可订(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025)'
+  - source: '卖枪的人'
+    detail: '卖枪顾客里下层区公民与雇佣兵只带一档,来卖枪的上层区公民带一档与二档;帮派成员只带二档(据 GunSellers.cs:33-63;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%,上层区卖家另有 25%'
+  - source: '退休枪匠的枪械箱'
+    detail: '选狩猎步枪类别,箱内枪的等级等于店里最高的武器许可证;成色为较差 10%、一般 50%、良好 35%、极佳 5%(据 gse_manual_zh.json 第 6 章 p022)'
+  - source: '测绘与 3D 打印'
+    detail: '二级枪可用二级空白芯片测绘(店里要有便携式 X 射线扫描仪),打印要 3 个金属锭与金属打印、计算机数控两种模组(据 Production.cs:84-91、282-293;gse_manual_zh.json 第 5 章 p018-p019)'
+related:
+  - 'gse_w022'
+  - 'gse_w090'
+  - 'gse_w109'
+  - 'gse_a008'
+  - 'gse_ammo_762'
+notes: '没有弹匣槽,换不了弹匣;风格 92 很高,人机工效 4 极低(据 Catalog.cs:25、Fittings.cs:675-678)。'
+---

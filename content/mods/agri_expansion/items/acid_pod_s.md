@@ -1,0 +1,31 @@
+---
+item_id: 'acid_pod_s'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'chemistry'
+    text: '带酸性植物基因,放进搅拌机可搅出含酸液体;小型果实按半份计,1 级酸性基因约出 5 mL 酸(普通规格 10、大果 15),其余主要是水和植物质,不是纯酸,可继续分离'
+    source: '据 AgriCropHandbook.cs:39(酸囊果页)、AgriNextEffects.cs:21-40,59-66、AgriNextItems.cs:71-78、AgriNextCatalog.cs:136'
+  - type: 'scent'
+    text: '香水线里放进干燥机出酸囊果粉末、放进萃取机出酸囊果精华,没有油膏;小株记 5 点,20 件才凑够一份(100 点),余量留到下次,不同品种分别记账'
+    source: '据 AgriPerfumeCatalog.cs:30-31、AgriPerfumeManualText.cs:40'
+  - type: 'scent-refine'
+    text: '它的酸液也是萃取机精加工的耗材:每份精华用 10 mL 酸液去掉一种指定香气,至少要留一种味道;酸液不足时机器停机,不会拿普通货充数'
+    source: '据 AgriPerfumeManualText.cs:40、AgriPerfumeProcessor.cs:66-76'
+  - type: 'limit'
+    text: '不是食物:不能直接吃,也不在料理配方认的十类原料里,不能当料理原料下锅;它只作为 CHEMICAL_SUPPLIES 化学原料与调香原料使用'
+    source: '据 AgriNextItems.cs:50-66、AgriCookingRules.cs:9-13、AgriCookingProduction.cs:36-43'
+sources:
+  - source: '水培收获'
+    detail: '由酸囊果种子在水培装置种出,单轮基础产量 4,每轮耗水 100、养分 250(范围 50)、矿物质 60;酸囊果只有小、普通、大三档,小果是其中最小的一档（据 AgriNextCatalog.cs:121-137,300-317）'
+  - source: '种子'
+    detail: '种子在解锁退休农夫后由商人直售,种子价 44;非多年生,收获固定返 1 颗,另有 10% 基础概率改返 2 颗（据 AgriNextItems.cs:114-124、AgriNextCatalog.cs:126、AgriSeedPropagation.cs:57-75、AgriSeedPropagationCopiesPatch.cs:6-17、AgriSeedPropagationRules.cs:16）'
+    probability: '10%'
+related:
+  - 'acid_pod'
+  - 'acid_pod_l'
+  - 'acid_pod_seed'
+  - 'agri_scent_acid_pod_powder'
+  - 'agri_scent_acid_pod_essence'
+notes: '占 1×1 格,价格 13,是普通酸囊果 26 的一半;酸囊果没有巨大规格,只有小、普通、大三档。小果的酸、水和植物质含量都按 0.5 倍折算(水约 17.5 mL、植物质约 2.5 mL)。初始基因酸性植物Ⅰ、丰产Ⅰ、脆弱Ⅰ;切开后不宜久放(据数据、AgriNextCatalog.cs:133-137,300-317、AgriNextItems.cs:71-78)。'
+---

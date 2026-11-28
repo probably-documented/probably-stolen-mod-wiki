@@ -1,0 +1,30 @@
+---
+item_id: 'SnowKing_canned_coffee_bean'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'use'
+    text: '双击或右键使用，拆出一份原版【咖啡豆】放进背包 / 柜台，并扣掉这罐 1 次使用次数；罐空了会提示用完了'
+    source: '据 CannedCoffeeBean.cs:97-119、285-293；据 README:55-57、126-127'
+  - type: 'process'
+    text: '拖到装有水的水罐上，再用柠檬锤萃取：每一份使用次数按一份咖啡豆进配方，配方判定与配料计数都走原版咖啡豆'
+    source: '据 CannedCoffeeBean.cs:293；据 FruitIntoWater.cs:540、576；据 README:72-73'
+  - type: 'process'
+    text: '也能直接放进饮品机的输入区，占 1 份咖啡豆；启动时扣 1 次使用次数。咖啡热饮必须靠饮品机，它是最常用的咖啡基底来源'
+    source: '据 DrinkMachine.cs:1084-1091、1115-1173；据 README:81、122'
+  - type: 'sell'
+    text: '满罐 10 次、价值 260¢，每用一次减 26¢；单份按 26¢ 计价比单买一份原版咖啡豆略便宜'
+    source: '据 CannedCoffeeBean.cs:13-15、54-57、292-293；据 README:362-369'
+sources:
+  - source: '瑞雪咖啡分仓库'
+    detail: '瑞雪分仓库每次到店固定带两罐罐装咖啡豆，与盒装奶、罐装糖、柠檬片一起上架（据 RuiXueCoffee.cs:39-47；据 README:127、155）'
+  - source: '等效原料'
+    detail: '每一份使用次数在配方、萃取与饮品机里都按一份原版咖啡豆处理，不计整罐价值（据 CannedCoffeeBean.cs:19、285-293；据 FruitIntoWater.cs:576）'
+related:
+  - 'SnowKing_coffee_drink_nudka_latte_cold'
+  - 'SnowKing_coffee_drink_berry_americano_hot'
+  - 'SnowKing_boxed_milk'
+  - 'SnowKing_drink_machine'
+  - 'SnowKing_canned_sugar'
+notes: '据数据分类为种子 / 日用品；代码里额外补了 SEED 标签（据 CannedCoffeeBean.cs:193-208）。满次价值 260¢ 是 10 次 × 26¢（据 CannedCoffeeBean.cs:13、15）。次数归零时这罐用完了，提示文本直接写「这罐用完了」（据 CannedCoffeeBean.cs:114-117）。'
+---

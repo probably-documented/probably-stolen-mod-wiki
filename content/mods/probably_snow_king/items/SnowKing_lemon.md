@@ -1,0 +1,30 @@
+---
+item_id: 'SnowKing_lemon'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'process'
+    text: '投进装有水的水罐，用柠檬锤萃取成柠檬萃取物，再倒向原版空瓶装水；柠檬片算一份萃取物，单价 15¢、占 2×2 格'
+    source: '据 BrewLinkFruit.cs:16、162-166；据 FruitIntoWater.cs:92-97、2357-2362；据 README:30-32'
+  - type: 'process'
+    text: '单独一份柠檬片就够调出冰鲜柠檬水：把柠檬片投进水罐、柠檬锤萃取、倒进空瓶，配方只有它一种材料'
+    source: '据 FruitIntoWaterDrink.cs:835；据 README:264-265'
+  - type: 'process'
+    text: '是甘蔗柠檬茶的材料之一：罐装红茶 + 柠檬片 + 甘蔗，三样都要投进水罐'
+    source: '据 FruitIntoWaterDrink.cs:870；据 README:266-268'
+  - type: 'process'
+    text: '酿酒拓展的整颗柠檬不能直接投水罐、也不算本 mod 配方材料；用原版刀具对它切一刀，会得到 2 片柠檬片，柜台放不下时整次不切、柠檬保持原样'
+    source: '据 BrewLinkFruit.cs:42-111；据 README:248-249'
+sources:
+  - source: '两家分仓库'
+    detail: '冰城分仓库与瑞雪咖啡分仓库每次到店各带一个柠檬片（据 WholesaleStock.cs:35-54、RuiXueCoffee.cs:39-47；据 README:246）'
+  - source: '物品属性'
+    detail: '柠檬片是食物、1 件、单价 15¢、基础价 15¢，不带液体容器标签（据 BrewLinkFruit.cs:157-225；据数据）'
+related:
+  - 'SnowKing_drink_ice_lemon'
+  - 'SnowKing_brewlink_drink_sugarcane_lemon'
+  - 'SnowKing_lemon_hammer'
+  - 'SnowKing_canned_black_tea'
+  - 'SnowKing_canned_sugar'
+notes: '数据里分类只有食物。柠檬片是 v3.0.47 起本 mod 自有物品，用来把酿酒拓展的整颗柠檬挡在配方之外（据 README:262-265、248-249）。代码里柠檬片是 15¢ 固定价，不像饮品那样按品质重定价（据 BrewLinkFruit.cs:16、219-220）。'
+---

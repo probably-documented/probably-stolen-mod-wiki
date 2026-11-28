@@ -1,0 +1,36 @@
+---
+item_id: 'dw_sock_0'
+mod: DailyWearWorkshop
+title: ''
+usage:
+  - type: 'drag-target'
+    text: '拖进兼容鞋的袜子槽，与鞋组成鞋袜组合；这双白短袜能配凉鞋（匹配 2.5）与布鞋（匹配 2.5），装入后不可取出'
+    source: '据 DailyWear/Items.cs:245-253、741-757；DailyWear/Catalog.cs:42-82'
+  - type: 'process'
+    text: '拖到搅拌杵上塞进袜子槽，会把杵染成白色；白色搅拌杵配柠檬与塑料杯才能做雪花冰城，制作完成时这只袜子被消耗'
+    source: '据 DailyWearKitchen/SockMount.cs:53-60、62-82、137-148；DailyWearKitchen/Rules.cs:124-156'
+  - type: 'process'
+    text: '与任意卷纸对拖可挤出一批碳酸代乳（卫生纸 2 份、厨房卷纸 4 份），袜子本身保留'
+    source: '据 DailyWearKitchen/Crafting.cs:200-220、362-410；DailyWearKitchen/Guide.cs:5'
+  - type: 'process'
+    text: '泡茶时和回甘果、养生果一起放进泡茶杯，袜子让茶分 +3，但会被销毁'
+    source: '据 DailyWearKitchen/Tea.cs:48-55、212-218；DailyWearKitchen/PlantTeaRules.cs:11-14'
+sources:
+  - source: '日用品商人供货'
+    detail: '废品商日用品供货商、事件拾荒者、扒手的日用品供货商到访时可能上架，与另外 11 个基础 id 一起随机'
+    probability: '默认每个名额 12%，两个名额独立判定（据 DailyWear/Plugin.cs:112；DailyWear/MerchantSupply.cs:199-214）'
+  - source: '垃圾堆拾荒'
+    detail: '按短袜类判定掉落，命中后在白短、肉短、黑短三双里随机一件，并带真正的原味标签'
+    probability: '默认 0.5%（据 DailyWear/Plugin.cs:108、542-577）'
+  - source: '丝袜大盗供货'
+    detail: '每周六、周日自动来访，或被 Latte 叫来；到访时从 12 个基础 id 中抽 10 件摆上柜台'
+    probability: '每次到访随机 10 件，可重复（据 DailyWearKitchen/Visitors.cs:239-240、496-583）'
+related:
+  - 'dw_shoe_0'
+  - 'dw_shoe_2'
+  - 'dw_pair_0_0'
+  - 'dw_pair_2_0'
+  - 'dw_spray_0_0'
+  - 'dw_spray_2_0'
+notes: '属于白色系，所以塞进搅拌杵会得到白色形态（据 DailyWearKitchen/Rules.cs:141-156）。垃圾堆拾荒得到的袜子带真正的原味标签；原味香水能给它加伪造的原味（伪）标签，倒过碳酸代乳则标签被洗掉（据 DailyWear/Plugin.cs:570-577；DailyWearKitchen/MysteryGoods.cs:113-144；DailyWearKitchen/ScentLabels.cs:95-138）。'
+---

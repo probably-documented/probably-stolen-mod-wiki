@@ -1,0 +1,33 @@
+---
+item_id: 'agri_dish_pasture_three_meats'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入穗羽鸟肉、短角豚肉、卷绒兽肉、封装奶各 1 份,选中已学会的「牧场三鲜烩」制作,即时出餐、不耗电;4 种配料归入料理机的「奢华菜品」分类。肉块小/标准/大/巨大都能用,但必须是对应兽种,普通「肉」类不能顶替'
+    source: '据 AgriLivestockCooking.cs:8,27、AgriCookingProduction.cs:139-157、AgriCookingMachine.cs:137-169,357'
+  - type: 'quality'
+    text: '成品品质取四样食材规格系数的均值(小 0.5、标准 1、大 2、巨大 3);双份概率按每件食材的规格累计(小 −25、标准 0、大 +25、巨大 +50 个百分点,合计限 0—100%),穿厨师制服还可能额外多做一份。配方做法是三种肉按软硬先后下锅,奶汁分次添入,小火慢煨,收汁后按肉的种类分放'
+    source: '据 AgriLivestockCooking.cs:27、AgriCookingRules.cs:67-75、AgriCookingProduction.cs:169-180'
+  - type: 'eat'
+    text: '可直接食用;热量按投入食材累计,三种兽肉按克重换算(穗羽鸟肉 165、短角豚肉 240、卷绒兽肉 210 千卡/100 克,小/标准/大/巨大分别为 50/100/200/400 克),封装奶每份计 600。成品继承原料中最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingProduction.cs:197、AgriLivestockCooking.cs:12,131-149、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或凑齐阵营订单后整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架。未卖出的成品仍会变质'
+    source: '据 AgriDelivery.cs:107,214-220,300-330、AgriCommerceRules.cs:17-28'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;4 种配料各 1 份,成品没有固定售价,由食材标准价值合计×1.2 加 100 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '不是解锁料理工艺赠送的三张起始食谱之一,只能从小偷处买到:普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_pasture_three_meats'
+  - 'agri_grainbird_meat_m'
+  - 'agri_shorthog_meat_m'
+  - 'agri_fleecebeast_meat_m'
+  - 'agri_livestock_milk'
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格,不能堆叠。双份概率按投料规格累计,四样标准料时为 0%;穿厨师制服另有概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180)。'
+---

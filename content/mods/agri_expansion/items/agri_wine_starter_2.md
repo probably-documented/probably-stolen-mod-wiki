@@ -1,0 +1,31 @@
+---
+item_id: 'agri_wine_starter_2'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'slot'
+    text: '放进酿酒终端的酒曲位或酒曲存放栏（农场仓库里的也算库存），开酿前用「选择酒曲」点中它；普通款按水箱容量级数扣，1 级扣 1 个、6 级扣 6 个'
+    source: '据 AgriWineTerminal.cs:114-124；AgriWineTerminal.cs:489-496；AgriWineTerminal.cs:498-503；AgriWineTerminal.cs:829-841'
+  - type: 'mod'
+    text: '酿出的酒带上 50% 的回头客概率（写进酒液与成品瓶的重复标记），封好的瓶身上会多标一行「有成瘾性」；卖给客人后按这个概率另刷一位点名要同款酒的回头客，预算取售价 ×2、最低 150'
+    source: '据 AgriWineCatalog.cs:118-126；AgriWineItems.cs:421；AgriWineRepeatSalePatch.cs:39-53；AgriWineRepeatAcceptPatch.cs:19-21'
+  - type: 'use'
+    text: '也能直接放进装了水的空酒瓶代替酵母做单瓶发酵，同样把回头客概率带进那瓶酒；单瓶只收旱地荆藤、脆节瓜、酒葫芦、荧光莓四款，夜数折半成 2 夜'
+    source: '据 AgriWineBottleStartPatch.cs:23-47；AgriWineBottleStartPatch.cs:62-77'
+  - type: 'limit'
+    text: '一次性：普通款在开酿时整批扣掉，不留回酒曲栏；它不加工艺品质，品质仍由水质、投料尺寸与陈化决定'
+    source: '据 AgriWineTerminal.cs:869-872；AgriWineCatalog.cs:222-227'
+sources:
+  - source: '酒曲制作机（酿酒终端内的制作窗）'
+    detail: '在「制作酒曲」窗里选药曲，放 1 份普通酵母与 3 个梦魇帽菇，点「制作所选酒曲」即得 1 件；成品落进酒曲存放栏（据 AgriWineTerminal.cs:791-813；AgriWineTerminal.cs:763-765；AgriWineCatalog.cs:58-62）'
+    probability: '必定（原料齐且存放栏有空位）'
+related:
+  - 'agri_wine_starter_0'
+  - 'agri_wine_starter_1'
+  - 'agri_wine_starter_3'
+  - 'agri_wine_starter_4'
+  - 'agri_wine_starter_5'
+  - 'agri_brewing_terminal'
+  - 'agri_wine_barrel'
+notes: '药曲本身不提高品质分，只是让酒「上瘾」；回头客的预算按这一瓶的售价翻倍，且同一位客人只会刷一次（据 AgriWineRepeatSalePatch.cs:35-53）。'
+---

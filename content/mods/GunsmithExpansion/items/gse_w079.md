@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w079'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三档枪在店里是高级违禁品：没有 III 级武器许可证时加价 +100%，有证时按 III 级管制品加价 +50%。摆进展示柜或枪柜后，由店里最高的许可证决定招来哪一层买枪的顾客。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '特级佣兵的全威力单要可靠性至少 66、后坐力控制至少 45，它 70 与 79 都过线；特警的三档单要合法且可靠性 66，也能交。全威力口径的「同类最佳」雇佣兵档要 419，它六项合计 420，只多 1 点；上层区的 446 与革命军合同的火力 125 都不够。'
+    source: '据 Books/gse_manual_zh.json:611、Books/gse_manual_zh.json:665、Books/gse_manual_zh.json:678、Catalog.cs:77'
+  - type: 'mod'
+    text: '开导轨、枪管两个槽与三个特殊槽，枪口与导轨镜能改；火力 100、风格 94 很高，人机工效只有 5，枪身笨重，接单与摆卖都靠数值硬撑。'
+    source: '据 Fittings.cs:620-1018、Books/gse_catalog_zh.json 第 3 章、Catalog.cs:77'
+  - type: 'craft'
+    text: '可以测绘后打印：三级空白芯片配便携式 X 射线扫描仪测绘，工作量 80，枪占 27 格用 4 个高纯度以上金属锭，要金属打印模组、计算机数控模组与一个质量模组；机匣打出后拖一份枪械零件装成整枪。'
+    source: '据 Books/gse_manual_zh.json:331-334、Books/gse_manual_zh.json:368、Books/gse_manual_zh.json:371-375、Books/gse_manual_zh.json:385'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.2 起上架三档枪，要 III 级武器许可证；每天每种 1 把，价格为价值的 100%、115%、130% 或 145%（按难度），成色极佳再 +12%、全新 +25%（据 LincolnGoods.cs:112-129、Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479、Books/gse_manual_zh.json:487-488）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定全威力步枪类，要 III 级武器许可证；箱里的枪等级等于店里最高的许可证，没有故障，普通难度 840 信用点（据 Books/gse_manual_zh.json:413、Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '顾客卖枪'
+    detail: 'III 级许可证摆在展示柜里时，来卖枪的雇佣兵里 9.4% 是特级佣兵、9.4% 是特警，只带三档枪，特警另要治安部声望至少 30（据 GunSellers.cs:19、GunSellers.cs:41-48、Books/gse_manual_zh.json:711）。'
+    probability: '每个型号：特级佣兵或特警约 2.4%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪会列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位；没装 CorpPresence 时没有这条来路（据 CorpLink.cs:101-121）。'
+related:
+  - 'gse_w002'
+  - 'gse_w049'
+  - 'gse_w087'
+  - 'gse_w117'
+  - 'gse_w070'
+notes: '六项属性依次为火力 100、风格 94、可靠性 70、后坐力控制 79、人机工效 5、精准度 72；可修复度 45，枪械零件翻新第一次 45%，失败一次加 45%。用螺丝刀拆解可得 7 个枪械零件（据 Catalog.cs:77、ModOrders.cs:19、Books/gse_manual_zh.json:235、Repair.cs:111-139）。'
+---

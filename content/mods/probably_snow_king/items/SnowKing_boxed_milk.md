@@ -1,0 +1,32 @@
+---
+item_id: 'SnowKing_boxed_milk'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'use'
+    text: '双击或右键使用，拆出一份原版【碳酸代乳】放进背包 / 柜台，并扣掉这盒 1 次使用次数；盒空了会提示用完了'
+    source: '据 BoxedMilk.cs:109-131、286-289；据 README:55-57、124-125'
+  - type: 'process'
+    text: '拖到装有水的水罐上，再用柠檬锤萃取：每一份使用次数按一份碳酸代乳进配方，配方判定与配料计数都走原版代乳'
+    source: '据 BoxedMilk.cs:297；据 FruitIntoWater.cs:535-540、576；据 README:72-73'
+  - type: 'process'
+    text: '也能直接放进饮品机的输入区，占 1 份代乳；启动时扣 1 次使用次数，用完后从输入区消失'
+    source: '据 DrinkMachine.cs:1084-1091、1115-1173；据 BoxedMilk.cs:297'
+  - type: 'sell'
+    text: '满盒 10 次、价值 140¢，每用一次减 14¢；单份按 14¢ 计价比单买一份原版碳酸代乳略便宜，整盒买更划算'
+    source: '据 BoxedMilk.cs:13-15、66-69、286-289；据 README:362-369'
+sources:
+  - source: '瑞雪咖啡分仓库'
+    detail: '瑞雪分仓库每次到店固定带一盒盒装奶，与罐装糖、柠檬片、罐装咖啡豆一起上架（据 RuiXueCoffee.cs:39-47；据 README:125、155）'
+  - source: '冰城分仓库'
+    detail: '冰城分仓库把盒装奶放进随机货池，不保证每次都有（据 WholesaleStock.cs:82-101；据 README:125）'
+  - source: '等效原料'
+    detail: '每一份使用次数在配方、萃取与饮品机里都按一份原版碳酸代乳处理，不用改配方（据 BoxedMilk.cs:19、289-297）'
+related:
+  - 'SnowKing_brewlink_drink_jasmine_milk'
+  - 'SnowKing_brewlink_drink_bayberry_milk'
+  - 'SnowKing_readtea_drink_blacktea_milk'
+  - 'SnowKing_canned_sugar'
+  - 'SnowKing_drink_machine'
+notes: '据数据分类为食物 / 饮料。双击拆出的那一份是原版 processed_milk，按原版价出售；盒装奶本身按剩余次数计价，满盒 140¢（据 BoxedMilk.cs:13-15、66-69）。代码里盒装奶会被当作 processed_milk 参与配方匹配，所以拿它替碳酸代乳不会凑不中（据 FruitIntoWater.cs:535-540）。'
+---

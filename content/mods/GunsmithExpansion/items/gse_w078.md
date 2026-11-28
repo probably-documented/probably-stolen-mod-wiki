@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w078'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二档枪在店里是中级违禁品：没有 II 级武器许可证时加价 +70%，有证时按 II 级管制品加价 +35%。摆进展示柜或枪柜后，由店里最高的许可证决定招来哪一层买枪的顾客。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '雇佣兵看守仓库的单要火力至少 79、可靠性至少 64，它 79 与 65 都刚好压线，是能接但没余量的一把；外环打猎的单要精准度 59，它只有 49。治安部合同的二级霰弹枪要可靠性 92，接不了；12 号口径的「同类最佳」要 395，它合计 368 不够。'
+    source: '据 Books/gse_manual_zh.json:611、Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678、Catalog.cs:76'
+  - type: 'mod'
+    text: '只开顶部导轨槽与三个特殊槽，枪管与下挂都不能改；后坐力控制 76、风格 83 尚可，人机工效 16 与精准度 49 偏弱，接单前要算清顾客要求的余量。'
+    source: '据 Fittings.cs:620-1018、Books/gse_catalog_zh.json 第 3 章、Catalog.cs:76'
+  - type: 'craft'
+    text: '可以测绘后打印：二级空白芯片配便携式 X 射线扫描仪测绘，工作量 65，枪占 27 格用 3 个金属锭（纯度不限），要金属打印模组与计算机数控模组；机匣打出后拖一份枪械零件装成整枪。'
+    source: '据 Books/gse_manual_zh.json:331-334、Books/gse_manual_zh.json:367、Books/gse_manual_zh.json:371-375、Books/gse_manual_zh.json:385'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.1 起上架二档枪，要 II 级武器许可证；每天每种 1 把，价格为价值的 100%、115%、130% 或 145%（按难度），成色极佳再 +12%、全新 +25%（据 LincolnGoods.cs:112-129、Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479、Books/gse_manual_zh.json:487-488）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定霰弹枪类，要 II 级或更高的武器许可证；箱里的枪等级等于店里最高的许可证，没有故障，普通难度 470 信用点（据 Books/gse_manual_zh.json:413、Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '顾客卖枪'
+    detail: '上层区公民在一档与二档里挑一把带来，霰弹枪在这一档里（据 GunSellers.cs:30-48、Books/gse_manual_zh.json:711）。'
+    probability: '每个型号：上层区公民 1.2%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪会列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位；没装 CorpPresence 时没有这条来路（据 CorpLink.cs:101-121）。'
+related:
+  - 'gse_w073'
+  - 'gse_w062'
+  - 'gse_w112'
+  - 'gse_w044'
+notes: '六项属性依次为火力 79、风格 83、可靠性 65、后坐力控制 76、人机工效 16、精准度 49；可修复度 40，枪械零件翻新第一次 40%，失败一次加 40%。用螺丝刀拆解可得 4 个枪械零件（据 Catalog.cs:76、ModOrders.cs:19、Books/gse_manual_zh.json:235、Repair.cs:111-139）。'
+---

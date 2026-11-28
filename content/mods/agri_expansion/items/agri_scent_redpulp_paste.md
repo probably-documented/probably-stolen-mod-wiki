@@ -1,0 +1,31 @@
+---
+item_id: 'agri_scent_redpulp_paste'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'process'
+    text: '放进润化机(agri_scent_softener)的原料区,投入赤瓤果任意规格,按每件小／标准／大／巨大分别累计 5／10／20／30 点进度,满 100 点产出 1 份油膏,残余进度保留;即时处理、不耗电。原料区只收能产出赤瓤果油膏的作物,赤瓤果的任何规格都认'
+    source: '据 AgriPerfumeProcessor.cs:94-137,192,260,294-342、AgriPerfumeRules.cs:102-105、AgriPerfumeMachines.cs:224-228'
+  - type: 'refine'
+    text: '精加工模式每份消耗 10 mL 碱液,并指定一种香气把它提高或降低一级(不能降成负数,也不能把最后一条香气抹掉),用来把配比往目标香水推。溶剂不足时暂停,作物和进度原地保留'
+    source: '据 AgriPerfumeProcessor.cs:66-76,242-265,304-316,260、AgriPerfumeRules.cs:242-265'
+  - type: 'blend'
+    text: '拿到香水制作机(agri_scent_blender)混香:一排三个槽各一份原料,启动后出一瓶,每轮耗电 16。油膏是形态 1,两份油膏同排会「叠加」(同一香气相加);与粉末是「中和」,与精华会「融合」'
+    source: '据 AgriPerfumeMachines.cs:104-117,125-219、AgriPerfumeRules.cs:107-127,150-160'
+  - type: 'stack'
+    text: '属于 MATERIAL,占 2×2 格,基准价 30;同名、香气配比相同、精加工状态一致的才能叠放,精加工改过配比的油膏会单独占一格'
+    source: '据 AgriPerfumeItems.cs:72-79,93-101,110-118'
+sources:
+  - source: '润化机加工'
+    detail: '由赤瓤果在润化机里处理而成,每 100 点进度产 1 份;精加工模式每份另耗 10 mL 碱液(据 AgriPerfumeCatalog.cs:11、AgriPerfumeRules.cs:102-105,242-265、AgriPerfumeProcessor.cs:294-316)'
+  - source: '售价'
+    detail: '所有香水原料统一 30,精加工不改变基准价(据 AgriPerfumeItems.cs:77)'
+related:
+  - 'redpulp'
+  - 'redpulp_l'
+  - 'redpulp_xl'
+  - 'agri_scent_redpulp_essence'
+  - 'agri_scent_softener'
+  - 'agri_scent_blender'
+notes: '香气是果实 3、蜜甜 1;游戏内说明写「香水工艺原料。油膏B」。赤瓤果在香水工艺里有油膏与精华两种形态,没有粉末。做法上油膏适合堆果实香,想要花朵调则要换精华或在润化机里精加工挪配比(据 AgriPerfumeCatalog.cs:11-12、AgriPerfumeItems.cs:103-107)。'
+---

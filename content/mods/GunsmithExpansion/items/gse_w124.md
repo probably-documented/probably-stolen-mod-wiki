@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w124'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '高危级违禁品没有对应的武器许可证，在店里固定加价 +150%；摆在展示柜或枪柜里会被算进治安部的违禁品盘查，也不能抬高自卫爱好者或私人安保承包商的预算。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:746、Books/gse_manual_zh.json:872'
+  - type: 'order'
+    text: '革命军的高危合同要反器材步枪、榴弹发射器或重机枪，火力至少 95，它 100 能交；一份 1 或 2 把，每把 2020 信用点，3 天或 7 天分批交。治安部的三级合同只收中间威力步枪，革命军的三级合同收中间威力、全威力步枪或机枪，都不收反器材步枪。'
+    source: '据 Books/gse_manual_zh.json:613'
+  - type: 'craft'
+    text: '不能测绘，也不能打印：Production 只为非特殊档、非古董的枪发芯片，它的档位是特殊，店里做不出复制品。'
+    source: '据 Production.cs:80-85、Books/gse_manual_zh.json:331'
+  - type: 'mod'
+    text: '只有导轨一个槽：可装 gse_a014「天顶」、gse_a046「雪峰」、gse_a051「长焦」、gse_a061「极远」与 gse_a072「夜行」远距瞄准镜，以及 gse_a056 折叠后备照门。'
+    source: '据 Fittings.cs:620-1018、Items.cs:64-81'
+  - type: 'ammo'
+    text: '用重型弹（12.7 毫米）；林肯军火行不卖这种弹，只能从小偷（20% 带重型弹或 40 毫米榴弹中的一种，1 至 3 份）或治安部物证柜拿，弹本身也是高危级违禁品。'
+    source: '据 Books/gse_manual_zh.json:764、Books/gse_manual_zh.json:769'
+sources:
+  - source: '革命军联络人'
+    detail: '店里有 III 级武器许可证且革命军声望不低于 30 时才有合同；革命军的两档合同里高危一档占 25%，火力门槛 95（据 Books/gse_manual_zh.json:613、Books/gse_manual_zh.json:606）。'
+    probability: '革命军合同里 25%'
+  - source: '小偷、扒手'
+    detail: '带故障的枪里 25% 会带一把，其中 10% 是高危级违禁，其余按店里的武器许可证定等级；「下层区帮派战争」期间带枪概率翻倍（据 Books/gse_manual_zh.json:718）。'
+    probability: '带故障枪中 10%'
+  - source: '治安部物证柜'
+    detail: '每个物证柜有 10% 的概率装有一把枪，等级在高危级违禁与高于店里最高许可证的各级里等概率选，只装箱子放得下的枪（据 Books/gse_manual_zh.json:718-719）。'
+related:
+  - 'gse_w097'
+  - 'gse_w052'
+  - 'gse_w069'
+  - 'gse_ammo_50'
+notes: '六项属性依次为火力 100、风格 100、可靠性 64、后坐力控制 100、人机工效 1、精准度 81；火力与后坐控制满值，人机工效只有 1，端着几乎挪不动，只能架稳了慢慢打。枪械箱的类别表里没有反器材步枪，订不到这一类；枪柜只能放大枪柜。用螺丝刀拆解可得 14 个枪械零件（据 Catalog.cs:120、Repair.cs:112-139）。'
+---

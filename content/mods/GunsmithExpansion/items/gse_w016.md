@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w016'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一级管制手枪。把 I 级武器许可证摆进展示柜,会招来买枪的下层区公民(基础概率 50%),也可以在定制单里作为一档手枪交付'
+    source: '据 gse_manual_zh.json 第 2 章 p005、GunsmithSign.cs:15'
+  - type: 'sell'
+    text: '一档手枪的定制单与「同类最佳」单按手枪类别与 10 毫米口径抽取;六项属性合计 271,其中人机工效 37 是同档里偏低的一项'
+    source: '据 Catalog.cs:23、BestOrders.cs:44-95'
+  - type: 'process'
+    text: '只开枪管与下挂两个标准槽,装得上 4 件配件:手枪消音器、手枪战术灯、白光手枪战术灯与灯光激光组合;没有导轨,红点与瞄具装不上'
+    source: '据 Fittings.cs:667-670、Items.cs:124-163'
+  - type: 'process'
+    text: '10 毫米口径用本体的 10 毫米手枪弹,复装机放 10 毫米复装模具就能自己复装'
+    source: '据 Reloader.cs:81-86、Ammo.cs:37-89'
+sources:
+  - source: '林肯军火行'
+    detail: '一级常规货,到店从好感 Lv.0 起每天备货 1 把,电话要 Lv.1 起才开放;成色随好感,价格按价值的 100% 至 145%(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025-p026)'
+  - source: '卖枪的人'
+    detail: '枪械霓虹灯牌招来的卖枪顾客按下层区公民与雇佣兵 100:90 出现,只带一档枪;帮派成员另有 19.4% 带二档枪(据 GunSellers.cs:33-44;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%'
+  - source: '退休枪匠的枪械箱'
+    detail: '选手枪类别,箱内枪的等级等于店里最高的武器许可证;成色为较差 10%、一般 50%、良好 35%、极佳 5%,枪没有故障(据 gse_manual_zh.json 第 6 章 p022)'
+  - source: '测绘与 3D 打印'
+    detail: '一级枪可用一级空白芯片测绘(店里要有放大镜),或直接在林肯军火行买它的芯片;打印用 3D 打印耗材,不要模组,打出机匣后加 1 份枪械零件成枪(据 Production.cs:84-91、271-310;gse_manual_zh.json 第 5 章 p018-p019)'
+related:
+  - 'gse_w003'
+  - 'gse_w058'
+  - 'gse_w004'
+  - 'gse_a082'
+  - 'gse_a088'
+notes: '只有枪管与下挂两个槽位,红点与瞄具装不上;人机工效 37 在同档手枪里偏低(据 Catalog.cs:23、Fittings.cs:667-670)。'
+---

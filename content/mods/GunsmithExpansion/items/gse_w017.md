@@ -1,0 +1,37 @@
+---
+item_id: 'gse_w017'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三级管制精确步枪。III 级武器许可证摆进展示柜后,上层区公民按 35% 的基础概率来买;特级佣兵与特警也只点三档枪'
+    source: '据 gse_manual_zh.json 第 2 章 p005、GunSellers.cs:46-58'
+  - type: 'process'
+    text: '开导轨、枪管与弹匣三个标准槽,共 15 件配件;弹匣槽只认 762 口径的精确步枪弹匣,枪管可上消音器或制退器,导轨以远距瞄准镜为主'
+    source: '据 Fittings.cs:671-674、Catalog.cs:140-211'
+  - type: 'sell'
+    text: '精确步枪类别,六项属性合计 434,精准度 93、火力 91 都高,但人机工效只有 6;接「同类最佳」762 三档单与想打得更准或更狠的改枪单时,属性基础好,人机工效几乎无法靠配件补'
+    source: '据 Catalog.cs:24、BestOrders.cs:44-95、ModOrders.cs:183-203'
+  - type: 'process'
+    text: '762 口径用全威力步枪弹,复装机放 762 复装模具可自己复装'
+    source: '据 Ammo.cs:57-61、Reloader.cs:98-106'
+sources:
+  - source: '林肯军火行'
+    detail: '三档常规货要好感 Lv.2 与 III 级武器许可证才会开放,到店每天备货 1 把,电话同价可订(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025)'
+  - source: '卖枪的人'
+    detail: '三档枪只由特级佣兵与特警卖家带来,各占 9.4%,且要展示柜里已有 III 级武器许可证(据 GunSellers.cs:46-58;gse_manual_zh.json 第 2 章 p006)'
+    probability: '雇佣兵卖家里的 18.8%(各 9.4%)'
+  - source: '小偷与扒手'
+    detail: '偷来的枪按比店里最高许可证再高一级抽取,没有 III 级证时也可能收到三档赃枪(据 GunSupply.cs:108-124;gse_manual_zh.json 第 8 章)'
+    probability: '15%,再乘帮派系数'
+  - source: '测绘与 3D 打印'
+    detail: '三级芯片从林肯军火行好感 Lv.2 起有,也可用三级空白芯片测绘;打印要 4 个高纯度金属锭与金属打印、计算机数控、提高品质三种模组(据 gse_manual_zh.json 第 5 章 p018-p019、Production.cs:282-293)'
+related:
+  - 'gse_w028'
+  - 'gse_w001'
+  - 'gse_w007'
+  - 'gse_a063'
+  - 'gse_a046'
+  - 'gse_ammo_762'
+notes: '弹匣槽只吃 762 的精确步枪弹匣,别的口径装不上;人机工效 6 是它最明显的短板(据 Catalog.cs:24、Fittings.cs:671-674)。'
+---

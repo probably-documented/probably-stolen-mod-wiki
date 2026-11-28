@@ -1,0 +1,30 @@
+---
+item_id: 'agri_livestock_milk'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '料理机里认「奶」的配方都整份收它:奶蒸鸟蛋、奶香菌菇鸟肉、奶焗谷薯、奶汁豚肉烩饭、牧场三鲜烩,以及牧场奶咖、萤莓乳饮两款奶饮;一份 1000 mL 计 600 千卡'
+    source: '据 AgriLivestockCooking.cs:19-20,23,25,27,32-33,137-149'
+  - type: 'sell'
+    text: '可以储存或直接出售,基础价 100'
+    source: '据 AgriMilkingMachine.cs:158,162-166'
+  - type: 'process'
+    text: '也能存进集成农场的产出仓:奶带畜牧产物与农场收获物标记,和鸟蛋、肉块一样被农场认作可入库的产出'
+    source: '据 AgriMilkingMachine.cs:156-157;AgriFarm.cs:5322,5380'
+sources:
+  - source: '挤奶与打包'
+    detail: '雌性短角豚每夜按日龄与体重蓄奶,单只最多 1000 mL;干净容器拖到兽身上直接接,或在挤奶器里收奶,满 1000 mL 打包 1 份,容器留给玩家（据 AgriLivestockRules.cs:129-149;AgriMilkingMachine.cs:63-116,315-342）'
+  - source: '版本出处'
+    detail: '2.0.12 的牧场料理与奶饮以封装奶为料,养殖Ⅲ级可自动收奶打包（据 README.txt:4-5;UpdateNotes-2.0.12.txt:6）'
+  - source: '数据登记'
+    detail: '尺寸 2×2、基础价 100,带 FOOD 与 BREVAGE 标签,加载时按奶而非普通食材贴标签（据 AgriMilkingMachine.cs:152-166;AgriLivestockLabels.cs:108-112）'
+related:
+  - 'agri_shorthog'
+  - 'agri_livestock_milker'
+  - 'agri_dish_milk_egg'
+  - 'agri_dish_milk_shorthog_rice'
+  - 'agri_dish_pasture_three_meats'
+  - 'agri_dish_drink_milk_coffee'
+notes: '不堆叠;包装单位固定 1000 mL 一份,不能拆成半份下锅。挤奶器里没打包完的零头留在机器暂存里,不随容器带走（据 AgriMilkingRules.cs:7;AgriMilkingMachine.cs:371-422）。'
+---

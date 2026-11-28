@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w021'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二级管制霰弹枪。II 级武器许可证摆进展示柜后,雇佣兵按 40% 的基础概率来买,也可以作为二档霰弹枪的定制单交付'
+    source: '据 gse_manual_zh.json 第 2 章 p005、GunSellers.cs:33-44'
+  - type: 'process'
+    text: '12 号口径用 12 号霰弹,复装机放 12 号复装模具可自己复装'
+    source: '据 Ammo.cs:41-45、Reloader.cs:88-96'
+  - type: 'limit'
+    text: '数据里没有任何配件列出它能装,三个特殊槽是空的;改枪也接不到,因为所有配件的正向加成合计都达不到二档改枪单的 10 点步长'
+    source: '据 Fittings.cs:7-618、ModOrders.cs:112-148、183-203'
+  - type: 'sell'
+    text: '霰弹枪类别,六项属性合计 373,火力 86 与后坐力控制 79 尚可,精准度只有 40;做「同类最佳」12 号二档单时要靠合计值竞争'
+    source: '据 Catalog.cs:26、BestOrders.cs:44-95'
+sources:
+  - source: '林肯军火行'
+    detail: '二档常规货要好感 Lv.1 与 II 级武器许可证,到店每天备货 1 把,电话同价可订(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025)'
+  - source: '卖枪的人'
+    detail: '卖枪顾客带来的枪按卖家身份取档,二档枪来自来卖枪的上层区公民与帮派成员(据 GunSellers.cs:60-63、33-44;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%,上层区卖家另有 25%'
+  - source: '退休枪匠的枪械箱'
+    detail: '选霰弹枪类别,箱内枪的等级等于店里最高的武器许可证;成色为较差 10%、一般 50%、良好 35%、极佳 5%(据 gse_manual_zh.json 第 6 章 p022)'
+  - source: '测绘与 3D 打印'
+    detail: '二级枪可用二级空白芯片测绘(要便携式 X 射线扫描仪),打印要 3 个金属锭与金属打印、计算机数控两种模组(据 Production.cs:84-91、282-293;gse_manual_zh.json 第 5 章 p018-p019)'
+related:
+  - 'gse_w029'
+  - 'gse_w008'
+  - 'gse_w106'
+  - 'gse_w010'
+  - 'gse_ammo_12'
+notes: '占 14x2 格;没有可用配件,三个特殊槽等于空着(据 Catalog.cs:26、Fittings.cs 逐条核对)。'
+---

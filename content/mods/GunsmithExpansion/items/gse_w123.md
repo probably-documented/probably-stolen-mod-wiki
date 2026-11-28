@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w123'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三档枪在店里是高级违禁品：没有 III 级武器许可证时加价 +100%，有证时按 III 级管制品加价 +50%。摆在展示柜或枪柜里，由店里最高的许可证决定招来哪一层买枪的顾客。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:120'
+  - type: 'order'
+    text: '特级佣兵的三级单要可靠性 66、后坐力控制 45，它 75 与 90；特警要合法加可靠性 66，也过线；「同类最佳」按中间威力步枪弹算分合计 441，正好达到上层区的 441 线。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:665、Books/gse_manual_zh.json:678'
+  - type: 'craft'
+    text: '可以测绘后打印：三级空白芯片配便携式 X 射线扫描仪测绘，打印工作量 80，枪占 40 格要 4 个高纯度以上金属锭，并要金属打印模组、计算机数控模组与一个质量模组。'
+    source: '据 Production.cs:84-101、Books/gse_manual_zh.json:367-368、Books/gse_manual_zh.json:369'
+  - type: 'mod'
+    text: '只开导轨与枪管两个槽：导轨可装 gse_a005「闭窗」红点镜、gse_a014「天顶」远距瞄准镜与 gse_a061「极远」高倍瞄准镜，枪管可装 gse_a013「静流」消音器。'
+    source: '据 Fittings.cs:620-1018、Items.cs:64-81'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.2 起上架三档枪，要 III 级武器许可证；每天每种 1 把，Lv.2 时成色良好与极佳各半（据 LincolnGoods.cs:112-129、Books/gse_manual_zh.json:466）。'
+  - source: '顾客卖枪'
+    detail: '特级佣兵与特警各占雇佣兵卖枪顾客的 9.4%，会带三档枪来卖；41 个三档型号里每个的机会相同（据 GunSellers.cs:33-44、Books/gse_manual_zh.json:711）。'
+    probability: '每个型号 2.4%'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定中间威力步枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 790 信用点（据 Books/gse_manual_zh.json:426-440）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪被列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位（据 CorpLink.cs:96-119）。'
+related:
+  - 'gse_w110'
+  - 'gse_w111'
+  - 'gse_w113'
+  - 'gse_w116'
+  - 'gse_ammo_556'
+notes: '六项属性依次为火力 94、风格 87、可靠性 75、后坐力控制 90、人机工效 21、精准度 74；六项都不低，是三级 5.56 里最均衡的一把。「同类最佳」按中间威力步枪弹算分合计 441，正好压线。用螺丝刀拆解可得 7 个枪械零件（据 Catalog.cs:119、Books/gse_manual_zh.json:678、Repair.cs:112-139）。'
+---

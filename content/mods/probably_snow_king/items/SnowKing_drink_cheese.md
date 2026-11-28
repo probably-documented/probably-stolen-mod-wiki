@@ -1,0 +1,32 @@
+---
+item_id: 'SnowKing_drink_cheese'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'process'
+    text: '在水罐里投入奶酪，装满水后用柠檬锤萃取，再把水罐倒向原版空瓶装水；配方种类严格对上就当场出两桶大桶，一件原料正常萃取 15% 正好两份、每份出一杯'
+    source: '据 FruitIntoWaterDrink.cs:825、1634-1736；据 README:30-38'
+  - type: 'process'
+    text: '也可用饮品机：输入区放奶酪、水容器装 3000 ml 水、电池槽放够 5 电，冷饮模式启动一次直接出 2 桶大桶；热饮开关只对咖啡配方开放，本款在热饮模式下会被拒绝'
+    source: '据 DrinkMachine.cs:53-61、857-873'
+  - type: 'drag-target'
+    text: '双击大桶拆成 4 个小杯，每杯价值 = 大桶 ÷ 4，四杯合计与大桶相等、不掉钱；柜台放不下 4 个小杯时整次拆杯回滚'
+    source: '据 FruitIntoWaterDrink.cs:2627-2735；据 README:54'
+  - type: 'drag-target'
+    text: '把珍珠、芋圆、啵啵、烧仙草、红豆里的任意一种拖到桶上加料，每种 +8¢、耗小料 4 次；每桶至多 3 种小料，同种只能加一次'
+    source: '据 Topping.cs:465-513、515-600；据 README:133-136'
+  - type: 'drag-target'
+    text: '把罐装糖拖到桶上加糖，每次 +10¢、甜度提升一档（不加糖 → 三分糖 → 七分糖 → 全糖），每次耗糖 4 次，到全糖后不能再加'
+    source: '据 CannedSugar.cs:13-21、318-368；据 FruitIntoWaterDrink.cs:763-772'
+sources:
+  - source: '水罐调配'
+    detail: '用奶酪萃取后倒进原版空瓶装水当场成杯；配方种类必须严格一致，凑不中不消耗材料，罐里的料原样退回柜台（据 FruitIntoWaterDrink.cs:825、1658-1692；据 README:34-38）'
+  - source: '饮品机'
+    detail: '输入区放奶酪、水容器装 3000 ml 水，耗 5 电启动一次产出 2 桶大桶；输出区放不下 2 杯时整次不调配（据 DrinkMachine.cs:55-63、966-971；据 README:122-123）'
+related:
+  - 'SnowKing_drink_cheese_small'
+  - 'SnowKing_drink_cheese_milk'
+  - 'SnowKing_drink_cheese_milk_small'
+  - 'SnowKing_drink_paste_cheese'
+notes: '第一代奶酪基底饮品。数据里没有固定标价：售价按（萃取液价值 + 水的价值）× 1.2 ÷ 杯数 × 品质倍率现算，小杯再 ÷ 4；水质档位与原料是否发霉决定品质，劣质 / 标准 / 优良 / 精品的倍率为 0.9 / 1.0 / 1.1 / 1.3（据 FruitIntoWaterDrink.cs:2501-2548；据 FruitIntoWaterQuality.cs:68-72）。摆进展示柜会计入本 mod 饮品总值，超过 100¢ 当天来的就是上层区爱好者（据 IceCityFan.cs:30-38、94）。'
+---

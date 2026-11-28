@@ -1,0 +1,32 @@
+---
+item_id: 'agri_wine_starter_3'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'slot'
+    text: '放进酿酒终端的酒曲位或酒曲存放栏，开酿前用「选择酒曲」点中它；高级款不管水箱扩到几级都只认 1 个，不像普通款按容量级数扣'
+    source: '据 AgriWineTerminal.cs:114-124；AgriWineTerminal.cs:489-496；AgriWineTerminal.cs:829-841'
+  - type: 'mod'
+    text: '把这一批的发酵压到 2 夜（谷曲族的夜数固定为 2），每夜仍耗电 20；它不碰品质分，也不带回头客概率'
+    source: '据 AgriWineCatalog.cs:99-106；AgriWineCatalog.cs:108-126；AgriWineTerminal.cs:951-964'
+  - type: 'limit'
+    text: '发酵期间被终端的酒曲位锁住：它在酒曲位或成品栏里时选不动、也拿不走，出酒后自动回到存放栏，可以接着用'
+    source: '据 AgriWineItems.cs:127-133；AgriWineTerminal.cs:469-487；AgriWineTerminal.cs:977-985'
+  - type: 'use'
+    text: '单瓶路线里也能替酵母，但不会被消耗：开酿瞬间就被弹回玩家身上；夜数折半为 1 夜'
+    source: '据 AgriWineBottleStartPatch.cs:23-47；AgriWineBottleStartPatch.cs:65-77'
+sources:
+  - source: '酒曲制作机（酿酒终端内的制作窗）'
+    detail: '在「制作酒曲」窗里选高级谷曲，放 1 份无限酵母与 12 个黄金穗，且每个都得是大株或巨大株；点「制作所选酒曲」得 1 件（据 AgriWineTerminal.cs:791-813；AgriWineTerminal.cs:763-765；AgriWineCatalog.cs:58-62）'
+    probability: '必定（原料齐、尺寸合格且存放栏有空位）'
+related:
+  - 'agri_wine_starter_0'
+  - 'agri_wine_starter_1'
+  - 'agri_wine_starter_2'
+  - 'agri_wine_starter_4'
+  - 'agri_wine_starter_5'
+  - 'agri_brewing_terminal'
+  - 'agri_wine_barrel'
+  - 'golden_ear'
+notes: '高级款只扣 1 个且用完归还，代价是要无限酵母和一批大株作物；普通谷曲也把夜数压到 2 夜，但一次要按容量级数扣好几个（据 AgriWineTerminal.cs:489-496；AgriWineTerminal.cs:863-872）。'
+---

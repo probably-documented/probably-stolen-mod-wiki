@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w062'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二档枪在店里是中级违禁品：没有 II 级武器许可证时加价 +70%，有证时按 II 级管制品加价 +35%。成交后顾客可能接着问要不要 12 号弹药，店里得备着 12 号霰弹。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '雇佣兵说要给人看守仓库的定制单要火力至少 79、可靠性至少 64，它 79 与 67 正好过线。治安部的二级霰弹枪合同要可靠性 92，它差 25 点，基础属性接不了。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:611'
+  - type: 'mod'
+    text: '按枪型本来有三个特殊槽，但《枪械目录》第 3 章在这一行写「能装的配件：无」，代码里也没有任何配件把它列进相容清单，实际上装不了配件。'
+    source: '据 Books/gse_catalog_zh.json 第 3 章、Fittings.cs 无 gse_w062 条目、Items.cs:68'
+  - type: 'craft'
+    text: '可以测绘后打印：二级空白芯片配便携式 X 射线扫描仪测绘，打印工作量 65，占 9×3 共 27 格要用 3 个金属锭，要金属打印模组与计算机数控模组，只装这两个时 4 晚打完。'
+    source: '据 Production.cs:84-91、Books/gse_manual_zh.json:367、Books/gse_manual_zh.json:373'
+  - type: 'repair'
+    text: '可修复度 40%：枪械零件翻新第一次成功率 40%，每失败一次加 40%，第三次到 100%。带故障时可修螺丝、线路、锈蚀、零件磨损、焊点与枪管六类故障。'
+    source: '据 Catalog.cs:61、Books/gse_catalog_zh.json 第 2 章、Books/gse_manual_zh.json:235'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.1 起上架二档枪，要 II 级武器许可证；每天每种 1 把，基础价值 520 按难度乘 100% 至 145%，成色随好感度从良好到全新（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定霰弹枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 470 信用点，轻松 409、困难 531、赤字连连 593（据 Books/gse_manual_zh.json:426、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: '重型枪械霓虹灯牌摆在展示柜里时有 25% 招来上层区公民卖枪；他在一档与二档里挑一把带来，每个型号等概率（据 Books/gse_manual_zh.json:129、Books/gse_manual_zh.json:711）。'
+    probability: '每个二档型号 1.2%'
+related:
+  - 'gse_w044'
+  - 'gse_w112'
+  - 'gse_w073'
+  - 'gse_ammo_12'
+notes: '六项属性依次为火力 79、风格 90、可靠性 67、后坐力控制 83、人机工效 16、精准度 45（据 ModOrders.cs:19、Catalog.cs:61）。无托结构但装不了配件，改枪单基本用不上它；用螺丝刀拆解可得 4 个枪械零件（据 Repair.cs:112-139）。'
+---

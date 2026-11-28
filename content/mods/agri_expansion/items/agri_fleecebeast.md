@@ -1,0 +1,31 @@
+---
+item_id: 'agri_fleecebeast'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'feed'
+    text: '放进动物笼或集成农场的养殖区饲养;白天要备足食物、保持清洁并留出生长空间,夜里才按饱食度增重。雌兽与同区未绝育的同类雄性在成年后配种,妊娠 5 夜产下 1 只幼崽,产后冷却 3 夜'
+    source: '据 AgriLivestockItems.cs:202;AgriLivestockRules.cs:110-117,29;AgriLivestockRuntime.cs:414-448'
+  - type: 'harvest'
+    text: '成年的卷绒兽每 3 个饱食的夜晚长出 1 捆卷绒,进度显示在它的状态里;用采集剪点它收取,攒着不收的会在宰杀时一并掉出'
+    source: '据 AgriLivestockRules.cs:158-171;AgriLivestockRuntime.cs:191-209,521-538;AgriLivestockInteraction.cs:7-30'
+  - type: 'process'
+    text: '在自动屠宰机上宰杀:按体重切成 50/100/200/400 g 四档兽肉,另按 max(成年 ? 1 : 0, 体重 ÷ 500) 给兽脂,身上未收的卷绒也一起掉出'
+    source: '据 AgriLivestockRules.cs:84-108;AgriLivestockRuntime.cs:497-540'
+sources:
+  - source: '老牧场主的货架'
+    detail: '解锁网络升级 agri_expansion.LIVESTOCK(小兽牧养)后,与退役牧场主对话结束时补货,三种牲畜各一雄一雌,卷绒兽日龄取 7(成年值)（据 AgriLivestockAccess.cs:90-108;AgriLivestockTraderPatch.cs:3-20）'
+  - source: '活体售价'
+    detail: '基础价 210 按日龄折算,满成年才拿满价;死亡后改按肉重每 20 g 折 1 计价（据 AgriLivestockItems.cs:205-212;AgriLivestockRules.cs:29）'
+  - source: '产物线索'
+    detail: '成年、体型到第 3 档且饱食健康的卷绒兽才算有效夜晚,长绒与配种都以此为前提（据 AgriLivestockRuntime.cs:109-125,318-357）'
+related:
+  - 'agri_fleece'
+  - 'agri_animal_fat'
+  - 'agri_fleecebeast_meat_l'
+  - 'agri_fleecebeast_meat_xl'
+  - 'agri_shorthog'
+  - 'agri_grainbird'
+  - 'agri_harvest_shears'
+notes: '活体不堆叠;雄雌在名称后缀与 ANIMAL_SEXE_TAG 里区分,数据里的图标是第 0 档小兽贴图,成长后按体型换贴图与占格（据 AgriLivestockItems.cs:145,185-191,201）。'
+---

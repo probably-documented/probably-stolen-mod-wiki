@@ -1,0 +1,31 @@
+---
+item_id: 'agri_recipe_drink_milk_coffee'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'learn'
+    text: '在物品栏激活后翻看纸条,点「学习这款饮品」永久记住配方并消耗 1 张;学会后「牧场奶咖」会出现在料理机的「饮品」分类和灶边食谱簿里'
+    source: '据 AgriCookingItems.cs:154-197、AgriCookingMachine.cs:137-169、AgriCookbook.cs:28-31'
+  - type: 'recipe'
+    text: '配料表列封装奶、咖啡豆各 ×1,饮品另注明普通／优质／纯水每份 500 mL;做法是咖啡豆焙香磨碎、用热水滤出浓咖啡,兽奶温热后慢慢兑入,搅匀装杯'
+    source: '据 AgriCookingItems.cs:170-176、AgriLivestockCooking.cs:32'
+  - type: 'sell'
+    text: '未学会时可当商品出售,售价 200;已学会后再激活只显示「已经学会」,不会消耗纸条'
+    source: '据 CookingRecipe.cs:21-47、AgriCookingItems.cs:147,177-196'
+  - type: 'cookbook'
+    text: '学会后《灶边食谱簿》会多出「牧场奶咖」一页:列配料、做法和一条值夜账房的食客留言,页脚有「返回食谱目录」按钮'
+    source: '据 AgriCookbook.cs:128-148、AgriCookbookText.cs:21'
+sources:
+  - source: '小偷兜售'
+    detail: '2.0.12 新增的两款奶饮之一;不是解锁赠送的三张起始食谱,普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 README.txt:4、AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+  - source: '售价'
+    detail: '2 种配料的饮品食谱固定值 200(1 种 100、3 种及以上 350)(据 CookingRecipe.cs:21-47)'
+related:
+  - 'agri_dish_drink_milk_coffee'
+  - 'agri_cooking_machine'
+  - 'agri_cookbook'
+  - 'agri_livestock_milk'
+  - 'agri_recipe_drink_milk_berry'
+notes: '纸条本身是 DOCUMENT,占 2×2 格;读过后配方进入存档,原纸条用完即消失。贴图沿用游戏本体的便利贴(据 AgriCookingItems.cs:144-146、CookingRecipe.cs:19)。'
+---

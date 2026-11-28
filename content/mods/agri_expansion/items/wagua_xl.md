@@ -1,0 +1,32 @@
+---
+item_id: 'wagua_xl'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'eat'
+    text: '直接食用或下锅;热量按基础 4000 乘 2 得 8000,是倭瓜里最顶饱的一档'
+    source: '据 AgriItems.cs:223、据 AgriCropRules.cs:18'
+  - type: 'feed'
+    text: '拖到活着的动物身上喂食:补饱腹,并让成长速度提高 50%、持续 3 天;打成饲料后仍有效,再次吃到只刷新持续时间'
+    source: '据 AgriItems.cs:32、据 AgriItems.cs:411-419'
+  - type: 'cook'
+    text: '作为菜类原料进料理机:倭瓜谷物饭、倭瓜杂粮饼、豆香肉烩、倭瓜什锦饭、四蔬焖锅、赤汁卷绒焖瓜'
+    source: '据 AgriCookingRules.cs:19,27,32,35,36、据 AgriLivestockCooking.cs:22'
+  - type: 'pack'
+    text: '食品打包台把倭瓜的小、普通、大、巨大四档都算作菜类原料'
+    source: '据 AgriFoodItems.cs:16-20、据 AgriCropHandbook.cs:39(倭瓜页)'
+  - type: 'perfume'
+    text: '可加工成倭瓜油膏或倭瓜精华,作为香水原料'
+    source: '据 AgriPerfumeCatalog.cs:24-25'
+sources:
+  - source: '倭瓜植株收获(据 AgriPlants.cs:67-68、据 AgriCropRules.cs:38-45)'
+    detail: '巨大档只在健康度足够高时出现;宽 3 格、高 3 格,价格系数 2,单价 90'
+related:
+  - 'wagua'
+  - 'wagua_s'
+  - 'wagua_l'
+  - 'wagua_seed'
+  - 'agri_dish_gourd_mixed_rice'
+  - 'agri_scent_wagua_essence'
+notes: '占格 3×3 是作物各档里最大的,搬运和存放前先留出空间(据 AgriCropRules.cs:38-44)。'
+---

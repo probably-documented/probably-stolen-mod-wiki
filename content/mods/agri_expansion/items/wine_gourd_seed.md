@@ -1,0 +1,36 @@
+---
+item_id: 'wine_gourd_seed'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'plant'
+    text: '放进水培装置的种子位后按 36 点生长进度成熟,单轮产量 3;每轮耗水 95、养分 200(范围 60)、矿物质 45。酒葫芦只有普通与大两档,而且是多年生,收获后继续结果,想换掉植株要在种植区里砍伐'
+    source: '据 AgriNextCatalog.cs:204-224,339-342;AgriNextItems.cs:21-24;AgriCropHandbook.cs:40'
+  - type: 'brew'
+    text: '酿酒终端做酒葫芦原酿(每 3 L 投酒葫芦×4)与三果珍酿(酒葫芦×4、赤瓤果×2、荧光莓×4);单瓶路线可做酒葫芦原酿'
+    source: '据 AgriWineCatalog.cs:47,50,64-67;AgriWineBottleStartPatch.cs:42-53'
+  - type: 'drink'
+    text: '果实带酒酿基因,本身属酒水,可直接出售或饮用,每级酒酿基因加两成售价、普通规格每级给 10 mL 酒精;也能与荧光莓汁兑成葫芦莓酿'
+    source: '据 AgriNextEffects.cs:92-116;AgriTraitDescriptions.cs:21-22;AgriDrinkRules.cs:19'
+  - type: 'scent'
+    text: '香水线里可做成酒葫芦油膏或精华,没有粉末;按普通/大计 10/20 点,凑够 100 点出一份'
+    source: '据 AgriPerfumeCatalog.cs:38-39;AgriPerfumeManualText.cs:40'
+sources:
+  - source: '退休农夫直售'
+    detail: '解锁水培(退休农夫)后,11 种新作物的种子一起进入商人的直售货单(据 AgriNextItems.cs:114-124)'
+  - source: '水培掉落表'
+    detail: '掉落表 agri_seeds 收录 12 种种子的等权条目(权重各 10),酒葫芦种子是其中之一(据 LootTables/agri_seeds.json)'
+  - source: '埃诺莉来访货单'
+    detail: '埃诺莉的货单从 23 种种子里按访问次数轮换,每次备 8 到 15 个(据 AgriEleanorStockRules.cs:10-15,50-53)'
+  - source: '首次成熟的增殖'
+    detail: '多年生作物不按次返种,只在首次成熟时判定一次,命中才多返 1 颗种子(据 AgriSeedPropagation.cs:63-74;AgriSeedPropagationRules.cs:20,37-53)'
+    probability: '5%'
+related:
+  - 'wine_gourd'
+  - 'wine_gourd_l'
+  - 'redpulp_seed'
+  - 'agri_dish_drink_gourd_berry'
+  - 'agri_scent_wine_gourd_paste'
+  - 'agri_scent_wine_gourd_essence'
+notes: '种子价格 65,占 1×1 格。作物初始基因酒酿Ⅰ、多年生Ⅰ、脆弱Ⅰ,果实水的含量为普通规格 85 mL、其余作物是 35 mL;多年生返果参数 Refruit 为 20。'
+---

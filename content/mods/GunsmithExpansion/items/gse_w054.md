@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w054'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三档枪在店里是高级违禁品：没有 III 级武器许可证时加价 +100%，有证时按 III 级管制品加价 +50%。成交后顾客可能接着问要不要 5.56 弹药，店里得备着中间威力步枪弹。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '雇佣兵说要给人看守仓库的定制单要火力至少 79、可靠性至少 64，它 96 与 68 都过线。革命军的机枪合同要火力 125，它差 29 点，基础属性不够。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:611'
+  - type: 'mod'
+    text: '开导轨、枪管、弹匣三个标准槽和三个特殊槽；特殊槽可装目录里 5 至 9、11、12、22、24、26、27、30、32、34、58 号配件。'
+    source: '据 Fittings.cs:767、Items.cs:68、Books/gse_catalog_zh.json 第 3 章'
+  - type: 'craft'
+    text: '可以测绘后打印：三级空白芯片配便携式 X 射线扫描仪测绘，打印工作量 80，占 11×4 共 44 格要用 4 个高纯度以上金属锭，要金属打印模组、计算机数控模组与一个质量模组，只装必要模组时 5 晚打完。'
+    source: '据 Production.cs:84-91、Books/gse_manual_zh.json:368、Books/gse_manual_zh.json:373'
+  - type: 'repair'
+    text: '可修复度 35%：枪械零件翻新第一次成功率 35%，每失败一次加 35%，维修证书 2、3、4 级另加 5、10、15 个百分点。带故障时可修螺丝、线路、锈蚀、零件磨损、焊点与枪管六类故障。'
+    source: '据 Catalog.cs:54、Books/gse_catalog_zh.json 第 2 章、Books/gse_manual_zh.json:235'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.2 起上架三档枪，要 III 级武器许可证；每天每种 1 把，基础价值 840 按难度乘 100% 至 145%，成色随好感度从良好到全新（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定机枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 760 信用点，轻松 661、困难 859、赤字连连 958（据 Books/gse_manual_zh.json:426、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: 'III 级许可证摆在展示柜里时，来卖枪的雇佣兵有 9.4% 是特级佣兵、9.4% 是特警，只带第 3 级的枪，每个型号等概率（据 Books/gse_manual_zh.json:129、Books/gse_manual_zh.json:711）。'
+    probability: '每个三档型号 2.4%'
+related:
+  - 'gse_w053'
+  - 'gse_w064'
+  - 'gse_w047'
+  - 'gse_ammo_556'
+notes: '六项属性依次为火力 96、风格 84、可靠性 68、后坐力控制 100、人机工效 1、精准度 45（据 ModOrders.cs:19、Catalog.cs:54）。三档机枪里只有它打 5.56，同口径的弹药与小口径步枪通用；用螺丝刀拆解可得 6 个枪械零件（据 Repair.cs:112-139）。'
+---

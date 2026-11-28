@@ -1,0 +1,30 @@
+---
+item_id: 'agri_dish_drink_crisp'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入脆节瓜 1 份,选中「脆瓜清饮」制作,即时出餐、不耗电,归入料理机的「饮品」分类。这是解锁料理工艺时自带的配方,不用先读食谱便签'
+    source: '据 AgriDrinkRules.cs:14、AgriCookingRules.cs:50-65、AgriCookingAccess.cs:55,68、AgriCookingMachine.cs:137-169,357'
+  - type: 'water'
+    text: '每份另需 500 mL 普通水、优质水或纯水,同一批只能用同一水质,手动供水会保留容器;水质系数普通 1.0、优质 1.25、纯水 1.5,低于普通水不能做。成品品质 = 脆节瓜规格系数 × 水质系数;双份概率按瓜的规格计算(小 −25、标准 0、大 +25、巨大 +50 个百分点),多做一份就多耗 500 mL 水,水量不够时整批不制作、原料不消耗'
+    source: '据 AgriDrinkRules.cs:8,68-77、AgriDrinkWater.cs:18-56、AgriCookingRules.cs:67-75、AgriCookingProduction.cs:169-190,208-213'
+  - type: 'drink'
+    text: '可直接饮用,一份 500 mL;热量按投入的脆节瓜累计。成品继承原料的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:46-53,112-124、AgriCookingProduction.cs:197'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或凑齐阵营订单后整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架。未卖出的饮品仍会变质'
+    source: '据 AgriDelivery.cs:107,214-220,300-330、AgriCommerceRules.cs:17-28'
+sources:
+  - source: '解锁料理工艺赠送'
+    detail: '不在三张起始食谱便签里,而是解锁「料理工艺」升级时直接视为已学会,自带在饮品菜单中;正因如此,小偷上架未学会配方时会把它过滤掉(据 AgriCookingAccess.cs:55,63-68,110-120、AgriCookingRules.cs:43,50-65)'
+  - source: '料理机烹制'
+    detail: '1 种配料 1 份,成品没有固定售价,由食材标准价值合计加饮品额外 2 后×1.2,再加 30,最后乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+related:
+  - 'agri_recipe_drink_crisp'
+  - 'crisp_gourd'
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+  - 'agri_dish_drink_green'
+notes: '数据里 price 为空,售价是动态的;占 2×3 格,不能堆叠。配方是榨取脆节瓜汁再滤渣兑水(据 AgriDrinkRules.cs:14),非酒精饮品。同名食谱便签在数据里存在,但正常流程学不到,见该便签词条。'
+---

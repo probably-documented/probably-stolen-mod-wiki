@@ -1,0 +1,31 @@
+---
+item_id: 'agri_livestock_milker'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'machine'
+    text: '装进动物笼的挤奶器栏(集成农场的养殖区同样能用),面板分「接奶容器」与「奶」两栏;接奶容器只收空的液体容器或只装过兽奶的容器,放错会提示换容器'
+    source: '据 AgriLivestockCage.cs:68-79;AgriMilkingMachine.cs:63-77,272-279'
+  - type: 'pack'
+    text: '按「收集兽奶」会把笼内短角豚的存奶收进容器,也能收机器自己的暂存;按「打包奶」每 1000 mL 封 1 份奶,零头留在机器里,成品栏满时保留奶量不吞掉'
+    source: '据 AgriMilkingMachine.cs:50-116,257-269,371-422;AgriMilkingRules.cs:7,21-26;UpdateNotes-2.0.12.txt:6'
+  - type: 'activate'
+    text: '集成农场养殖Ⅲ级后可在本区管理里开自动采集,装在本区的挤奶器会自己收奶打包;关掉本区开关就回到手动'
+    source: '据 AgriFarm.cs:3932,4048,4054;AgriLivestockCollectionRules.cs:7-14;AgriMilkingMachine.cs:344-369'
+  - type: 'sell'
+    text: '退役牧场主的货架有售,价值 240'
+    source: '据 AgriLivestockAccess.cs:107-108;AgriMilkingMachine.cs:228-233'
+sources:
+  - source: '获取途径'
+    detail: '解锁小兽牧养后向退役牧场主补购;前提是养殖线已开通,货架与牲畜一同补上（据 AgriLivestockAccess.cs:90-108;AgriLivestockTraderPatch.cs:3-20）'
+  - source: '数据登记'
+    detail: '作为 MACHINE 类物品登记,尺寸 3×3、价值 240,带 CONTAINER 与 STANDARD_MACHINE 标记;与缝纫机一样不能加装扩展模组（据 AgriMilkingMachine.cs:228-233;AgriModuleExpansionPatch.cs:9-16）'
+  - source: '版本修复'
+    detail: '2.0.12 修复了重复打包:每份扣 1000 mL,成品栏满时保留奶量（据 UpdateNotes-2.0.12.txt:6）'
+related:
+  - 'agri_livestock_milk'
+  - 'agri_shorthog'
+  - 'agri_harvest_shears'
+  - 'agri_integrated_farm'
+notes: '不堆叠;机器里的暂存上限 1,000,000 mL,和玩家的水箱互不相通。奶的产出来自雌性短角豚,雄性与未成年个体收不到奶（据 AgriMilkingMachine.cs:257-269;AgriLivestockRuntime.cs:126-134）。'
+---

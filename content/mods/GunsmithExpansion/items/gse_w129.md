@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w129'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一级管制左轮：没有 I 级武器许可证时按低级违禁品加价 +35%，有证时按 I 级管制品加价 +17%；I 级许可证摆进展示柜后，每天 50% 的基础概率招来下层区买枪顾客。成交后顾客可能接着问要不要 .45 弹药。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:120-121'
+  - type: 'order'
+    text: '下层区防身单要可靠性 40，它 61；上层区比赛单要精准度 39、人机工效 20，它 49 与 44 都过。.45「同类最佳」六项合计 285，差下层区公民的 290 五点，又没有配件槽可补，只能换更好的型号。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678'
+  - type: 'craft'
+    text: '可测绘打印：一级空白芯片配放大镜测绘，芯片价值 524；占 6×3 共 18 格，打印工作量 50，用 3 份 3D 打印耗材，不要模组，只装必要设备时 3 晚打完。'
+    source: '据 Books/gse_manual_zh.json:331-335、Books/gse_manual_zh.json:362、Books/gse_manual_zh.json:366、Books/gse_manual_zh.json:371'
+  - type: 'mod'
+    text: '不能改枪：Fittings 的槽位表里没有这个型号，目录的左轮页也只给「铁砧」重型左轮列了配件，它没有任何可装的位置。'
+    source: '据 Fittings.cs:620、Books/gse_catalog_zh.json:293'
+  - type: 'repair'
+    text: '可修复度 60：用枪械零件翻新第一次成功率 60%，失败一次就到 100%；维修证书 2、3、4 级另加 5、10、15 个百分点。带故障时可修表面与内部六类故障；拆解只得 1 个枪械零件。'
+    source: '据 Catalog.cs:125、Books/gse_manual_zh.json:234-236、Repair.cs:112-117'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.0 起上架一档枪，要 I 级武器许可证；每天每种 1 把，Lv.0 与 Lv.1 的到店成色都是良好，价格按难度为价值的 100% 至 145%（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定左轮类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 220 信用点，轻松 191、困难 249、赤字连连 277（据 Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: '下层区公民与雇佣兵只带一档枪，上层区公民带一档与二档，每个一档型号在各自的抽取里占 2.6%，在上层区卖家的抽取里占 1.2%（据 Books/gse_manual_zh.json:706-707、Books/gse_manual_zh.json:711）。'
+    probability: '每个一档型号：下层区与雇佣兵 2.6%，上层区 1.2%'
+related:
+  - 'gse_w107'
+  - 'gse_w031'
+  - 'gse_w033'
+  - 'gse_ammo_45'
+notes: '六项属性依次为火力 34、风格 61、可靠性 61、后坐力控制 36、人机工效 44、精准度 49（据 ModOrders.cs:19、Catalog.cs:125）。枪宽 6 格，左轮里不超过 6 格的归手枪柜（据 Cabinets.cs:187-196）。'
+---

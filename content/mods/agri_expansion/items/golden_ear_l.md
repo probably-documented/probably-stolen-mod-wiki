@@ -1,0 +1,38 @@
+---
+item_id: 'golden_ear_l'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'cook'
+    text: '谷物类料理原料:倭瓜谷物饭、厚豆谷物饭、倭瓜杂粮饼、青菜肉饭、菌菇鱼饭、脆瓜谷物卷、倭瓜什锦饭、菌菇肉焗饭、脆瓜鱼排饭、双鲜烩饭都用它;牲畜线的穗羽焖饭、金穗豚肉蛋饭、奶焗谷薯、奶汁豚肉烩饭也收'
+    source: '据 AgriCookingRules.cs:19,24,27-29,34-35,37-39;AgriLivestockCooking.cs:16,21,23-25'
+  - type: 'brew'
+    text: '酿酒终端做金穗粮酒,每 3 L 投黄金穗×2、营养果×2;谷曲也拿它做,普通谷曲 3 个,高级谷曲 12 个且只收大株或巨大株;单瓶路线不收这款酒'
+    source: '据 AgriWineCatalog.cs:49,54,58;AgriWineTerminal.cs:791-813;AgriWineBottleStartPatch.cs:42-53'
+  - type: 'drink'
+    text: '与厚荚豆一起泡软磨浆、煮透,滤渣后分装成金穗豆乳;也能和咖啡、厚荚豆一起兑成穗香拿铁'
+    source: '据 AgriDrinkRules.cs:17,20'
+  - type: 'pack'
+    text: '食品打包台把它算作菜类原料;本身是奢侈食物,也可以直接出售换钱'
+    source: '据 AgriFoodItems.cs:51-83;AgriNextItems.cs:67-70;AgriCropHandbook.cs:39'
+  - type: 'eat'
+    text: '可直接食用,这件大穗基础热量 750(小 250、普通 500、巨大 1000);带美味Ⅲ、营养丰富Ⅰ,但脆弱Ⅱ、生长缓慢Ⅱ、耗水量大Ⅱ'
+    source: '据 AgriNextItems.cs:50-54;AgriNextCatalog.cs:159-181'
+sources:
+  - source: '水培收获'
+    detail: '由黄金穗种子在水培装置种出,单轮基础产量 4,每轮耗水 125、养分 280(范围 40)、矿物质 65;大规格要靠更健康的植株才分得到,四档齐全（据 AgriNextCatalog.cs:159-181,355-364）'
+  - source: '种子'
+    detail: '种子在解锁退休农夫后由商人直售,种子价 110;非多年生,收获固定返 1 颗,另有基础概率改返 2 颗（据 AgriNextItems.cs:114-124;AgriNextCatalog.cs:166;AgriSeedPropagation.cs:57-75;AgriSeedPropagationRules.cs:18）'
+    probability: '6%'
+related:
+  - 'golden_ear_s'
+  - 'golden_ear'
+  - 'golden_ear_xl'
+  - 'golden_ear_seed'
+  - 'agri_dish_gourd_rice'
+  - 'agri_dish_grainbird_rice'
+  - 'agri_dish_drink_grain_soy'
+  - 'agri_wine_starter_0'
+  - 'agri_scent_golden_ear_powder'
+notes: '价格 127(小 42、普通 85、巨大 170),占 2×2 格。初始基因可食用Ⅰ、美味Ⅲ、营养丰富Ⅰ、脆弱Ⅱ、生长缓慢Ⅱ、耗水量大Ⅱ;生长慢、耗水多,要盯紧水质和矿物质浓度。'
+---

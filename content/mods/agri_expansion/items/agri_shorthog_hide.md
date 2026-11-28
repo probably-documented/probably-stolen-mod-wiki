@@ -1,0 +1,31 @@
+---
+item_id: 'agri_shorthog_hide'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'process'
+    text: '宰杀体重超过 1000 g 的短角豚时,在自动屠宰机的产出里额外带 1 张皮;体重不够就没有'
+    source: '据 AgriLivestockRules.cs:96-103;AgriLivestockRuntime.cs:497-540'
+  - type: 'tailor'
+    text: '缝纫机装配工序的加固料:拾荒者 2、维修工 2、厨师 2、安保人员 4、化学家 2、枪匠 4'
+    source: '据 AgriTailoringRules.cs:216-240'
+  - type: 'sell'
+    text: '卖给收皮货的商人,基础价 105'
+    source: '据 AgriLivestockItems.cs:52'
+sources:
+  - source: '屠宰副产物'
+    detail: '只有短角豚会出皮,门槛是遗体体重严格大于 1000 g;其余两种牲畜不产皮（据 AgriLivestockRules.cs:96-103）'
+  - source: '制衣材料'
+    detail: '2.0.12 把羊毛、羽毛、兽皮按职业用途并入九套制服的装配材料,豚皮给拾荒者、维修工、厨师、安保、化学家与枪匠用（据 README.txt:4;AgriTailoringRules.cs:216-240）'
+  - source: '数据登记'
+    detail: '作为交易品登记,尺寸 2×2、基础价 105,带 AGRI_LIVESTOCK_TRADE 标记（据 AgriLivestockItems.cs:52,249-269）'
+related:
+  - 'agri_shorthog'
+  - 'agri_fleece'
+  - 'agri_grainbird_feather'
+  - 'agri_uniform_scavenger'
+  - 'agri_uniform_chef'
+  - 'agri_uniform_security'
+  - 'agri_uniform_gunsmith'
+notes: '不堆叠;属于制衣材料一类的交易品,不是食材。成年体重上限 1400 g,养到成年后期才稳定出皮（据 AgriLivestockRules.cs:28,96-103）。'
+---
