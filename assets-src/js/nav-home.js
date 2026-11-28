@@ -65,17 +65,19 @@
   }
 
   /**
-   * @param {{ mods: object[], sections: object[] }} model window.NAV_SEARCH
+   * @param {{ mods: object[], pages?: object[], sections: object[] }} model window.NAV_SEARCH
    * @param {{ query?: string, scope?: string[] }} options scope 是勾选的分区；空数组或没有就是全部
-   * @returns {{ results: Array<{ mod: object, order: number, score: number, why: string[] }>, aliasHit: Object<string, boolean> }}
+   * @returns {{ results: Array<{ mod: object, order: number, score: number, why: string[] }>, pages: object[], aliasHit: Object<string, boolean> }}
+   *   pages 是站点页面 (安装攻略等) 的命中, 只在没有限定范围时搜: 它们不属于任何分区。
    */
   function search(model, options) {
     var opts = options || {};
     var words = splitQuery(opts.query);
     var scope = opts.scope || [];
     var results = [];
+    var pages = [];
     var aliasHit = {};
-    if (words.length === 0) return { results: results, aliasHit: aliasHit };
+    if (words.length === 0) return { results: results, pages: pages, aliasHit: aliasHit };
     ((model && model.mods) || []).forEach(function (mod, order) {
       var inScope = scope.length === 0 || (mod.sections || []).some(function (s) { return scope.indexOf(s) !== -1; });
       if (!inScope) return;
@@ -84,8 +86,23 @@
       results.push({ mod: mod, order: order, score: hit.score, why: hit.why });
       aliasHit[mod.id] = hit.why.length > 0;
     });
+    if (scope.length === 0) {
+      ((model && model.pages) || []).forEach(function (page) {
+        if (matchPage(page, words)) pages.push(page);
+      });
+    }
     results.sort(function (a, b) { return b.score - a.score || a.order - b.order; });
-    return { results: results, aliasHit: aliasHit };
+    return { results: results, pages: pages, aliasHit: aliasHit };
+  }
+
+  /** 站点页面只按标题与首段匹配: 标题命中算强, 首段命中算弱。 */
+  function matchPage(page, words) {
+    var title = norm(page.title);
+    var keywords = norm(page.keywords);
+    for (var i = 0; i < words.length; i += 1) {
+      if (title.indexOf(words[i]) === -1 && keywords.indexOf(words[i]) === -1) return false;
+    }
+    return true;
   }
 
   // ---------- 页面上的交互 ----------
@@ -135,7 +152,9 @@
 
     function run() {
       var sel = selected();
-      var found = search(data, { query: input.value, scope: sel }).results;
+      var hit = search(data, { query: input.value, scope: sel });
+      var found = hit.results;
+      var pageHits = hit.pages || [];
       var aliasHit = {};
       found.forEach(function (f) { aliasHit[f.mod.id] = f.why.length > 0; });
       bars.forEach(function (bar) { bar.classList.remove('is-dim', 'is-hit', 'is-alias'); });
@@ -168,7 +187,7 @@
         }
       });
 
-      results.innerHTML = found.map(function (f) {
+      var modHtml = found.map(function (f) {
         var names = (f.mod.sections || []).map(function (s) { return sectionTitle[s] || ''; }).filter(Boolean);
         return '<a class="nav-result" href="' + esc(modHref(f.mod.id)) + '" data-mod="' + esc(f.mod.id) + '">'
           + '<span class="r-name">' + esc(f.mod.name) + '</span>'
@@ -177,11 +196,19 @@
           + (names.length ? '<span class="r-sec">' + esc(names.join(' / ')) + '</span>' : '')
           + '<div class="r-sum">' + esc(f.mod.summary) + '</div></a>';
       }).join('');
+      var pageHtml = pageHits.map(function (p) {
+        return '<a class="nav-result nav-result-page" href="' + esc(p.url) + '">'
+          + '<span class="r-name">' + esc(p.title) + '</span>'
+          + '<span class="r-sec">页面</span>'
+          + (p.keywords ? '<div class="r-sum">' + esc(p.keywords) + '</div>' : '') + '</a>';
+      }).join('');
+      results.innerHTML = modHtml + pageHtml;
       results.hidden = false;
-      if (found.length) {
-        status.textContent = '找到 ' + found.length + ' 个模组' + (sel.length ? '（只在勾选的分区里找）' : '');
+      var total = found.length + pageHits.length;
+      if (total) {
+        status.textContent = '找到 ' + total + ' 条' + (sel.length ? '（只在勾选的分区里找）' : '');
       } else {
-        status.innerHTML = '没有找到匹配的模组。可以换个词试试，或者<a href="' + esc(SEARCH_HREF) + '">去物品检索器搜词条</a>。';
+        status.innerHTML = '没有找到匹配的内容。可以换个词试试，或者<a href="' + esc(SEARCH_HREF) + '">去物品检索器搜词条</a>。';
       }
       status.hidden = false;
     }

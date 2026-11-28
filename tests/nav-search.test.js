@@ -70,6 +70,7 @@ async function treeWith(t) {
   await put(root, 'mods/eps/items/thing.md', "---\nitem_id: thing\nmod: eps\ntitle: 东西\n---\n");
   await put(root, 'sections/one.md', "---\ntitle: 第一\norder: 2\nmods:\n  - alpha\n  - beta\n  - eps\n  - ghost\n---\n\n第一分区的介绍，第一段。\n\n第二段不进摘要。\n");
   await put(root, 'sections/two.md', "---\ntitle: 第二\nmods:\n  - alpha\n---\n\n第二分区的介绍。\n");
+  await put(root, 'site/install-guide.md', "---\ntitle: 安装攻略\nnav_label: 安装攻略\n---\n\n从下载到启用模组的步骤。\n\n第二段不进摘要。\n");
   const layout = await readContentLayout(root);
   const data = {
     mods: [
@@ -139,8 +140,8 @@ test('buildNavSearch: aliases and keywords come from the redirects, a section\'s
 });
 
 test('buildNavSearch: no content tree at all is an empty model, and so is no data', async () => {
-  assert.deepEqual(await buildNavSearch({ data: { mods: [] }, layout: await readContentLayout(null), redirects: new Map() }), { mods: [], sections: [] });
-  assert.deepEqual(await buildNavSearch({ data: null, layout: await readContentLayout(null), redirects: null }), { mods: [], sections: [] });
+  assert.deepEqual(await buildNavSearch({ data: { mods: [] }, layout: await readContentLayout(null), redirects: new Map() }), { mods: [], pages: [], sections: [] });
+  assert.deepEqual(await buildNavSearch({ data: null, layout: await readContentLayout(null), redirects: null }), { mods: [], pages: [], sections: [] });
 });
 
 test('renderNavSearchJs: assigns window.NAV_SEARCH, and reads back equal to the model', () => {
@@ -155,4 +156,15 @@ test('renderNavSearchJs: assigns window.NAV_SEARCH, and reads back equal to the 
   const sandbox = { window: {} };
   testVm.runInNewContext(code, sandbox);
   assert.deepEqual(JSON.parse(JSON.stringify(sandbox.window.NAV_SEARCH)), model);
+});
+
+test('buildNavSearch: site pages join the model by title and first paragraph, with their own url', async (t) => {
+  const { layout, data, redirects } = await treeWith(t);
+
+  const model = await buildNavSearch({ data, layout, redirects });
+
+  assert.deepEqual(model.pages.map((page) => [page.slug, page.title, page.url]),
+    [['install-guide', '安装攻略', 'site/install-guide.html']]);
+  assert.match(model.pages[0].keywords, /从下载到启用模组的步骤/);
+  assert.doesNotMatch(model.pages[0].keywords, /第二段/, 'only the first paragraph, like a section intro');
 });

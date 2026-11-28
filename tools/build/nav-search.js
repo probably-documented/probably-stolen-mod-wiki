@@ -146,7 +146,23 @@ async function buildNavSearch({ data, layout, redirects, readFile = defaultReadF
       sections: sectionsOf.get(id) ?? [],
     };
   });
-  return { mods, sections: sections.map(({ mods: _listed, ...section }) => section) };
+
+  // 站点页面 (content/site/<slug>.md): 首页置顶块 (安装攻略) 里的链接指向它们,
+  // 它们不属于任何分区, 所以只按标题与首段参与搜索, 不受"限定范围"影响.
+  const pages = [];
+  for (const page of layout?.site ?? []) {
+    const source = await readFile(page.file);
+    const { fm } = splitFrontmatter(source);
+    pages.push({
+      slug: page.slug,
+      title: textOf(fm.title) || page.slug,
+      url: `site/${page.slug}.html`,
+      keywords: firstParagraphExcerpt(source, () => null),
+    });
+  }
+  pages.sort((a, b) => byTitle(a.title, b.title));
+
+  return { mods, pages, sections: sections.map(({ mods: _listed, ...section }) => section) };
 }
 
 module.exports = { parseRedirectsYaml, readRedirects, buildNavSearch };

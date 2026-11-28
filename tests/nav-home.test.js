@@ -120,7 +120,25 @@ test('search: a scope limits the search to the mods of the checked sections; no 
   assert.deepEqual(plain(search(MODEL, { query: '青楼', scope: [] }).results.map((r) => r.mod.id)), ['lewd_meme_brothel'], 'nothing checked is everything');
   // 暗流交易 is in both sections: one of them checked is enough.
   assert.deepEqual(plain(search(MODEL, { query: '黑市', scope: ['tear'] }).results.map((r) => r.mod.id)), ['lewd_meme_remake']);
-  assert.deepEqual(plain(search(MODEL, { query: '   ' })), { results: [], aliasHit: {} });
-  assert.deepEqual(plain(search(MODEL, { query: '没有这个词' })), { results: [], aliasHit: {} });
-  assert.deepEqual(plain(search({ mods: [], sections: [] }, { query: '触手' })), { results: [], aliasHit: {} }, 'an empty model is no error');
+  assert.deepEqual(plain(search(MODEL, { query: '   ' })), { results: [], pages: [], aliasHit: {} });
+  assert.deepEqual(plain(search(MODEL, { query: '没有这个词' })), { results: [], pages: [], aliasHit: {} });
+  assert.deepEqual(plain(search({ mods: [], sections: [] }, { query: '触手' })), { results: [], pages: [], aliasHit: {} }, 'an empty model is no error');
+});
+
+test('search: a site page matches by its title or first paragraph, but only when no scope is picked', () => {
+  const { search } = load();
+  const model = {
+    mods: MODS,
+    sections: MODEL.sections,
+    pages: [
+      { slug: 'install-guide', title: '安装攻略', url: 'site/install-guide.html', keywords: '从下载到启用模组的步骤。' },
+    ],
+  };
+  const byTitle = plain(search(model, { query: '安装' }));
+  assert.equal(byTitle.pages.length, 1, 'the title matches');
+  assert.equal(byTitle.pages[0].url, 'site/install-guide.html');
+  assert.equal(plain(search(model, { query: '下载' })).pages.length, 1, 'the first paragraph matches too');
+  assert.equal(plain(search(model, { query: '安装', scope: ['series'] })).pages.length, 0,
+    'a page belongs to no section, so a scope excludes it');
+  assert.equal(plain(search(model, { query: '没有这个词' })).pages.length, 0);
 });
