@@ -9,8 +9,17 @@
 // 内容检查、补充层合并、正文读取都走这一个函数，跨平台（Windows 不区分大小写、
 // CI 的 Linux 区分）行为一致。
 //
-// 只接受"大小写不敏感的唯一匹配"：精确命中优先；没有精确命中而简称命中了
-// 多个 id（真实数据里没有这种情况）按有歧义处理，返回 null。
+// 还有一类：真实 id 带撇号（游戏源码里的 Maid'sTail），而文件名只允许英文、
+// 数字、短横线、下划线、点和中文（内容检查 G）。这种文件名只能把撇号换成
+// 短横线（maid-s-tail）。所以先按大小写不敏感匹配，再按「去掉标点后相等」
+// 匹配一次，只接受唯一结果。
+//
+// 只接受唯一匹配：精确命中优先；简称命中多个 id 按有歧义处理，返回 null。
+
+/** 只留字母、数字与中文，用于撇号/短横线等标点差异的兜底比较。 */
+function normalizeId(text) {
+  return String(text).toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]/g, '');
+}
 
 /**
  * @param {string} fileId 文件名里的 id（不含 .md）
@@ -22,7 +31,12 @@ function resolveItemId(fileId, ids) {
   if (all.includes(fileId)) return fileId;
   const lower = fileId.toLowerCase();
   const matches = all.filter((id) => id.toLowerCase() === lower);
-  return matches.length === 1 ? matches[0] : null;
+  if (matches.length === 1) return matches[0];
+  if (matches.length > 1) return null;
+  const norm = normalizeId(fileId);
+  if (norm === '') return null;
+  const loose = all.filter((id) => normalizeId(id) === norm);
+  return loose.length === 1 ? loose[0] : null;
 }
 
-module.exports = { resolveItemId };
+module.exports = { resolveItemId, normalizeId };
