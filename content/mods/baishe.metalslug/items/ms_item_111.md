@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_111'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'sell'
+    text: '整车卖给收车的人: 马可预算 2400-3600, 塔马 6000 且收购价 +15, 350 的车在两边都容易出手'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'use'
+    text: '不能像改装车那样吃汽油: 它的 VEHICLE 类型只是标签, 没有装备槽, 汽油这类配件装不进去'
+    source: '据 MsVehicleSlots.cs:8-35; MsVehicleParts.cs:44-68'
+  - type: 'showcase'
+    text: '摆进展柜算一台 base vehicle, 350 已过 145 线, 黑市收车人会跟着出现; 展柜主导类型也会变成 VEHICLE'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:117-124, 156-186'
+  - type: 'limit'
+    text: '订单条件读不到档位, 改装订单客来了也交付不了, 只能当整车卖'
+    source: '据 MsVehicleOrders.cs:183-198, 488-495'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'material 类挂 materialTable, 查不到档位时按 0.35 权重进表 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+  - source: '相川姐妹商店'
+    detail: '无档位车位每次 1 台, 从这 9 台里抽; 姐妹团聚 -15%, 留美失踪 +15%, 都作用在上架价上 (据 MsSistersShop.cs:79-90, 152-160)'
+    probability: '9 台里抽 1 台'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '两次抽取按运气分档, 落到第 0 档时在这一池 9 台里随机 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+related:
+  - 'ms_item_108'
+  - 'ms_item_109'
+  - 'ms_item_040'
+  - 'ms_item_102'
+notes: '价格 350, 占 4×2; 和 GAR 同价, 但它是 4×2 的窄车身 (据 MsItemCatalog.cs:97, 105)。'
+---

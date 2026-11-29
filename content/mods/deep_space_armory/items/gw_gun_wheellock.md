@@ -1,0 +1,31 @@
+---
+item_id: 'gw_gun_wheellock'
+mod: 'deep_space_armory'
+usage:
+  - type: 'limit'
+    text: '走收集品分支：不建改装窗口、没有弹匣槽，也不调用 GunHelper.InitGun，因此定义里的威力与精度不会写进物品；类型只有 WEAPON、LUXURY_ITEM 与 LOWTECH。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-432、EarlyGunsContent.cs:118-139'
+  - type: 'sell'
+    text: '干扰者按奢侈品收购：只要带 LUXURY_ITEM 或 CASSETTE_TAG 就收，预算 350 + 天数×15，古董本身不占违禁等级。'
+    source: '据 IntruderBuyPatch.cs:9-17、Suppliers.cs:787-800'
+  - type: 'showcase'
+    text: '摆进展示柜能提高干扰者当天的到访几率：他基础 6%，展示柜里只要有奢侈品或磁带就 +10 个百分点（6% 到 16%），每人每天的自然访客上限仍是 2 位。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189、NaturalVisits.cs:127-135'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按定义价上架，另有 5% 概率加一把 BFG9000（据 AntiqueTrade.cs:21-23、AntiqueTrade.cs:37-60、AntiqueTrade.cs:85-111）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '黄牛对白结束后 35% 概率塞一件古董，按 1.6 倍标价，这把要 280；不是古董的档口会让位给黑市小盲盒（据 AntiqueTrade.cs:137-176、AntiqueTrade.cs:180-200）。'
+    probability: '35%，14 件里随机一件'
+  - source: '黑市小盲盒'
+    detail: '小箱池子 19 条、可用的 18 把枪权重合计 88.3（被隐藏的雷电不计），簧轮手枪权重 1；箱子由黑市军火贩子随机上架或计量官电话送来（据 CratesContent.cs:24-46、CrateItems.cs:236-253、CrateItems.cs:255-303）。'
+    probability: '单次权重 1/88.3，约 1.1%'
+related:
+  - 'gw_gun_blunderbuss'
+  - 'gw_gun_baker'
+  - 'gw_gun_matchlock'
+  - 'gw_gun_winchester1873'
+  - 'gw_crate_black_small'
+notes: '价格 175、占 4×2；定义值威力 44、风格 62、可靠性 32、后坐 54、人机 46、精度 40、维修 34（收集品不调用 InitGun，仅作定义记录）；口径写 45，但走不进本 mod 的弹匣体系；违禁等级 0（据 EarlyGunsContent.cs:118-139、GunItems.cs:399-432）。'
+---

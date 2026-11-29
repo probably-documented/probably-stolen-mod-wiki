@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_078'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '当 FOOD 直接吃, 一份 60 热量, 是本 mod 食物里热量最低的一档'
+    source: '据 MsFoodNutritionRules.cs:27'
+  - type: 'limit'
+    text: '不能拿来酿造: 普通瓶只收吐司与蘑菇 ms_item_076, 长霉蘑菇插不进瓶子的材料栏'
+    source: '据 MsBrewingContainers.cs:36-59 与 MsBrewingRules.cs:17-22'
+  - type: 'sell'
+    text: '15 元上柜; 菲奥收 FOOD, 但按低价结算, 主要是清库存用'
+    source: '据 MsItemCatalog.cs:76 与 MsTradePolicy.cs:60'
+  - type: 'mod'
+    text: 'food 类: 小卖部货单按天补货, 也进原版包装食品掉落表'
+    source: '据 MsSupply.cs:34-44, 63-72, 167, 208'
+sources:
+  - source: '小卖部货单'
+    detail: '日终结算时补进货单: 初始 2 件, 上限 4 件, 每天补 1 件, 单价 15 (据 MsSupply.cs:34-44; MsItemCatalog.cs:76)'
+    probability: '每天 +1'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:63-72, 208)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_076'
+  - 'ms_item_073'
+  - 'ms_item_065'
+  - 'ms_item_069'
+notes: '2×2 格, 价格 15, 热量 60; 名字像蘑菇但不在酿造原料表里, 只能吃或卖 (据 MsItemCatalog.cs:76; MsBrewingRules.cs:17-22)。'
+---

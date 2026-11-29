@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_556_high_ap'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切穿甲弹，把 [[gw_mag_556_high]] 放进料格：两盒穿甲弹料共金属锭 2，装填工作量 40；比普通加长满匣省下两份废金属，工作量一样。'
+    source: '据 MagContent.cs:109-112、MagContent.cs:137-145、MachineController.cs:693-757'
+  - type: 'use'
+    text: '装 5.56 枪：火力 +35、后坐力 -6、可靠性 +2，是全套 5.56 弹匣里火力最高的一档，比普通加长满匣再多 15 点。'
+    source: '据 MagItems.cs:83-92'
+  - type: 'sell'
+    text: '柜台按 340 出售，5.56 线最贵的弹匣；代理人按 AMMUNITION 与违禁品类别收，预算 800 + 天数×20，一匣就能吃满大半预算。'
+    source: '据 MagContent.cs:235、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 2：要持枪证 II 才转 RESTRICTED_2，只有枪证 I 时仍是违禁品。'
+    source: '据 MagContent.cs:234-241、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机穿甲模式'
+    detail: '穿甲满匣不进货单，靠空匣加两盒金属锭灌出来；5.56 有完整两档，不像 9×39 会被机器提示切回普通模式（据 MachineController.cs:440-457、MachineController.cs:760-779）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '所有商人只补标准空匣，加长与穿甲两档都只能自造（据 Suppliers.cs:200-284、LootTables/armory_loot.json:8-13）。'
+related:
+  - 'gw_mag_556_high_full'
+  - 'gw_mag_556_ap'
+  - 'gw_gun_aug'
+  - 'gw_machine_ammo'
+  - 'gw_chip_security'
+notes: '价格 340 = 空匣 40 + 每盒穿甲弹 150 × 2 盒，占 2×3，不堆叠（据 MagContent.cs:172-174、MagContent.cs:235、MagItems.cs:21-28）。火力 35 是弹匣类改装的上限档，代价是可靠性从 3 掉到 2 与 2×3 的占地（据 MagItems.cs:83-92、MagItems.cs:21）。'
+---

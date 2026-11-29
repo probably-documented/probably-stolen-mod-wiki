@@ -1,0 +1,33 @@
+---
+item_id: 'ms_vehicle_machine_gun'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'mod'
+    text: '拖进载具的武器槽(每台只有 1 个, 还要占 1 格载具空间): 火力 +8, 备装 +5, 风格, 强化与机动不变; 武器槽里唯一火力与备装同时为正又不掉机动的一件, 双联机枪火力更高但要机动 -5'
+    source: '据 MsVehicleParts.cs:46-47;MsVehicleSlots.cs:16-29,61-81;MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '英里, 叛军士兵, 托勒密士兵, 摩登与艾伦按 FIREARM 收, 托勒密按 CONTRABAND 收, 塔马按 VEHICLE 也收; 黑市收车人的黑名单只写汽油和双联机枪, 没有它'
+    source: '据 MsTradePolicy.cs:32-43,80-89,123-133,171-193;MsCustomers.cs:317-337;MsVanillaBuyers.cs:156-186'
+  - type: 'showcase'
+    text: '单件 450 已远超展示柜 145 的判定线, 摆进去有 60% 概率把普通来客换成军械买家(叛军士兵, 托勒密士兵, 摩登, 艾伦)'
+    source: '据 MsVisits.cs:517-536,584-628,667-672'
+  - type: 'limit'
+    text: '带 CONTRABAND, 违禁等级 2(中级); 载具空间按件数算, 3×2 的外形装进车也只占 1 格'
+    source: '据 MsContraband.cs:150-156;MsVehicleStats.cs:126-166'
+sources:
+  - source: '原版军械掉落表'
+    detail: '以 0.8 权重登记进 makeshiftWeaponTable, 和原版拼装武器同表 (据 MsSupply.cs:49-72,165-183,194-211)'
+    probability: '权重 0.8'
+  - source: '相川姐妹商店'
+    detail: '第 8 天开放; 每次上架 6 个载具配件, 从 22 种配件里随机抽, 它是其中之一 (据 MsSistersShopLocation.cs:50-60; MsSistersShop.cs:66-100)'
+    probability: '每次 6 种配件之一'
+  - source: 'S.V 大型军备箱'
+    detail: '带 weapon 掉落标记, 在大型军备箱的武器/电池/军用池里按价值加权抽取 (据 MsBoxes.cs:94-101,375-393,456-480)'
+    probability: '按价值加权'
+related:
+  - 'ms_twin_machine_gun'
+  - 'ms_item_053'
+  - 'ms_item_046'
+  - 'ms_item_084'
+notes: '价格 450, 占 3×2; 类型 WEAPON|FIREARM|CONTRABAND|MS|VEHICLE, 创建时另补 VEHICLE_MOD 类型与 MS_VEHICLE_PART 标签; 有 VEHICLE 类型但不算整车, 单摆它不会招来黑市收车人; 违禁等级 2 (据 MsItemCatalog.cs:122;MsVehicleParts.cs:47,88-96;MsContraband.cs:150-156;MsVanillaBuyers.cs:21-40,117-124)。'
+---

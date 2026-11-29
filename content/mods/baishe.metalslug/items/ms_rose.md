@@ -1,0 +1,31 @@
+---
+item_id: 'ms_rose'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'sell'
+    text: '当奢侈品出手: 托勒密(预算 6000)与相川圆(预算 2500)都按 LUXURY_ITEM 收; 获救俘虏的货摊不摆花'
+    source: '据 MsTradePolicy.cs:147-170,210-219'
+  - type: 'showcase'
+    text: '单价 400, 一件就过展示柜 145 的货值线; 摆柜有 60% 概率把来客定向成奢侈品买家, 池子里是托勒密与相川留美'
+    source: '据 MsVisits.cs:512-536,584-628,649-685'
+  - type: 'mod'
+    text: 'junk 类挂进原版垃圾掉落表, 与勋章、金币、宝箱同池, 每件权重 0.8'
+    source: '据 MsSupply.cs:165-183,185-211'
+  - type: 'limit'
+    text: '没有配方和加工链, 也不是门卡或任务物品; 源码只给它价格、LUXURY_ITEM 类型和一句空白描述'
+    source: '据 MsItemCatalog.cs:24'
+sources:
+  - source: '相川姐妹商店'
+    detail: '收藏品池 7 种(宝箱、两只布娃娃、心之匙、情书、红玫瑰、金币)每次抽 2 件, 红玫瑰在池内 (据 MsSistersShop.cs:44,66-100)'
+    probability: '7 种里抽 2 件'
+  - source: '原版垃圾掉落表'
+    detail: 'junk 类统一登记进 junkTable, 每件权重 0.8 (据 MsSupply.cs:165-183,185-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_gold_coin'
+  - 'ms_item_008'
+  - 'ms_item_011'
+  - 'ms_item_012'
+  - 'ms_item_010'
+notes: '1×2 格, 价格 400; LUXURY_ITEM|MS; 姐妹商店按当日状态整体 ±15% 调价, 红玫瑰跟着浮动 (据 MsItemCatalog.cs:24; MsSistersShop.cs:44,152-160,182-201)。'
+---

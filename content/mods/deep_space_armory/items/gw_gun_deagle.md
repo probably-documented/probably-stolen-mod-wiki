@@ -1,0 +1,31 @@
+---
+item_id: 'gw_gun_deagle'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '在便携数控机床里插治安部芯片，把 M1911 放进「旧枪」格升阶：单件工作量 75，材料是治安部武器零件 1、金属锭 2；旧枪配件卸不干净就开不了工，升阶后旧枪销毁，新枪以全新状态出现在产出区。'
+    source: '据 GunsContent.cs:283-304、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199、MachineController.cs:599-636、MachineController.cs:916、MachineController.cs:1226-1229'
+  - type: 'use'
+    text: '弹匣槽只认 .45，标准匣与 .45 加长匣都收；装匣、卸匣与换加长匣会换成对应的三张枪身图。原版下挂激光与枪口消音器能装，但原版红点不给装——它不在导轨兼容名单里。'
+    source: '据 GunItems.cs:46-53、GunItems.cs:165-173、GunItems.cs:434-454、VanillaAttachmentCompat.cs:119-124、VanillaAttachmentCompat.cs:550-580'
+  - type: 'sell'
+    text: '可摆柜台销售，也能整把卖给代理人；代理人按 WEAPON 与 FIREARM 收购、预算 800 + 天数×20，且不拒收违禁品，违禁等级 3 的枪照收。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:529-554、Suppliers.cs:2704-2712'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第二档，和二档的格洛克 18 同级；订单报酬下限是市场价 70%，三档起按 85%。'
+    source: '据 OrderTierCompatPatch.cs:13、OrderTierCompatPatch.cs:22-42、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '治安部武器盲盒'
+    detail: '盲盒池子 12 把治安部枪、权重合计 102.9，沙漠之鹰权重 8，约 7.8%；箱子由治安部剩余物资商在有枪证的店里每次到店固定带一个，抽枪时幸运会多抽几次取最贵的一把（据 CratesContent.cs:100-124、Suppliers.cs:200-212、CrateItems.cs:255-303）。'
+    probability: '单次权重 8/102.9，约 7.8%'
+  - source: '铁血仰慕者的礼物'
+    detail: '声望 +60 后开卷帘门有概率收到仰慕者留下的预设礼物，7 个预设等权；抽中「随机手枪」时从 92 式、M1911、格洛克 18、沙漠之鹰里随机一把，未收礼天数越久概率越高，第 11 天必给（据 IronbloodAdmirerGifts.cs:13-37、IronbloodAdmirerGifts.cs:65-90、IronbloodAdmirerGifts.cs:124-155）。'
+    probability: '预设 1/7，再四选一'
+related:
+  - 'gw_gun_m1911'
+  - 'gw_gun_g18'
+  - 'gw_chip_security'
+  - 'gw_mag_45'
+  - 'gw_part_security'
+notes: '价格 520、占 4×3；MIDLINE 系数 1.15，源码基础值威力 64、风格 72、可靠性 48、后坐 58、人机 44、精度 50、维修 55；违禁等级 3，属治安部枪系，不带免受限标签（据 GunsContent.cs:283-304、GunItems.cs:121-157、ChipsContent.cs:31-38）。'
+---

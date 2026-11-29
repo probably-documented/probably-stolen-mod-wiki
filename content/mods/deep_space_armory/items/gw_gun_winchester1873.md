@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_winchester1873'
+mod: 'deep_space_armory'
+usage:
+  - type: 'limit'
+    text: '收集品分支：没有改装窗口与弹匣槽，也不调用 GunHelper.InitGun，说明里的 .44-40 只写在描述文字里，实际口径字段是 45；违禁等级 1，带枪证 I 时代码会把违禁标记清掉。'
+    source: '据 GunItems.cs:399-432、EarlyGunsContent.cs:360-382、ArmoryPermits.cs:44-49'
+  - type: 'sell'
+    text: '干扰者把它当奢侈品收（LUXURY_ITEM 在收购标签里），预算 350 + 天数×15；因为是带违禁 1 的物品，卖之前记得确认枪证状态。'
+    source: '据 IntruderBuyPatch.cs:9-17、Suppliers.cs:787-800、ArmoryPermits.cs:44-49'
+  - type: 'showcase'
+    text: '放进展示柜能让干扰者的当天到访几率 +10 个百分点（基础 6%），是把这件古董换成稳定客源的用法，与黄牛的加价收购互不冲突。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按定义价上架，温彻斯特按 430 摆出（据 AntiqueTrade.cs:21-23、AntiqueTrade.cs:37-60、AntiqueTrade.cs:85-111）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '黄牛对白结束后 35% 概率塞一件古董，按 1.6 倍标价，这把要 688；同一档口不会是盲盒（据 AntiqueTrade.cs:137-176、AntiqueTrade.cs:180-200）。'
+    probability: '35%，14 件里随机一件'
+  - source: '黑市小盲盒'
+    detail: '小箱可用枪 18 把、权重合计 88.3，温彻斯特权重 2，和两支柯尔特并列池内古董的最高权重；箱子来自黑市军火贩子或计量官电话（据 CratesContent.cs:24-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 2/88.3，约 2.3%'
+related:
+  - 'gw_gun_colt_saa'
+  - 'gw_gun_colt_1851'
+  - 'gw_gun_wheellock'
+  - 'gw_crate_black_small'
+notes: '价格 430、占 8×2；定义值威力 70、风格 70、可靠性 70、后坐 46、人机 68、精度 70、维修 54（收集品不调用 InitGun，仅作定义记录）；LOWTECH、违禁等级 1，14 件古董里只有它和柯尔特 SAA 带违禁档位（据 EarlyGunsContent.cs:360-382、EarlyGunsContent.cs:340-356、GunItems.cs:399-432）。'
+---

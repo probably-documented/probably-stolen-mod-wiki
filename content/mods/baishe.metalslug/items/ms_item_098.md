@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_098'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '空间 5, 五个槽位可以全部用满, 全套载具里只有它, 布拉德利与蛞蝓直升机有这个空间; 基础五维风格 70, 火力 80, 备装 50, 强化 70, 机动 50, 火力与布拉德利并列 T3 第二, 仅次于宇航蛞蝓的 90, 但机动只有 50'
+    source: '据 MsItemCatalog.cs:92; MsVehicleStats.cs:74,126-166'
+  - type: 'order'
+    text: '相川圆与塔马的 T3 单要火力 70-90, 备装 40-60, 强化 40-60, 机动 40-60: 火力 80 与备装 50, 强化 70, 机动 50 只压在基准线上, 抽到 71 以上的火力或 51 以上的备装就得补件'
+    source: '据 MsVehicleOrders.cs:119-120,200-207,293-309'
+  - type: 'use'
+    text: '只要玩家拥有这台车, 原版远征里就能多一次观察: 在 turn - lookAtTurn 达到 2 时允许再观察一次, 每趟远征限一次, 不看它是否被带出门'
+    source: '据 MsNativeExpedition.cs:19-43'
+  - type: 'sell'
+    text: '托勒密按 CONTRABAND 收, 预算 6000; 马可与塔马按 VEHICLE 收; 1800 的估值对火星人的 2500 预算也吃得下'
+    source: '据 MsTradePolicy.cs:11-31,134-144,160-169'
+sources:
+  - source: '原版材料掉落表'
+    detail: '0.01 权重进 materialTable, 是 T3 的最低档权重, 全表最稀 (据 MsSupply.cs:194-211)'
+  - source: '相川姐妹商店'
+    detail: '进店两次 T1 之后再摇一次: 60% T1, 35% T2, 5% T3, T3 池 6 台等概率 (据 MsSistersShop.cs:66-100)'
+    probability: '每次进店约 5% × 1/6, 不足 1%'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '两次抽选各 5% 落 T3, T3 池 6 台等概率 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27)'
+    probability: '每次抽选约 0.8%'
+related:
+  - 'ms_item_099'
+  - 'ms_item_100'
+  - 'ms_metal_crow'
+  - 'ms_item_083'
+  - 'ms_item_102'
+notes: '价格 1800, 占 5×4; 类型 VEHICLE|CONTRABAND|MS, 违禁等级 3; 阶位 T3, 空间 5 (据 MsItemCatalog.cs:92; MsVehicleStats.cs:74; MsContraband.cs:162-166)。'
+---

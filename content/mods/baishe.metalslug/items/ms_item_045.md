@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_045'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'mod'
+    text: '拖进载具的装备槽: 火力 +8, 备装 +4, 机动 -4, 风格与强化不变; 装备槽里火力加成最高的一档, 装上即重算载具五维'
+    source: '据 MsVehicleParts.cs:50;MsVehicleSlots.cs:14-29,61-81;MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '塔马每次上架 3 件, 整批买入享 15% 批发折扣; 他自己的收购单只收工具, 材料与载具, 要出手得找英里, 叛军士兵, 托勒密士兵, 摩登或艾伦这些认 MILITARY 的买家'
+    source: '据 MsTradePolicy.cs:21-43,79-89,123-134,171-181,403-426;MsCustomers.cs:249-257,489-508'
+  - type: 'limit'
+    text: '带 CONTRABAND, 创建时补上原版违禁标签, 违禁等级 2'
+    source: '据 MsContraband.cs:7-11,89-94'
+sources:
+  - source: '塔马货架'
+    detail: '塔马的出售货单是汽油, 弹药, 爆炸物各 3 件, 爆炸物就有它; 小队来访要先拿到相框, 第 9 天起自然来访 (据 MsTradePolicy.cs:21-31;MsCustomers.cs:489-508;MsVisitPolicy.cs:46-53)'
+    probability: '每次固定 3 件'
+  - source: '原版军械掉落表'
+    detail: '以 0.8 权重登记进 makeshiftWeaponTable, 和原版拼装武器同表 (据 MsSupply.cs:50-70,165-209)'
+    probability: '权重 0.8'
+  - source: '相川姐妹商店'
+    detail: '每次上架 6 个载具配件, 爆炸物从 22 种配件里随机抽 (据 MsSistersShop.cs:66-100)'
+    probability: '每次 6 种配件之一'
+  - source: 'S.V 大型军备箱'
+    detail: '带 weapon 掉落标记, 在大型军备箱的武器/电池/军用池里按价值加权抽取 (据 MsBoxes.cs:94-101,375-392,456-480)'
+    probability: '按价值加权'
+related:
+  - 'ms_item_044'
+  - 'ms_item_040'
+  - 'ms_item_036'
+  - 'ms_item_053'
+notes: '价格 120, 占 2×2; 类型 WEAPON|MILITARY|CONTRABAND|AMMUNITION|MS, 创建时另补 VEHICLE_MOD 类型与装备槽标签; 违禁等级 2 (据 MsItemCatalog.cs:43;MsVehicleParts.cs:88-96;MsContraband.cs:89-94)。'
+---

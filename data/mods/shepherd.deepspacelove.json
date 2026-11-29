@@ -1,0 +1,71 @@
+{
+  "id": "shepherd.deepspacelove",
+  "name": "深空之恋：可能是真爱",
+  "version": "2.0.10",
+  "author": "牧羊人",
+  "prerequisites": [],
+  "description": "妮芙与梅杰双角色剧情，包含独立好感、交易、阶段剧情、全身立绘及可入住的夜间房间。",
+  "itemCount": 2,
+  "items": [
+    {
+      "id": "deepspacelove_meijie_ring",
+      "aliases": [],
+      "name": "莓婕·梅杰的结婚戒指",
+      "mod": "shepherd.deepspacelove",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/shepherd.deepspacelove/ring_meijie.png",
+      "categories": [],
+      "tags": [],
+      "description": "精致的铂金戒，镶嵌着蓝宝石和粉蓝宝石，价值不菲，在你心中更是无价。双击即可打开立绘页面与莓婕·梅杰聊天",
+      "flavor": "铂金戒镶嵌的粉蓝两颗宝石交相辉映，象征着两颗耀眼而美丽的彗星最终在深空中交织，曾经孤独的行星终于找到她的卫星，戒指迸发出蓬勃的活力，为你们的感情找寻了一个美丽的起点。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DeepSpaceLove.Official.Meijie/RingSystem.cs:48 (Plugin.Content.RingName) + Localization/zh.csv:1270",
+        "price": "declared:DeepSpaceLove.Official.Meijie/RingSystem.cs:61",
+        "icon": "declared:ring_meijie.png (EmbeddedResource in DeepSpaceLove.Official.csproj)",
+        "description": "declared:DeepSpaceLove.Official.Meijie/RingSystem.cs:50 (Plugin.Content.RingIntroduction) + Localization/zh.csv:1271",
+        "flavor": "declared:DeepSpaceLove.Official.Meijie/RingSystem.cs:52 (Plugin.Content.RingBackground) + Localization/zh.csv:1272",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DeepSpaceLove.Official.Meijie/RingSystem.cs:53"
+      }
+    },
+    {
+      "id": "deepspacelove_niamh_ring",
+      "aliases": [],
+      "name": "妮芙·麦克娜玛拉的结婚戒指",
+      "mod": "shepherd.deepspacelove",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/shepherd.deepspacelove/ring_niamh.png",
+      "categories": [],
+      "tags": [],
+      "description": "精致的金戒，镶嵌着钻石和祖母绿，价值不菲，在你心中更是无价。双击即可打开立绘页面与妮芙·麦克娜玛拉聊天",
+      "flavor": "祖母绿的生机与钻石的璀璨相映，寄托着勇气、智慧与安宁，也寄托着你对她永恒的爱。她曾坠落，也曾重新站起；曾直面死亡，也曾迎来新生。这枚戒指献给她，献给她在悲痛中仍未放弃的勇气，也献给你们历经这一切、依然相爱的此刻。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DeepSpaceLove.Official.Niamh/RingSystem.cs:48 (Plugin.Content.RingName) + Localization/zh.csv:549",
+        "price": "declared:DeepSpaceLove.Official.Niamh/RingSystem.cs:61",
+        "icon": "declared:ring_niamh.png (EmbeddedResource in DeepSpaceLove.Official.csproj)",
+        "description": "declared:DeepSpaceLove.Official.Niamh/RingSystem.cs:50 (Plugin.Content.RingIntroduction) + Localization/zh.csv:550",
+        "flavor": "declared:DeepSpaceLove.Official.Niamh/RingSystem.cs:52 (Plugin.Content.RingBackground) + Localization/zh.csv:551",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DeepSpaceLove.Official.Niamh/RingSystem.cs:53"
+      }
+    }
+  ]
+}

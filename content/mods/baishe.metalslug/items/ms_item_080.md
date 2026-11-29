@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_080'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '当 FOOD 直接吃, 一条 550 热量; 初始化时带肉类标签, 不是素食'
+    source: '据 MsFoodNutritionRules.cs:29 与 MsFoodNutrition.cs:17-27'
+  - type: 'sell'
+    text: '雪人的货单固定摆 1 条鱼, 他也收 FOOD 与 ANIMAL; 菲奥同样收 FOOD'
+    source: '据 MsTradePolicy.cs:70-76, 54-62'
+  - type: 'mod'
+    text: 'food 类: 小卖部货单按天补货, 也进原版包装食品掉落表'
+    source: '据 MsSupply.cs:34-44, 63-72, 167, 208'
+sources:
+  - source: '小卖部货单'
+    detail: '日终结算时补进货单: 初始 2 件, 上限 4 件, 每天补 1 件, 单价 75 (据 MsSupply.cs:34-44; MsItemCatalog.cs:78)'
+    probability: '每天 +1'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:63-72, 208)'
+    probability: '权重 0.8'
+  - source: '雪人的货单'
+    detail: '雪人每次到访的出货清单是骨头, 肉, 鱼三件, 鱼按标价出售 (据 MsTradePolicy.cs:70-76)'
+    probability: '每次到访 1 条'
+related:
+  - 'ms_item_071'
+  - 'ms_item_018'
+  - 'ms_item_067'
+  - 'ms_item_063'
+notes: '2×1 格, 价格 75, 热量 550, 带肉类标签; 分类只有 FOOD 与 MS (据 MsItemCatalog.cs:78; MsFoodNutritionRules.cs:29)。'
+---

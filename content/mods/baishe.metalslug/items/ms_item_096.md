@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_096'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '只有 3×2 的小车身, 空间却有 4, 是 T1 里最能装配件的一台; 基础五维风格 40, 火力 40, 备装 30, 强化 30, 机动 60, 没有明显短板, 适合先铺满四个槽再谈改装方向'
+    source: '据 MsItemCatalog.cs:88; MsVehicleStats.cs:66,126-166'
+  - type: 'order'
+    text: '获救俘虏单的四项要求是火力 25-35, 备装 15-25, 强化 15-25, 机动 25-35; 机动平台 40/30/30/60 全部高出上限, 裸车就能交 300 信用点的单子'
+    source: '据 MsVehicleOrders.cs:117,200-207,293-309'
+  - type: 'sell'
+    text: '马可与塔马收 VEHICLE; 900 的价格落在两人预算内, 但没有 CONTRABAND, 托勒密的高价违禁品线不收'
+    source: '据 MsTradePolicy.cs:11-31,160-169'
+  - type: 'limit'
+    text: 'T1 车身交不了 T2/T3 的托勒密, 相川圆与塔马单; 阶位不对时即使五维够也过不了订单的阶位检查'
+    source: '据 MsVehicleOrders.cs:488-495'
+sources:
+  - source: '原版材料掉落表'
+    detail: '0.2 权重进 materialTable, T1 档 (据 MsSupply.cs:194-211)'
+  - source: '相川姐妹商店'
+    detail: '进店两次 T1 抽选覆盖本车, 池内 5 台等概率; 店里的价格随姐妹团聚/失踪浮动 15% (据 MsSistersShop.cs:66-100,152-160; MsSistersShopLocation.cs:140-152)'
+    probability: '每次进店 T1 池抽 2 次'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '每次抽选 50% 落 T1, T1 池 5 台等概率 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27)'
+    probability: '每次抽选约 1/10'
+related:
+  - 'ms_item_092'
+  - 'ms_item_095'
+  - 'ms_ostrich'
+  - 'ms_item_045'
+notes: '价格 900, 占 3×2, 是载具里占地最小的; 类型 VEHICLE|MS, 不带 CONTRABAND; 阶位 T1, 空间 4 (据 MsItemCatalog.cs:88; MsVehicleStats.cs:66)。'
+---

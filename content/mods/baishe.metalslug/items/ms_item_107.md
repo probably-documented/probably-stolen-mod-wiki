@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_107'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '当摆件与整车货: 源码的载具五维表没有基础型 MG36, 因此不会出现改装窗口, 也装不了车载机枪'
+    source: '据 MsVehicleStats.cs:60-86, 102-124; MsVehicleParts.cs:88-96'
+  - type: 'sell'
+    text: '马可的 VEHICLE 收购单与塔马的整车收购都能吃下它; 报价按 350 的标价, 塔马另加 15 的收购修正'
+    source: '据 MsTradePolicy.cs:7-30; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '350 的单件价值照样跨过 145 线, 展柜里的 VEHICLE 类型会主导来客池, 有 60% 机会把闲客替换成收车相关的人'
+    source: '据 MsVisits.cs:512-543, 584-647'
+  - type: 'limit'
+    text: '不能交改装订单: 判档读不到档位, FindMatching 与交货前的二次筛选都会把它略过'
+    source: '据 MsVehicleOrders.cs:183-198, 497-539'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'material 类挂 materialTable, 无档位载具按 0.35 权重进表, 和其它材料货同池 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+  - source: '相川姐妹商店'
+    detail: '每次进店的无档位车位只有 1 个, 从这 9 台里抽, MG36 是其中之一 (据 MsSistersShop.cs:79-90, 98)'
+    probability: '9 台里抽 1 台'
+related:
+  - 'ms_item_105'
+  - 'ms_item_106'
+  - 'ms_item_103'
+  - 'ms_item_102'
+notes: '价格 350, 占 4×2; 同为 MG36 族, 它比 A/B 少一排占地, 价格低 100-150 (据 MsItemCatalog.cs:99-101)。'
+---

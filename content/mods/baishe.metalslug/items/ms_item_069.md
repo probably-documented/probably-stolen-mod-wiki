@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_069'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '直接当 FOOD 吃: 一根 80 热量, 更像垫肚子的配菜'
+    source: '据 MsItemCatalog.cs:67 与 MsFoodNutritionRules.cs:18'
+  - type: 'drag-target'
+    text: '拖进鸟窝当鸡的口粮: 一根只有 80 热量, 成鸡一天要 300, 得一次凑够 4 根才够一天; 窝里的鸡蛋、臭鸡蛋与辣椒弹热量会被临时屏蔽'
+    source: '据 MsChicken.cs:518-566 与 MsChickenRules.cs:118-124'
+  - type: 'sell'
+    text: '30 元上柜按 FOOD 卖; 小卖部每天补 1 根, 上限 4 根'
+    source: '据 MsSupply.cs:28-47; MsItemCatalog.cs:67'
+sources:
+  - source: '远征 METAL SLUG 1 战利品'
+    detail: '远征任务等级 1 的战利品池固定含白萝卜, 胜利归来后按预计件数逐件抽; 稀有判定命中时整池替换成高级货, 就不再出白萝卜 (据 MsExpedition.cs:77-79, 334-343)'
+  - source: '小卖部货单'
+    detail: 'CommissaryData 每天结算时给 food 类补齐一格: 初始 2 件, 上限 4 件, 每天补 1 件, 单价 30 (据 MsSupply.cs:28-47)'
+    probability: '每天 +1'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:50-74, 165-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_072'
+  - 'ms_cabbage'
+  - 'ms_chicken'
+  - 'ms_chicken_feed'
+  - 'ms_item_067'
+notes: '1×1 格, 价格 30, 热量 80; 分类 FOOD|MS, 掉落类 food; 远征任务 1 的战利品池里同时有它和包子 ms_item_064 (据 MsItemCatalog.cs:67; MsFoodNutritionRules.cs:18; MsExpedition.cs:338)。'
+---

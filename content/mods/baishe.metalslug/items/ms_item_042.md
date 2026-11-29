@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_042'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的军备槽; 风格 +5, 火力 +9, 强化 -3, 比激光枪少 1 点火力但同样吃风格, 占 1 空间'
+    source: '据 MsVehicleParts.cs:61 与 MsVehicleSlots.cs:19-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '和激光枪同在英里的 6 件货池里, 每次随机上 4 件; 收枪械 / 军用的客人都按标签接手'
+    source: '据 MsTradePolicy.cs:32-42 与 MsCustomers.cs:522-554'
+  - type: 'limit'
+    text: '3 级违禁: 卖出去记军火走私; 摆上柜台被治安注意时, 按成交价计入违禁品案值'
+    source: '据 MsContraband.cs:55-56 与 原版 SecData.cs:599-621'
+sources:
+  - source: '英里的货单'
+    detail: '英里的 6 件池每次随机上 4 件, 火焰喷射器在池内 (据 MsTradePolicy.cs:38 与 MsCustomers.cs:522-554)'
+    probability: '4/6'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: 'S.V 大型军备箱'
+    detail: '大型箱只抽 weapon / MILITARY / BATTERY 类, 火焰喷射器在池内 (据 MsBoxes.cs:94-101, 375-393)'
+    probability: '按价值加权'
+related:
+  - 'ms_item_041'
+  - 'ms_item_054'
+  - 'ms_item_034'
+  - 'ms_rocket_launcher'
+notes: '2×2 格, 价格 190; 违禁品 3 级(高级); 军备槽配件, 风格 +5 与激光枪同档 (据 MsItemCatalog.cs:40; MsVehicleParts.cs:61; MsContraband.cs:55-56)。'
+---

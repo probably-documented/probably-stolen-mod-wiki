@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_g3a3'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '在便携数控机床里插革命军芯片，把 FAL 放进「旧枪」格升阶：单件工作量 140，材料是高精组件 1、革命军武器零件 1、集成电路 1；旧枪上的配件卸不下来就报错，卸干净后才销毁旧枪并开工。'
+    source: '据 GunsContent.cs:1131-1154、MachineRecipes.cs:187-199、MachineController.cs:599-636、MachineController.cs:916、MachineController.cs:1226-1229'
+  - type: 'use'
+    text: '弹匣槽只认 7.62×51，标准匣与加长匣都能装；原版下挂激光能装、枪口能装消音器与补偿器，原版红点则被拒（不在导轨兼容名单）。'
+    source: '据 GunItems.cs:165-173、VanillaAttachmentCompat.cs:113-121、VanillaAttachmentCompat.cs:189-215、VanillaAttachmentCompat.cs:550-580'
+  - type: 'sell'
+    text: '可摆上柜台卖给普通顾客与代理人；代理人按 WEAPON 与 FIREARM 收购，预算 800 + 天数×20，每 7 天余 2 到店一次。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:529-554、Suppliers.cs:2704-2712'
+  - type: 'limit'
+    text: '革命军枪系，免受限标签让它绕开枪证与违禁检查；原版枪械订单按第三档算。它是 FAL 的升阶目标，本身不能再往上合。'
+    source: '据 GunsContent.cs:1160-1164、GunItems.cs:148-151、ArmoryPermits.cs:11-17、OrderTierCompatPatch.cs:15-20'
+sources:
+  - source: '革命军武器盲盒'
+    detail: '盲盒池子 14 把枪、权重合计 122.2，G3A3 权重只有 0.3，约 0.25%，是池内第二稀的一档（最低是 RPK16 的 0.2）。抽枪按幸运多抽几次取最贵，箱内还有 OTs-14、RPK16 这些更贵的枪会把它挤掉（据 CratesContent.cs:82-98、CrateItems.cs:255-303、GunsContent.cs:1080-1090、GunsContent.cs:902-912）。'
+    probability: '单次权重 0.3/122.2，约 0.25%'
+  - source: '革命军军需官'
+    detail: '军需官每次到店固定带 1 个革命军盲盒，另随机 1 到 2 个革命军零件、1 到 3 个弹匣，还有一半概率补一把 tac-9；箱子是它唯一的投放渠道（据 RevQuartermasterPatch.cs:8-14、Suppliers.cs:214-223）。'
+related:
+  - 'gw_gun_fal'
+  - 'gw_gun_hk417'
+  - 'gw_chip_revolution'
+  - 'gw_mag_762x51'
+  - 'gw_part_ic'
+notes: '价格 860、占 8×3；HIGHEND 系数 1.25，源码基础值威力 78、风格 58、可靠性 62、后坐 46、人机 44、精度 56、维修 48；违禁等级 3，但革命军系免受限（据 GunsContent.cs:1131-1154、GunItems.cs:148-157）。'
+---

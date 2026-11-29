@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_038'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的装备槽; 火力 +4, 备装 +2, 不扣机动与强化, 占 1 空间'
+    source: '据 MsVehicleParts.cs:53 与 MsVehicleSlots.cs:17-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '叛军士兵的 6 件货池里有手雷, 每次随机上 4 件; 他也按军用 / 枪械 / 医疗收购, 手雷算军用品'
+    source: '据 MsTradePolicy.cs:79-89 与 MsCustomers.cs:522-554'
+  - type: 'limit'
+    text: '带 2 级违禁标签: 成交会在治安记录里记军火走私, 收 AMMUNITION 标签的客人也照收不误'
+    source: '据 MsContraband.cs:102-104 与 原版 SecData.cs:599-621'
+sources:
+  - source: '叛军士兵的货单'
+    detail: '叛军士兵的 SellIds 含手雷, 每次从他的池子里随机上 4 件 (据 MsTradePolicy.cs:85 与 MsCustomers.cs:522-554)'
+    probability: '4/6'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: 'S.V 大型军备箱'
+    detail: '大型箱只抽 weapon / MILITARY / BATTERY 类, 手雷在池内 (据 MsBoxes.cs:94-101, 375-393)'
+    probability: '按价值加权'
+related:
+  - 'ms_item_036'
+  - 'ms_item_035'
+  - 'ms_item_045'
+  - 'ms_item_044'
+notes: '2×2 格, 价格 90; 违禁品 2 级(中级); 装备槽配件, 与岩石手雷同为装备槽里的爆炸物类 (据 MsItemCatalog.cs:36; MsVehicleParts.cs:53; MsContraband.cs:102-104)。'
+---

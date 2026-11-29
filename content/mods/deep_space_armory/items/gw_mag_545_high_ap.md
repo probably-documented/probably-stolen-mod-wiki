@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_545_high_ap'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切穿甲弹，把 [[gw_mag_545_high]] 放进料格：两盒穿甲弹料共金属锭 2，装填工作量 40，吃空匣换出这只满匣。'
+    source: '据 MagContent.cs:109-112、MagContent.cs:146、MagContent.cs:693-757'
+  - type: 'use'
+    text: '装 5.45 枪（AK74、AK105、AK12、RPK16）：火力 +35、后坐力 -6、可靠性 +2，是本 mod 弹匣火力的最高档，与 5.56 加长穿甲匣同数。'
+    source: '据 MagItems.cs:83-92、GunsContent.cs:981、GunsContent.cs:1006、GunsContent.cs:1031、GunsContent.cs:1082'
+  - type: 'sell'
+    text: '柜台按 350 出售，是本批最贵的弹匣；代理人按 AMMUNITION 加违禁品类别收，预算 800 + 天数×20。'
+    source: '据 MagContent.cs:235、MagContent.cs:146、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 2：持枪证 II 才转 RESTRICTED_2，只有枪证 I 时照样按违禁品处理。'
+    source: '据 MagContent.cs:234-241、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机穿甲模式'
+    detail: '穿甲满匣没有货单，只能拿空匣去灌装机灌；面板上的普通与穿甲单选就是唯一的分岔，材料只差废金属（据 MachineController.cs:157-169、MagContent.cs:137-146）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '所有商人渠道只给标准空匣，5.45 加长与穿甲两档都靠革命军芯片自造（据 Suppliers.cs:200-284、MachineRecipes.cs:125-127）。'
+related:
+  - 'gw_mag_545_high_full'
+  - 'gw_mag_545_ap'
+  - 'gw_gun_ak12'
+  - 'gw_machine_ammo'
+  - 'gw_chip_revolution'
+notes: '价格 350 = 空匣 40 + 每盒穿甲弹 155 × 2 盒，占 2×3，不堆叠（据 MagContent.cs:172-174、MagContent.cs:146、MagContent.cs:235、MagItems.cs:21-28）。5.45 穿甲弹每盒 155，比 5.56 的 150 贵 5（据 MagContent.cs:145-146）。'
+---

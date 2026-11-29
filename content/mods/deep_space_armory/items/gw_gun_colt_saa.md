@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_colt_saa'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '基础标签是 LUXURY_ITEM，可以整把卖给入侵者：他按奢侈品与磁带收购，预算 350 + 天数×15，出价按 280 的目录价折算。'
+    source: '据 GunItems.cs:423-425、Suppliers.cs:786-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '放进展示柜，入侵者当天的到访概率从 6% 提到 16%（+10 个百分点，封顶 100），判定只看柜内物品的标签。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '虽然定义里写了弹药与枪声，实际走收集品分支：没有改装窗口、弹匣槽与配方，不能当现代枪用。违禁等级 1，持一级枪证时被转成受管制物品并移除违禁状态，没证就还是违禁品。'
+    source: '据 EarlyGunsContent.cs:340-359、GunItems.cs:115-118、GunItems.cs:399-431、ArmoryPermits.cs:25-33'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除到店一次，从 14 件古董里挑 3 到 5 件按原价上柜，这把标价 280（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次随机 3 到 5 件，14 件池'
+  - source: '街头黄牛'
+    detail: '35% 概率追加一件古董，按 1.6 倍标价，这把要 448（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '黑市小箱权重 2（池内合计 88.3，约 2.3%）；抽到古董时箱子只装这一把枪，配件与弹匣都不再生成（据 CratesContent.cs:25-46、CrateItems.cs:197-201、CrateItems.cs:255-303）。'
+    probability: '单次权重 2/88.3，约 2.3%'
+related:
+  - 'gw_gun_colt_1851'
+  - 'gw_gun_winchester1873'
+  - 'gw_gun_hall_1819'
+  - 'gw_crate_black_small'
+notes: '价格 280、占 4×2；LOWTECH。定义六项数值威力 56、风格 62、可靠性 62、后坐 46、人机 60、精度 60、维修 50，在五把本批古董里可靠性与人机最高，但收集品分支不调用枪械初始化，数值只留在定义里（据 EarlyGunsContent.cs:340-359、GunItems.cs:399-431）。'
+---

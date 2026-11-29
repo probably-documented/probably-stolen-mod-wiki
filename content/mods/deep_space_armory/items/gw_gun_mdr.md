@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_mdr'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片在便携数控机床里出这条升阶项，底枪固定是 FAMAS：把 FAMAS 放进旧枪格，另交治安部武器零件 1 与高精组件 1，工作量 120；旧枪配件必须先卸空，开工会销毁旧枪，成品按机床模组品质在 -40% 到 +40% 之间缩放六项基础值并置为全新状态。'
+    source: '据 GunsContent.cs:663-684、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199、MachineController.cs:603-637、MachineController.cs:1216-1233'
+  - type: 'mod'
+    text: '导轨槽建出来了，但 RDS 类瞄具装不进去：MDR 不在 VanillaAttachmentCompat 的 RailGuns 名单；下挂激光有专属锚点（70,-16），枪口配件按 Muzzles 表的 105,17 定位，5.56 标准匣与加长匣都能装。'
+    source: '据 GunItems.cs:158-177、VanillaAttachmentCompat.cs:119-123、VanillaAttachmentCompat.cs:99-102、VanillaAttachmentCompat.cs:252-254、MagContent.cs:145'
+  - type: 'sell'
+    text: '建好就能摆上柜台；代理人按 WEAPON/FIREARM 收购，预算 800 + 天数×20，530 的定价在他单次预算之内。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:543-554、Suppliers.cs:532'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第三档，报酬下限为市场价 70%，三档及以上提到 85%。'
+    source: '据 OrderTierCompatPatch.cs:15-20、OrderTierCompatPatch.cs:22-49、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '治安部武器盲盒'
+    detail: '池内 12 把枪，MDR 权重 12、权重合计 102.9；盲盒由治安部军需官上架（没有枪证就不上架），黑市军火贩子也会带（据 CratesContent.cs:110-124、Suppliers.cs:200-212、Suppliers.cs:252-282）。'
+    probability: '单次权重 12/102.9，约 11.7%'
+  - source: '数控机床'
+    detail: '治安部芯片清单里的 FAMAS→MDR 升阶项，底枪固定是 FAMAS；不靠箱子时这是唯一稳定来源（据 MachineRecipes.cs:39-44、GunsContent.cs:678）。'
+related:
+  - 'gw_gun_famas'
+  - 'gw_gun_tavor21'
+  - 'gw_mag_556'
+  - 'gw_chip_security'
+  - 'gw_part_precision'
+notes: '价格 530、占 7×3；MIDLINE 系数 1.15，源码基础值威力 66、风格 58、可靠性 55、后坐 33、人机 60、精度 48、维修 48；违禁等级 3，治安部系不带 GW_NEVER_RESTRICTED_TAG，按枪证管（据 GunsContent.cs:663-684、GunItems.cs:144-157）。'
+---

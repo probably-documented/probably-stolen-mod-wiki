@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_charleville'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者按奢侈品收购，这把夏勒维尔算 LUXURY_ITEM，预算 350 + 天数×15，可以整把出手。'
+    source: '据 Suppliers.cs:789-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '摆在展示柜里，入侵者当天到访概率 +10 个百分点（自然池基础 6%，封顶 100）。'
+    source: '据 NaturalVisits.cs:60、NaturalVisits.cs:155-189、NaturalVisits.cs:22'
+  - type: 'limit'
+    text: '收集品分支不建改装窗口、不给弹匣槽，也没有任何机床配方；违禁等级 0，不受枪证影响。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:188-201'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价 195 上架（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '35% 概率追加一件古董，按 1.6 倍标价，这把要 312（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '池内 18 把可用枪，夏勒维尔权重 1.2、权重合计 88.3；幸运值高时多抽并取价值最高的一把（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.2/88.3，约 1.4%'
+related:
+  - 'gw_gun_brown_bess'
+  - 'gw_gun_baker'
+  - 'gw_gun_blunderbuss'
+  - 'gw_crate_black_small'
+notes: '价格 195、占 8×2；.45 口径，威力 66、风格 56、可靠性 42、后坐 56、人机 44、精度 56、维修 42；比布朗·贝斯精度与可靠性各高 2 点、贵 5（据 EarlyGunsContent.cs:186-204）。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_colt_1851'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '作为 LUXURY_ITEM 卖给入侵者：他只收奢侈品与 CASSETTE_TAG，预算 350 + 天数×15，整把出手比拆件划算。它没有枪械改装窗口，卖价就是 210 的目录价。'
+    source: '据 GunItems.cs:423-425、Suppliers.cs:779-798、IntruderBuyPatch.cs:9-14、NaturalVisits.cs:60'
+  - type: 'showcase'
+    text: '摆进展示柜给入侵者 +10 个百分点的当天到访概率：他的展柜标签是 CASSETTE_TAG 与 LUXURY_ITEM，柜里有它时概率从 6% 提到 16%；同柜再放别的奢侈品也只算一次。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '走收集品分支：只建物品与估价，不建改装窗口、没有弹匣槽，也不进任何芯片配方；违禁等级 0，不需要枪证。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:318-336'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价摆上柜台，柯尔特 1851 标价 210；另有 5% 概率多带一把 BFG 9000（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次随机 3 到 5 件，14 件池'
+  - source: '街头黄牛'
+    detail: '每个黄牛类客人对话结束后有 35% 概率追加一件古董，按 1.6 倍标价，这把要 336；另有 15% 概率改塞一个黑市武器箱（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '黑市小箱池内 18 把可用枪、权重合计 88.3，柯尔特 1851 权重 2，约 2.3%；抽枪按幸运多抽几次取最贵，古董容易被更贵的现代枪挤掉。抽到古董时箱子里只有枪，不再塞配件与弹匣（据 CratesContent.cs:25-46、CrateItems.cs:197-201、CrateItems.cs:255-303）。'
+    probability: '单次权重 2/88.3，约 2.3%'
+related:
+  - 'gw_gun_colt_saa'
+  - 'gw_gun_dreyse'
+  - 'gw_gun_hall_1819'
+  - 'gw_crate_black_small'
+notes: '价格 210、占 4×2；LOWTECH，违禁等级 0。定义里六项数值是威力 40、风格 66、可靠性 38、后坐 46、人机 56、精度 54、维修 38，但收集品分支不调用枪械初始化，这些数值只留在定义里，实际按奢侈品估价（据 EarlyGunsContent.cs:318-336、GunItems.cs:399-431）。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'ms_chick'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '拖进鸟窝养: 初始 100 血, 饱食上限 600, 体重 250; 每天耗 180 热量, 窝里的食物会补上'
+    source: '据 MsChicken.cs:258-268 与 MsChickenRules.cs:118-125'
+  - type: 'process'
+    text: '入窝满 3 天后每夜按概率长大: 初始 30%, 失败 +1~20 点, 成功一次后回到 30%; 长大时把等级带到成鸡'
+    source: '据 MsChicken.cs:613-639, 427-434 与 MsChickenRules.cs:46-58'
+  - type: 'sell'
+    text: '当活体上柜, 基础价 15; 也可以留作种苗, 等它长成 250 的成鸡'
+    source: '据 MsChicken.cs:17-24'
+  - type: 'limit'
+    text: '原版自动屠宰机, 手动屠宰与配种都被挡在鸡之外, 不能杀也不能配; 血归零会直接跑掉, 只留一句夜间日志'
+    source: '据 MsChicken.cs:28-93, 115-126, 501-516'
+sources:
+  - source: '鸡蛋孵化'
+    detail: '鸡蛋在鸟窝里过一夜, 按 35% 腐坏掷一次; 没腐坏就替换成鸡仔 (据 MsChicken.cs:657-677; MsChickenRules.cs:60-67)'
+    probability: '65%'
+  - source: '菲奥周五货单'
+    detail: '菲奥的固定货单里鸡仔 2 只, 第 9 天起并拿到相框后才会来 (据 MsFioWeekly.cs:14-25, 51-62)'
+    probability: '每单 2 只'
+related:
+  - 'ms_chicken'
+  - 'ms_bird_nest'
+  - 'ms_item_081'
+  - 'ms_chicken_feed'
+notes: '1×1 格, 价格 15; 初始 100 血, 600 饱食, 250 体重; 长大概率 30% 起 (据 MsChicken.cs:258-268; MsChickenRules.cs:15)。'
+---

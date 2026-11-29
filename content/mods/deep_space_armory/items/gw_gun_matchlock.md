@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_matchlock'
+mod: 'deep_space_armory'
+usage:
+  - type: 'use'
+    text: '收藏品，只挂 WEAPON、LUXURY_ITEM 与 LOWTECH 三个类型，按奢侈品参与估价；8×2 的长枪身在柜台和货架上很占地方。'
+    source: '据 GunItems.cs:399-432、EarlyGunsContent.cs:98-117'
+  - type: 'sell'
+    text: '批发商按定义价 150 卖，不加古董溢价；倒卖商手里则是 150×1.6 = 240。'
+    source: '据 AntiqueTrade.cs:114-137、AntiqueTrade.cs:180-199'
+  - type: 'limit'
+    text: '装不了弹匣也改不了件，定义里的 .45 口径只用于登记；它只能按奢侈品估价上柜，改装不会带来任何加成。'
+    source: '据 GunItems.cs:158-177、GunItems.cs:399-432'
+sources:
+  - source: '枪械批发商'
+    detail: '每次到访从 14 把收藏古董里洗出 3 到 5 把，火绳枪按 150 原价上架；同批还有 5% 概率多带 BFG 9000（据 AntiqueTrade.cs:43-57、AntiqueTrade.cs:85-112）。'
+    probability: '到访时被抽中约 21% 至 36%'
+  - source: '原版倒卖商（Scalper）'
+    detail: '倒卖商结束对白后 35% 抽一把收藏古董并乘 1.6，所以火绳枪在他手里卖 240；点数落在 15% 区间则改成黑市小箱（据 AntiqueTrade.cs:33-35、AntiqueTrade.cs:143-168）。'
+    probability: '到访时 35% × 1/14，约 2.5%'
+  - source: '黑市小箱'
+    detail: '小箱枪池里权重 1.2（池内合计 91.3），比手铳高，但在 14 把古董里仍算冷门（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.2/91.3，约 1.3%'
+related:
+  - 'gw_gun_hand_cannon'
+  - 'gw_gun_brown_bess'
+  - 'gw_gun_winchester1873'
+  - 'gw_crate_black_small'
+notes: '价格 150、占 8×2、高清贴图；违禁等级 0；源码基础值火力 64、风格 46、可靠性 26、后坐 66、人机 34、精度 48、维修 30，收藏品不装枪械数值（据 EarlyGunsContent.cs:98-117、GunItems.cs:399-432）。'
+---

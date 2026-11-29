@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_034'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的军备槽(每车 2 个, 占 1 空间); 装上后五维重算为风格 +2, 火力 +8, 备装 +3, 强化与机动不变, 卸下同样重算'
+    source: '据 MsVehicleParts.cs:57 与 MsVehicleSlots.cs:16-29, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '艾伦的固定货单每趟上 6 把, 同时按枪械 / 军用 / 弹药收购; 柜台放不下就只摆得下多少算多少'
+    source: '据 MsTradePolicy.cs:182-193 与 MsCustomers.cs:510-520'
+  - type: 'limit'
+    text: '带 3 级违禁标签: 卖出去会在治安记录里记一条军火走私, 只有收枪械或军用的客人会接手'
+    source: '据 MsContraband.cs:116-118 与 原版 SecData.cs:599-621'
+sources:
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: '艾伦的货单'
+    detail: '艾伦的 SellIds 只有双持机枪与机枪, 每件各上 6 把, 一趟共 12 件 (据 MsTradePolicy.cs:188 与 MsCustomers.cs:510-520)'
+    probability: '每趟 6 把'
+  - source: '相川姐妹商店'
+    detail: '第 8 天开放, 每次从 22 种载具配件里抽 6 件不重复上架, 双持机枪在池内 (据 MsSistersShop.cs:66-100 与 MsSistersShopLocation.cs:50-62)'
+    probability: '6/22 抽 6 件'
+related:
+  - 'ms_twin_machine_gun'
+  - 'ms_item_039'
+  - 'ms_item_041'
+  - 'ms_item_042'
+notes: '2×2 格, 价格 280; 违禁品 3 级(高级); 军备槽配件, 与武器槽的双联机枪是两个不同物品 (据 MsItemCatalog.cs:32; MsVehicleParts.cs:57; MsContraband.cs:116-118)。'
+---

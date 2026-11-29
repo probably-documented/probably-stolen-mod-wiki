@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_099'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '5×3 的机身, 空间 4; 基础五维风格 70, 火力 60, 备装 40, 强化 30, 机动 95, 机动与摩托, 鸵鸟并列全场最高, 强化却是 T3 里最低的 30, 装 高爆枪 这类 -4 机动的件仍然保有 91'
+    source: '据 MsItemCatalog.cs:93; MsVehicleStats.cs:75,126-166; MsVehicleParts.cs:65'
+  - type: 'order'
+    text: 'T3 单要火力 70-90, 备装 40-60, 强化 40-60, 机动 40-60: 战斗机机动天生够, 火力差 10-30, 强化差 10-30, 备装也常差 10 点, 四个格子要同时补三项, 很难凑满'
+    source: '据 MsVehicleOrders.cs:119-120,200-207,293-309'
+  - type: 'sell'
+    text: '托勒密按 CONTRABAND 收(预算 6000), 马可与塔马按 VEHICLE 收; 1800 的估值把火星人 2500 的预算占掉大半, 卖之前先看对方当天带的钱'
+    source: '据 MsTradePolicy.cs:11-31,134-144,160-169'
+  - type: 'limit'
+    text: '违禁等级 3; 强化只有 30, 想靠它跑 T3 订单要先在装备槽补强化件, 而装备槽的两个位置同时还要兼顾备装, 这是它和金属蛞蝓最大的差距'
+    source: '据 MsContraband.cs:162-166; MsVehicleSlots.cs:16-20; MsVehicleParts.cs:48-55'
+sources:
+  - source: '原版材料掉落表'
+    detail: '0.01 权重进 materialTable, T3 档 (据 MsSupply.cs:194-211)'
+  - source: '相川姐妹商店'
+    detail: '进店两次 T1 之后的那一次补抽里, 5% 落 T3, T3 池 6 台等概率 (据 MsSistersShop.cs:89-92)'
+    probability: '每次进店不足 1%'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '两次抽选各 5% 落 T3, 池内 6 台等概率; 箱子本身也只从小偷那里出 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27; MsSupply.cs:137-155)'
+    probability: '每次抽选约 0.8%'
+related:
+  - 'ms_item_098'
+  - 'ms_item_100'
+  - 'ms_metal_crow'
+  - 'ms_item_054'
+notes: '价格 1800, 占 5×3; 类型 VEHICLE|CONTRABAND|MS, 违禁等级 3; 阶位 T3, 空间 4 (据 MsItemCatalog.cs:93; MsVehicleStats.cs:75)。'
+---

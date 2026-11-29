@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_110'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '本组里最省地方的一台: 3×2 只占 6 格, 但没有五维与槽位, 除了整台卖出去没有别的操作'
+    source: '据 MsItemCatalog.cs:104; MsVehicleStats.cs:60-77; MsVehicleSlots.cs:8-35'
+  - type: 'sell'
+    text: '马可的 VEHICLE 收购单认它, 2400-3600 的预算收 300 的车毫无压力; 塔马固定 6000 且加价 15'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '300 的单件价值是 145 判定线的两倍, 摆一台就能让展柜主导类型变成 VEHICLE; 黑市收车人只要柜里有真载具就会来'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:30-64, 156-186'
+  - type: 'order'
+    text: '不能当改装车交付: 四条载具订单都按档位选车, 它的档位查询返回空'
+    source: '据 MsVehicleOrders.cs:115-121, 488-495'
+sources:
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '箱内抽 2 台, 第 0 档由这 9 台无五维的车组成, 倍率 1 时每次 25% 落这一档 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+  - source: '相川姐妹商店'
+    detail: '第 8 天起可去的夜间店铺, 每次从无档位池抽 1 台, TIAF 660 在池内 (据 MsSistersShop.cs:79-90; MsSistersShopLocation.cs:50-62)'
+    probability: '9 台里抽 1 台'
+related:
+  - 'ms_item_109'
+  - 'ms_item_107'
+  - 'ms_item_103'
+  - 'ms_item_102'
+notes: '价格 300, 占 3×2, 是本组 9 台里最便宜的; 也是唯一 3 格宽的 (据 MsItemCatalog.cs:104)。'
+---

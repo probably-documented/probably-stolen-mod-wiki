@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_hall_1819'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '整把当奢侈品卖给入侵者：他只认 LUXURY_ITEM 与磁带，预算 350 + 天数×15，这把按 230 的目录价折算。'
+    source: '据 GunItems.cs:423-425、Suppliers.cs:786-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '摆在展示柜里，入侵者当天概率从 6% 提到 16%；想同时抬别的商人的到访率得换成他们各自收的标签物品。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '走收集品分支，没有改装窗口、弹匣槽与芯片配方；违禁等级 0，不需要枪证，也不会被治安部当作违禁火器。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:252-270'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除到店，从 14 件古董里随机挑 3 到 5 件按原价摆柜，霍尔 M1819 标价 230（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次随机 3 到 5 件，14 件池'
+  - source: '街头黄牛'
+    detail: '35% 概率追加一件古董，按 1.6 倍标价，这把要 368（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '黑市小箱权重 1.2（池内合计 88.3，约 1.4%）；它与德莱塞同权重，也是两把后装步枪（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.2/88.3，约 1.4%'
+related:
+  - 'gw_gun_dreyse'
+  - 'gw_gun_mississippi_1841'
+  - 'gw_gun_colt_1851'
+  - 'gw_crate_black_small'
+notes: '价格 230、占 8×2；LOWTECH。定义六项数值威力 62、风格 52、可靠性 46、后坐 52、人机 46、精度 56、维修 46；收集品分支不调用枪械初始化，这些数值只留在定义里（据 EarlyGunsContent.cs:252-270、GunItems.cs:399-431）。'
+---

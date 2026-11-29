@@ -1,0 +1,30 @@
+---
+item_id: 'ms_camel'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '当载具用: T1 档, 五维为风格 35, 火力 25, 装备 15, 强化 15, 机动 75, 空间 3; 武器与装备配件拖进槽位即重算五维'
+    source: '据 MsVehicleStats.cs:60-77, 102-166'
+  - type: 'sell'
+    text: '整车可当载具收藏交易, 基础价 1400; 也能交给载具订单客, 订单按档位与四项属性结算'
+    source: '据 MsCatalogAdditions.cs:141-145 与 MsVehicleOrders.cs:115-121'
+  - type: 'drag-target'
+    text: '沙漠小兵堵门时把骆驼交给他, 可以顶掉 300 信用点, 换黑市声望 +10, 并让这次事件反转'
+    source: '据 MsDesertRobber.cs:150-166, 231'
+  - type: 'mod'
+    text: 'vehicle 类按档位进原版材料掉落表, T1 权重 0.2; 相川姐妹商店每次上架 2 台 T1 载具, 骆驼在池内'
+    source: '据 MsSupply.cs:185-211 与 MsSistersShop.cs:66-90'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'vehicle 类统一挂到 materialTable, 按载具档位给权重; 骆驼是 T1, 权重 0.2 (据 MsSupply.cs:169, 185-211; MsVehicleStats.cs:64, 93-100)'
+    probability: '权重 0.2'
+  - source: '相川姐妹商店'
+    detail: '每次进店从 T1 载具池抽 2 台, 池子含骆驼, 鸵鸟, 摩托, 步行机甲与蛞蝓机动平台 (据 MsSistersShop.cs:66-90, 98)'
+    probability: 'T1 池内抽 2 台'
+related:
+  - 'ms_ostrich'
+  - 'ms_item_092'
+  - 'ms_vehicle_machine_gun'
+  - 'ms_metal_crow'
+notes: '4×3 格, 价格 1400; T1 载具, 机动 75, 空间 3; 载具订单与黑市都收整车 (据 MsItemCatalog.cs:90; MsVehicleStats.cs:64)。'
+---

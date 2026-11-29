@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_556_high'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '配件制造机上插治安部芯片，选 5.56 加长弹匣：打印机塑料 3 个、工作量 30、出一只，占 2×3；拨 3 批则塑料 9 个、工作量 90、一次 3 只。'
+    source: '据 MagContent.cs:145、MagContent.cs:172-174、MagContent.cs:189-203、MachineController.cs:170-182'
+  - type: 'process'
+    text: '送进灌装机切普通弹：两盒普通弹料共金属锭 2 + 废金属 2，装填工作量 40（5.56 每盒 20，加长翻倍），产出 [[gw_mag_556_high_full]]；切穿甲弹只收金属锭 2，产出 [[gw_mag_556_high_ap]]。'
+    source: '据 MagContent.cs:109-112、MagContent.cs:137-145、MachineController.cs:708-757'
+  - type: 'use'
+    text: '空匣状态就带改装数值：后坐力 -2、可靠性 +3，火力仍是 0；加长匣的负后坐要在灌满后才变成 -4（普通）或 -6（穿甲）。'
+    source: '据 MagItems.cs:83-92'
+  - type: 'sell'
+    text: '柜台按 40 出售；代理人收 GUN_MOD 与 AMMUNITION，预算 800 + 天数×20，加长空匣比标准空匣贵一倍。'
+    source: '据 MagContent.cs:171-174、Suppliers.cs:529-554'
+sources:
+  - source: '配件制造机产出'
+    detail: '插治安部芯片后在配件机上线，是加长空匣唯一的稳定来源，机器之外没有任何货单条目（据 MachineRecipes.cs:136-153、MachineRecipes.cs:108-124）。'
+    probability: '配方确定，无随机'
+  - source: '不直接出售'
+    detail: '垃圾场的表只列 6 种标准空匣，治安部与革命军军需官、黑市军火贩子补的也都是 5.56 或 7.62×51 标准匣，加长匣只能在配件机上线（据 LootTables/armory_loot.json:8-13、Suppliers.cs:200-284）。'
+related:
+  - 'gw_mag_556'
+  - 'gw_mag_556_high_full'
+  - 'gw_mag_556_high_ap'
+  - 'gw_gun_aug'
+  - 'gw_machine_parts'
+notes: '价格 40；占 2×3；不堆叠（据 MagItems.cs:21、MagItems.cs:25-28、MagContent.cs:172-174）。描述写「2 盒（30 发）」，30 是每盒发数，加长匣实际 60 发（据 MagContent.cs:145、MagContent.cs:189-195）。空匣同样把普通与穿甲成品的 id 写进标签，灌装机据此出匣（据 MagItems.cs:42-61）。'
+---

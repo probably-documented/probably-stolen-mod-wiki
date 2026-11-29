@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_040'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的装备槽; 备装 +3, 机动 +8, 代价是强化 -4, 是配件里机动加成最高的一件, 占 1 空间'
+    source: '据 MsVehicleParts.cs:52 与 MsVehicleSlots.cs:17-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '塔马每趟固定带 3 桶, 按批发客规则整批买下打 15% 折扣'
+    source: '据 MsTradePolicy.cs:27 与 MsCustomers.cs:249-257, 489-508'
+  - type: 'limit'
+    text: '类型里带 VEHICLE, 却被排除在整车之外: 黑市收车人把它拉黑, 展示柜也不把它当整车招人, 只能当配件或按军需卖掉'
+    source: '据 MsVanillaBuyers.cs:117-124, 180-182 与 MsVisits.cs:631-647'
+sources:
+  - source: '塔马的货单'
+    detail: '塔马的三件固定货单是汽油, 弹药, 爆炸物, 各 3 件 (据 MsTradePolicy.cs:27 与 MsCustomers.cs:489-508)'
+    probability: '每趟 3 桶'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: 'S.V 大型军备箱'
+    detail: '大型箱按 Loot 为 weapon 收件, 汽油在池内并按价值加权装填 (据 MsBoxes.cs:94-101, 375-393)'
+    probability: '按价值加权'
+related:
+  - 'ms_item_036'
+  - 'ms_item_038'
+  - 'ms_item_045'
+  - 'ms_vehicle_machine_gun'
+notes: '2×2 格, 价格 90; 不带违禁标签, 卖出去不记军火走私; 名为汽油, 实际是占 1 空间的载具装备槽配件 (据 MsItemCatalog.cs:38; MsVehicleParts.cs:52)。'
+---

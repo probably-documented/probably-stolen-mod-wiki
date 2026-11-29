@@ -1,0 +1,33 @@
+---
+item_id: 'gw_gun_m1911'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片插进便携数控机床就能直接制造，不需要旧枪：单件工作量 60，材料是治安部武器零件 1 与金属锭 1。'
+    source: '据 GunsContent.cs:270-279、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199'
+  - type: 'use'
+    text: '弹匣槽只收 .45 口径；它是贴图表里少数配了「无匣」和「加长匣」两套图的枪，装标准匣保持原样，换加长匣换图，卸下又回到无匣图。'
+    source: '据 GunItems.cs:18-28、GunItems.cs:434-453、MagContent.cs:143-146'
+  - type: 'sell'
+    text: '建物品时把它设成不可作为赃物暴露、也不默认隐藏（isExposable 与 isPublicHidden 都置否），所以能直接上柜台；代理人按 WEAPON、FIREARM 收购，预算 800 + 天数×20。'
+    source: '据 GunItems.cs:285-306、Suppliers.cs:538-554、Suppliers.cs:2704-2712'
+  - type: 'order'
+    text: '枪械订单的持有判定里算第一档；非最佳订单的报酬不会低于市场价的 70%。'
+    source: '据 OrderTierCompatPatch.cs:10-32、GunOrderValueFloorPatch.cs:7-35'
+sources:
+  - source: '治安部剩余物资商'
+    detail: '玩家不是无枪证状态才进货：每次固定补 1 只治安部盲盒、1 到 3 个 5.56 或 7.62×51 弹匣、1 到 2 个治安部零件；持枪证 II 时还有一半概率额外补一把 M1911 或 FAMAS（据 SecSurplusPatch.cs:5-13、Suppliers.cs:200-212）。'
+    probability: '持枪证 II 时 50%，二选一'
+  - source: '军火商与上层军火商'
+    detail: '军火商到访有 35% 概率上一把枪，上层军火商是 30%，两张名单都是四把，M1911 都在其中（据 MercGunSellerPatch.cs:5-13、UpperGunSellerPatch.cs:5-13、Suppliers.cs:234-250）。'
+    probability: '35% 与 30%，各四选一'
+  - source: '治安部盲盒'
+    detail: '箱子从 12 把治安部枪里按权重抽，M1911 权重 25（池内合计 102.9），与 M16A1 并列最高；开箱时按幸运多抽几次，取价值最高的一把（据 CratesContent.cs:110-125、CrateItems.cs:255-303）。'
+    probability: '单次权重 25/102.9，约 24.3%'
+related:
+  - 'gw_gun_deagle'
+  - 'gw_part_security'
+  - 'gw_chip_security'
+  - 'gw_mag_45'
+notes: '价格 300、4×3 异形占格（12 格里空 3 格）；LOWTECH 手枪不吃品质系数，六项即定义值：威力 42、风格 55、可靠性 60、后坐 40、人机 50、精度 48、维修 65；违禁等级 2（据 GunItems.cs:133-137、GunItems.cs:152-157、GunsContent.cs:258-279）。'
+---

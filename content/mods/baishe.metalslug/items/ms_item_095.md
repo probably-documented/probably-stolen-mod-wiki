@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_095'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '空间只有 3; 基础五维风格 20, 火力 40, 备装 20, 强化 45, 机动 25, 火力压过多数 T1 载具, 代价是机动全场垫底, 装 火箭筒 这类 -3 机动的件会把它压到 22'
+    source: '据 MsItemCatalog.cs:87; MsVehicleStats.cs:63,126-166; MsVehicleParts.cs:62'
+  - type: 'order'
+    text: '获救俘虏单要火力 25-35, 备装 15-25, 强化 15-25, 机动 25-35; 步行机甲火力 40 过关, 强化 45 过关, 但备装 20 与机动 25 都贴着下限, 抽到高档要求时得补一件装备件和一件加速件'
+    source: '据 MsVehicleOrders.cs:117,293-309'
+  - type: 'sell'
+    text: '马可(3000)与塔马(6000)都收 VEHICLE; 没有 CONTRABAND 标签, 托勒密那条违禁品收购线不认它'
+    source: '据 MsTradePolicy.cs:11-31,160-169'
+  - type: 'limit'
+    text: '三个空间装不下火力, 备装, 机动三套需求, 想要它跑订单就得先决定走火力还是走机动, 五维重算只在装卸配件时触发'
+    source: '据 MsVehicleSlots.cs:61-81; MsVehicleStats.cs:126-166'
+sources:
+  - source: '原版材料掉落表'
+    detail: '0.2 权重进 materialTable, T1 档 (据 MsSupply.cs:194-211)'
+  - source: '相川姐妹商店'
+    detail: '每次进店的两次 T1 抽选里有机会出现, T1 池 5 台; 价格随姐妹状态上下 15% (据 MsSistersShop.cs:66-100,152-160)'
+    probability: '每次进店 T1 池抽 2 次, 池内等概率'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '每次抽选 50% 落 T1, 再在 5 台里取一台 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27)'
+    probability: '每次抽选约 1/10'
+related:
+  - 'ms_item_092'
+  - 'ms_item_096'
+  - 'ms_camel'
+  - 'ms_item_036'
+notes: '价格 700, 占 4×2; 类型 VEHICLE|MS, 不带 CONTRABAND; 阶位 T1, 空间 3, 强化 45 是 T1 里最高的一档 (据 MsItemCatalog.cs:87; MsVehicleStats.cs:63)。'
+---

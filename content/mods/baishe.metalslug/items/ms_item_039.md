@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_039'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的军备槽; 火力 +5, 备装 +3, 风格与强化不动, 占 1 空间'
+    source: '据 MsVehicleParts.cs:59 与 MsVehicleSlots.cs:19-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '艾伦每趟上 6 把; 叛军士兵的 6 件池里也有它, 获救俘虏的 10 件池里同样有, 两处都是随机上 4 件'
+    source: '据 MsTradePolicy.cs:85, 96, 188 与 MsCustomers.cs:510-520, 522-554'
+  - type: 'sell'
+    text: '机枪没有违禁标签, 卖给谁都不会在治安记录里添军火走私, 比同类枪械好脱手'
+    source: '据 MsItemCatalog.cs:37 与 MsContraband.cs:7-11, 162-166'
+sources:
+  - source: '艾伦的货单'
+    detail: '艾伦的双持机枪与机枪每件各上 6 把, 一趟 12 件 (据 MsTradePolicy.cs:188 与 MsCustomers.cs:510-520)'
+    probability: '每趟 6 把'
+  - source: '叛军士兵的货单'
+    detail: '叛军的 6 件池含机枪, 每次上 4 件 (据 MsTradePolicy.cs:85 与 MsCustomers.cs:522-554)'
+    probability: '4/6'
+  - source: '获救俘虏的货单'
+    detail: '俘虏的 10 件池含机枪, 每次上 4 件 (据 MsTradePolicy.cs:96 与 MsCustomers.cs:522-554)'
+    probability: '4/10'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_034'
+  - 'ms_item_041'
+  - 'ms_item_055'
+  - 'ms_item_031'
+notes: '2×2 格, 价格 140; 没有 CONTRABAND 标签, 是这批枪里少见的干净货; 军备槽配件 (据 MsItemCatalog.cs:37; MsVehicleParts.cs:59)。'
+---

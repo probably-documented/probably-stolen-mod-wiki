@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_545_high_full'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切普通弹，把 [[gw_mag_545_high]] 放进料格：两盒普通弹料共金属锭 2 + 废金属 2，装填工作量 40（5.45 每盒 20，加长翻倍），产出这只满匣。'
+    source: '据 MagContent.cs:109-112、MagContent.cs:146、MachineController.cs:708-757'
+  - type: 'use'
+    text: '装 5.45 口径的枪（AK74、AK105、AK12、RPK16 四把）：火力 +20、后坐力 -4、可靠性 +3；数值与 5.56 加长满匣完全一致，区别只在枪能吃什么口径。'
+    source: '据 MagItems.cs:83-92、MagItems.cs:93-105、GunsContent.cs:981、GunsContent.cs:1006、GunsContent.cs:1082'
+  - type: 'sell'
+    text: '柜台按 230 出售；代理人按 AMMUNITION 收购，预算 800 + 天数×20，5.45 的单价每盒比 5.56 贵 5，所以这只比同档 5.56 加长满匣贵 10。'
+    source: '据 MagContent.cs:216、MagContent.cs:146、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 1：无枪证算违禁品，持枪证 I 后自动转 RESTRICTED_1 管制类别。'
+    source: '据 MagContent.cs:214-218、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机灌装'
+    detail: '从空匣开始整条自造：5.45 空匣只有革命军芯片的配件机配方（塑料 3、工作量 30），灌装再加两盒料与工作量 40（据 MachineRecipes.cs:108-127、MagContent.cs:203、MachineController.cs:681-757）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '加长满匣不在任何货单里；能买到 5.45 空匣的只有白烨戈与垃圾场，军需官与军火贩子只补 5.56 与 7.62×51 标准匣（据 Suppliers.cs:200-284、Suppliers.cs:1199-1204）。'
+related:
+  - 'gw_mag_545_high'
+  - 'gw_mag_545_high_ap'
+  - 'gw_mag_545_full'
+  - 'gw_gun_ak105'
+  - 'gw_machine_ammo'
+notes: '价格 230 = 空匣 40 + 每盒 95 × 2 盒，占 2×3，不堆叠（据 MagContent.cs:172-174、MagContent.cs:146、MagContent.cs:216、MagItems.cs:21-28）。描述写「2 盒（30 发）」，实际 60 发（据 MagContent.cs:146、MagContent.cs:189-195）。'
+---

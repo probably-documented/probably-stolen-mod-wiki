@@ -1,0 +1,30 @@
+---
+item_id: 'ms_roast_chicken'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'craft'
+    text: '把 1 只鸡放进篝火输入口, 每晚结算一批就出 1 只烤鸡; 就算装了高炉模组也只多烤肉, 鸡照样一晚一只'
+    source: '据 MsCampfire.cs:183-189,239-256'
+  - type: 'eat'
+    text: '直接吃: 基础 600 热量, 带肉类标签、不带罐头标签; 实际热量按上炉时鸡的体重 ×0.6 起算(最低 60), 再乘篝火模组的质量加成'
+    source: '据 MsFoodNutritionRules.cs:10; MsCampfire.cs:287-288; MsFoodNutrition.cs:7-13'
+  - type: 'craft'
+    text: '基因药剂的原料之一: 空玻璃罐里放 1 个臭鸡蛋、1 只烤鸡、1 个辣椒弹, 灌 749 mL 以上水; 烤鸡必须是优质, 普通或劣质开不了酿'
+    source: '据 MsBrewingService.cs:291-312; MsBrewingRules.cs:91-94; MsBrewingContainers.cs:46-53'
+  - type: 'limit'
+    text: '品质分三档: 优质 +25%, 普通 0, 劣质 -25%; 上炉时鸡满血或篝火电力加成 ≥48 判优质, 16~47 判普通, 16 以下判劣质'
+    source: '据 MsRoastRules.cs:7-32; MsRoastQuality.cs:58-87'
+  - type: 'sell'
+    text: '按 FOOD 出手, 雪人、获救俘虏、上班族俘虏、菲奥都收; 一件 300 就过展示柜 145 的判定线, 会把来客往收食物的方向带'
+    source: '据 MsTradePolicy.cs:73-77,96-100,108,403-426; MsVisits.cs:584-628,649-685'
+sources:
+  - source: '篝火烤制'
+    detail: '放 1 只鸡, 每晚一批产出 1 只; 出箱时按篝火模组质量重定基础价(以 300 起算, 上限 600), 再按鸡的血量与电力加成打品质 (据 MsCampfire.cs:245-292; MsRoastQuality.cs:24-30,58-73)'
+related:
+  - 'ms_chicken'
+  - 'ms_campfire'
+  - 'ms_item_061'
+  - 'ms_item_073'
+  - 'ms_pepper_bomb'
+notes: '2×2 格, 基础价 300; FOOD; 600 热量, 带肉类标签; 品质直接改价值 ±25%, 只有优质能进基因药剂配方 (据 MsItemCatalog.cs:12; MsFoodNutritionRules.cs:10; MsRoastRules.cs:21-32; MsBrewingRules.cs:91-94)。'
+---
