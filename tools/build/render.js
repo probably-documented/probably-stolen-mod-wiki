@@ -171,10 +171,11 @@ function buildSiteModel(data, nav = null, about = null) {
   return { mods, modsById, items, lookup, aboutNav, nameOf };
 }
 
-/** 首页通知条:数据基线 = 各 mod 版本列表(mods 顺序)。 */
+/** 首页通知条:数据基线 = 各 mod 版本列表(mods 顺序)。默认一行,展开看全量。 */
 function baselineNotice(data) {
   const parts = (data.mods ?? []).map((m) => `${m.id} ${m.version ?? ''}`.trim());
-  return `<span class="news-title">全站通知:</span><span>当前数据基线:${esc(parts.join(' · '))}</span>`;
+  const line = `当前数据基线:${esc(parts.join(' · '))}`;
+  return `<summary><span class="news-title">全站通知:</span><span class="top-news__line">${line}</span></summary><div class="top-news__body">${line}</div>`;
 }
 
 /** 版本有效值(null/undefined/'' 均视为未提供,不渲染尾随分隔符)。 */

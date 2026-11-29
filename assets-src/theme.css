@@ -160,8 +160,15 @@ code{background:var(--dk-edge); border:1px solid var(--dk-line); padding:0 5px; 
 .home-links a:hover{border-color:var(--dk-accent);color:var(--dk-accent-2);text-decoration:none}
 
 /* ===== 全站通知条 ===== */
-.top-news{display:flex; align-items:center; gap:10px; background:var(--dk-edge); border:1px solid var(--dk-line); border-top:0; padding:8px 16px; font-size:12px; color:var(--dk-muted)}
-.top-news .news-title{color:var(--dk-rust); font-weight:700}
+.top-news{background:var(--dk-edge); border:1px solid var(--dk-line); border-top:0; padding:8px 16px; font-size:12px; color:var(--dk-muted)}
+.top-news summary{display:flex; align-items:center; gap:10px; min-width:0; cursor:pointer; list-style:none; color:inherit}
+.top-news summary::-webkit-details-marker{display:none}
+.top-news .news-title{flex:0 0 auto; color:var(--dk-rust); font-weight:700}
+.top-news__line{flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.top-news summary::after{content:""; flex:0 0 auto; width:0; height:0; border-left:5px solid transparent; border-right:5px solid transparent; border-top:6px solid var(--dk-metal); transition:transform .15s}
+.top-news[open] summary{color:var(--dk-text)}
+.top-news[open] summary::after{transform:rotate(180deg)}
+.top-news__body{margin-top:8px; padding-top:8px; border-top:1px solid var(--dk-line); line-height:1.9; word-break:break-word}
 
 /* ===== 面包屑 ===== */
 .crumb{padding:14px 4px 4px; font-size:12px; color:var(--dk-faint)}

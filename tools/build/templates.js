@@ -142,7 +142,7 @@ function searchForm(relRoot, cls, placeholder) {
 // (templates.aboutNavItem), or null/omitted when no page declares one.
 function layout({ title, relRoot = '', activeNav = null, breadcrumb = null, bodyHtml = '', noticeHtml = null, aboutNav = null }) {
   // top-news 全站通知条(数据基线等),仅首页等显式传入时渲染
-  const notice = noticeHtml == null ? '' : `<div class="top-news">${noticeHtml}</div>`;
+  const notice = noticeHtml == null ? '' : `<details class="top-news">${noticeHtml}</details>`;
   return `<!DOCTYPE html>
 <html lang="zh-Hans-CN">
 <head>
