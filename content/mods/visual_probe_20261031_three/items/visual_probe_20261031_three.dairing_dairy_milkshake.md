@@ -1,0 +1,33 @@
+---
+item_id: 'visual_probe_20261031_three.dairing_dairy_milkshake'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 700, 是全名册饮品里最高的一档(其余饮品最高 450, 扩展饮品最多 160); 2×3 占格, 品类 FOOD / BREVAGE / PROCESSED_FOOD / TREAT'
+    source: '据 ItemCatalog.cs:938-946、ItemCatalog.cs:2070、AdditionalDrinkCatalog.cs 各条 Calories'
+  - type: 'use'
+    text: '冷藏: Chill=true, 原版冰箱判 false 时补丁接手返回 true; 拿它当储备口粮时可以先塞冰箱'
+    source: '据 ItemCatalog.cs:945、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '两份名单都收它: 康陶的成品名单与饮冰室的酒水单里都有这件, 所以两条商人线都可能上架; 价格 63 在基础饮品里仅次于 80 元的西湖龙井'
+    source: '据 NpcStock.cs:11-20、NpcRuntime.cs:767-799'
+  - type: 'mod'
+    text: '康陶那趟若触发桂花糕剧情, 会从货单里顶掉一件成品再插入桂花糕, 占用的是一个正常货位; 不属于该类剧情时按原抽法摆 4-6 件'
+    source: '据 NpcCakeTrade.cs:154-200、ItemModule.cs:38-50'
+sources:
+  - source: '康陶食品带货'
+    detail: '康陶的 30 条名单里有这件, 抽货先放 1-2 件配料, 其余按权重补到 4-6 件, 同种最多两次; 它的 Weight 6 低于同名单里的可乐(8), 属于成品里偏低的一档. 触发桂花糕剧情时货单会被改写一件(据 NpcStock.cs:11-16,82-96、NpcCakeTrade.cs:154-200、NpcRuntime.cs:767-799)'
+    probability: '每趟康陶最多摆 4-6 件, 单件出现率待补充'
+  - source: '顾玉京(饮冰室)带货'
+    detail: '饮冰室的 10 种常用饮里有这件: 每次到访按档位摆 2-7 件(默认档 60% 摆 2-4 件、40% 摆 5-7 件), 其中无酒精饮品单趟最多 4 件, 同种不重复(据 NpcStock.cs:18,43-75、NpcOptions.cs:25、NpcRuntime.cs:767-799)'
+    probability: '每趟饮冰室 2-7 件, 无酒精饮品单趟上限 4 件'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Gold Label Fresh Milkshake」刷一件; 未退役才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.coffee_syn_milk'
+  - 'visual_probe_20261031_three.drink_ext_25'
+  - 'visual_probe_20261031_three.drink_ext_24'
+  - 'visual_probe_20261031_three.npc_card_yin'
+  - 'visual_probe_20261031_three.npc_card_cheng'
+notes: '价格 63, 占 2×3 格(宽 2 × 高 3), 热量 700, 非罐头非肉类, 商贩池权重 6; Chill=true, IsDrink=true, AudioKind=0(纸盒音效, 不是玻璃瓶). 名称与描述来自 zh.csv:87-88. 它是全名册热量最高的饮品, 价格在基础饮品里排第二(80 元的西湖龙井最贵); 描述里的「金牌」「鲜奶」只是包装文案, ItemDef 没有产地或品质字段(据 ItemCatalog.cs:930-950、ItemDef.cs:5-41).'
+---

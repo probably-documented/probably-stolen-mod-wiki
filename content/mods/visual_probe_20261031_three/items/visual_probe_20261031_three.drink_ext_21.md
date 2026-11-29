@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_21'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量字段是 0, 无酒精, 走 FoodItemHelper.InitFoodItem 初始化, 既不罐头也不算肉类; 68 元买到的是风味, 不是饱食度'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:434-438 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true, 原版冰箱判否后由补丁按定义放行; AudioKind=1 取玻璃瓶音, 1x2 的瓶身一格宽即可摆开'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:436-442 + ProbableFoodPack/ItemCatalog.cs:2083-2086 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 抽取范围是 8 款酒 + 10 款常用饮 + 27 款扩展饮, 扩展饮里 ext_01 到 ext_12 算酒; 软饮单趟最多 4 件, 酒最多 3 件'
+    source: '据 ProbableFoodPack/NpcStock.cs:18-29, 46-59'
+  - type: 'sell'
+    text: '商贩替换: 扩展饮只在 1% 的专池分支里出场, 与另外 26 款扩展饮按权重 1 等权竞争, 普通货架不会把它当常备货'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '进池的软饮之一, 每趟按档位摆 2-4 件或 5-7 件, 其中无酒精的最多 4 件; 买入修正 -9, 赠出桂花糕之后 -18, 整摊另走 8% 批发(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78 + ProbableFoodPack/NpcWholesale.cs:165-172)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '顾客带单件、未装袋的原版 FOOD/BREVAGE 报价时才可能触发; 先按件数配平掷硬币, 再赌 1% 的扩展饮判定, 最后在 27 款扩展饮里等权抽一件(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%(配平 50% x 1% x 1/27)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单的 Spawn 下有「Food / Midnight Berry Cold-Brew Tea」一项, 未退役的定义才有这个入口(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_26'
+  - 'visual_probe_20261031_three.drink_ext_20'
+  - 'visual_probe_20261031_three.drink_ext_27'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 68, 占 1x2 格, 热量 0, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=1(玻璃); 定义 Retired=false. 名称与描述来自 zh.csv:229-230. 25 款软饮里有三件同价 68(午夜浆果冷萃茶、白色星期天香草奶昔、轨道焦糖博士茶), 上一档是 75 元的午夜伯爵奶茶, 下一档是 63 元的金牌鲜奶奶昔; 描述里的「冷萃」没有对应制作步骤, mod 里也没有任何配方(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:425-446).'
+---

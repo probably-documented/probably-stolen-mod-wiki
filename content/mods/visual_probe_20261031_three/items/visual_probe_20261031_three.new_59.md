@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_59'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 600, 2×3 六格, 每格 100 卡; 品类 FOOD / PROCESSED_FOOD / TREAT, 非罐头非肉类, 描述说是质地均匀的配方流食'
+    source: '据 ItemCatalog.cs:1444-1455、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '「医疗」只是文案: 建物品只把热量 / 罐头 / 肉类交给 FoodItemHelper, 没有治疗、回血或病员增益字段, 吃下去只补热量'
+    source: '据 ItemDef.cs:5-41、ItemCatalog.cs:2064-2071'
+  - type: 'use'
+    text: '冷链品: 定义写了 Chill = true, 冰箱 IsChillable 在原版判 false 时由补丁改回 true; 这批口粮里只有它和电解质补给冻能进冰箱'
+    source: '据 ItemCatalog.cs:1451、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '康陶摊位的成品之一: 在 Cheng 名单第 6 位, 58 元是本批第二贵的一件, 摊位每次只在 25 种成品里抽 4~6 种, 不是每趟都有'
+    source: '据 ItemCatalog.cs:1444、NpcStock.cs:13,82-128、NpcRuntime.cs:767-798'
+sources:
+  - source: '康陶摊位摆货'
+    detail: 'Cheng 名单第 6 位, 摊位权重 1.0; 摆货前 NpcCakeTrade.PrepareStock 可能从抽好的清单尾部挪掉一件成品(优先重复项), 把位置让给剧情用的桂花糕, 所以同一趟里它不一定出现(据 NpcStock.cs:13,98-128、NpcCakeTrade.cs:154-203)'
+  - source: '食物商贩换货'
+    detail: 'Weight 10 非酒, 换货权重 10; 只对单件原版 FOOD / BREVAGE 报价生效, 不会成批补货(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Medical Liquid Nutrition Meal」刷一件; 这件没有退役标记(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.new_53'
+  - 'visual_probe_20261031_three.new_58'
+  - 'visual_probe_20261031_three.new_54'
+  - 'visual_probe_20261031_three.new_56'
+notes: '价格 58, 占 2×3 格(宽 2 × 高 3), 热量 600, 非罐头非肉类, 商贩池权重 10; Chill=true, IsDrink=false, AudioKind=0. 每元约 10.3 卡, 本批只比电解质补给冻、营养膏夹心甜甜圈、军用脱水果干块三件高, 属高价低热量的一档; 名称与描述来自 zh.csv:135-136(据 ItemCatalog.cs:1436-1456、ItemDef.cs:43-53).'
+---

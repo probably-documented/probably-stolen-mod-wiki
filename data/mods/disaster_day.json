@@ -1,0 +1,889 @@
+{
+  "id": "disaster_day",
+  "name": "災變日 Disaster Day",
+  "version": "2.0.3",
+  "author": "Shota",
+  "prerequisites": [],
+  "description": "买下店铺后，埃莉诺以革命军的身份再次出现。她带来一批物资订单，也把整个空间站即将发生的变故牵了进来。序章到第五章的连续剧情，共 7 种结局。",
+  "summaryNote": "manifest 的简介是中英双语、繁简混排的全文，这里改写成中文梗概；原文见 manifestDescription。",
+  "manifestDescription": "買下店鋪、埃莉諾成為革命軍後的劇情（序章～第五章，已完結，共 7 種結局）：在買下店鋪過一段時間後，埃莉諾突然造訪。她看樣子似乎過得不錯，看來她沒因為母親的事情傷心太久。今天她向我購買了一些物資，但整個空間站好像要發生什麼嚴重的事情了。 A story (Prologue to Chapter 5, complete, 7 endings) after buying the shop, with Eleanor in the revolution: Some time after I bought the shop, Eleanor suddenly dropped by. She seems to be doing well; it looks like she didn't grieve over her mother for too long. Today she bought some supplies from me, but it feels like something terrible is about to happen to the whole station.",
+  "itemCount": 27,
+  "items": [
+    {
+      "id": "white_med_box",
+      "aliases": [],
+      "name": "白色医疗箱",
+      "mod": "disaster_day",
+      "price": 650,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/disaster_day/white_med_box.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "一个穿着黄色生化服的人拿给他的,看起来跟其他箱子非常不一样,感觉是很棘手的东西。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:168",
+        "price": "declared:DisasterDayItems.cs:170",
+        "icon": "declared:DisasterDayItems.cs:167 (sprite \"white_med_box\")",
+        "description": "declared:DisasterDayItems.cs:169",
+        "categories": "declared:DisasterDayItems.cs:171, DisasterDayItems.cs:172",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:167 (SetSpriteAndShapeFromMod; Textures/Items/white_med_box.png 96x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_wanted_youda",
+      "aliases": [],
+      "name": "通缉令",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/disaster_day/wanted_youda_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "上层军人留下的通缉令,上面的人穿着黄色生化服。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:370",
+        "price": "declared:DisasterDayItems.cs:372",
+        "icon": "declared:DisasterDayItems.cs:369 (sprite \"wanted_youda_item\")",
+        "description": "declared:DisasterDayItems.cs:371",
+        "categories": "declared:DisasterDayItems.cs:376",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:369 (SetSpriteAndShapeFromMod; Textures/Items/wanted_youda_item.png 32x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_rage_guide",
+      "aliases": [],
+      "name": "暴躁症辨别指南",
+      "mod": "disaster_day",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/rage_guide_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "上层军人留下的指南，上面印着灯塔的徽章和防疫专线。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:389",
+        "price": "declared:DisasterDayItems.cs:391",
+        "icon": "declared:DisasterDayItems.cs:388 (sprite \"rage_guide_item\")",
+        "description": "declared:DisasterDayItems.cs:390",
+        "categories": "declared:DisasterDayItems.cs:393",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:388 (SetSpriteAndShapeFromMod; Textures/Items/rage_guide_item.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_unknown_blood",
+      "aliases": [],
+      "name": "不知名的血液",
+      "mod": "disaster_day",
+      "price": 650,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/disaster_day/unknown_blood.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM",
+        "DISASTERDAY_CONTROLLED"
+      ],
+      "tags": [],
+      "description": "包装跟一般的蓝血很像，但更透亮，有种更纯净的感觉。跟外观看起来不同，摸起来就像温热的暖宝宝。这应该是非常高级的医疗用品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:454",
+        "price": "declared:DisasterDayItems.cs:456",
+        "icon": "declared:DisasterDayItems.cs:453 (sprite \"unknown_blood\")",
+        "description": "declared:DisasterDayItems.cs:455",
+        "categories": "declared:DisasterDayItems.cs:457, DisasterDayItems.cs:458, DisasterDayItems.cs:459",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:453 (SetSpriteAndShapeFromMod; Textures/Items/unknown_blood.png 32x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_slip_right",
+      "aliases": [],
+      "name": "灯塔通知单",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/lighthouse_slip_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "灯塔防疫中心寄来的通知单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:468",
+        "price": "declared:DisasterDayItems.cs:470",
+        "icon": "declared:DisasterDayItems.cs:467 (sprite \"lighthouse_slip_item\")",
+        "description": "declared:DisasterDayItems.cs:469",
+        "categories": "declared:DisasterDayItems.cs:473",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:467 (SetSpriteAndShapeFromMod; Textures/Items/lighthouse_slip_item.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_slip_wrong",
+      "aliases": [],
+      "name": "灯塔通知单",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/lighthouse_slip_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "灯塔防疫中心寄来的通知单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:468",
+        "price": "declared:DisasterDayItems.cs:470",
+        "icon": "declared:DisasterDayItems.cs:467 (sprite \"lighthouse_slip_item\")",
+        "description": "declared:DisasterDayItems.cs:469",
+        "categories": "declared:DisasterDayItems.cs:473",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:467 (SetSpriteAndShapeFromMod; Textures/Items/lighthouse_slip_item.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_slip_cold",
+      "aliases": [],
+      "name": "灯塔通知单",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/lighthouse_slip_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "灯塔防疫中心寄来的通知单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:468",
+        "price": "declared:DisasterDayItems.cs:470",
+        "icon": "declared:DisasterDayItems.cs:467 (sprite \"lighthouse_slip_item\")",
+        "description": "declared:DisasterDayItems.cs:469",
+        "categories": "declared:DisasterDayItems.cs:473",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:467 (SetSpriteAndShapeFromMod; Textures/Items/lighthouse_slip_item.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_slip_station",
+      "aliases": [],
+      "name": "灯塔通知单",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/lighthouse_slip_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "灯塔防疫中心寄来的通知单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:468",
+        "price": "declared:DisasterDayItems.cs:470",
+        "icon": "declared:DisasterDayItems.cs:467 (sprite \"lighthouse_slip_item\")",
+        "description": "declared:DisasterDayItems.cs:469",
+        "categories": "declared:DisasterDayItems.cs:473",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:467 (SetSpriteAndShapeFromMod; Textures/Items/lighthouse_slip_item.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_box",
+      "aliases": [],
+      "name": "灯塔二级样本箱",
+      "mod": "disaster_day",
+      "price": 1,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/disaster_day/lighthouse_box.png",
+      "categories": [
+        "DISASTERDAY_UNKNOWN"
+      ],
+      "tags": [],
+      "description": "看起来也是灯塔的箱子，但颜色和封条都跟其他箱子不一样。箱子的缝隙散着光芒，感觉里面的东西非常特别。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:185",
+        "price": "declared:DisasterDayItems.cs:187",
+        "icon": "declared:DisasterDayItems.cs:184 (sprite \"lighthouse_box\")",
+        "description": "declared:DisasterDayItems.cs:186",
+        "categories": "declared:DisasterDayItems.cs:188",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:184 (SetSpriteAndShapeFromMod; Textures/Items/lighthouse_box.png 96x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lighthouse_med_box",
+      "aliases": [],
+      "name": "灯塔通用医疗箱",
+      "mod": "disaster_day",
+      "price": 200,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/disaster_day/white_med_box_u.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "灯塔配发的通用医疗箱，用来存放和运送医疗用品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:202",
+        "price": "declared:DisasterDayItems.cs:204",
+        "icon": "declared:DisasterDayItems.cs:201 (sprite \"white_med_box_u\")",
+        "description": "declared:DisasterDayItems.cs:203",
+        "categories": "declared:DisasterDayItems.cs:205",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:201 (SetSpriteAndShapeFromMod; Textures/Items/white_med_box_u.png 96x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_asimov",
+      "aliases": [],
+      "name": "实验用阿斯莫夫",
+      "mod": "disaster_day",
+      "price": 350,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/disaster_day/asimov_injector.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "看上面的标示似乎是对暴躁症患者有用的药品，但还在实验阶段，不知道是不是真的有效果。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:227",
+        "price": "declared:DisasterDayItems.cs:229",
+        "icon": "declared:DisasterDayItems.cs:226 (sprite \"asimov_injector\")",
+        "description": "declared:DisasterDayItems.cs:228",
+        "categories": "declared:DisasterDayItems.cs:234",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:226 (SetSpriteAndShapeFromMod; Textures/Items/asimov_injector.png 64x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_serpico_note",
+      "aliases": [],
+      "name": "塞尔皮科的纸条",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/serpico_note.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "潦草的铅笔字：「东区旧仓库。灯塔过几天会来带人，在那之前离开。」交给信得过的人。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:321",
+        "price": "declared:DisasterDayItems.cs:323",
+        "icon": "declared:DisasterDayItems.cs:320 (sprite \"serpico_note\")",
+        "description": "declared:DisasterDayItems.cs:322",
+        "categories": "declared:DisasterDayItems.cs:325",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:320 (SetSpriteAndShapeFromMod; Textures/Items/serpico_note.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_aurora_notes",
+      "aliases": [],
+      "name": "奥罗拉的看诊笔记",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/disaster_day/aurora_notes.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "破旧的笔记本，字写得很小。记着每个病人的名字、哪天发病、打过什么药、什么时候变得更糟。最后几页画了好几个圈：「狂暴三例：让他们一直睡着，每天少量蓝针，不满一支 → 第七天醒来，退回第二阶段。三人皆同。」",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:139 (参数) + DisasterDayItems.cs:357 (模板)",
+        "price": "declared:DisasterDayItems.cs:359",
+        "icon": "declared:DisasterDayItems.cs:356 (sprite \"aurora_notes\")",
+        "description": "declared:DisasterDayItems.cs:139 (参数) + DisasterDayItems.cs:358 (模板)",
+        "categories": "declared:DisasterDayItems.cs:361",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:356 (SetSpriteAndShapeFromMod; Textures/Items/aurora_notes.png 32x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_youda_note",
+      "aliases": [],
+      "name": "尤大的纸条",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/youda_note.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "「完成版做出来了，但材料只够做很少的量。上面决定全部留给上层，下层一支都不会发。所以我带着样品和配方走了。」\n——尤",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:140 (参数) + DisasterDayItems.cs:357 (模板)",
+        "price": "declared:DisasterDayItems.cs:359",
+        "icon": "declared:DisasterDayItems.cs:356 (sprite \"youda_note\")",
+        "description": "declared:DisasterDayItems.cs:140 (参数) + DisasterDayItems.cs:358 (模板)",
+        "categories": "declared:DisasterDayItems.cs:361",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:356 (SetSpriteAndShapeFromMod; Textures/Items/youda_note.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_youda_card",
+      "aliases": [],
+      "name": "尤大的识别卡",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/youda_id_card.png",
+      "categories": [],
+      "tags": [],
+      "description": "灯塔研究部的识别卡，照片是尤大。跟那个蓝箱子是一套的，但光有卡打不开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:256",
+        "price": "declared:DisasterDayItems.cs:258",
+        "icon": "declared:DisasterDayItems.cs:255 (sprite \"youda_id_card\")",
+        "description": "declared:DisasterDayItems.cs:257",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:255 (SetSpriteAndShapeFromMod; Textures/Items/youda_id_card.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_asimov_final",
+      "aliases": [],
+      "name": "阿斯莫夫（完成版）",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/disaster_day/asimov_final.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "尤大从灯塔带出来的完成版阿斯莫夫。能让第一、第二阶段的病人康复。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:245 (在 CreateAsimov 的基础上改名)",
+        "price": "declared:DisasterDayItems.cs:247",
+        "icon": "declared:DisasterDayItems.cs:244 (sprite \"asimov_final\")",
+        "description": "declared:DisasterDayItems.cs:246 (在 CreateAsimov 的基础上改名)",
+        "categories": "declared:DisasterDayItems.cs:234 (CreateAsimov(...) 继承)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:244 (SetSpriteAndShapeFromMod; Textures/Items/asimov_final.png 64x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_blue_needle",
+      "aliases": [],
+      "name": "蓝针",
+      "mod": "disaster_day",
+      "price": 900,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/disaster_day/blue_needle.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "黑市上的人都说，打一针伤口很快就会好，整个人也会很有精神。针筒里的液体是很淡的蓝色，好像在微微发光。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:436",
+        "price": "declared:DisasterDayItems.cs:438",
+        "icon": "declared:DisasterDayItems.cs:435 (sprite \"blue_needle\")",
+        "description": "declared:DisasterDayItems.cs:437",
+        "categories": "declared:DisasterDayItems.cs:443, DisasterDayItems.cs:444",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:435 (SetSpriteAndShapeFromMod; Textures/Items/blue_needle.png 64x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_mania_guide",
+      "aliases": [],
+      "name": "狂躁症辨别指南",
+      "mod": "disaster_day",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/mania_guide_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "姜智安给的新版指南，上面多了狂躁症的辨别方式。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:144 (参数) + DisasterDayItems.cs:415 (模板)",
+        "price": "declared:DisasterDayItems.cs:417",
+        "icon": "declared:DisasterDayItems.cs:414 (sprite \"mania_guide_item\")",
+        "description": "declared:DisasterDayItems.cs:144 (参数) + DisasterDayItems.cs:416 (模板)",
+        "categories": "declared:DisasterDayItems.cs:419",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:414 (SetSpriteAndShapeFromMod; Textures/Items/mania_guide_item.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_berserk_guide",
+      "aliases": [],
+      "name": "狂暴症辨别指南",
+      "mod": "disaster_day",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/berserk_guide_item.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "灯塔军人留下的指南，上面印着狂暴症的辨别方式。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:145 (参数) + DisasterDayItems.cs:415 (模板)",
+        "price": "declared:DisasterDayItems.cs:417",
+        "icon": "declared:DisasterDayItems.cs:414 (sprite \"berserk_guide_item\")",
+        "description": "declared:DisasterDayItems.cs:145 (参数) + DisasterDayItems.cs:416 (模板)",
+        "categories": "declared:DisasterDayItems.cs:419",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:414 (SetSpriteAndShapeFromMod; Textures/Items/berserk_guide_item.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_kyoho_wine",
+      "aliases": [],
+      "name": "巨峰葡萄酒",
+      "mod": "disaster_day",
+      "price": 3000,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/disaster_day/kyoho_wine.png",
+      "categories": [
+        "LUXURY_ITEM",
+        "ALCOHOL"
+      ],
+      "tags": [],
+      "description": "其他空间站的最高级奢侈品酒类，对上层区的人来说也是难得一见的珍品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:334",
+        "price": "declared:DisasterDayItems.cs:336",
+        "icon": "declared:DisasterDayItems.cs:333 (sprite \"kyoho_wine\")",
+        "description": "declared:DisasterDayItems.cs:335",
+        "categories": "declared:DisasterDayItems.cs:337, DisasterDayItems.cs:338",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:333 (SetSpriteAndShapeFromMod; Textures/Items/kyoho_wine.png 16x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_jiang_chocolate",
+      "aliases": [],
+      "name": "没见过的巧克力",
+      "mod": "disaster_day",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/jiang_chocolate.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "包装蛮特别的，没见过这种东西。打开来，里面是一块造型有点丑、但蛮可爱的巧克力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:346",
+        "price": "declared:DisasterDayItems.cs:348",
+        "icon": "declared:DisasterDayItems.cs:345 (sprite \"jiang_chocolate\")",
+        "description": "declared:DisasterDayItems.cs:347",
+        "categories": "declared:DisasterDayItems.cs:349",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:345 (SetSpriteAndShapeFromMod; Textures/Items/jiang_chocolate.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_eod_bomb",
+      "aliases": [],
+      "name": "军用炸药",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/disaster_day/eod_bomb.png",
+      "categories": [
+        "WEAPON",
+        "MUNITION"
+      ],
+      "tags": [],
+      "description": "军方制式的炸药，红灯一闪一闪地倒数着。拆不掉。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:308",
+        "price": "declared:DisasterDayItems.cs:310",
+        "icon": "declared:DisasterDayItems.cs:307 (sprite \"eod_bomb\")",
+        "description": "declared:DisasterDayItems.cs:309",
+        "categories": "declared:DisasterDayItems.cs:312, DisasterDayItems.cs:313",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:307 (SetSpriteAndShapeFromMod; Textures/Items/eod_bomb.png 48x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_jiang_gift",
+      "aliases": [],
+      "name": "姜智安的谢礼",
+      "mod": "disaster_day",
+      "price": 100,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/disaster_day/jiang_gift_box.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "白蓝色的箱子，皮带扣得很紧，不过没有上锁，可以直接打开。里面塞满了吃的。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:216",
+        "price": "declared:DisasterDayItems.cs:218",
+        "icon": "declared:DisasterDayItems.cs:215 (sprite \"jiang_gift_box\")",
+        "description": "declared:DisasterDayItems.cs:217",
+        "categories": "declared:DisasterDayItems.cs:219",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:215 (SetSpriteAndShapeFromMod; Textures/Items/jiang_gift_box.png 96x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_shen_letter",
+      "aliases": [],
+      "name": "沈主任的信",
+      "mod": "disaster_day",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/disaster_day/shen_letter.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "「老板：这次谢谢你的帮忙。智安不出意外会带东西给你，就当作是我一起送的。最后——那孩子挺喜欢你的。你也老大不小了，可以考虑一下。至少她做研究的时候，是个认真的人。\n\n另外，箱子里那块巧克力是她自己做的。挺丑的，呵呵。」\n——沈",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:150 (参数) + DisasterDayItems.cs:357 (模板)",
+        "price": "declared:DisasterDayItems.cs:359",
+        "icon": "declared:DisasterDayItems.cs:356 (sprite \"shen_letter\")",
+        "description": "declared:DisasterDayItems.cs:150 (参数) + DisasterDayItems.cs:358 (模板)",
+        "categories": "declared:DisasterDayItems.cs:361",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:356 (SetSpriteAndShapeFromMod; Textures/Items/shen_letter.png 32x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lh_antibiotic",
+      "aliases": [],
+      "name": "灯塔强效药",
+      "mod": "disaster_day",
+      "price": 120,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/disaster_day/lh_pill.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM",
+        "DISASTERDAY_CONTROLLED"
+      ],
+      "tags": [],
+      "description": "灯塔内部配发的强效药，药片上印着灯塔的标志。听说一颗就能让烧了好几天的人隔天下床，原本只发给灯塔的人。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:151 (参数) + DisasterDayItems.cs:273 (模板) (克隆原版 phagimycin_pill)",
+        "price": "declared:DisasterDayItems.cs:151 (value 参数) + DisasterDayItems.cs:276",
+        "icon": "declared:DisasterDayItems.cs:151 (sprite 参数) + DisasterDayItems.cs:272",
+        "description": "declared:DisasterDayItems.cs:151 (参数) + DisasterDayItems.cs:274 (模板) (克隆原版 phagimycin_pill)",
+        "flavor": "declared:DisasterDayItems.cs:275 (显式空串)",
+        "categories": "declared:DisasterDayItems.cs:151 (types 参数) + DisasterDayItems.cs:278",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:272 (SetSpriteAndShapeFromMod; Textures/Items/lh_pill.png 16x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lh_bandage",
+      "aliases": [],
+      "name": "灯塔水母皮",
+      "mod": "disaster_day",
+      "price": 450,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/disaster_day/lh_bandage.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM",
+        "DISASTERDAY_CONTROLLED"
+      ],
+      "tags": [],
+      "description": "用灯塔养的水母皮做成的敷料，贴上伤口后会慢慢收紧、把血止住。灯塔外勤队伍随身带着，在下层几乎看不到。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:152 (参数) + DisasterDayItems.cs:273 (模板) (克隆原版 hemostatic_bandage_item)",
+        "price": "declared:DisasterDayItems.cs:152 (value 参数) + DisasterDayItems.cs:276",
+        "icon": "declared:DisasterDayItems.cs:152 (sprite 参数) + DisasterDayItems.cs:272",
+        "description": "declared:DisasterDayItems.cs:152 (参数) + DisasterDayItems.cs:274 (模板) (克隆原版 hemostatic_bandage_item)",
+        "flavor": "declared:DisasterDayItems.cs:275 (显式空串)",
+        "categories": "declared:DisasterDayItems.cs:152 (types 参数) + DisasterDayItems.cs:278",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:272 (SetSpriteAndShapeFromMod; Textures/Items/lh_bandage.png 16x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "disasterday_lh_water_ration",
+      "aliases": [],
+      "name": "灯塔纯水配给",
+      "mod": "disaster_day",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/disaster_day/lh_water_ration.png",
+      "categories": [
+        "WATER_RATION",
+        "LUXURY_ITEM",
+        "DISASTERDAY_CONTROLLED"
+      ],
+      "tags": [],
+      "description": "灯塔自己净化的纯水配给券，上面印着一滴清透的水珠。在连自来水都带着锈味的下层，这张比钱还好用。可倒入液体容器中，转化为750毫升的纯水。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:DisasterDayItems.cs:153 (参数) + DisasterDayItems.cs:273 (模板) (克隆原版 water_ration)",
+        "price": "declared:DisasterDayItems.cs:153 (value 参数) + DisasterDayItems.cs:276",
+        "icon": "declared:DisasterDayItems.cs:153 (sprite 参数) + DisasterDayItems.cs:272",
+        "description": "declared:DisasterDayItems.cs:153 (参数) + DisasterDayItems.cs:274 (模板) (克隆原版 water_ration)",
+        "flavor": "declared:DisasterDayItems.cs:275 (显式空串)",
+        "categories": "declared:DisasterDayItems.cs:153 (types 参数) + DisasterDayItems.cs:278",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DisasterDayItems.cs:272 (SetSpriteAndShapeFromMod; Textures/Items/lh_water_ration.png 32x32px, 每格 16px)"
+      }
+    }
+  ]
+}

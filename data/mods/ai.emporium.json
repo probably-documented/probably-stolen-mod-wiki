@@ -1,0 +1,1148 @@
+{
+  "id": "ai.emporium",
+  "name": "AI 商栈：可能是熟客",
+  "version": "1.3.81",
+  "author": "Yuike",
+  "prerequisites": [],
+  "description": "新增 DeepSeek 第一章“留着灯的房间”：匿名礼物、家中探索、六幕剧情、四种结局和住房升级。新增 15 位 AI 拟人访客：Claude 请你估价，Grok 拍改枪订单，千问只收没见过的货，豆包边砍价边念客服话术。每人独立立绘、台词、预算与收购偏好，按大类收货；首次见面会递名片，拨名片上的号码可以约人上门。交易照常累加原版派系声望，不需要开新档。模组管理中的齿轮可调每位访客的开关、出现概率、预算、带货数量和货单。",
+  "itemCount": 36,
+  "items": [
+    {
+      "id": "ai_card_claude",
+      "aliases": [],
+      "name": "Claude 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_claude.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "印在厚卡纸上的上层区信托所名片。持卡人登门发起鉴定委托，拨打号码可预约上门。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2 (book.card_claude.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_claude.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_claude.png (AiAssets 注册进 Sprites 的 card_claude)",
+        "description": "declared:Localization/zh.csv:1 (book.card_claude.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_claude.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_deepseek",
+      "aliases": [],
+      "name": "DeepSeek 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_deepseek.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "手写电话号码的便签卡，角落画着一尾蓝色小鲸鱼。平时来采购食品和日用。买下隔壁产业房后，同住时她会带补给来探班，边界室友则会带货来换饮水或日用品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:6 (book.card_deepseek.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_deepseek.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_deepseek.png (AiAssets 注册进 Sprites 的 card_deepseek)",
+        "description": "declared:Localization/zh.csv:5 (book.card_deepseek.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_deepseek.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_doubao",
+      "aliases": [],
+      "name": "豆包 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_doubao.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "下层区补给站采购员的联络卡。出售日用品和食品，收购药品与工具。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:10 (book.card_doubao.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_doubao.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_doubao.png (AiAssets 注册进 Sprites 的 card_doubao)",
+        "description": "declared:Localization/zh.csv:9 (book.card_doubao.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_doubao.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_gemini",
+      "aliases": [],
+      "name": "Gemini 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_gemini.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "烫金边的免税区私人名片。出售奢侈品、零食与加工食品，收购通行卡、补给箱和工具；预约需按她的规矩拨号。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:14 (book.card_gemini.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_gemini.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_gemini.png (AiAssets 注册进 Sprites 的 card_gemini)",
+        "description": "declared:Localization/zh.csv:13 (book.card_gemini.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_gemini.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_glm",
+      "aliases": [],
+      "name": "GLM 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_glm.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "上层区实验室值班员的名片，边角沾着一点试剂印。出售医药、麻醉品与化学物资，收购食物、日用品和工具。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:18 (book.card_glm.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_glm.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_glm.png (AiAssets 注册进 Sprites 的 card_glm)",
+        "description": "declared:Localization/zh.csv:17 (book.card_glm.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_glm.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_gpt",
+      "aliases": [],
+      "name": "GPT 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_gpt.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "上层区企业的标准商务名片。出售能量电池、耗材与少量扩容套件；全款买下店铺或还清房贷后，默认货单每次另含一件原版超科技，占用原有带货名额。收购奢侈品、通行卡和零食。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:22 (book.card_gpt.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_gpt.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_gpt.png (AiAssets 注册进 Sprites 的 card_gpt)",
+        "description": "declared:Localization/zh.csv:21 (book.card_gpt.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_gpt.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_grok",
+      "aliases": [],
+      "name": "Grok 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_grok.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "黑市熟客留下的联络黑卡。收购奢侈品、零食、枪械、弹药与违禁品；取得武器许可证后可致电预约改枪订单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:26 (book.card_grok.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_grok.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_grok.png (AiAssets 注册进 Sprites 的 card_grok)",
+        "description": "declared:Localization/zh.csv:25 (book.card_grok.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_grok.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_hunyuan",
+      "aliases": [],
+      "name": "混元 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_hunyuan.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "印着茶楼纹样的折角名片。出售彩票与刮刮卡，偶带物资箱和钥匙卡；收购奢侈品、药物与武器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:30 (book.card_hunyuan.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_hunyuan.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_hunyuan.png (AiAssets 注册进 Sprites 的 card_hunyuan)",
+        "description": "declared:Localization/zh.csv:29 (book.card_hunyuan.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_hunyuan.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_kimi",
+      "aliases": [],
+      "name": "Kimi 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_kimi.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "夹书签用的素白名片，来自上层区图书馆。出售酒水与旧磁带，收购奢侈品、通行卡和材料（拒收磁带）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:34 (book.card_kimi.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_kimi.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_kimi.png (AiAssets 注册进 Sprites 的 card_kimi)",
+        "description": "declared:Localization/zh.csv:33 (book.card_kimi.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_kimi.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_llama",
+      "aliases": [],
+      "name": "Llama 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_llama.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "用旧包装纸裁成的联络卡。革命军后勤人员，带废品和材料来换取食物、饮水与饮料。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:38 (book.card_llama.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_llama.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_llama.png (AiAssets 注册进 Sprites 的 card_llama)",
+        "description": "declared:Localization/zh.csv:37 (book.card_llama.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_llama.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_mimo",
+      "aliases": [],
+      "name": "MiMo 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_mimo.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "背面记满元件参数的方格纸名片。出售一次性电池、解序器芯片、模块与材料，收购工具和药品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:42 (book.card_mimo.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_mimo.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_mimo.png (AiAssets 注册进 Sprites 的 card_mimo)",
+        "description": "declared:Localization/zh.csv:41 (book.card_mimo.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_mimo.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_minimax",
+      "aliases": [],
+      "name": "MiniMax 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_minimax.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "印着便携摄像机图标的联络卡。出售各类工具，收购食品、药品与饮水。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:46 (book.card_minimax.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_minimax.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_minimax.png (AiAssets 注册进 Sprites 的 card_minimax)",
+        "description": "declared:Localization/zh.csv:45 (book.card_minimax.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_minimax.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_mistral",
+      "aliases": [],
+      "name": "Mistral 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_mistral.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "带淡淡酒香的压纹名片，来自上层区酒窖侍酒师。出售酒水与加工食品，收购零食、加工食品和奢侈品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:50 (book.card_mistral.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_mistral.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_mistral.png (AiAssets 注册进 Sprites 的 card_mistral)",
+        "description": "declared:Localization/zh.csv:49 (book.card_mistral.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_mistral.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_qwen",
+      "aliases": [],
+      "name": "千问 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_qwen.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "印制考究的私人采购名片。出售日用精品、香水与净水用品；收购奢侈品、书籍和酒水，同款物品只收一次。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:54 (book.card_qwen.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_qwen.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_qwen.png (AiAssets 注册进 Sprites 的 card_qwen)",
+        "description": "declared:Localization/zh.csv:53 (book.card_qwen.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_qwen.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_card_seed",
+      "aliases": [],
+      "name": "Seed 的名片",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/card_seed.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "社区菜园育种员的名片，纸面压着细碎叶脉。成批出售各类作物种子，收购食物、日用品与药品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:58 (book.card_seed.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.card_seed.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "declared:AiEmporium.Textures.Items.card_seed.png (AiAssets 注册进 Sprites 的 card_seed)",
+        "description": "declared:Localization/zh.csv:57 (book.card_seed.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium.Textures.Items.card_seed.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "ai_trade_guide",
+      "aliases": [],
+      "name": "来客交易对照表",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "GLM 整理的手写备忘册，记录了十五位常客各自的收购偏好与带货种类。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:79 (book.trade_guide.item.name via PaperBookRegistry.CreateItem)",
+        "price": "declared:AiEmporium.Books.trade_guide.json (item.value) + PaperBookRegistry.cs:705",
+        "icon": "vanilla-sprite:Items/items_misc/manual1",
+        "description": "declared:Localization/zh.csv:78 (book.trade_guide.item.description via PaperBookRegistry.CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_glm_card_folio",
+      "aliases": [],
+      "name": "GLM 的名片夹",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/ai.emporium/glm_card_folio.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "深紫封皮的多格名片册，提供 10×10 格收纳空间，用于存放名片与各类文档，也可放入档案箱。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1880 (AiEmporium/GlmFolio.cs:111)",
+        "price": "declared:AiEmporium/GlmFolio.cs:118 (obj.unitValue = 0L)",
+        "icon": "declared:AiEmporium/GlmFolio.cs:110 (嵌入贴图 AiEmporium.Textures.Items.glm_card_folio.png)",
+        "description": "declared:Localization/zh.csv:1876 (AiEmporium/GlmFolio.cs:112)",
+        "categories": "declared:AiEmporium/GlmFolio.cs:113",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium/GlmFolio.cs:110 (SetDataFill(2, 4), 宽在前)"
+      }
+    },
+    {
+      "id": "ai_deepseek_home_key",
+      "aliases": [],
+      "name": "留着灯的房间 · 钥匙",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/ai.emporium/I01.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "挂着蓝色鲸尾挂件的黄铜房间钥匙。地址在配给站往里、第三个路口右转。\n不同日到访满两次，离开或留宿时听完 DeepSeek 的邀请，即可在夜间地点返程时选择顺路回家。在夜店买完可直接点「返回」。有议价或待确认的交易时，请先完成或取消。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1873 (AiEmporium/DeepSeekItems.cs:29)",
+        "price": "declared:AiEmporium/DeepSeekItems.cs:37",
+        "icon": "declared:AiEmporium/DeepSeekItems.cs:24 (嵌入贴图 AiEmporium.DeepSeek.I01.png)",
+        "description": "declared:Localization/zh.csv:1872 (AiEmporium/DeepSeekItems.cs:30)",
+        "categories": "declared:AiEmporium/DeepSeekItems.cs:35",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium/DeepSeekItems.cs:28 (SetDataFill(2, 1), 宽在前)"
+      }
+    },
+    {
+      "id": "ai_deepseek_bento",
+      "aliases": [],
+      "name": "DeepSeek 的便当",
+      "mod": "ai.emporium",
+      "price": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/ai.emporium/I02.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD"
+      ],
+      "tags": [],
+      "description": "热乎乎的饭菜。她特意包好了。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1871 (AiEmporium/DeepSeekItems.cs:55)",
+        "price": "declared:AiEmporium/DeepSeekItems.cs:61 (upgraded ? 25 : 12)",
+        "icon": "declared:AiEmporium/DeepSeekItems.cs:50 (key = \"I02\", 嵌入贴图 AiEmporium.DeepSeek.I02.png)",
+        "description": "declared:Localization/zh.csv:1870 (AiEmporium/DeepSeekItems.cs:56)",
+        "categories": "declared:AiEmporium/DeepSeekItems.cs:57,58",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium/DeepSeekItems.cs:54 (SetDataFill(2, 2), 宽在前)"
+      }
+    },
+    {
+      "id": "ai_deepseek_home_meal",
+      "aliases": [],
+      "name": "DeepSeek 的家常菜",
+      "mod": "ai.emporium",
+      "price": 25,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/ai.emporium/I03.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD"
+      ],
+      "tags": [],
+      "description": "热乎乎的一份家常饭菜。吃下后缓解一天烟、酒和药物的成瘾不适。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1875 (AiEmporium/DeepSeekItems.cs:55)",
+        "price": "declared:AiEmporium/DeepSeekItems.cs:61 (upgraded ? 25 : 12)",
+        "icon": "declared:AiEmporium/DeepSeekItems.cs:50 (key = \"I03\", 嵌入贴图 AiEmporium.DeepSeek.I03.png)",
+        "description": "declared:Localization/zh.csv:1874 (AiEmporium/DeepSeekItems.cs:56)",
+        "categories": "declared:AiEmporium/DeepSeekItems.cs:57,58",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AiEmporium/DeepSeekItems.cs:54 (SetDataFill(2, 2), 宽在前)"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_rain_on_brick",
+      "aliases": [],
+      "name": "音乐磁带 - rain on brick （完好）",
+      "mod": "ai.emporium",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Katana ZERO · rain on brick",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette5",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_rain_on_brick_damaged",
+      "aliases": [],
+      "name": "音乐磁带 - rain on brick （受损）",
+      "mod": "ai.emporium",
+      "price": 70,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Katana ZERO · rain on brick",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette5",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_rain_on_brick_corrupted",
+      "aliases": [],
+      "name": "音乐磁带 - rain on brick （损坏）",
+      "mod": "ai.emporium",
+      "price": 35,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Katana ZERO · rain on brick",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette5",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_my_blue_sky_home",
+      "aliases": [],
+      "name": "音乐磁带 - My Blue Sky Home （完好）",
+      "mod": "ai.emporium",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Purple Magic · My Blue Sky Home",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette8",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_my_blue_sky_home_damaged",
+      "aliases": [],
+      "name": "音乐磁带 - My Blue Sky Home （受损）",
+      "mod": "ai.emporium",
+      "price": 70,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Purple Magic · My Blue Sky Home",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette8",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_my_blue_sky_home_corrupted",
+      "aliases": [],
+      "name": "音乐磁带 - My Blue Sky Home （损坏）",
+      "mod": "ai.emporium",
+      "price": 35,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Purple Magic · My Blue Sky Home",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette8",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_bleeding",
+      "aliases": [],
+      "name": "音乐磁带 - Bleeding （完好）",
+      "mod": "ai.emporium",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Bleeding",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette6",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_bleeding_damaged",
+      "aliases": [],
+      "name": "音乐磁带 - Bleeding （受损）",
+      "mod": "ai.emporium",
+      "price": 70,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Bleeding",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette6",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_bleeding_corrupted",
+      "aliases": [],
+      "name": "音乐磁带 - Bleeding （损坏）",
+      "mod": "ai.emporium",
+      "price": 35,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Bleeding",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette6",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_daydream",
+      "aliases": [],
+      "name": "音乐磁带 - Daydream （完好）",
+      "mod": "ai.emporium",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Daydream",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette9",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_daydream_damaged",
+      "aliases": [],
+      "name": "音乐磁带 - Daydream （受损）",
+      "mod": "ai.emporium",
+      "price": 70,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Daydream",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette9",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_daydream_corrupted",
+      "aliases": [],
+      "name": "音乐磁带 - Daydream （损坏）",
+      "mod": "ai.emporium",
+      "price": 35,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · Daydream",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette9",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_the_song_of_ddl_midi",
+      "aliases": [],
+      "name": "音乐磁带 - The Song of DDL（midi版） （完好）",
+      "mod": "ai.emporium",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · The Song of DDL（midi版）",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette10",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_the_song_of_ddl_midi_damaged",
+      "aliases": [],
+      "name": "音乐磁带 - The Song of DDL（midi版） （受损）",
+      "mod": "ai.emporium",
+      "price": 70,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · The Song of DDL（midi版）",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette10",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_kimi_tape_the_song_of_ddl_midi_corrupted",
+      "aliases": [],
+      "name": "音乐磁带 - The Song of DDL（midi版） （损坏）",
+      "mod": "ai.emporium",
+      "price": 35,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "Splay · The Song of DDL（midi版）",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette10",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ai_ds_industry_1",
+      "aliases": [],
+      "name": "产业间储物",
+      "mod": "ai.emporium",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "241 个产业间储物容器只列第一件: 它们按同一模板生成, id 连续编号, 数值一致",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1502 (AiEmporium/DeepSeekConstruction.cs:4696)",
+        "price": "declared:AiEmporium/DeepSeekConstruction.cs:4697 (obj.unitValue = 0L)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

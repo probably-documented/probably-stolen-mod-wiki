@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_05'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '当 4 级烈酒喝：500 元是全名册 59 件饮品里最贵的一件，酒精 4 级与月港干邑、椰香朗姆、枫糖波本同档.'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:104, 108 + ProbableFoodPack/ItemCatalog.cs:2064-2066'
+  - type: 'showcase'
+    text: '品类多一条 LUXURY_ITEM，是 59 件饮品里唯一带奢侈品标签的；礼盒版因此比同强度的干邑、朗姆、枫糖波本贵出 120 到 362 元.'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:103-104 + ProbableFoodPack/ItemDef.cs:5-41'
+  - type: 'use'
+    text: '可冷藏：Chill=true；3x3 是全组唯一的方形大盒，AudioKind=0 落到 InitCartonBox，开盒是纸盒声而不是玻璃瓶声.'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:106-109, 112 + ProbableFoodPack/ItemCatalog.cs:2083-2098 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '顾玉京的 ext 酒池照样收它（ext_01 至 ext_12 算酒），每趟 3 件天花板下它和桂花酿、干邑抢名额.'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 57-59'
+  - type: 'mod'
+    text: '商贩 1% ext 分支里也有它，27 件等权，500 元的高价并不压低出现权重，SpawnWeight 只看 Weight 与酒精.'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:12-19 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '饮冰室（顾玉京）'
+    detail: 'ext_05 在顾玉京酒池里权重 1；她每趟摆 2-7 件、酒类至多 3 件；买入修正 -9，赠桂花糕后 -18，整摊走 8% 批发.(据 ProbableFoodPack/NpcStock.cs:24-29, 49-65 + ProbableFoodPack/NpcRuntime.cs:605-607 + ProbableFoodPack/NpcCakeState.cs:71-77)'
+    probability: '每个酒类名额约 5%'
+  - source: '普通食品商人的库存替换'
+    detail: '非农夫客户端的原生 FOOD/BREVAGE 报价命中 1% ext 分支后才抽；礼盒装的 LUXURY_ITEM 与 3x3 都不参与商贩权重.(据 ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/NpcOrdinaryPool.cs:12-19 + ProbableFoodPack/ItemDef.cs:43-53)'
+    probability: '约 0.02%'
+related:
+  - 'visual_probe_20261031_three.drink_ext_06'
+  - 'visual_probe_20261031_three.drink_ext_09'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价 500；占 3x3 格（全组最大）；可冷藏；AlcoholLevel=4；AudioKind=0（纸盒）；品类多 LUXURY_ITEM；定义未标退役，F9 的 Spawn 下有「Food / Federal Corn Barrel-Aged Bourbon · Gift Edition」入口；500 元为全名册饮品最高价. 名称与描述来自 zh.csv:199-200.(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:97-115 + ProbableFoodPack/ItemModule.cs:38-50)'
+---

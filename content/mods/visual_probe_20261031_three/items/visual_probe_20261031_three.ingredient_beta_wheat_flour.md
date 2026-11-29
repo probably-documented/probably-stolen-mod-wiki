@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.ingredient_beta_wheat_flour'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接吃: 热量 1000, 52 元; 类别是 FOOD + HOUSEHOLD_GOOD + TREAT, 可以吃, 但 2x2 的粉袋比同批的黄油块更占地方'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1947-1951, 2068-2071'
+  - type: 'use'
+    text: '冷藏: Chill=false, 冰箱补丁不会放行, 所以这袋粉只能常温存放; 与同批可冷藏的人造黄油块正好相反'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1952 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '康陶的食材位: 每趟先定 1 或 2 种食材(5 选), 面粉与黄油块、两款调味粉、营养果面粉同权; 描述里的「空间站厨房常备」没有对应补货机制'
+    source: '据 ProbableFoodPack/NpcStock.cs:9, 82-96 + ProbableFoodPack/NpcRuntime.cs:769'
+  - type: 'sell'
+    text: '商贩替换: 权重 12 是非扩展池的最高档(8 件并列), 比黄油块的 10 更容易被换出; 农夫客户的替换只排除营养果面粉, 面粉仍会出现在农夫货架上'
+    source: '据 ProbableFoodPack/ItemDef.cs:43-53 + ProbableFoodPack/VendorSpawning.cs:453-479, 458-461'
+sources:
+  - source: '康陶(康陶食品)带货'
+    detail: '食材池 5 件之一, 每趟抽 1-2 种, 整摊 4-6 件(低档 3-4 件); 买入修正 -15, 非桂花交易整摊 8% 批发(据 ProbableFoodPack/NpcStock.cs:9, 82-96 + ProbableFoodPack/NpcRuntime.cs:559-563, 605-607 + ProbableFoodPack/NpcWholesale.cs:165-172)'
+    probability: '每趟约 30%(先定 1 种或 2 种各半, 5 种等权)'
+  - source: '普通食品商人的库存替换'
+    detail: '单件、未装袋的原版 FOOD/BREVAGE 报价才触发, 件数配平通过后按权重抽; 12 是最高档, 农夫客户也换(只把营养果面粉排除在外)(据 ProbableFoodPack/VendorSpawning.cs:411-479, 458-461 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 1.64%(非扩展池权重合计 732.64, 这件占 12)'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / β-Wheat Flour」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.ingredient_allfoods_margarine'
+  - 'visual_probe_20261031_three.ingredient_nutrifruit_flour'
+  - 'visual_probe_20261031_three.ingredient_mala_seasoning'
+  - 'visual_probe_20261031_three.npc_card_cheng'
+notes: '价格 52, 占 2x2 格, 热量 1000, 非罐头非肉类, 商贩池权重 12; Chill=false, IsDrink=false, AudioKind=0(纸盒音); 定义没有 Retired 字段, 按默认值算未退役. 名称与描述来自 zh.csv:183-184. 五件食材里它价位居中: 比人造黄油块贵 14、比营养果面粉贵 7, 比轨道厨房综合调味粉便宜 23; β 前缀与 β-谷物奶茶、β-薰衣草真牛奶茶同主题, 但 mod 里没有用这袋粉制作它们的配方(据 ProbableFoodPack/ItemCatalog.cs:1939-1955).'
+---

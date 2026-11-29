@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.ingredient_allfoods_margarine'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接吃: 热量 1400, 是本批十件里最高的一件; 类别虽带 HOUSEHOLD_GOOD, 同时也有 FOOD 与 TREAT, 按普通食品初始化, 可以当口粮啃'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1964-1969, 2068-2071'
+  - type: 'use'
+    text: '冷藏: Chill=true, 是本批两件配料里唯一能进冰箱的; 读档后 RestoreSnackTypeAfterLoad 会重新补上 TREAT 并把三个类型逐项重设, 不会因为存档丢类别'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1969 + ProbableFoodPack/ChillablePatch.cs:5-11 + ProbableFoodPack/ItemCatalog.cs:2102-2125'
+  - type: 'limit'
+    text: '康陶的食材位: 他每趟先定 1 或 2 种食材(5 种里洗牌取), 所以每趟必带食材但只覆盖 1-2 种; 想要黄油块得看这次正好抽中它'
+    source: '据 ProbableFoodPack/NpcStock.cs:9, 82-96, 107-128 + ProbableFoodPack/NpcRuntime.cs:769'
+  - type: 'sell'
+    text: '商贩替换: 权重 10, 属非扩展池里最常见的权重档, 可能被普通食品商或农夫换出来; 描述里的「煎烤或涂抹」没有配方支撑, 它不会进任何制作流程'
+    source: '据 ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53 + ProbableFoodPack/NpcStock.cs:109'
+sources:
+  - source: '康陶(康陶食品)带货'
+    detail: '食材池 5 件之一, 每趟至少抽 1 种、最多 2 种; 整摊 4-6 件(低档 3-4 件), 买入修正 -15, 非桂花的整摊交易再享 8% 批发(据 ProbableFoodPack/NpcStock.cs:9, 82-96 + ProbableFoodPack/NpcRuntime.cs:559-563, 605-607 + ProbableFoodPack/NpcWholesale.cs:165-172)'
+    probability: '每趟约 30%(先定 1 种或 2 种各半, 5 种等权)'
+  - source: '普通食品商人的库存替换'
+    detail: '顾客带来单件、未装袋的原版 FOOD/BREVAGE 时, 件数配平通过后在非扩展池里按权重抽; 这件权重 10, 与大多数食品同档, 农夫客户也不排除它(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 1.36%(非扩展池权重合计 732.64, 这件占 10)'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / All Foods Margarine Block」, 定义未标退役(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.ingredient_beta_wheat_flour'
+  - 'visual_probe_20261031_three.ingredient_nutrifruit_flour'
+  - 'visual_probe_20261031_three.ingredient_orbital_seasoning'
+  - 'visual_probe_20261031_three.npc_card_cheng'
+notes: '价格 38, 占 2x1 格, 热量 1400, 非罐头非肉类, 商贩池权重 10; Chill=true, IsDrink=false, AudioKind=0(纸盒音); 定义没有 Retired 字段, 按默认值算未退役. 名称与描述来自 zh.csv:185-186. 它是五件食材里唯一可冷藏的一件, 也是五件里最便宜的(38 元)且热量最高(1400 卡); mod 里没有任何以它为原料的配方(据 ProbableFoodPack/ItemCatalog.cs:1956-1972).'
+---

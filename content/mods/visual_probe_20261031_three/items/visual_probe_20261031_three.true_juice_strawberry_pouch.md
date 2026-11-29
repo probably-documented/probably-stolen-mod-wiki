@@ -1,0 +1,33 @@
+---
+item_id: 'visual_probe_20261031_three.true_juice_strawberry_pouch'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 450, 占 2×3 格, 品类 FOOD / BREVAGE / PROCESSED_FOOD / TREAT; 和另外三款果汁一样是 450 卡, 在非酒精饮品里仅次于 700 卡的奶昔'
+    source: '据 ItemCatalog.cs:1022-1033、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: Chill=true, 冰箱的 IsChillable 原本判 false 时由补丁按定义改成 true; IsDrink=true 但 Canned=false, 不按罐头初始化'
+    source: '据 ItemCatalog.cs:1029-1033、ChillablePatch.cs:5-11、ItemCatalog.cs:2070'
+  - type: 'sell'
+    text: '饮冰室上架: 四款果汁都在顾玉京的 10 种常用饮名单里; 一趟最多 4 件无酒精饮品且同种不重复, 草莓味不会与其余三种口味同时重复出现'
+    source: '据 NpcStock.cs:18,51-59、NpcRuntime.cs:767-799、NpcOptions.cs:25'
+  - type: 'mod'
+    text: '食物商贩换货: 权重 8, 与橙子、柠檬、葡萄三款同权; 换成 mod 物品时按各条 SpawnWeight 加权, 4 款果汁与可乐、气泡水在同一档'
+    source: '据 ItemCatalog.cs:1031、ItemDef.cs:43-53、NpcOrdinaryPool.cs:10-19、VendorSpawning.cs:467-479'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: 'YinDrinks 的 10 条里有这件; 默认档 60% 摆 2-4 件、40% 摆 5-7 件, 无酒精饮品计数上限 4, 所以理论上最多同时摆出四种口味各一袋(据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25)'
+    probability: '每趟 2-7 件, 无酒精单品出现率待补充'
+  - source: '食物商贩换货'
+    detail: '未退役且 SpawnWeight=8, 进普通换货池; 只有当顾客拿的是单件原版 FOOD/BREVAGE、且配平轮到 mod 件时才替换(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时), 抽中本件的比例待补充'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / “Real” Juice Strawberry Flavor」刷一件; 背包满时放不下的部分会被直接销毁(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.true_juice_orange_pouch'
+  - 'visual_probe_20261031_three.true_juice_lemon_pouch'
+  - 'visual_probe_20261031_three.true_juice_grape_pouch'
+  - 'visual_probe_20261031_three.13_allfoods_strawberry'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 18, 占 2×3 格(宽 2 × 高 3), 热量 450, 非罐头非肉类, 换货池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:95-96. 描述称包装上的草莓「每一批都处在最佳成熟期」, 但 ItemDef 没有批次或新鲜度字段, 不会随时间变化; 同为草莓味的全食品奶油杯卖 25 元、450 卡、占 2×2, 这袋便宜 7 元但多占一格(据 ItemCatalog.cs:1014-1034、ItemCatalog.cs:579-590).'
+---

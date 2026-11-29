@@ -1,0 +1,33 @@
+---
+item_id: 'visual_probe_20261031_three.true_juice_orange_pouch'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 450, 占 2×3 格, 品类 FOOD / BREVAGE / PROCESSED_FOOD / TREAT; 四款「真」果汁的热量、价格与占格完全相同, 只是名称、描述和贴图不同'
+    source: '据 ItemCatalog.cs:959-970、ItemCatalog.cs:2064-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true 所以能进冰箱; Canned=false 且 AudioKind=0, 建物品时走 InitCartonBox, 拿起放下是纸盒声, 不是易拉罐'
+    source: '据 ItemCatalog.cs:964-970、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '饮冰室上架: 顾玉京的 10 种常用饮里有这一款; 每次到访摆 2-7 件, 其中无酒精饮品最多 4 件且同种不重复, 所以四种果汁在同一趟里最多各出现一次'
+    source: '据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25'
+  - type: 'mod'
+    text: '食物商贩换货: 权重 8, 与气泡真水、多数可乐和另外三款果汁同权; 顾客拿原版单件饮料报价且轮到 mod 件时进入加权抽取'
+    source: '据 ItemCatalog.cs:968、ItemDef.cs:43-53、NpcOrdinaryPool.cs:10-19、VendorSpawning.cs:401-480'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: 'YinDrinks 的 10 条里有这件; 到访时按档位抽 2-7 件(默认档 60% 抽 2-4 件、40% 抽 5-7 件), 无酒精饮品单趟上限 4 件、同种不重复. 柜台摆不下的部分会被容量挡掉(据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25)'
+    probability: '每趟 2-7 件, 无酒精单品出现率待补充'
+  - source: '食物商贩换货'
+    detail: '未退役且 SpawnWeight=8, 进普通换货池; 与果汁同池的还有气泡水、可乐与合成奶咖等, 权重相同, 抽中哪件由加权随机决定(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时), 抽中本件的比例待补充'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / “Real” Juice Orange Flavor」刷一件; 未退役的条目才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.true_juice_lemon_pouch'
+  - 'visual_probe_20261031_three.true_juice_grape_pouch'
+  - 'visual_probe_20261031_three.true_juice_strawberry_pouch'
+  - 'visual_probe_20261031_three.real_water_sparkling'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 18, 占 2×3 格(宽 2 × 高 3), 热量 450, 非罐头非肉类, 换货池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:89-90. 与 18 元的气泡真水同价, 热量却是 450 对 0; 描述里的「阳光与果园」只是包装文案, ItemDef 没有产地或果汁含量字段(据 ItemCatalog.cs:951-971、ItemCatalog.cs:763-781).'
+---

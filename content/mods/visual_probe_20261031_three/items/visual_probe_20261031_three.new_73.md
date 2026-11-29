@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_73'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 350, 2×2 四格, 每格约 88 卡; 品类只有 FOOD / TREAT, 非罐头非肉类; 「油炸面圈、撒糖、淋糖霜」都只在描述里, 建物品时没有额外效果'
+    source: '据 ItemCatalog.cs:1486-1497、ItemCatalog.cs:2057-2071'
+  - type: 'use'
+    text: '权重是本批唯一的例外: Weight 9 而不是 10, SpawnWeight 因此只有 9, 在换货池里比同批其它九件低约一成; 摊位那套 ChengWeight 不看 Weight, 所以摆货不受影响'
+    source: '据 ItemCatalog.cs:1495、ItemDef.cs:43-53、NpcStock.cs:98-128'
+  - type: 'sell'
+    text: '康陶摊位的成品之一: 在 Cheng 名单第 22 位(小食与饮品段), 50 元, 2×2 四格, 属摊位上偏贵的甜点'
+    source: '据 ItemCatalog.cs:1486-1489、NpcStock.cs:15,82-128'
+  - type: 'limit'
+    text: '性价比: 50 元换 350 卡, 约 7 卡/元, 本批倒数第二, 只比电解质补给冻(6.6)高; 甜点定位, 买来是补糖不是补热量'
+    source: '据 ItemCatalog.cs:1486-1487、ItemDef.cs:43-53'
+sources:
+  - source: '康陶摊位摆货'
+    detail: 'Cheng 名单第 22 位, 摊位权重 1.0; 每次只抽 4~6 种成品, 名单后段的小食与甜点能不能上柜台看当次抽签, 同键最多 2 份(据 NpcStock.cs:15,98-128、NpcRuntime.cs:767-798)'
+  - source: '食物商贩换货'
+    detail: 'Weight 9 非酒, 换货池权重 9, 是本批唯一低于 10 的一件; 池子按 SpawnWeight 加权, 抽中概率略低于同批口粮(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53、BalancePolicy.cs:36-71)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Nutrient Paste-Filled Donut」刷一件; 这件没有退役标记(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.new_60'
+  - 'visual_probe_20261031_three.new_53'
+  - 'visual_probe_20261031_three.new_52'
+  - 'visual_probe_20261031_three.ingredient_allfoods_margarine'
+notes: '价格 50, 占 2×2 格(宽 2 × 高 2), 热量 350, 非罐头非肉类, 字面量权重 9; Chill=false, IsDrink=false, AudioKind=0. 它是这批里唯一 Weight 不为 10 的一件; 2×2 的小食在名册里还有 new_37(同为 350 卡), 它靠 50 元的定价把自己划到甜点档; 名称与描述来自 zh.csv:139-140(据 ItemCatalog.cs:1478-1498、ItemDef.cs:43-53).'
+---

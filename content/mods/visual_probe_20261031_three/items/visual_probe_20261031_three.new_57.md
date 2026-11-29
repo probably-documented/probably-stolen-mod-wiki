@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_57'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 650 塞进 2×1 两格, 每格 325 卡, 全名册仅次于全食品人造黄油块(700)和合成脂肪能量块(400); 品类 FOOD / PROCESSED_FOOD / TREAT, 非罐头非肉类'
+    source: '据 ItemCatalog.cs:1402-1413、ItemCatalog.cs:2070'
+  - type: 'sell'
+    text: '康陶摊位的成品之一: 在 Cheng 名单第 5 位, 26 元是本批最便宜的一件, 也是这条名单里价格最低的口粮之一'
+    source: '据 ItemCatalog.cs:1402、NpcStock.cs:13,82-128'
+  - type: 'use'
+    text: '「真空冷食」只是文案: Canned = false 且 AudioKind = 0, 拿起放下是纸盒音效; Chill = false, 冰箱的 IsChillable 补丁查完定义仍返回 false, 不占冷藏位'
+    source: '据 ItemCatalog.cs:1406-1411、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '性价比: 26 元换 650 卡, 约 25 卡/元, 在本批只低于合成脂肪能量块(28.6), 与殖民者应急餐罐同档'
+    source: '据 ItemCatalog.cs:1402-1403、ItemDef.cs:43-53'
+sources:
+  - source: '康陶摊位摆货'
+    detail: 'Cheng 名单第 5 位, 摊位权重 1.0, 只有 new_51 被压到 0.25; 康陶食品每次摆货抽 4~6 种成品, 同键最多 2 份, 26 元的低价位让它容易在补件阶段被重复抽到(据 NpcStock.cs:13,98-128、NpcRuntime.cs:767-798)'
+  - source: '食物商贩换货'
+    detail: 'Weight 10 非酒, 换货权重 10; 与摊位是两条独立通道, 换货只在顾客带原版食物报价时发生(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Vacuum-Packed Cold Meal Block」刷一件; 调试项按英文 fallback 名逐个注册(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.new_52'
+  - 'visual_probe_20261031_three.new_60'
+  - 'visual_probe_20261031_three.new_54'
+  - 'visual_probe_20261031_three.new_50'
+notes: '价格 26, 占 2×1 格(宽 2 × 高 1), 热量 650, 非罐头非肉类, 商贩池权重 10; Chill=false, IsDrink=false, AudioKind=0. 2 格宽的小件却装 650 卡, 每格 325 卡是本批小件里第二高的密度, 柜台摆位只要一列两行; 名称与描述来自 zh.csv:131-132(据 ItemCatalog.cs:1394-1414、ItemDef.cs:43-53).'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'disasterday_unknown_blood'
+mod: 'disaster_day'
+usage:
+  - type: 'sell'
+    text: '标价 650，医疗兼奢侈品；卖给上门求药的受伤军人时会被单独记下来源（injured_soldier_sold_blood），第三章他的队长醒来后说「很有精神。有精神过头了」，第四章队长本人还会提那袋血让他躺三天就下了床'
+    source: '据 DisasterDayEvents.cs:5930-5938, :4293-4304, zh.csv:770-771, zh.csv:894-895'
+  - type: 'story'
+    text: '夜间空间站整晚全部判对、没有失误之后，下一次开店时灯塔送来 3 袋，附一张站台感谢通知单（lighthouse_slip_station）并加 10 点灯塔声望'
+    source: '据 DisasterDayEvents.cs:1036-1044, DisasterDayLighthouse.cs:362-379'
+  - type: 'story'
+    text: '对着柜台客人拨灯塔防疫专线 11902 并通报正确（对方确实是感染者）时 +10 声望；下一次开店按声望结算通知单，声望 80 以下给 1 袋、80 及以上给 2 袋；声望低于 -20 只给冷通知单、不再给血'
+    source: '据 DisasterDayLighthouse.cs:261-303, :380-406, zh.csv:197-207'
+  - type: 'limit'
+    text: '没有使用效果，也不带注射剂或医疗标签：源码只登记了医疗、奢侈品与自定义品类「管制品」三个品类和灯塔厂商标记，没写任何数值效果'
+    source: '据 DisasterDayItems.cs:450-462'
+sources:
+  - source: '灯塔完美一夜的谢礼'
+    detail: '夜间空间站整晚判断无误时灯塔记下这一天，下一次开店连同站台感谢通知单一起给 3 袋（据 DisasterDayLighthouse.cs:58-60, :362-379, zh.csv:252）'
+    probability: '每个完美夜晚 3 袋'
+  - source: '灯塔防疫专线的通报结算'
+    detail: '通报正确一次记一份，开店后按声望发放通知单时一并给血；声望 80 以上每份 2 袋，否则每份 1 袋（据 DisasterDayLighthouse.cs:261-303, :380-406）'
+    probability: '每份正确通报 1 袋，声望 80 以上 2 袋'
+  - source: '灯塔卖家的管制品'
+    detail: '灯塔声望 ≥60 后卖家每 7 天最多来一次；声望 ≥100 时该次来访另掷 50%，从不知名的血液、强效药、绷带、纯水配给里抽一件追加（据 DisasterDayLighthouseVisitors.cs:10, :45-49, :116-145）'
+    probability: '来访时 50%，再四选一'
+related:
+  - 'disasterday_lighthouse_slip_right'
+  - 'disasterday_lh_antibiotic'
+  - 'disasterday_lh_bandage'
+  - 'disasterday_blue_needle'
+notes: '价格 650，占 2×3 格，医疗兼奢侈品并带自定义品类「管制品」，厂商是灯塔；不带危害等级，摆上柜台不会触发军人查抄（据 DisasterDayItems.cs:450-462）。'
+---

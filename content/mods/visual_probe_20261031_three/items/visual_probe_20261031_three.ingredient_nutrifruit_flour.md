@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.ingredient_nutrifruit_flour'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 900, 2×2 的一整袋面粉, 是五件原料里热量最高的一件; 品类 FOOD / HOUSEHOLD_GOOD / TREAT, 非罐头非肉类'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1922-1938、ProbableFoodPack/ItemCatalog.cs:2070'
+  - type: 'order'
+    text: '固定货源: 康陶食品(cheng)每次到访先抽 1-2 件原料, 它就是 5 种原料之一; 与另外四件原料共用同一段抽取逻辑'
+    source: '据 ProbableFoodPack/NpcStock.cs:9、ProbableFoodPack/NpcStock.cs:82-96'
+  - type: 'sell'
+    text: '柜台标价取 d.Value = 45, 五件原料里只比 38 元的人造黄油贵; 占 2×2 格, 摆开比 1×2 的调味粉占地方'
+    source: '据 ProbableFoodPack/ItemCatalog.cs:1924-1934、ProbableFoodPack/ItemCatalog.cs:2058-2063'
+sources:
+  - source: '农夫额外带货'
+    detail: '农夫类客户端(farmer_standard / farmerMinor / peatMinorClient)的货单结算完之后, 每访还有一次 35% 的判定, 命中就额外摆一件营养果面粉; 同一次到访只试一次, 柜台放不下就跳过. 同时普通换货池对农夫客户端排除了这个 key, 所以农夫线上它只从这条额外货出来, 不会被换进来两遍(据 ProbableFoodPack/VendorSpawning.cs:302-362、ProbableFoodPack/VendorSpawning.cs:458-461)'
+    probability: '农夫到访时 35%(每次到访只判一次)'
+  - source: '康陶食品带货'
+    detail: '康陶食品每次到访先抽 1-2 件原料, 4-6 件货里其余从 25 种成品里补; 5 种原料等概率, 面粉单件每次到访约三成, 权重(12)在这条路上不参与(据 ProbableFoodPack/NpcStock.cs:9,82-96、ProbableFoodPack/NpcOptions.cs:28-30)'
+    probability: '每次到访约 30%(5 种原料里抽 1-2 种)'
+  - source: '食物商贩换货'
+    detail: '普通商贩带原版单件 FOOD/BREVAGE 报价上门时按配平与 SpawnWeight 抽取; 这件权重 12, 是五件原料里最高的, 因此比 10 权重的调味粉更容易在换货池里出现(据 ProbableFoodPack/VendorSpawning.cs:401-499、ProbableFoodPack/BalancePolicy.cs:11-21、ProbableFoodPack/NpcOrdinaryPool.cs:10-19、ProbableFoodPack/ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版件数持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Nutrifruit Flour」刷一件; 只有未退役的物品注册这个入口(据 ProbableFoodPack/ItemModule.cs:38-50、ProbableFoodPack/ItemModule.cs:78-122)'
+related:
+  - 'visual_probe_20261031_three.ingredient_beta_wheat_flour'
+  - 'visual_probe_20261031_three.ingredient_allfoods_margarine'
+  - 'visual_probe_20261031_three.ingredient_orbital_seasoning'
+  - 'visual_probe_20261031_three.ingredient_mala_seasoning'
+notes: '价格 45, 占 2×2 格(宽 2 × 高 2), 热量 900, 非罐头非肉类(Canned=false, Meat=false), 商贩池权重 12; Chill=false. 它是名册里唯一带额外上货逻辑的物品: 农夫到访有 35% 的机会多摆一件, 而农夫客户端的普通换货池又被显式排除掉它. 描述里的「做面饼和烘焙」在源码里没有配方注册, 全 mod 没有任何 Recipe 或灶台交互. 读档时 ingredient_ 开头会重写三个类型(据 ProbableFoodPack/ItemCatalog.cs:1924-1938、ProbableFoodPack/ItemCatalog.cs:2118-2125、ProbableFoodPack/ItemDef.cs:43-53).'
+---

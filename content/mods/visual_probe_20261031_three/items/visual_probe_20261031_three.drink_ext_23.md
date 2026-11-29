@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_23'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 0, 无酒精, 非肉类; 描述写「罐装美式」, 但定义里 Canned=false, 初始化时按非罐头食品处理, 「罐装」只是文字'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:478-483 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true 由补丁接管; AudioKind=2 是铝罐音, 和上一档的合成香草奶油汽水、夜班柚子提神饮同一档音效; 装罐感来自这里而不是 Canned'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:480-486 + ProbableFoodPack/ItemCatalog.cs:2087-2090 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 算无酒精软饮, 单趟上限 4 件; 零热量意味着它和同价的蜜桃冰茶、天穹特选原叶红茶抢的是同一批名额'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 57-59'
+  - type: 'sell'
+    text: '商贩替换: 扩展饮专池权重 1; 扩展饮整体只在 1% 判定命中时才会被抽出, 商贩不会主动进咖啡'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮池里的咖啡, 单趟无酒精最多 4 件, 总件数按档位 2-4 或 5-7; 买入修正 -9, 赠过桂花糕后 -18, 整摊 8% 批发另算(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '触发条件是单件、未装袋的原版 FOOD/BREVAGE 报价, 且件数配平通过; 之后还要命中 1% 扩展饮判定, 在 27 款里等权抽(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / True Coffee Americano」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_22'
+  - 'visual_probe_20261031_three.drink_ext_19'
+  - 'visual_probe_20261031_three.drink_07'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 48, 占 1x2 格, 热量 0, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=2(铝罐); 定义 Retired=false. 名称与描述来自 zh.csv:233-234. 48 元这一档在软饮池里还有殖民地蜜桃冰茶(80 卡)与天穹特选原叶红茶; 同在扩展软饮里, 它比合成香草奶油汽水贵 13 元、热量反低 80, 比 β-谷物奶茶贵 10 元(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:469-490).'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_25'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 160; 同为奶昔, 金牌鲜奶奶昔走 2x3 的大尺寸、63 元 700 卡, 这件是 68 元 160 卡的 1x2 小瓶, 贵 5 元却只给不到四分之一的热量'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:522-526 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true, 描述里的「冷藏后更好喝」正好有机制支撑; AudioKind=1 是玻璃瓶音; 描述说密封瓶装, 但 Canned=false, 没有密封的保鲜逻辑'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:524-530 + ProbableFoodPack/ItemCatalog.cs:2083-2086 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 单趟软饮上限 4 件; 68 元这一档有三件软饮并列, 抽到谁全看权重相同的随机'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 57-59'
+  - type: 'sell'
+    text: '商贩替换: 扩展饮专池权重 1, 酒精加成不适用于它; 只有 1% 判定命中时商贩才会把它摆出来'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮名单之一, 每趟摆 2-4 件或 5-7 件, 无酒精最多 4 件; 买入修正 -9, 赠出桂花糕后 -18, 整摊 8% 批发(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '只对单件、未装袋的原版 FOOD/BREVAGE 报价生效, 先过件数配平, 再赌 1% 的扩展饮判定, 最后 27 款等权(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / White Sunday Vanilla Milkshake」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.dairing_dairy_milkshake'
+  - 'visual_probe_20261031_three.drink_ext_24'
+  - 'visual_probe_20261031_three.drink_ext_28'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 68, 占 1x2 格, 热量 160, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=1(玻璃); 定义 Retired=false. 名称与描述来自 zh.csv:237-238. 与午夜浆果冷萃茶、轨道焦糖博士茶同为 68 元, 但它是这三件里唯一带 160 卡的; 比 63 元的金牌鲜奶奶昔贵 5 元, 热量少 540, 占地从 2x3 缩到 1x2(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:513-534).'
+---
