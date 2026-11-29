@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_hdd_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '送批量回收：202 C 按 50% 得 101 C 预算，一批只选一种材料，3 份通用电子 99 C、6 份线缆 96 C、8 份打印耗材 96 C、7 份螺丝 98 C、10 份废金属 100 C，余值不退。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:42-70'
+  - type: 'process'
+    text: '在配件工作台拆开：拆出固态通用机体 1、固态主控 T5 1、闪存组 · 1024GB 4，共 6 件，按 25%、50% 或 75% 的比例判损，即 2、3 或 5 件坏；闪存组与主控的判损权重是 3、机体是 1，坏的大半是闪存与主控。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentRecipes.cs:79-95'
+  - type: 'process'
+    text: '拆出的子件里只有固态通用机体能修，配方是打印耗材 ×1、零工费；主控 T5 与 1024GB 闪存组没有维修配方，缺哪件补哪件，凑齐 6 件后重新装配才回到完好盘。'
+    source: '据 PartProcessing.cs:82-101、PartProcessing.cs:138-160、zh.csv:306'
+  - type: 'limit'
+    text: '不能装机：配置里只要有破损件，整机检测先判内部坏件。整件也不能在部件处理面板里直接修或回收，面板要求先拆成子件，回收要走批量回收台。'
+    source: '据 MachineAssessment.cs:27-30、zh.csv:1753'
+sources:
+  - source: '物资箱拆卸'
+    detail: '物资箱的固态槽可能直接掉出破损整件；T5 箱命中 T5 的概率 12%、T4 箱 1%，再乘 40% 的破损率，两格独立判定（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-332、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '破损子件装配'
+    detail: '自己装配时，投入的机体、主控或任一闪存组只要有一件破损，装出来的整盘就判破损，价值按子件现值相加，不按完好的 1011 C 报价（据 ComponentAssembly.cs:376-378、ComponentAssembly.cs:148-151）。'
+  - source: '电脑配件小偷'
+    detail: '小偷货单的第二、三件有 50% 是破损件；每件又有 10% 落到 T5 档，所以破损 T5 盘只会作为货单第二、三件出现（据 NpcSupplyPlan.cs:64-78、NpcSupplyRules.cs:9-24、zh.csv:1519）。'
+related:
+  - 'pcrepair.component_hdd_t5'
+  - 'pcrepair.ssd_body_broken'
+  - 'pcrepair.ssd_controller_t5_broken'
+  - 'pcrepair.ssd_flash_1024gb_broken'
+  - 'pcrepair.component_hdd_t4_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 202 C（1011 C 的 20% 取整）、占 3×1；拆解预算按 202 C 折算，拆出的子件总值不超过破损价；回收预算按单批一种材料结算（据 ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215、Recycling.cs:60-70）。'
+---

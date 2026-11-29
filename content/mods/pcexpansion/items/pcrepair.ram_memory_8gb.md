@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.ram_memory_8gb'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '中间容量组：2 组 16GB 是 T2、4 组 32GB 是 T3、6 组 48GB 是 T4，再往上到不了 T5——它适合拼 T2–T4 的内存条，要 T5 得换 16GB 组。'
+    source: '据 ComponentRecipes.cs:371-390、ComponentRecipe.cs:37-48'
+  - type: 'use'
+    text: '可以和 4GB、16GB 组混插在同一条内存里，容量相加；但整条档位只看总容量，不看用了哪种颗粒。'
+    source: '据 ComponentAssembly.cs:143-146、ComponentAssembly.cs:122-141'
+  - type: 'craft'
+    text: '芯片封装机：内存裸片 ×2、3D打印耗材 ×1、通用电子 ×3，加工费 0，工作量 4，每批 24 件，基础良率 88%；图纸 240 C、难度 2，第 12 天开卖。'
+    source: '据 ProductionCatalog.cs:128-133、ProductionRecipe.cs:58-78'
+  - type: 'sell'
+    text: '完好组只卖给手机装机佬；要卖给装机佬得先装成整条内存，破损组没人收。'
+    source: '据 AssemblerTrading.cs:231-271'
+sources:
+  - source: '芯片封装机量产'
+    detail: '失败时出 32 C 的破损组；加工费 0，成本全在裸片、耗材与电子零件上（据 ProductionCatalog.cs:128-133、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 88% 完好'
+  - source: '拆 T2 内存条'
+    detail: 'T2 内存标配 1 机体加 2 组 8GB，拆一条完好 T2 正好退回 2 组；拆 T1 掉的是 4GB，别混（据 ComponentRecipes.cs:55-62、ComponentAssembly.cs:193-315）。'
+related:
+  - 'pcrepair.ram_memory_8gb_broken'
+  - 'pcrepair.ram_memory_4gb'
+  - 'pcrepair.ram_memory_16gb'
+  - 'pcrepair.ram_body'
+  - 'pcrepair.component_ram_t2'
+  - 'pcrepair.chip_packager'
+notes: '价值 160 C、占 1×1；不带档位标签；破损版 32 C。两条 8GB 与四条 4GB 都是 16GB，但 8GB 只占 2 个颗粒槽，能省下 4 个槽位给更大容量（据 ComponentRecipes.cs:231-235、ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-334）。'
+---

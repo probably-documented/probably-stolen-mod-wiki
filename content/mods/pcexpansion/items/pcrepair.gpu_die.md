@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.gpu_die'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '芯片封装机的图形核心配方都吃它：T1–T5 各要 GPU 裸片 ×1，另配线缆 1/2/3/4/5 根与电子零件 1/5/13/22/28 份；存储裸片和 SSD 主控裸片不能顶替，三种裸片各有各的配方。'
+    source: '据 ProductionCatalog.cs:153-182、zh.csv:459'
+  - type: 'order'
+    text: '在机房电脑的芯片公司页下单：「群星」科技单片 36 C，单次最多 12 片，第 6 天开放，两次下单至少隔 4 天，两天后到店整箱付款。'
+    source: '据 ProductionCatalog.cs:23、ProductionSupply.cs:14-22、zh.csv:742-755'
+  - type: 'order'
+    text: '第 55 天起两家供货公司改成每天各接一单、一单可选多种货，裸片与材料能同单订；之前一次只能订一种裸片。'
+    source: '据 zh.csv:467、ProductionContractCompanyOrders.cs:7'
+  - type: 'limit'
+    text: '到货是「供货箱」，双击开箱才进工作间储存箱；裸片在背包里叠成一格，多片不额外占位。'
+    source: '据 ProductionSupplyItems.cs:11-17、ProductionSupplyItems.cs:181-186、zh.csv:747-749'
+sources:
+  - source: '「群星」科技芯片公司'
+    detail: '货单上的 GPU 裸片单价 36 C、单次上限 12 片、第 6 天开放、每 4 天可再订；下单两天后由送货员送到柜台，按箱付款（据 ProductionCatalog.cs:23、ProductionSupply.cs:14-22、zh.csv:751-755）。'
+    probability: '单次最多 12 片'
+  - source: '机房供货合同（第 55 天起）'
+    detail: '合同制上线后两家公司每天各接一单、可多选货物，单个品种按箱计；裸片仍由「群星」这边供货（据 zh.csv:467、ProductionContractCompanyOrders.cs:7）。'
+  - source: '材料供货箱'
+    detail: '订单到货以供货箱形式占柜台，双击开箱后货物进工作间储存箱；柜台满时订单保留（据 zh.csv:731-734、zh.csv:744-750）。'
+related:
+  - 'pcrepair.gpu_core_t3'
+  - 'pcrepair.gpu_core_t5'
+  - 'pcrepair.memory_die'
+  - 'pcrepair.ssd_controller_die'
+  - 'pcrepair.chip_packager'
+notes: '价值 36 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，不限档位也没有破损版。一个 T3 核心要用 1 片裸片加 3 根线缆、13 份电子零件，裸片只占配方成本的一小部分（据 ProductionCatalog.cs:165-170、ProductionSupplyItems.cs:220-243）。'
+---

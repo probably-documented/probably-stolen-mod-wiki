@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_cooler_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '整件不能直接修：批量拆修机的维修只收有配方的子件，以及机箱、主板这类机体；散热器整件没有维修配方，破损后只能在配件工作台或拆修机拆成三件。'
+    source: '据 BatchServiceConversion.cs:164-180、MachineRepair.cs:63-79、PartProcessing.cs:75-126'
+  - type: 'process'
+    text: '拆件时按 T5 完好价 722 C 分摊给通用机体、T5 导热模组与加强型风扇，并按种子把 25%、50% 或 75% 的子件判损；三件全损时依次要金属螺丝 ×1、金属螺丝 ×26、3D打印耗材 ×1 加线缆 ×1 才能修齐。'
+    source: '据 ComponentAssembly.cs:193-336、PartProcessing.cs:98-118、ComponentRecipes.cs:239-241'
+  - type: 'limit'
+    text: '拆出的子件修好后可在配件工作台重装成完好 T5 水冷；整件破损件本身进不了旧件回收，因为回收只收破损 CPU 整件和 T4 以上的机箱、主板整件。'
+    source: '据 ComponentAssembly.cs:338-378、ItemSnapshotFacts.cs:355-372'
+  - type: 'sell'
+    text: '装机佬不收破损散件，手机装机佬也不行；想变现只能先拆成子件，完好的子件按散件卖，破损子件走报废或回收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:255-315'
+sources:
+  - source: '破损机箱（盲盒）'
+    detail: '散热器槽出货里 40% 权重为破损，T5 箱子也可能直接掉出这件；同格也可能空手（据 CaseContents.cs:5-9、CrateLootPlanner.cs:335-346）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '电脑零件小偷'
+    detail: '小偷的第二件起各有一半概率给破损件，T5 每件约占一成，这是不拆箱子拿破损 T5 水冷的主要路子（据 NpcSupplyPlan.cs:64-95）。'
+    probability: '每件约一成抽 T5，破损仅限第二件起'
+related:
+  - 'pcrepair.component_cooler_t5'
+  - 'pcrepair.cooler_body_broken'
+  - 'pcrepair.cooler_thermal_t5_broken'
+  - 'pcrepair.cooler_fan_enhanced_broken'
+  - 'pcrepair.batch_service_tool'
+  - 'pcrepair.component_cooler_t4_broken'
+notes: '价值 144 C（完好 722 C 的 20%）、占 2×2；PCREPAIR_BROKEN。拆件预算按完好价 722 C 而不是 144 C，所以拆出的子件完好值合计仍是 722 C，只有被判损的子件按各自 20% 计价（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:20-25、ComponentAssembly.cs:193-215）。'
+---

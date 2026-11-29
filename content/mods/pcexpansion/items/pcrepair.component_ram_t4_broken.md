@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_ram_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能装机，也不能当任务件：服务器 T4 收集任务要求完好、容量正好 48GB，破损条既过不了坏件检查，也不满足完好条件。'
+    source: '据 MachineAssessment.cs:27-30、CollectionQuestRules.cs:100-110'
+  - type: 'process'
+    text: '拆成内存机体与 3 条 16GB 颗粒，拆解预算按完好价 980 C 分摊（机体 20/980、颗粒各 320/980）；按种子把 25%、50% 或 75% 的子件判损，内存类判定权重比机体高，颗粒更容易中招。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentAssembly.cs:216-335、ComponentRecipe.cs:79-91'
+  - type: 'process'
+    text: '16GB 颗粒没有维修配方，判损即废；修复只能靠两件事：机体花 3D打印耗材 ×1 修好，再从别处凑齐 3 条完好颗粒。只剩 2 条时装出来是 32GB 的 T3，只剩 1 条是 16GB 的 T2，档位一路往下掉。'
+    source: '据 PartProcessing.cs:82-94、ComponentAssembly.cs:122-141、ComponentAssembly.cs:364-378'
+  - type: 'sell'
+    text: '破损整件不收。拆出的完好 16GB 颗粒单价 320 C，是机房里最缺的耗材之一；机体修好可单卖，判损颗粒走批量回收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、ProductionCatalog.cs:134-139、BatchRecyclingAdapter.cs:150-157'
+sources:
+  - source: '电脑零件小偷'
+    detail: '小偷每件九成抽 T4，第二件起各半破损，内存不在破损排除名单里，所以这是拿到破损 T4 内存最稳的路（据 NpcSupplyPlan.cs:64-78）。'
+    probability: '每件约九成抽 T4，破损仅限第二件起'
+  - source: '破损机箱（盲盒）'
+    detail: 'T4 箱把内存抽在 T4 档约 45%，出件里 40% 为破损；想拆颗粒反而只要破损件，比凑完好条容易（据 CaseContents.cs:5-9、CrateLootPlanner.cs:318-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '带伤子件组装'
+    detail: '用带伤的 16GB 颗粒或机体拼装，成品按破损出；自制的破损 48GB 条拆开后拿到的颗粒数量按 3 条算（据 ComponentAssembly.cs:364-378、ComponentItemDefinitions.cs:20-25）。'
+related:
+  - 'pcrepair.component_ram_t4'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.ram_memory_16gb_broken'
+  - 'pcrepair.component_ram_t3_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 196 C（完好 980 C 的 20%）、占 1×3；PCREPAIR_BROKEN。拆件预算按生成时记下的完好价 980 C 还原（机体 20、颗粒各 320），判损子件按 20% 计价；按 25%、50%、75% 三档判损算下来，拆出的子件合计落在约 212–980 C，通常高于整件 196 C 的标价（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:20-25、ComponentAssembly.cs:193-215）。'
+---

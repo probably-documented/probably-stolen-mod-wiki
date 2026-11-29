@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.doctor_machine_production'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '当矿机机体从工作间「上架」到机房空机位，一个机位一台：T5、十个显卡位、没有 CPU 与内存位；要先把四段供电／散热扩建都做完，机位面板才开得到第 5 档。'
+    source: '据 ServerRoomMachineCatalog.cs:78、ServerRoomRackRules.cs:117-133、ServerRoomState.cs:421-429、zh.csv:1159'
+  - type: 'use'
+    text: '在机位面板里「安装」显卡，最多十张；算力只由卡决定、机体不加算力，显存不够或带伤的单张不计，阵列协处理器每张给总算力 +25%。开机或出租期间不能拆装、移动、卖出。'
+    source: '据 ServerRoomMiningModel.cs:147-153、ServerRoomMiningModel.cs:200-236、zh.csv:1130-1132、zh.csv:1164'
+  - type: 'limit'
+    text: '整机与内部显卡都不计入机房供电与散热容量，但电费按实际瓦数照算、损耗照涨；维护低于 30 禁超频、归零停机，停机后花 25 C 加电子零件 ×3 保养回 100，保养不修坏卡。'
+    source: '据 ServerRoomCapacity.cs:157-173、ServerRoomMiningModel.cs:237-238、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:216-218、ServerRoomEconomy.cs:250-259、ServerRoomEconomy.cs:510-530、zh.csv:376、zh.csv:873'
+  - type: 'sell'
+    text: '只有手机装机佬收专用机：整机价值等于机体 20000 C 加已装各件价值，售价必须正好等于这个合计；带伤或价值对不上都不收。'
+    source: '据 ServerRoomMachine.cs:256-270、AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186'
+sources:
+  - source: '阿夜售货来访'
+    detail: '藏品记录里博士原作曾经完好过之后，阿夜的售货货单就会带上量产型，每访一件、20000 C；买过之后本访不再上货，下个来访日重新补（据 CollectionBusinessRuntime.cs:2836-2848、CollectionShopRules.cs:15-25、CollectionShopRules.cs:55-79、CollectionBusinessRuntime.cs:2694-2709、zh.csv:284）。'
+    probability: '每七天一次的售货来访各一件'
+  - source: '先修好博士原作'
+    detail: '量产型不是藏品，展柜只收原作；破损原作要在配件工作台用专用配方修成完好，阿夜下次来卖货才会带量产机（据 zh.csv:284、CollectionBusinessRuntime.cs:2843-2846、CollectionShopRules.cs:64-79）。'
+related:
+  - 'pcrepair.collection.doctor_machine'
+  - 'pcrepair.collection.doctor_machine_broken'
+  - 'pcrepair.component_gpu_t5'
+  - 'pcrepair.array_coprocessor'
+  - 'pcrepair.mining_case_t5'
+notes: '价值 20000 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，T5、10 个显卡位、0 CPU／0 内存位，只有完好版、没有破损机体。普通 T5 矿机只有 6 个卡位且要占容量，这台多四槽还免容量（据 ServerRoomMachine.cs:31、ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:173、HardwareItemDefinitions.cs:199-213）。'
+---

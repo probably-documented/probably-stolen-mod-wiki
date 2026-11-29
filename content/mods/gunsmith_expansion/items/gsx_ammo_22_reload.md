@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_ammo_22_reload'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '装进 .22 口径的枪：蝰蛇、大黄蜂、五七都吃这一型。口径写在 GUN_CALIBER_TAG 里（22），弹匣按枪型识别，把子弹拖进枪的弹匣位即可。'
+    source: '据 Ammo.cs:19、Ammo.cs:35-38；Guns.cs:109、Guns.cs:112、Guns.cs:119'
+  - type: 'craft'
+    text: '在打印机里装 .22 复装机芯片（gsx_press_22），每轮只吃 1 块废金属、花 20 点进度，一次出 3 发，是四种复装机里最省料的一种。'
+    source: '据 Workshop.cs:751、Workshop.cs:757-776'
+  - type: 'sell'
+    text: '装进弹药盒后盒子会被当成同口径弹药，收 .22 弹的顾客可以连盒带弹一起买走。'
+    source: '据 AmmoCase.cs:182、AmmoCase.cs:195-220'
+sources:
+  - source: '维克丝军械库'
+    detail: '库存等级 0 的货，标价 16；她预算为 0，板子只卖不收，买下后跟回家（据 NightShop.cs:80、NightShop.cs:497-511、NightShop.cs:580-586）。'
+  - source: '电话 8390 订料'
+    detail: '叫快递员送材料，次日摆上柜台，标价在军械库价上再上浮 20%，整批买下打八五折（据 VexPhone.cs:319-320、VexPhone.cs:332）。'
+  - source: '弹药箱'
+    detail: 'gsx_crate_ammo 每箱随机出 4 到 6 发，每一抽有 30% 是这件（据 Crates.cs:20、Crates.cs:307-315）。'
+    probability: '每次抽取 30%'
+  - source: '地下枪匠开局'
+    detail: '选这个开局时后柜台直接放 4 发，连同 4 发 10 毫米复装弹（据 Perks.cs:74-81）。'
+related:
+  - 'gsx_ammo_10_reload'
+  - 'gsx_press_22'
+  - 'gsx_pocket_pistol'
+  - 'gsx_compact_smg'
+  - 'gsx_crate_ammo'
+notes: '单价 12、占 1×1；AMMUNITION，违禁等级 1，口径 22、弹种 NORMAL_AMMO（据 Ammo.cs:19、Ammo.cs:31-42）。'
+---

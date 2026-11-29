@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.psu_power_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '在配件工作台装进电源机体，1 组算 100 W：1 组配机体是 T1 电源（135 C），2 组 200 W 是 T2（255 C），6 组 600 W 直接够 T4（735 C）；组数上限 6，支持混装。'
+    source: '据 ComponentRecipes.cs:186-190、ComponentRecipe.cs:29-42、ComponentRecipes.cs:392-424、ComponentRecipes.cs:426-431'
+  - type: 'limit'
+    text: '分档只看额定总功率，不看组数：100 W 起算 T1，200 W 才到 T2；整台装进 T5 机箱时 T1 电源与 T5 相差 4 档，会被判档位越界，所以单组 T1 的电源只能上 T1–T4 整机。'
+    source: '据 ComponentRecipes.cs:405-424、MachineAssessment.cs:46-49'
+  - type: 'craft'
+    text: '部件加工机量产：通用电子 ×2、线缆 ×1、加工费 11 C、工作量 11、每批 8 件、基础良率 90%；材料按供货单价约 82 C，图纸 180 C 第 6 天开卖。'
+    source: '据 ProductionCatalog.cs:212-216、ProductionCatalog.cs:14-16、ProductionRecipe.cs:84-96、ProductionCatalog.cs:68-78'
+  - type: 'process'
+    text: '拆 T1／T2 默认配置的完好电源分别出 1／2 组 T1；T3–T5 默认配的是 T2 组，高档电源拆不出 T1，所以 T1 组主要靠自产或拆低档整机。'
+    source: '据 ComponentRecipes.cs:281-290、ComponentAssembly.cs:193-215、zh.csv:1669'
+  - type: 'sell'
+    text: '完好的单组散件只有手机装机佬收；下层装机佬、洛夕只收整台电源，破损组两家都不收。'
+    source: '据 AssemblerTrading.cs:231-273、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '部件加工机量产'
+    detail: '通用电子 ×2、线缆 ×1、加工费 11 C、每批 8 件、基础良率 90%；不需要溶液，材料从工作间储存箱里的单件材料扣（据 ProductionCatalog.cs:212-216、ProductionRuntime.cs:842-883、zh.csv:451）。'
+    probability: '每件 90% 完好'
+  - source: '拆整台电源'
+    detail: 'T1 电源拆 1 组、T2 电源拆 2 组，都按 T1 组回件；洛夕预订或物资箱开出的整台电源都能这样拆（据 ComponentRecipes.cs:283-290、ComponentAssembly.cs:343-362、ServerOrderCatalog.cs:24-28）。'
+related:
+  - 'pcrepair.psu_power_t1_broken'
+  - 'pcrepair.psu_power_t2'
+  - 'pcrepair.psu_body'
+  - 'pcrepair.component_psu_t1'
+  - 'pcrepair.parts_mill'
+notes: '价值 120 C、占 1×1；挂 PCREPAIR_T1；破损 24 C＝120÷5，修回 120 C 要通用电子 ×1 加线缆 ×1；T1–T3 用普通图，T4 起才换高级图（据 ComponentItemDefinitions.cs:326-342、PartProcessing.cs:119-124、WorkroomComponentParts.cs:495-501）。'
+---

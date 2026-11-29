@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_vex_cat_1'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'showcase'
+    text: '摆进展示柜才生效：展示柜预测里多出她的 I 级黑市买家一行，基础出场率 50%；空一天没来，下一天按 (2+漏来天数)/2 递增，上限 100%，最后乘当天行情修正。'
+    source: '据 VexCatShowcasePatch.cs:25-45、Progression.cs:41、Progression.cs:361-366、VexCats.cs:299-318'
+  - type: 'order'
+    text: '她拿这只猫顶一份黑市资格：声望不到第 I 级那条线时，只要账本里算你持有它，第 I 级的货仍挂在板子上（HasBlackMarketCover 直接为真）。'
+    source: '据 Progression.cs:65-76、Progression.cs:202-209、Progression.cs:280-287、VexCats.cs:27-39'
+  - type: 'sell'
+    text: '这一行招来的黑市买家收枪时按 125% 结算（四舍五入），订单面板另起一行标 +25 %。'
+    source: '据 ShadyPremiumPatch.cs:14-27、GunOrderRowsPatch.cs:49-58'
+  - type: 'limit'
+    text: '一拿 I 级武器许可证，这一行就不再生成；开门发猫时若已持证，她只把猫记成已发，不会递到你手里。'
+    source: '据 Progression.cs:342-349、VexCats.cs:113-126'
+  - type: 'limit'
+    text: '声望跌破 0（REVOKE_BELOW 的 I 级线）时她派快递员上门，把店里所有这只猫销毁并清掉持有标记；猫丢了但还没到收回线，下次开门会补发。'
+    source: '据 VexCats.cs:9、VexCats.cs:103-148、VexCats.cs:202-297'
+sources:
+  - source: '维克丝寄放'
+    detail: '签下合同 I（250 信用点）、黑市声望到 20、手上没有 I 级武器许可证时，某个早晨开门她把猫放进后柜台。（据 Progression.cs:9-11、Progression.cs:184-200、VexCats.cs:103-148）'
+  - source: '地下枪匠开局'
+    detail: '选这个开局时猫已经摆进展示柜，黑市声望也直接给到 20。（据 Perks.cs:86-92、VexCats.cs:150-162）'
+related:
+  - 'gsx_vex_cat_2'
+  - 'gsx_vex_cat_3'
+  - 'gsx_vex_card'
+  - 'gsx_commission_slip'
+notes: '价格 0、占 2×2；无品类，生成时把 IMPORTANT 标记关掉（据 VexCats.cs:75-84）。只有摆在展示柜里才算数，且当天至少有一级走黑市渠道（据 VexCats.cs:299-318、Progression.cs:368-383）。'
+---

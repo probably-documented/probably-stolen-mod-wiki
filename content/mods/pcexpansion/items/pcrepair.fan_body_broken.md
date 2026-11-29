@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.fan_body_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '在配件工作台「维修」交 3D打印耗材 ×1 修回完好机体，价值 4 C → 20 C；批量拆修机的维修模式也认这一件，配方相同、维修费 0，但每次操作仍耗电 2。'
+    source: '据 PartProcessing.cs:82-93、WorkroomComponentParts.cs:289-330、BatchServiceConversion.cs:164-190、BatchServiceMachine.cs:225-234'
+  - type: 'craft'
+    text: '也能直接拿去装配：和任意 T1–T5 转子组装出的风扇按破损件出，价值是两件实价相加（破损 T1 是 4 + 6 = 10 C），装进机箱会让整机停在坏件。'
+    source: '据 ComponentAssembly.cs:338-383、ComponentAssembly.cs:28-35、MachineAssessment.cs:20-30'
+  - type: 'process'
+    text: '单独见到坏机体的机会比坏转子少：损坏权重机体 1、转子 2，两件子件时三档判损分别坏 1、1、2 件，所以拆破风扇更容易先拿到坏转子。'
+    source: '据 ComponentAssembly.cs:216-335、ComponentRecipe.cs:79-95'
+  - type: 'limit'
+    text: '它不能报废也不能卖：可修件在报废模式里一律保留，手机装机佬只收完好子件，出口只剩修好或回收材料。'
+    source: '据 PartProcessing.cs:43-63、AssemblerTrading.cs:265-270、Recycling.cs:16-31、zh.csv:1731'
+sources:
+  - source: '拆解破损风扇整件'
+    detail: '破损 T1–T5 风扇（盲盒或小偷给的整件）在配件工作台拆件时按损坏种子判损，机体判到就出这一件；整件只按完好价 20% 计价，拆件预算却按生成时记下的完好价还原（据 ComponentAssembly.cs:193-215、ComponentItemDefinitions.cs:20-25、BatchServiceConversion.cs:54-72）。'
+    probability: '2 件子件里 25%／50% 坏 1 件、75% 坏 2 件'
+  - source: '机体成型机失败品'
+    detail: '机体成型机基础良率 90%，没中的那 10% 直接出破损机体（据 ProductionRuntime.cs:1318-1330、ProductionCatalog.cs:111）。'
+    probability: '基础良率 90%，失败率 10%'
+related:
+  - 'pcrepair.fan_body'
+  - 'pcrepair.fan_rotor_t1_broken'
+  - 'pcrepair.component_fan_t1_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 4 C、占 2×2；与完好件只差价值（1/5，向下取整）和 PCREPAIR_BROKEN 标记，装配槽、档位规则与维修材料完全一样；机体本身不带档位标签（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:331-344）。'
+---

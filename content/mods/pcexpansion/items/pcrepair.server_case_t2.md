@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.server_case_t2'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上架到机房空机位：T2 箱要求机房可上档位达到 T2，也就是扩建完成 1 个阶段、有 2 个机位之后；没扩建到这一档时整个机房都上不了它。'
+    source: '据 ServerRoomState.cs:406-429、ServerRoomRackRules.cs:117-136、zh.csv:1240'
+  - type: 'use'
+    text: 'T2 箱 1 个 CPU 位、4 个内存位，配一颗 T2 CPU 需要 16GB 内存；按 16GB 条插满就是 64GB，够吃满单颗 CPU，也能塞下 T1 或 T3 CPU 混搭。'
+    source: '据 ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:181-193、ServerRoomCapacity.cs:249-256'
+  - type: 'use'
+    text: '租约按有效算力 ×2.5× 天数计费，三日 0%、五日 3%、七日 5% 加成，签约日预扣全期电费。满配一颗 T2 CPU 加 4 根 16GB 内存约 99 W，电价系数 1 时约 5 C/日；无藏品加成时三日毛租 120 C、净到账约 105 C。'
+    source: '据 ServerRoomLeaseContract.cs:9-33、ServerRoomCapacity.cs:187-193、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:112-120'
+  - type: 'limit'
+    text: '整机功耗是 18 W 机体加 CPU、内存：T2 CPU 65 W、每根 16GB 内存 4 W；拆装、移动和出租期都锁死，缺件或带伤件装不进去。'
+    source: '据 ServerRoomCapacity.cs:187-193、ServerRoomRackRules.cs:138-149、ServerRoomRackRules.cs:225-240'
+  - type: 'sell'
+    text: '洛夕只收完好整机，且售价必须正好等于机体 180 C 加各配件价值；同档位里它比 T1 贵 40 C，换来的是多 2 个内存位。'
+    source: '据 AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186、HardwareEconomyPrices.cs:14-16'
+sources:
+  - source: '洛夕机箱预订'
+    detail: '机房控制电脑的机箱目录始终列出 T1–T5 的服务器箱，T2 基价 180 C；当前可上档位低于 T2 时卡片锁住，下单后次日由洛夕带到柜台付款。完成洛夕剧情解锁后按 9 折显示（据 ServerRoomView.cs:2445-2494、ServerOrderAdapter.cs:83、zh.csv:1113）。'
+    probability: '目录固定含 T2 服务器箱'
+related:
+  - 'pcrepair.server_case_t1'
+  - 'pcrepair.server_case_t3'
+  - 'pcrepair.mining_case_t2'
+  - 'pcrepair.component_cpu_t2'
+  - 'pcrepair.component_ram_t2'
+notes: '价值 180 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_SERVER_HARDWARE 与 PCEXPANSION_SERVER_BODY；1 CPU 位、4 内存位、机体 18 W（据 HardwareItemDefinitions.cs:188-228、ServerRoomMachineCatalog.cs:63-75、HardwareEconomyPrices.cs:14-16）。'
+---

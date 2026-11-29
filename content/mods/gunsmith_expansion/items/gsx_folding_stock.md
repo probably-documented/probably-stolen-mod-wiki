@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_folding_stock'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'drag-target'
+    text: '装进枪托槽：后坐力控制 +30、人机工效 −5、精度 +15，火力与可靠性不动；只适配原版“和平使者”冲锋枪和“壁垒”霰弹枪，别的枪托槽不收它。'
+    source: '据 GunsmithExpansion/GunMods.cs:55、GunsmithExpansion/GunMods.cs:65-104、GunsmithExpansion/Guns.cs:47'
+  - type: 'craft'
+    text: '3D 打印路线：用折叠枪托的附件芯片（gsx_modchip_folding_stock），每轮吃 3 块废金属、花 30 点进度出 1 件，走金属打印模组。'
+    source: '据 GunsmithExpansion/Production.cs:70-76、GunsmithExpansion/Production.cs:127-145'
+  - type: 'sell'
+    text: '未装枪时能卖给枪械改装爱好者：它在改装等级表里是 1 级，摊到柜台后按基础价值再加 10% 的加价。'
+    source: '据 GunsmithExpansion/Workshop.cs:136-146、GunsmithExpansion/Workshop.cs:491-513'
+  - type: 'sell'
+    text: '不打算卖人时可用螺丝刀拆掉，按价值的 40% 返还 1 个枪械零件加 1 块废金属，总额压在价值的 67% 以内。'
+    source: '据 GunsmithExpansion/Salvage.cs:31-65'
+sources:
+  - source: '维克丝军械库'
+    detail: '库存等级 1 的货，要合同 I 与对应资格，标价 135（据 NightShop.cs:72、NightShop.cs:550-609）。'
+  - source: '零件箱'
+    detail: 'gsx_crate_parts 每次抽 2 件常见配件、15% 再抽 1 件稀有配件；折叠枪托在常见表里权重 6（该表总权重 117），不在稀有表里（据 Crates.cs:30-53、Crates.cs:318-330）。'
+    probability: '每次配件抽取 6/117'
+  - source: '维克丝军械库（附件芯片）'
+    detail: '它的附件芯片也挂在她板子上，库存等级 2、标价 360；打印时芯片不消耗（据 NightShop.cs:146、Production.cs:70-76）。'
+related:
+  - 'gsx_modchip_folding_stock'
+  - 'gsx_angled_grip'
+  - 'gsx_muzzle_brake'
+  - 'gsx_crate_parts'
+notes: '价值 95、占 1×2；GUN_MOD，枪托槽；六项加成另登记一份 30% 的基础值（据 GunMods.cs:95-96、GunMods.cs:113-116）。'
+---

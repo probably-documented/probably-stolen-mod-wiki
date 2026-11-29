@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.cooler_thermal_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '作为散热器三件套的导热核心：一件机体、一件 T3 导热模组、一件风扇拼成整件，档位定在 T3，标准成品价 30＋317＋20＝367 C；机体和风扇换成别的规格也不改 T 档。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentAssembly.cs:122-141、ComponentAssembly.cs:148-151、HardwareEconomyPrices.cs:34-41'
+  - type: 'craft'
+    text: '部件加工机耗材：金属螺丝 ×3、电子零件 ×5、本机溶液 60 mL；加工费 18 C，单件工作量 10，每批最多 8 件，基础良率 87%。'
+    source: '据 ProductionCatalog.cs:260-264、ProductionCatalog.cs:341、ProductionRecipe.cs:80-90'
+  - type: 'learn'
+    text: 'T3 图纸第 24 天在资料共享站开卖、480 C；扫描样品则要 120 C 与 110 工作量，样品要求和这张配方完全对得上。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:57-73、zh.csv:439'
+  - type: 'order'
+    text: '整机生产合约里的 T3 散热器固定按机体 ×1、T3 导热模组 ×1、标准型风扇 ×1 核对；交不出这套组合就匹配不上合约规格。'
+    source: '据 ProductionContractConfiguration.cs:353-360、ProductionContractMatchAdapter.cs:400-410'
+sources:
+  - source: '部件加工机'
+    detail: '按 T3 图纸排队，每件扣金属螺丝 ×3、电子零件 ×5、本机溶液 60 mL；成品进工作间储存箱，良率 87% 之外产出破损件（据 ProductionCatalog.cs:260-264、ProductionRuntime.cs:1323-1327）。'
+  - source: '江白治安收缴箱'
+    detail: '大型/小型收缴箱的散件池只放非机体子件，完好与破损同权重；档位权重为大箱 T3 57、T4 40、T5 3，小箱 T3 80、T4 20，T1/T2 不在池里（据 SeizureBoxes.cs:162-190、SeizureBoxRules.cs:75-93、SeizureBoxes.cs:38-40）。'
+    probability: '大箱 1550 C、小箱 1150 C，拆封前不知道内容'
+  - source: '洛夕硬件预订'
+    detail: '每日目录的 T3 散热器整件拆开就是这件；整件完好则三件全完好，抵店日期由预订时排定（据 ServerOrderCatalog.cs:26、ServerOrderCatalog.cs:79-101、ComponentAssembly.cs:193-336）。'
+    probability: '单个整件型号约 31%/天'
+related:
+  - 'pcrepair.cooler_thermal_t3_broken'
+  - 'pcrepair.cooler_thermal_t2'
+  - 'pcrepair.cooler_thermal_t4'
+  - 'pcrepair.cooler_body'
+  - 'pcrepair.component_cooler_t3'
+notes: '价值 317 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T3。它自己不会额外制造跨档：和 T1 件同机差 2，和 T5 件同机差 2；跨档只会由同机其它件的 1 与 5 组合造成（据 HardwareEconomyPrices.cs:34-41、MachineAssessment.cs:40-49）。'
+---

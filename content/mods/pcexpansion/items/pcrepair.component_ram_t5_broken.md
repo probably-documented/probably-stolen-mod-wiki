@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_ram_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '整件不能直接修，配件工作台的维修只对子件开口；拆开固定是 1 条内存机体加 4 颗 16GB 颗粒，拆件预算按完好价 1300 C 分摊，并按种子把 5 件里的 2、3 或 4 件判损。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentAssembly.cs:307-336、ComponentItemDefinitions.cs:20-25'
+  - type: 'process'
+    text: '内存机体能修：处理→维修只吃 3D打印耗材 ×1；4 颗容量颗粒没有维修配方，坏了只能报废回收。机体修好、颗粒补到总容量 64GB 以上后，可在配件工作台重装回 T5。'
+    source: '据 PartProcessing.cs:75-126、ComponentAssembly.cs:338-378'
+  - type: 'limit'
+    text: '破损整件仍能拖进主板内存槽，但整机检测会把内部坏件单独判出来，检测不过就不能卖；它也不能当样品进蓝图扫描仪。'
+    source: '据 MachineAssessment.cs:20-30、WorkroomMachineAssembly.cs:872-886、ProductionRuntime.cs:637-644'
+  - type: 'sell'
+    text: '装机佬都不收破损整件，旧件回收也只收破损 CPU 整件和 T4 以上机箱、主板整件；想变现只能拆件，完好的颗粒按散件卖，坏颗粒走报废。'
+    source: '据 AssemblerCommerceRules.cs:77-89、ItemSnapshotFacts.cs:355-372'
+sources:
+  - source: '破损机箱（盲盒）'
+    detail: '内存槽在 12 个固定位置里占 4 个，每格 65% 出件，出件中 40% 为破损；T5 箱有 12% 概率出 T5 内存，T4 箱只有 1%（据 CaseContents.cs:5-9、CrateLootPlanner.cs:83-101、CrateLootPlanner.cs:314-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '电脑零件小偷'
+    detail: '第二件起各有一半概率给破损件，T5 每件约占一成；小偷不卖机箱，破损 T5 内存主要从这里或开箱拿（据 NpcSupplyPlan.cs:64-95）。'
+    probability: '每件约一成抽 T5，破损仅限第二件起'
+related:
+  - 'pcrepair.component_ram_t5'
+  - 'pcrepair.component_ram_t4_broken'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.ram_memory_16gb_broken'
+  - 'pcrepair.ram_memory_16gb'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 260 C（完好 1300 C 的 20%）、占 1×3；拆件预算按 1300 C 算，拆出的子件完好值合计仍是 1300 C，只有判损件按 20% 计价。内存机体维修吃 3D打印耗材 ×1，容量颗粒不可修（据 ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215、PartProcessing.cs:90-94）。'
+---

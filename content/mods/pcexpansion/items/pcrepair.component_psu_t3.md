@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_psu_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱电源槽：400 W 默认由 2 组 T2 电容凑成；带 T5 的 125 W CPU 与 240 W 显卡时负载 385 W，功率比约 1.04，刚好够，再加一张 T5 显卡就不够。'
+    source: '据 MachineLayout.cs:167-175、BenchmarkOperatingModel.cs:11-19、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'craft'
+    text: '自己装：电源通用机体 ×1 加 2 组 T2 电容（各 200 W）在配件工作台合成，总瓦数 400 W 即 T3，价值 15 + 2×240 = 495 C。'
+    source: '据 ComponentRecipes.cs:186-190、ComponentRecipes.cs:283-286、ComponentRecipes.cs:426-431、ComponentAssembly.cs:122-141'
+  - type: 'limit'
+    text: '档位跨度对 T3 不设限，与 T1 或 T5 件同机都只差 2 档；要留意的是混装与坏组——坏电容组仍算进额定瓦数与档位，但跑分只数完好组的可用瓦数。'
+    source: '据 MachineAssessment.cs:46-49、ComponentAssembly.cs:122-141、ComponentAssembly.cs:188-191、zh.csv:311'
+  - type: 'sell'
+    text: 'T3 仍是普通配件，下层装机佬和手机装机佬都收完好件；破损件两家都不收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:290-315'
+sources:
+  - source: '洛夕硬件预订（每日目录）'
+    detail: '每日目录从 8 类配件 × T1–T4 共 32 个型号里抽 10 款，T3 电源要正好被抽中；预订不扣款，洛夕次日送到柜台按行情议价付款（据 ServerOrderCatalog.cs:20-22、ServerOrderCatalog.cs:95-114、ServerOrderAdapter.cs:147-154、zh.csv:1240）。'
+  - source: '物资箱拆卸'
+    detail: '物资箱 12 个槽位里电源占 1 个；T3 箱最容易出 T3 电源，T5 箱反而主要往下偏到 T3/T4（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-331、CrateLootPlanner.cs:347-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '机体成型机做电源通用机体（完好值 15 C，蓝图 60 C，第 6 天开卖）；部件加工机做 T2 电容组（通用电子 ×5、线缆 ×1，完美值 240 C，蓝图 360 C，难度 2 图纸第 12 天开卖，良率 88%），两组装进机体后在配件工作台合成（据 ProductionCatalog.cs:110、ProductionCatalog.cs:217-221、ProductionRecipe.cs:58、ComponentAssembly.cs:338-378）。'
+related:
+  - 'pcrepair.component_psu_t3_broken'
+  - 'pcrepair.component_psu_t2'
+  - 'pcrepair.component_psu_t4'
+  - 'pcrepair.psu_power_t2'
+  - 'pcrepair.computer_case_t3'
+notes: '价值 495 C、占 2×2；T3 档 = 400 W，标配 2 组 T2 电容，价值 15 + 2×240；破损 99 C 按 20% 四舍五入（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:186-190、ComponentCatalog.cs:141-149）。'
+---

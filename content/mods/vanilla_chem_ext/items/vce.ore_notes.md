@@ -1,0 +1,30 @@
+---
+item_id: 'vce.ore_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '前言与碱分支第 1-2 步: 搅拌机要装 4 个化学设备模组才打得碎金属矿石, 加热板也要装化学设备模组才上得了 120°C 和 150°C; 容器接搅拌机加金属矿石, 搅成方解石, 可选用韧棉织物滤掉石英砂; 取下容器放加热板, 保持干燥加热到 150°C 以上, 方解石煅烧成生石灰, 收率 55%。'
+    source: '据 zh.csv:19-22(ore_notes_intro..ore_notes_base_2);OreItems.cs:8,55-62;OreReactions.cs:5,43-54'
+  - type: 'learn'
+    text: '碱分支第 3-4 步: 生石灰加进待提纯的碱液, 碱要占总液量 50% 以上, 生石灰略多于化学污染物; 碱浓度高于 50% 时重金属会自行沉淀成残渣; 可选加热到 80-120°C 加速(80°C 以上反应速率翻倍), 可选滤水器除去碳酸钙和多余的生石灰; 最后保存纯化碱液, 可选用成分光谱仪检查。'
+    source: '据 zh.csv:23-24(ore_notes_base_3, ore_notes_base_4);OreReactions.cs:87-117'
+  - type: 'learn'
+    text: '酸分支第 1-2 步: 搅拌机加金属矿石搅成石英砂; 取下容器放加热板, 加与石英砂等量的碱(1:1), 加热到 120°C 以上把石英砂溶成水玻璃。'
+    source: '据 zh.csv:26-27(ore_notes_acid_1, ore_notes_acid_2);OreReactions.cs:56-69'
+  - type: 'learn'
+    text: '酸分支第 3-5 步: 用滤水器过滤后, 加体积相当于水玻璃的酸, 等硅胶析出(可选韧棉织物除去大颗粒); 把硅胶加进待提纯的酸液, 酸要占总液量 80% 以上, 加热到 100°C 以上, 硅胶量为化学污染物的四分之一; 可以把容器放进冰箱冷冻区除重金属, 也可再过滤; 最后保存纯化酸液, 可选用成分光谱仪检查。'
+    source: '据 zh.csv:28-29(ore_notes_acid_3, ore_notes_acid_4);OreReactions.cs:119-158'
+sources:
+  - source: '进阶化学手册'
+    detail: '手册的「矿石化学笔记」一章收录同一篇正文, 共用 ore_notes_* 键; 手册价 200, 化学家开局自带。(据 GuideBook.cs:443-447;GuideBook.cs:2304-2322)'
+  - source: '展示台'
+    detail: '独立笔记物品只在展示台出现, 正常玩法不流通; 手册里有同样的章节。(据 ShowcaseKit.cs:408-421)'
+  - source: '调试菜单'
+    detail: '「Ore: notes」直接给一本矿石化学笔记, 方便对照提纯流程。(据 OreDebugKit.cs:22-25)'
+related:
+  - 'vce_cartel_pack_acid'
+  - 'vce_cartel_pack_base'
+  - 'vce_hplc'
+  - 'vce.advanced_chem_guide'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文与手册同名章节共用 ore_notes_* 键,共 11 行。(据 HandNote.cs:15,36-38;Notes.cs:12-23)'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_hdd_t2'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进主板的固态位：容量是 2 组 256GB 闪存相加的 512GB；T1–T3 主板只有 1 个位，换盘时整块替换而不是加装。'
+    source: '据 MachineLayout.cs:184-192、ComponentRecipes.cs:312-318、ComponentAssembly.cs:143-146'
+  - type: 'craft'
+    text: '主控换成 T2：芯片封装机要固态主控裸片 ×1、金属锭 ×2、通用电子 ×1；再配固态通用机体与 2 组闪存组 · 256GB，档位由主控决定。'
+    source: '据 ProductionCatalog.cs:109、ProductionCatalog.cs:140、ProductionCatalog.cs:188-193、ComponentAssembly.cs:122-141'
+  - type: 'use'
+    text: '接单按 512GB 判定：T2 固态订单要 512GB，T2 工作站与图形整机也各要 512GB；T1 办公机只按 256GB 算。'
+    source: '据 ProductionContractRules.cs:161-164、ProductionContractRules.cs:256-282'
+  - type: 'limit'
+    text: '档位跨度刚好卡在边界：T2 与 T5 配件同机只差 3 档，仍在检测限内；换成 T1 固态配 T5 件就会判档位越界。'
+    source: '据 MachineAssessment.cs:46-49'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '每日配件目录的 T1–T4 里会刷出固态硬盘，按型号限订一件；洛夕剧情解锁后才能在机房电脑下单（据 ServerOrderAdapter.cs:83、ServerOrderCatalog.cs:95-114、ServerOrdersRuntime.cs:402）。'
+  - source: '物资箱拆卸'
+    detail: '存储槽位共 2 个，出件档位按箱档上下浮动：T2 箱命中 T2 的概率 45%，T3 箱降一档也有 34%，T1 箱只有 1%（据 CaseContents.cs:5-9、CrateLootPlanner.cs:318-325、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '固态通用机体用打印耗材 ×1 成型，闪存组 · 256GB 由存储裸片 ×1 封装，主控 T2 另需金属锭与通用电子，最后在工作台装配（据 ProductionCatalog.cs:109、ProductionCatalog.cs:140、ProductionCatalog.cs:188-193、ComponentAssembly.cs:338-378）。'
+related:
+  - 'pcrepair.component_hdd_t2_broken'
+  - 'pcrepair.component_hdd_t1'
+  - 'pcrepair.component_hdd_t3'
+  - 'pcrepair.ssd_controller_t2'
+  - 'pcrepair.ssd_flash_256gb'
+  - 'pcrepair.component_motherboard_t2'
+notes: '价值 264 C、占 3×1；额定容量 512GB（2 组 256GB）；子件 30 + 204 + 2×15 正好合计 264（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:426-431）。'
+---

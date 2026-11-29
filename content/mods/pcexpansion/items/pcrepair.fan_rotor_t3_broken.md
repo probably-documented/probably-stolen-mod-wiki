@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.fan_rotor_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '装不出能用的风扇：拿它配一只风扇通用机体，成品直接带破损标记；机箱风扇槽与整机检测都要求完好件，带坏件的配置会停在检测阶段。'
+    source: '据 ComponentAssembly.cs:338-378、WorkroomComponentParts.cs:190-213、zh.csv:318'
+  - type: 'process'
+    text: '维修走批量拆修机的维修模式：按转子配方扣线缆 ×6（按 16 C 一根约 96 C），维修费为零，只消耗设备电力；修好后标识回到 fan_rotor_t3、价值回到 163 C。'
+    source: '据 PartProcessing.cs:92-95、WorkroomComponentParts.cs:289-330、zh.csv:306、zh.csv:430'
+  - type: 'process'
+    text: '回收材料：残值 32 C，普通回收预算 16 C，正好换 1 根线缆（16 C）；换废金属得 1 份、3D打印耗材 1 份、螺丝 1 份，电子零件单价 33 C 一份都换不到。'
+    source: '据 Recycling.cs:42-55、Recycling.cs:94-109、BatchRecyclingAdapter.cs:150-155、ProductionCatalog.cs:17-22'
+  - type: 'sell'
+    text: '破损部件没有商人接：手机装机佬的散件收购要求完好、单件、带部件记录，下层装机佬与洛夕收的是整件，同样不收坏部件。'
+    source: '据 AssemblerTrading.cs:230-272、AssemblerCommerceRules.cs:77-88、zh.csv:333-334'
+sources:
+  - source: '部件加工机出破损件'
+    detail: 'T3 转子配方是线缆 ×2、电子零件 ×2、本机溶液 20 mL、加工费 21 C、每批上限 8，基础良率 87%，剩下 13% 的批次直接出这个破损件（据 ProductionCatalog.cs:239-243、ProductionCatalog.cs:341-344、zh.csv:413）。'
+    probability: '每件 13%'
+  - source: '拆解破损 T3 风扇'
+    detail: '把破损的 T3 风扇送进批量拆修机拆成部件，拆解种子把 25%、50% 或 75% 的部件判坏；风扇只有机体与转子两件，所以至少坏一件，最坏两件全坏（据 ComponentAssembly.cs:193-315、BatchServiceConversion.cs:98-150、zh.csv:297）。'
+    probability: '25%、50%、75% 三档'
+related:
+  - 'pcrepair.fan_rotor_t3'
+  - 'pcrepair.component_fan_t3_broken'
+  - 'pcrepair.fan_body_broken'
+  - 'pcrepair.component_fan_t3'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 32 C、占 1×1；破损价按完好价 163 C 除以 5 向下取整（32.6 → 32）；修料 96 C 比重新造一件 119 C（98 C 材料 + 21 C 加工费）便宜（据 WorkroomComponentParts.cs:73-76、ProductionCatalog.cs:239-243、PartProcessing.cs:92-95）。'
+---

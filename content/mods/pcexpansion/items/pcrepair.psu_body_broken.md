@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.psu_body_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '到配件工作台→处理→维修，交废金属 ×1 就修回 15 C 的完好机体；维修不收现金，材料先扣工作间、不足再扣储物箱，修好后留在原目标格。'
+    source: '据 PartProcessing.cs:43-63、PartProcessing.cs:75-97、WorkroomComponentParts.cs:289-330、zh.csv:1749-1752'
+  - type: 'limit'
+    text: '拿它配电容装出的整台电源直接带破损标记；装进机箱会被判内部坏件，不能当完好整机跑分或出售，也不能再拆出别的件。'
+    source: '据 ComponentAssembly.cs:338-378、MachineAssessment.cs:20-31、zh.csv:318'
+  - type: 'process'
+    text: '回收与报废都走不通：残值 3 C，回收预算按残值一半向上取整只有 2 C，低于最便宜的废金属单价；这类可修件也不能切报废模式。'
+    source: '据 Recycling.cs:32-48、PartProcessing.cs:57-63、ProductionCatalog.cs:14-19、zh.csv:1757-1758'
+  - type: 'sell'
+    text: '破损散件没有买家：手机装机佬只收完好散件，下层装机佬与洛夕只收整件，别指望按 3 C 出手。'
+    source: '据 AssemblerTrading.cs:231-273、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '拆破损电源'
+    detail: '任意档的破损电源拆开都可能掉出这只坏机体；机体损坏权重 1，是机体与电容组里最低的一档，所以它比电容组更常完好，反过来说坏机体也只有这一种（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:216-335、BatchServiceConversion.cs:60-72）。'
+  - source: '机体成型机出破损件'
+    detail: '电源机体基础良率 90%，失败的那一成直接出破损机体，配方本身不放材料、只耗 22 mL 溶液（据 ProductionCatalog.cs:110、ProductionOutput.cs:14-50、ProductionRuntime.cs:1313-1324）。'
+    probability: '每件 10%'
+related:
+  - 'pcrepair.psu_body'
+  - 'pcrepair.psu_power_t1_broken'
+  - 'pcrepair.component_psu_t1_broken'
+  - 'pcrepair.case_former'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 3 C＝15÷5、占 2×2；不带 T 档标签；修料只要废金属 ×1（约 10 C），修好回 15 C，比回收（预算 2 C 不足一份材料）和新造（溶液 22 mL）都稳（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:95-97、ProductionCatalog.cs:110）。'
+---

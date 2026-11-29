@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.fan_rotor_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '装不出可用的 T4 风扇：拿它配机体装出的整件带破损标记，机箱风扇槽与整机检测都要求完好件，先修再装才不白费。'
+    source: '据 ComponentAssembly.cs:338-378、WorkroomComponentParts.cs:190-213、zh.csv:318'
+  - type: 'process'
+    text: '维修按转子配方扣线缆 ×9（约 144 C），维修费为零；修好回到 fan_rotor_t4、价值 252 C，材料成本比新造一件 170 C 还低 26 C。'
+    source: '据 PartProcessing.cs:92-95、WorkroomComponentParts.cs:289-330、zh.csv:306'
+  - type: 'process'
+    text: '回收材料：残值 50 C，预算 25 C；1 根线缆（16 C）、2 份废金属（20 C）、2 份 3D打印耗材（24 C）、1 份螺丝（14 C）任选其一，电子零件 33 C 换不到。'
+    source: '据 Recycling.cs:42-55、Recycling.cs:94-109、BatchRecyclingAdapter.cs:150-155、ProductionCatalog.cs:17-22'
+  - type: 'sell'
+    text: '破损散件没有买家：手机装机佬只收完好部件，下层装机佬与洛夕收的整件也要求完好，所以它只能修回完好或拆成材料。'
+    source: '据 AssemblerTrading.cs:230-272、AssemblerCommerceRules.cs:77-88、zh.csv:333-334'
+sources:
+  - source: '部件加工机出破损件'
+    detail: 'T4 转子基础良率 86%，另有 14% 的批次直接出破损件；配方线缆 ×4、电子零件 ×3、本机溶液 60 mL、加工费 7 C、每批 6 件（据 ProductionCatalog.cs:244-248、ProductionCatalog.cs:341-344、zh.csv:413）。'
+    probability: '每件 14%'
+  - source: '拆解破损 T4 风扇'
+    detail: '破损 T4 风扇拆件时，拆件预算按完好价 272 C 还原而不是按 54 C 残值，再把 25%、50% 或 75% 的部件判坏；风扇两件，所以转子被点名的机会不低（据 ComponentAssembly.cs:193-315、BatchServiceConversion.cs:60-72、zh.csv:297）。'
+    probability: '25%、50%、75% 三档'
+related:
+  - 'pcrepair.fan_rotor_t4'
+  - 'pcrepair.component_fan_t4_broken'
+  - 'pcrepair.fan_body_broken'
+  - 'pcrepair.component_fan_t4'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 50 C、占 1×1；破损价 = 252 ÷5 向下取整（50.4 → 50）；修料线缆 ×9 约 144 C，低于完好价 252 C，也低于自制 170 C（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:92-95、ProductionCatalog.cs:244-248）。'
+---

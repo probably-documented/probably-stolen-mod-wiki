@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.gpu_core_t5'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: 'T5 整卡的标准显存是 32 GB（4 条 8 GB）；显存槽上限 6，全插 4 GB 组也只有 24 GB，核心按 90% 计价、整机跑分系数 0.8875，所以这颗核心要配 8 GB 组才对得起身价。'
+    source: '据 ComponentRecipes.cs:169-174、ComponentRecipes.cs:287-299、ComponentRecipe.cs:37-48、ComponentAssembly.cs:153-186、MachineBenchmark.cs:62-72'
+  - type: 'craft'
+    text: '芯片封装机封装：GPU 裸片 ×1、线缆 ×5、电子零件 ×28，难度 5、加工费 1410 C、50 点工作量、每批最多 2 件、基础良率 80%；投料 1040 C 加加工费 2450 C，比成品价 1309 C 还贵 1141 C。'
+    source: '据 ProductionCatalog.cs:177-182、ProductionRecipe.cs:80-82'
+  - type: 'use'
+    text: '第 45 天后洛夕的配件目录出现直订入口，T5 整件在正常报价上再加 25% 点单，到货拆开即得 T5 核心、显卡机体与 4 条 8 GB 显存，不必走封装。'
+    source: '据 ServerOrderAdapter.cs:147-154、ServerOrderCatalog.cs:52-59、ProcurementPricing.cs:99-109'
+  - type: 'learn'
+    text: 'T5 图纸第 55 天才开卖、1970 C；扫描样品 493 C、200 点工作量，破损样品要求扫描仪品质加成至少 72，是整条显卡线里门槛最高的一档。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:60-78'
+sources:
+  - source: '芯片封装机'
+    detail: '每件扣 GPU 裸片 ×1、线缆 ×5、电子零件 ×28 与 1410 C 加工费；80% 良率逐件判定，其余 20% 以破损状态入库（据 ProductionCatalog.cs:177-182、ProductionRuntime.cs:1321-1330）。'
+    probability: '约 20% 产出为破损件'
+  - source: '洛夕硬件预订'
+    detail: '直订 T5 整卡到货后拆件，核心、机体、显存按实价分摊；整卡标准价值 1589 C，其中核心占 1309 C（据 ServerOrderAdapter.cs:147-154、ComponentAssembly.cs:338-362、ComponentRecipes.cs:426-431）。'
+  - source: '电脑零件小偷'
+    detail: '小偷货单里 10% 是 T5 整件，第一件之后 50% 破损；买到完好 T5 整卡拆开也能拿到 T5 核心（据 NpcSupplyPlan.cs:49-62、ComponentAssembly.cs:338-362）。'
+    probability: '单件 T5 占一成，其中一部分为破损整卡'
+related:
+  - 'pcrepair.gpu_core_t4'
+  - 'pcrepair.gpu_core_t5_broken'
+  - 'pcrepair.gpu_memory_8gb'
+  - 'pcrepair.gpu_body'
+  - 'pcrepair.component_gpu_t5'
+notes: '价值 1309 C、占 1×1；挂 PCREPAIR_COMPONENT_PART／PCREPAIR_GPU_PART／PCREPAIR_GPU_PART_CORE／PCREPAIR_T5。散件不判高端或违禁，只有装成 T5 整卡才触发违禁交易（据 ComponentItemDefinitions.cs:315-344、ComponentItemDefinitions.cs:412、ComponentCatalog.cs:151-179）。'
+---

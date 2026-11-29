@@ -1,0 +1,33 @@
+---
+item_id: 'gsx_five_seven'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '成品枪：.22 口径的聚合物手枪，基础六项为火力 30、风格 36、可靠性 46、后坐力控制 58、人机工效 52、精度 44，维修 65；开导轨、弹匣、下挂、枪管和 3 个特殊槽，弹匣按 CALIBER_22 名单放行。'
+    source: '据 GunsmithExpansion/Guns.cs:41、Guns.cs:119、Guns.cs:135-209'
+  - type: 'craft'
+    text: '打印路线：用五七框架芯片打出 gsx_five_seven_frame，再往框架上装一个枪械零件就成一把五七；框架价值 115、违禁 2 级，是金属框架里唯一还要 2 卷塑料的。'
+    source: '据 GunsmithExpansion/Printing.cs:85-97、Printing.cs:203-211'
+  - type: 'order'
+    text: '二级服务订单的候选枪里点了它，权重 20；客人的订单枪按服务枪处理，不能塞进枪柜。'
+    source: '据 GunsmithExpansion/Workshop.cs:318-331'
+  - type: 'process'
+    text: '用螺丝刀拆解固定返 2 个枪械零件、1 卷 3D 打印耗材和 1 块废金属，枪上已装的配件先卸回店里。'
+    source: '据 GunsmithExpansion/Workshop.cs:77-85、Workshop.cs:218-240'
+sources:
+  - source: '维克丝的军火铺'
+    detail: '合同 II 与二级资格到位后上架，基准价 455；她的板子只卖不收，买下来会跟回店里（据 NightShop.cs:53、NightShop.cs:496-517、NightShop.cs:550-609）。'
+  - source: '密封武器箱'
+    detail: '枪池里权重 8（表内合计 120），抽中后成色按五档随机；整箱另有 2% 概率直接给“极光”，25% 附带 1 发子弹（据 Crates.cs:68-85、Crates.cs:332-346）。'
+    probability: '约 6.7%（8/120，未计 2% 极光分支）'
+  - source: '顾客带货'
+    detail: '二级客户上门时 25% 概率带一把 mod 枪补到柜台上，二级池是哨兵、喇叭管、五七三选一（据 Workshop.cs:104-112、Workshop.cs:283-293）。'
+    probability: '25%'
+related:
+  - 'gsx_five_seven_frame'
+  - 'gsx_chip_five_seven'
+  - 'gsx_ammo_22_reload'
+  - 'gsx_gilded_pistol'
+  - 'gsx_fries'
+notes: '价格 260、占 5×3；WEAPON / FIREARM / MIDLINE，违禁 2 级，新建时状态「良好」；厂商登记为凡塔军械（据 Guns.cs:81-105、Guns.cs:119、Guns.cs:209）。'
+---

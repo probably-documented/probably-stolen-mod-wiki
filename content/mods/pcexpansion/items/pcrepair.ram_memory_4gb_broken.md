@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.ram_memory_4gb_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '仍计入整条容量：塞进机体照样加 4GB，能帮一条内存凑档位，但整条是破损件，装机后检测报内部坏件；它自己也不带档位标签。'
+    source: '据 ComponentAssembly.cs:143-146、ComponentAssembly.cs:122-141、MachineAssessment.cs:20-30'
+  - type: 'process'
+    text: '颗粒没有维修配方，只能换件或回收；修好机体也不会顺带修好里面的颗粒，装机册把容量颗粒列在不可修芯片里。'
+    source: '据 PartProcessing.cs:75-126、zh.csv:306、zh.csv:432'
+  - type: 'process'
+    text: '回收预算按残值 16 C 的 50% 是 8 C、高效利用 75% 是 12 C，只出整份材料；余值不返还、不累计。'
+    source: '据 Recycling.cs:16-31、zh.csv:313'
+  - type: 'sell'
+    text: '破损颗粒没有买家：手机装机佬只收完好件，装成整条也是破损内存，收购商不收。'
+    source: '据 AssemblerTrading.cs:231-271、MachineAssessment.cs:20-30'
+sources:
+  - source: '芯片封装机次品'
+    detail: '4GB 配方基础良率 90%，10% 出破损组；单片裸片加一块金属锭、加工费 4 C 照扣（据 ProductionCatalog.cs:123-127、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 10%'
+  - source: '拆破损 T1 内存条'
+    detail: '拆破损内存按 25%／50%／75% 判损，颗粒权重 3；T1 只有 2 组颗粒，坏一条 T1 内存最多两组都判损（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:216-334）。'
+related:
+  - 'pcrepair.ram_memory_4gb'
+  - 'pcrepair.ram_memory_8gb_broken'
+  - 'pcrepair.ram_memory_16gb_broken'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.component_ram_t1_broken'
+notes: '价值 16 C（80÷5）、占 1×1；不可修，回收 8 C 起；4GB 是容量组里唯一进入市场零件委托名单的一件（据 ComponentAssembly.cs:28-35、PartProcessing.cs:75-126、MarketPartRequests.cs:317）。'
+---

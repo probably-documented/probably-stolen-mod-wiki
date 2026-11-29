@@ -1,0 +1,30 @@
+---
+item_id: 'vce.explosives_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '第 1-2 步做硝酸: 电解机原料栏留空, 产物 A 放一个空气罐, 打开原料面板右上角的开关(默认红色关闭, 要手动切成蓝色), 装能量电池, 次日从产物 A 的气罐收一氧化氮; 把气罐移到盛水的容器上溶成硝酸, 最多让硝酸占液体总量 40%, 即 500 毫升水最多溶 333 毫升。'
+    source: '据 zh.csv:483-484(explosives_1, explosives_2);GasCanister.cs:530-545'
+  - type: 'learn'
+    text: '第 3-5 步从咖啡豆做到甲苯: 搅拌机加咖啡豆, 出咖啡渣、油脂和咖啡因; 加热板可选加酒精并在 50°C 以上把咖啡渣转成咖啡因, 再升到 150°C 以上把咖啡因转成油脂(加热板要装化学设备模组才上得了 150°C); 容器改放电解机原料栏, 产物 A 放空容器、产物 B 放空气罐, 次日从产物 A 收甲苯, 每 1 毫升油脂出 0.8 毫升甲苯; 甲苯沸点 110.6°C, 温度过高会损耗。'
+    source: '据 zh.csv:485-487(explosives_3..explosives_5);FlavorChemistry.cs:125-164;Electrolyzer.cs:392-430'
+  - type: 'learn'
+    text: '第 6-8 步硝化与成型: 甲苯与硝酸按 1:3 体积混合, 再加相当于总液量 10% 的酸作催化剂(不消耗), 加热到 50°C 以上生成三硝基甲苯; 硝化完再用碱中和余酸, 放进蒸发器过夜烘干; 水全干后进化学制剂成型机选「一捆炸药」, 每捆要 250 毫升三硝基甲苯, 可选成分光谱仪查纯度。'
+    source: '据 zh.csv:488-490(explosives_6..explosives_8);FlavorChemistry.cs:127-157;Dynamite.cs:24,63'
+  - type: 'learn'
+    text: '附录: 一颗咖啡豆约出 8 毫升油脂和 4.4 毫升咖啡因, 一捆炸药约要 10 颗咖啡豆加电解机两个晚上的一氧化氮; 硝酸还能把韧棉纤维变成硝酸纤维素(小/普通/大份分别耗 30/40/50 毫升), 装进子弹复装机折 54/69/90 份发射药, 药斗上限 3000 份; 同一天向下层区或革命军卖两捆以上炸药, 第二天必出涨价事件。'
+    source: '据 zh.csv:491-494(explosives_9..explosives_12);Nitrocellulose.cs:31-35;ReloadingPress.cs:303,388'
+sources:
+  - source: '进阶化学手册'
+    detail: '手册的「炸药制取笔记」一章收录同一篇正文, 共用 explosives_* 键, 也是手册侧边栏唯一单独列出的章节; 手册价 200, 化学家开局自带。(据 GuideBook.cs:421,443-447;GuideBook.cs:2304-2322)'
+  - source: '展示台'
+    detail: '独立笔记物品只在展示台出现, 正常玩法不流通; 手册里有同样的章节。(据 ShowcaseKit.cs:408-421)'
+related:
+  - 'vce_dynamite'
+  - 'vce_electrolyzer'
+  - 'vce_gas_canister'
+  - 'vce_reloading_press'
+  - 'vce_nitrocellulose'
+  - 'vce.advanced_chem_guide'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文与手册同名章节共用 explosives_* 键,共 12 行。(据 HandNote.cs:15,36-38;Notes.cs:110-121)'
+---

@@ -12,7 +12,13 @@ mods:
   - chip_slot_expansion
   - ai.emporium
   - disaster_day
+  - upper.blackglove
+  - gunsmith_expansion
+  - better_liquid_scanner
+  - item_details
+  - shutter_events
+  - sfi.storageappearance
 cards: true
 ---
 
-不以成人为主题的社区模组: 奶茶店, 枪械, 农场, 深空前线, 合金弹头, 上层区, 夜间竞拍, 伽百莉工坊, AI 商栈与灾变日.
+不以成人为主题的社区模组: 奶茶店, 枪械, 农场, 深空前线, 合金弹头, 上层区, 夜间竞拍, 伽百莉工坊, AI 商栈, 灾变日, 销赃人黑活, 枪匠, 以及液体扫描仪、物品详情、卷帘门事件与储藏区外观四个界面增强.

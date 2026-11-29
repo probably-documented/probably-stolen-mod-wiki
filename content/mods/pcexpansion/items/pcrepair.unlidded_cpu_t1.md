@@ -1,0 +1,28 @@
+---
+item_id: 'pcrepair.unlidded_cpu_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '芯片封装机的 CPU 原料：T1 CPU 配方吃 1 件无盖 CPU、线缆 1、通用电子 1，加工费 5 C、16 工作量、每批 6 件、基础良率 90%；失败出破损 CPU，不是退回无盖件。'
+    source: '据 ProductionCatalog.cs:275-280、ProductionRuntime.cs:1310-1325'
+  - type: 'craft'
+    text: '要先有 CPU 封盖图：难度 1 的图纸 240 C，第 6 天在「群星」网页开卖；也能拿成品 CPU 去蓝图扫描仪研究，60 C、50 工作量，机器质量加成 16 起。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:58-78、zh.csv:738'
+  - type: 'order'
+    text: '「群星」科技芯片公司第 6 天开卖：单价 85 C、单次 1–10 件，每次只能订一种裸片或无盖 CPU，两次裸片下单至少隔 4 天，两天后送到柜台；第 55 天起并进整篮，每种上限减半到 5 件，未结整篮最多 3 单。'
+    source: '据 ProductionCatalog.cs:26、ProductionSupplyRules.cs:174-214、ProductionSupplyRules.cs:83-94、ProductionSupplyRules.cs:116-135'
+  - type: 'limit'
+    text: '它不是配件：没有 CPU 标签，插不进主板 CPU 槽，也不是可卖散件；只能留作封装原料，或按堆叠存放。'
+    source: '据 ProductionSupplyItems.cs:220-241、AssemblerTrading.cs:231-254'
+sources:
+  - source: '「群星」科技芯片公司'
+    detail: '机房电脑里的下单页，裸片渠道里和显卡裸片、存储裸片、固态主控裸片并列；85 C/件，单次上限 10 件，两天后由送货员送到柜台付款（据 ProductionCatalog.cs:26、zh.csv:751-753、ProductionSupplyRules.cs:200-214）。'
+  - source: '供货箱'
+    detail: '按订购量封成一箱，双击开箱后逐件进工作间储存箱，箱体消失；不开箱时只是箱面上的一行数量（据 ProductionMaterialCrate.cs:89-200、zh.csv:747-749）。'
+related:
+  - 'pcrepair.component_cpu_t1'
+  - 'pcrepair.component_cpu_t1_broken'
+  - 'pcrepair.unlidded_cpu_t2'
+  - 'pcrepair.chip_packager'
+  - 'pcrepair.material_supply_crate'
+notes: '单价 85 C、占 2×2、同类可堆叠；属裸片渠道原料，不带档位标签也不能装机；T1 CPU 成品值 180 C，用它封装是唯一来源（据 ProductionSupplyItems.cs:220-241、ProductionCatalog.cs:275-280、ComponentCatalog.cs:96）。'

@@ -1,0 +1,32 @@
+---
+item_id: 'gsx_muzzle_brake'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'drag-target'
+    text: '装进枪管槽:外观 +5、后坐力 +35,火力、可靠性、人机、精准四项不动;没有枪型限定,带枪管槽的枪都能装,和消音器槽上的重型消音器可以同时上。'
+    source: '据 GunsmithExpansion/GunMods.cs:50、GunsmithExpansion/GunMods.cs:7-15、GunsmithExpansion/GunMods.cs:76-82'
+  - type: 'craft'
+    text: '打印路线:用它的配件芯片,投 4 块废金属、进度 24,一次出 2 件;这是唯一成对出货的配件芯片,打进料不用金属打印模组。'
+    source: '据 GunsmithExpansion/Production.cs:60-67、GunsmithExpansion/Production.cs:127-144'
+  - type: 'sell'
+    text: '军械库合同 I 就能买,标价 100;还没装到枪上时用螺丝刀拆,能按价值的 40% 返还 1 个枪械零件。'
+    source: '据 GunsmithExpansion/NightShop.cs:65、GunsmithExpansion/Salvage.cs:31-65'
+  - type: 'limit'
+    text: '它的标价拿不到她的折扣:折后 75 低于价值 70 的 1.2 倍(84),触发贴价保护,订单簿和黑市人脉都压不下来;芯片则不受这条限制。'
+    source: '据 GunsmithExpansion/NightShop.cs:303-330'
+sources:
+  - source: '维克丝的军械库'
+    detail: '库存等级 0 的货,没签合同也挂板,基准价 100;它的配件芯片到合同 I 才有,标价 310。(据 GunsmithExpansion/NightShop.cs:65、GunsmithExpansion/NightShop.cs:145、GunsmithExpansion/NightShop.cs:548-609)'
+  - source: '零件箱'
+    detail: 'gsx_crate_parts 每次开箱抽 2 件常见配件、15% 再抽 1 件稀有配件;枪口制退器在常见表里权重 10,不在稀有表里。(据 GunsmithExpansion/Crates.cs:26-53、GunsmithExpansion/Crates.cs:318-330)'
+    probability: '每次配件抽取 10/117'
+  - source: '地下枪匠开局'
+    detail: '选这个开局时后柜台直接给 1 件,和全息瞄准镜、斜握把、抛光套筒一起。(据 GunsmithExpansion/Perks.cs:68-73)'
+related:
+  - 'gsx_modchip_muzzle_brake'
+  - 'gsx_holo_sight'
+  - 'gsx_angled_grip'
+  - 'gsx_heavy_suppressor'
+  - 'gsx_crate_parts'
+notes: '单价 70、占 1×1;GUN_MOD,枪管槽,装上后按原版 compensator 的挂点画在枪口(据 GunsmithExpansion/GunMods.cs:50、GunsmithExpansion/Overlays.cs:33-37);成品 70 一件,它的配件芯片要 310,买芯片自己打的话两轮四件才 280,不值,芯片的意义在批量出货(据 GunsmithExpansion/NightShop.cs:145、GunsmithExpansion/Production.cs:65)。'
+---

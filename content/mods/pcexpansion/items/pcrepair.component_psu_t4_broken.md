@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_psu_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能装机：只要配置里有一件破损，整机检测先判内部坏件，600 W 的额定值救不了它；也不能当完好件卖给手机装机佬。'
+    source: '据 MachineAssessment.cs:27-30、zh.csv:517'
+  - type: 'process'
+    text: '整件不能直接修，先拆成电源通用机体与 3 组 T2 电容；机体坏要废金属 ×1，每组坏 T2 电容要通用电子 ×3 加线缆 ×3，按损坏组数逐组收料。'
+    source: '据 PartProcessing.cs:95-124、ComponentAssembly.cs:193-336、ComponentRecipes.cs:186-190'
+  - type: 'process'
+    text: '送回收：按 147 C 的 50% 预算折材料，只出整份、余值不返还；还能换出材料时报废会被拒。'
+    source: '据 Recycling.cs:45-60、PartProcessing.cs:57-63、PartProcessing.cs:171-174'
+  - type: 'sell'
+    text: '普通下层装机佬按高阶配件拒收，手机装机佬也只收完好件；破损 T4 电源只能拆修或回收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:270-283'
+sources:
+  - source: '物资箱拆卸'
+    detail: '物资箱的电源槽可能直接掉出破损 T4 电源，T4 箱命中率最高，T5 箱也常见（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-331）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '电脑零件小偷'
+    detail: '小偷从第二件起各有一半概率给破损件，T4 占九成，是拿破损 T4 电容组、再凑出一台坏电源的主要散件路子；整机本身仍要靠开箱（据 NpcSupplyPlan.cs:64-95）。'
+    probability: '每件约九成抽 T4，破损仅限第二件起'
+  - source: '用坏电容组装配'
+    detail: '自己装配时任意一组 T2 电容破损，整台电源就判破损；拆开修复比直接回收更值（据 ComponentAssembly.cs:376-378、PartProcessing.cs:119-124）。'
+related:
+  - 'pcrepair.component_psu_t4'
+  - 'pcrepair.component_psu_t3_broken'
+  - 'pcrepair.component_psu_t5_broken'
+  - 'pcrepair.psu_power_t2_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 147 C（735 C 的 20%，四舍五入）、占 2×2；PCREPAIR_BROKEN；拆件预算按完好价 735 C 折算，修好的子件合计仍值 735 C（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:23-26、ComponentAssembly.cs:193-215）。'
+---

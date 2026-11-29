@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_hdd_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '拆成 6 件（机体、主控 T4、4 组 512GB 闪存），按 25%、50% 或 75% 判损；判损的闪存组没有维修配方，坏一组就少 512GB。'
+    source: '据 ComponentAssembly.cs:193-336、PartProcessing.cs:138-160'
+  - type: 'process'
+    text: '唯一能修的是固态通用机体（打印耗材 ×1）；主控 T4 完好时别拆着卖，配四组新闪存装回去就能还原 2TB。'
+    source: '据 PartProcessing.cs:82-101、ComponentAssembly.cs:338-378、zh.csv:306'
+  - type: 'sell'
+    text: '整盘回收只按 152 C 乘比例折材料；先拆开、把完好主控与闪存组单件出售，残值通常高过这个数。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:62-71、ComponentAssembly.cs:148-151'
+  - type: 'limit'
+    text: '不能装机，也不能整件维修：装配线与检测只认完好子件，破损盘必须先拆，维修入口也只列可修的破损子件。'
+    source: '据 MachineAssessment.cs:27-30、PartProcessing.cs:9-14、PartProcessing.cs:35-37'
+sources:
+  - source: '物资箱拆卸'
+    detail: 'T4 整盘在 T4 箱的命中率 45%，破损件占出件的 40%；同箱两个存储槽位可能同时出两块坏盘（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-326、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '破损子件装配'
+    detail: '用判损的主控或闪存组装配，整盘判破损并按子件现值相加，所以坏盘最适合当完好主控的来源（据 ComponentAssembly.cs:376-378）。'
+related:
+  - 'pcrepair.component_hdd_t4'
+  - 'pcrepair.component_hdd_t3_broken'
+  - 'pcrepair.ssd_body_broken'
+  - 'pcrepair.ssd_controller_t4_broken'
+  - 'pcrepair.ssd_flash_512gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 152 C、占 3×1；破损价按 762 C 的 20% 取整（152.4 → 152）、最低 1 C；名称仍标 T4 与 2TB（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:285-311）。'
+---

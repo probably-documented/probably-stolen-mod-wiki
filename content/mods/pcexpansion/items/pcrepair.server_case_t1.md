@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.server_case_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上架到机房空机位：T1 箱只要机房已启用就允许放，刚启用时整个机房只有 1 个机位；在机位面板里从工作间或储存箱取这一件放上去。'
+    source: '据 ServerRoomState.cs:406-429、ServerRoomRackRules.cs:117-136、zh.csv:1240'
+  - type: 'use'
+    text: '服务器只装 CPU 与内存：T1 箱 1 个 CPU 位、2 个内存位，装一颗 T1 CPU 只要 8GB 内存；内存不够会按「已装容量 ÷ 所需容量」直接砍有效算力，缺 CPU 或内存则整台停机。'
+    source: '据 ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:181-193、ServerRoomCapacity.cs:249-256、ServerRoomRackRules.cs:302-307'
+  - type: 'use'
+    text: '租约按「有效算力 ×2.5× 天数」算毛租金，三日 0%、五日 3%、七日 5% 加成，签约当天一次预扣全期电费。插两颗 8GB 内存时整机约 63 W，电价系数 1 时约 3 C/日；无藏品加成时三日租约毛租约 75 C、净到账约 66 C。'
+    source: '据 ServerRoomLeaseContract.cs:9-33、ServerRoomCapacity.cs:185-193、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:112-120'
+  - type: 'limit'
+    text: '功耗按机体加已装配件算：T1 机体 12 W，T1 CPU 45 W、每根 8GB 内存 3 W；开机或出租期间不能拆装、移动、卖出，带伤配件也装不进去。'
+    source: '据 ServerRoomCapacity.cs:187-193、ServerRoomRackRules.cs:138-149、ServerRoomRackRules.cs:225-240'
+  - type: 'sell'
+    text: '只有洛夕收专用服务器：整机完好时价值必须正好等于机体 140 C 加各配件价值，报价对不上这个合计就不收。'
+    source: '据 AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186'
+sources:
+  - source: '洛夕机箱预订'
+    detail: '机房控制电脑的机箱目录把矿机箱与服务器箱按 T1–T5 交替排成 10 个型号，服务器箱基价 140 C；下单不付款，洛夕下一游戏日送到柜台，按原版加价与议价付款，柜台摆不下次日重带。完成洛夕剧情解锁后机体按 9 折显示（据 ServerRoomView.cs:2445-2494、ServerOrderAdapter.cs:83、zh.csv:1113）。'
+    probability: '目录固定含 5 个服务器箱（T1–T5）'
+related:
+  - 'pcrepair.server_case_t2'
+  - 'pcrepair.mining_case_t1'
+  - 'pcrepair.server_handbook'
+  - 'pcrepair.component_cpu_t1'
+  - 'pcrepair.component_ram_t1'
+notes: '价值 140 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_SERVER_HARDWARE 与 PCEXPANSION_SERVER_BODY，不挂电脑机箱的 PCREPAIR_CASE；1 CPU 位、2 内存位、机体 12 W（据 HardwareItemDefinitions.cs:188-228、ServerRoomMachineCatalog.cs:63-75、HardwareEconomyPrices.cs:14-16）。'
+---

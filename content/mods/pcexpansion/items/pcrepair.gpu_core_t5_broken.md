@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.gpu_core_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '工作间「回收材料」按残值 261 C 的 50% 得 131 C 预算，刚好 3 份电子零件加 2 份线缆（99＋32 C）；「高效利用」perk 下 75% 是 196 C，刚好 4 份电子零件加 4 份线缆。'
+    source: '据 Recycling.cs:42-47、BatchRecyclingAdapter.cs:150-157、ProductionCatalog.cs:17-18'
+  - type: 'learn'
+    text: '当扫描样品研究 T5 图纸：493 C、200 点工作量，破损样品要求扫描仪品质加成至少 72；这是 T5 图纸在开卖前唯一不靠 1970 C 买图的途径。'
+    source: '据 ProductionRecipe.cs:58-78、ProductionCatalog.cs:68-78'
+  - type: 'limit'
+    text: 'T5 核心传不了维修配方那道关，部件处理只认有材料清单的子件；批量拆修机同样跳过它。'
+    source: '据 PartProcessing.cs:75-126、BatchServiceConversion.cs:164-180'
+  - type: 'use'
+    text: '拼进整卡会让成品直接带 PCREPAIR_BROKEN，即使其余件全完好也过不了整机检测；洛夕的散件收购核对状态后拒收。'
+    source: '据 ComponentAssembly.cs:360-378、MachineAssessment.cs:43-58、AssemblerTrading.cs:231-247'
+sources:
+  - source: '芯片封装机'
+    detail: 'T5 核心良率 80%，每五件里约一件以破损状态入库，残值按 1309 C 的 1/5 计（据 ProductionCatalog.cs:177-182、ProductionRuntime.cs:1321-1330）。'
+    probability: '约 20% 产出为破损件'
+  - source: '电脑零件小偷'
+    detail: '小偷的货单 10% 是 T5，第一件之后的件 50% 破损；拆开破损 T5 整卡时核心权重 3，很容易落到核心上（据 NpcSupplyPlan.cs:49-62、ComponentAssembly.cs:216-333、ComponentRecipe.cs:79-95）。'
+  - source: '破损机箱（盲盒）'
+    detail: '高稀有度的箱子才会在显卡槽给出破损 T5 整卡，概率远低于低档整卡；拆件才得到这颗核心（据 CrateLootPlanner.cs:96-101、CrateLootPlanner.cs:314-316）。'
+    probability: '每格 65% 出件，出件中 40% 为破损整卡'
+related:
+  - 'pcrepair.gpu_core_t5'
+  - 'pcrepair.gpu_core_t4_broken'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.component_gpu_t5_broken'
+  - 'pcrepair.component_scanner'
+notes: '价值 261 C（完好 1309 C 的 1/5 向下取整）、占 1×1；挂 PCREPAIR_GPU_PART／PCREPAIR_GPU_PART_CORE／PCREPAIR_T5／PCREPAIR_BROKEN。131 C 与 196 C 两个回收预算正好由电子零件与线缆凑满，是几档破损核心里最整齐的一组（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-342、Recycling.cs:42-55）。'
+---

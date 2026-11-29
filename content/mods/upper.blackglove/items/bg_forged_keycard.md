@@ -1,0 +1,30 @@
+---
+item_id: 'bg_forged_keycard'
+mod: 'upper.blackglove'
+usage:
+  - type: 'use'
+    text: '在夜间服务面板点「使用伪造通行证（本次成功率 +10%）」并确认：本次暗杀判定成功率 +10 个百分点，用掉一张；判定结束后加成清零。'
+    source: '据 NightService.cs:290-304,715;ServicePanelRunner.cs:839-898,1154-1175'
+  - type: 'limit'
+    text: '一次判定只能用一张，已经挂上加成时按钮不再可用；同一晚连用不叠加。'
+    source: '据 NightService.cs:290-295;ServicePanelRunner.cs:839-842'
+  - type: 'use'
+    text: '暗杀失手后，次日柜台上会多一张伪造通行证，下一晚派单还能再用一次。'
+    source: '据 Aftermath.cs:249-270;NightService.cs:718-726'
+  - type: 'sell'
+    text: '可以卖给周三上门的违禁品高级商人：他只收违禁品，按 -60% 批发折扣结算，这笔交易不计罪证。'
+    source: '据 ContrabandBroker.cs:137-181;BrokerDiscountFeaturePatch.cs:42-77'
+sources:
+  - source: '乔治奥的货'
+    detail: '下层区拾荒者乔治奥上门时从五件货里随机挑两件摆在柜台上，伪造通行证是其中之一；他摆货时把标价改成 200，并打上赃物标记（热度 30）.(据 GeorgioVendor.cs:101-112,127-157,402-417)'
+    probability: '五件里随机两件'
+  - source: '暗杀失手补给'
+    detail: '判定失败时 FailKeycard 置 1，次日开店 SpawnLoot 在第 3 类战利品里放一张伪造通行证在柜台上.(据 NightService.cs:718-726;Aftermath.cs:273-289,249-270)'
+    probability: '每次失手一次'
+related:
+  - 'bg_black_ledger'
+  - 'bg_flip_phone'
+  - 'bg_fried_chicken'
+  - 'bg_assassin_card'
+notes: '价格 260，占 2×2 格；CONTRABAND；乔治奥标价 200（源码覆盖 unitValue）；用在派单之前，失败也不退.(据 Contraband.cs:235-253;GeorgioVendor.cs:105)'
+---

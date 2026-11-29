@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.mining_case_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上机架当矿机本体：机房启用后占 1 个机位，只给 1 个显卡位；箱里只认完整显卡，散件插不进去，坏卡能装但不产币也不计该卡电费。机箱档位不限制显卡档位，T5 卡也能插，只是箱体 12 W 加一张 190 W 的 T5 卡会把功耗推到 235 W，第 0 段的 120 W 供电上限带不动。'
+    source: '据 ServerRoomMachineCatalog.cs:65-69、ServerRoomRackRules.cs:151-176、ServerRoomMiningModel.cs:100-108、ServerRoomEconomy.cs:212-240、zh.csv:1081'
+  - type: 'limit'
+    text: '档位受机房扩建限制：可上架和可预订的最高档 = 已完成的扩建段数 +1，T1 只需启用机房（120 C），此时机位总数也只有 1 个；想换 T2 得先扩 1 段，供电和散热都要买。'
+    source: '据 ServerRoomState.cs:409-446、ServerRoomRackRules.cs:117-130、ServerOrdersRuntime.cs:396-416'
+  - type: 'use'
+    text: '满载一晚：箱体的 12 W 只在真能跑时计入，配 1 张同档完好 T1 卡共 57 W，电费约 3 C／夜（40 C per kW × 1.15 冷却费，整笔向上取整）；没有合格卡或维护归零就停机，不计电也不磨损。'
+    source: '据 ServerRoomMiningModel.cs:230-238、ServerRoomMiningModel.cs:292-299、zh.csv:375'
+  - type: 'sell'
+    text: '只能卖给洛夕（手机装机佬）：按箱体 80 C + 已装配件实际价值整机回收；箱体或任一内部件破损就不收，装拆配件要先停机，换卡不重置维护。'
+    source: '据 AssemblerTrading.cs:140-186、ServerRoomMachine.cs:256-270、zh.csv:1075'
+sources:
+  - source: '洛夕挖矿教学'
+    detail: '第 12 天开店时洛夕上门讲挖矿，对话结束直接送 1 台 T1 机箱并放到店内空位；同一存档只送一次（据 LuoxiMiningIntroduction.cs:158-195、LuoxiMiningIntroduction.cs:329-380、zh.csv:544-550）。'
+  - source: '虚拟币专家开局'
+    detail: '选这个开局免费解锁基础机房，并给 1 台 T1 矿机 + 1 张完好 T1 显卡，正好凑成能跑的最小配置（据 StartingPerkRules.cs:72-76、zh.csv:1505-1506）。'
+  - source: '洛夕硬件预订'
+    detail: '机房启用后可在预订目录里选 T1 机箱，次日送到柜台按 80 C 报价付款；与其他洛夕订单共享 3 个（洛夕剧情完成后 5 个）未购名额（据 ServerOrderCatalog.cs:86-97、ServerOrderRules.cs:211-243、ServerOrdersRuntime.cs:414-416、zh.csv:797）。'
+related:
+  - 'pcrepair.mining_case_t2'
+  - 'pcrepair.mining_case_t3'
+  - 'pcrepair.component_gpu_t1'
+  - 'pcrepair.component_gpu_t1_broken'
+  - 'pcrepair.server_handbook'
+  - 'pcrepair.array_coprocessor'
+notes: '基价 80 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_MINING_BODY；1 个机位、1 个显卡位、箱体 12 W，是每显卡位最便宜的机箱（80 C／位）；不能装 CPU 或内存条（那是服务器箱）。每张卡按自己的显存单独判门槛：锚点／奇点 4 GB、矩阵／脉冲 8 GB、星核 16 GB（据 ServerRoomMachineCatalog.cs:65-69、HardwareItemDefinitions.cs:187-224、ServerRoomMiningModel.cs:100-108、zh.csv:360）。'
+---

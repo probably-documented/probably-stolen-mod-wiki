@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.gpu_core_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '工作间「回收材料」按残值 135 C 的 50% 得 68 C 预算，够 2 份电子零件（66 C），剩 2 C 作废；「高效利用」perk 下 75% 是 102 C，够 3 份电子零件（99 C）。'
+    source: '据 Recycling.cs:42-47、BatchRecyclingAdapter.cs:150-157、ProductionCatalog.cs:17'
+  - type: 'learn'
+    text: '当扫描样品研究 T3 封装图纸：扫描费 255 C、110 点工作量，破损样品要求扫描仪品质加成至少 40；同一张图纸第 24 天后也能直接买，1020 C。'
+    source: '据 ProductionRecipe.cs:58-78、ProductionCatalog.cs:68-78'
+  - type: 'limit'
+    text: '核心不能修：部件处理界面只给机体、转子、导热模组、风扇、电源这类有材料配方的子件提供维修，显卡芯片不在配方表里。'
+    source: '据 PartProcessing.cs:75-126、zh.csv:306'
+  - type: 'limit'
+    text: '不能单独插主板，拼成整卡又会让整卡带 PCREPAIR_BROKEN；洛夕的散件收购会核对部件状态，带伤的一律退回。'
+    source: '据 ComponentAssembly.cs:360-378、AssemblerTrading.cs:231-247'
+sources:
+  - source: '芯片封装机'
+    detail: 'T3 核心基础良率 86%，逐件判定，约 14% 出破损件；破损件残值按 677 C 的 1/5 计（据 ProductionCatalog.cs:165-170、ProductionRuntime.cs:1321-1330）。'
+    probability: '约 14% 产出为破损件'
+  - source: '拆解破损 T3 整卡'
+    detail: '破损机箱的显卡槽 40% 权重给破损整卡，下层装机佬的破损货单也给到 T1–T3 整卡，拆开时核心权重 3、最容易被判损（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-316、AssemblerCommerceRules.cs:97-119、ComponentRecipe.cs:79-95）。'
+  - source: '拾荒（垃圾堆）'
+    detail: '拾荒表只登记到 T2，T3 及以上的破损件不会从垃圾堆掉出来，想拿这颗只能靠封装次品或拆破损整卡（据 ScavengingIntegration.cs:219-232）。'
+related:
+  - 'pcrepair.gpu_core_t3'
+  - 'pcrepair.gpu_core_t2_broken'
+  - 'pcrepair.gpu_core_t4_broken'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.component_gpu_t3_broken'
+  - 'pcrepair.component_scanner'
+notes: '价值 135 C（完好 677 C 的 1/5 向下取整）、占 1×1；挂 PCREPAIR_GPU_PART／PCREPAIR_GPU_PART_CORE／PCREPAIR_T3／PCREPAIR_BROKEN。50% 预算 68 C 换 2 份电子零件余 2 C，75% 预算 102 C 换 3 份余 3 C（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-342、ComponentCatalog.cs:141-149）。'
+---

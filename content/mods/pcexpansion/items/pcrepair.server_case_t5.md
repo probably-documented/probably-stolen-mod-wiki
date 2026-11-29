@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.server_case_t5'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上架到机房空机位：T5 箱必须等机房扩建到第 4 阶段、开放 8 个机位（可上档位封顶 T5）后才能放进机位；它是普通服务器箱里唯一有四 CPU 位的型号。'
+    source: '据 ServerRoomState.cs:406-429、ServerRoomRackRules.cs:117-136、ServerRoomMachineCatalog.cs:63-75'
+  - type: 'use'
+    text: 'T5 箱 4 个 CPU 位、12 个内存位；四颗 T5 CPU 各要 64GB，合计 256GB。若只用 16GB 条，12 个位子只有 192GB，只能发挥 75% 的 CPU 算力（240 → 180）；换成 32GB 以上的条就能吃满。'
+    source: '据 ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:181-193、ServerRoomCapacity.cs:249-256'
+  - type: 'use'
+    text: '租约毛租金 = 有效算力 ×2.5× 天数，三／五／七日加成 0%／3%／5%，签约日预扣全期电费。四颗 T5 CPU 加 12 根 16GB 内存约 773 W，电价系数 1 时约 36 C/日；无藏品加成时三日毛租 1350 C、净到账 1242 C。'
+    source: '据 ServerRoomLeaseContract.cs:9-33、ServerRoomCapacity.cs:187-193、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:112-120'
+  - type: 'limit'
+    text: 'T5 机体 45 W，每颗 T5 CPU 170 W、每根 16GB 内存 4 W（32GB 条 5 W）；四 CPU 满配接近 773 W，机房第 4 阶段的 11000 W 供电和 10000 W 散热能放下它，但多台一起上要按 1.15 倍供电余量排。'
+    source: '据 ServerRoomCapacity.cs:187-193、ServerRoomEconomy.cs:212-245、zh.csv:368'
+  - type: 'sell'
+    text: '洛夕收整机要求完好且报价正好等于机体 2000 C 加全部配件价值；这是普通服务器箱里最贵的一档，空箱也值 2000 C。'
+    source: '据 AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186、HardwareEconomyPrices.cs:14-16'
+sources:
+  - source: '洛夕机箱预订'
+    detail: '机箱目录固定列到 T5，但只有机房可上档位达到 T5（第 4 阶段、8 个机位）后卡片才解锁；T5 服务器箱基价 2000 C，这不是配件那条第 45 天开放的 T5 定向单。下单不付款，次日洛夕送到柜台付款，完成剧情解锁后机体按 9 折显示（据 ServerRoomView.cs:2445-2494、ServerOrderAdapter.cs:83、ServerOrderCatalog.cs:22、zh.csv:1113）。'
+    probability: '目录固定含 T5 服务器箱'
+related:
+  - 'pcrepair.server_case_t4'
+  - 'pcrepair.mining_case_t5'
+  - 'pcrepair.component_cpu_t5'
+  - 'pcrepair.component_ram_t5'
+  - 'pcrepair.doctor_machine_production'
+notes: '价值 2000 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_SERVER_HARDWARE 与 PCEXPANSION_SERVER_BODY；4 CPU 位、12 内存位、机体 45 W（据 HardwareItemDefinitions.cs:188-228、ServerRoomMachineCatalog.cs:63-75、HardwareEconomyPrices.cs:14-16）。'
+---

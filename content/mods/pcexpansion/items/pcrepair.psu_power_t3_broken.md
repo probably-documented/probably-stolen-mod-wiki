@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.psu_power_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '到配件工作台→处理→维修，交通用电子 ×5 加线缆 ×5 修回 480 C 的完好组；维修不收现金，材料先扣工作间、不足再扣储物箱。'
+    source: '据 PartProcessing.cs:43-63、PartProcessing.cs:119-124、WorkroomComponentParts.cs:289-330、zh.csv:1749-1752'
+  - type: 'limit'
+    text: '装进电源时仍按 400 W 计入额定总功率，整台会被判破损；而且 T3 组本来就不是标准整机的默认配置，拆件时也不容易再遇到。'
+    source: '据 ComponentAssembly.cs:122-127、ComponentAssembly.cs:338-378、ComponentRecipes.cs:281-290'
+  - type: 'process'
+    text: '回收预算为 96 C 的一半即 48 C；可修件不能报废，换出的材料按当天材料单价折算，余值不返还。'
+    source: '据 Recycling.cs:32-48、Recycling.cs:62-70、PartProcessing.cs:57-63'
+  - type: 'sell'
+    text: '破损组没有买家；完好 T3 组也只有手机装机佬收，破损件谁都不收。'
+    source: '据 AssemblerTrading.cs:231-273、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '部件加工机良率失败'
+    detail: 'T3 电容组基础良率 87%，约一成三出破损组；配方通用电子 ×10、线缆 ×3、加工费 6 C（据 ProductionCatalog.cs:222-226、ProductionOutput.cs:14-50、ProductionRuntime.cs:1323-1324）。'
+    probability: '每件 13%'
+  - source: '拆自装整台的破损组'
+    detail: '只有整台电源的组成记录里带着 T3 组，拆件才会按记录退回它；破损状态下按损坏种子判伤，电容组权重 2（据 ComponentAssembly.cs:343-362、ComponentRecipe.cs:79-95、WorkroomComponentParts.cs:350-363）。'
+related:
+  - 'pcrepair.psu_power_t3'
+  - 'pcrepair.psu_power_t2_broken'
+  - 'pcrepair.psu_power_t4_broken'
+  - 'pcrepair.psu_body_broken'
+  - 'pcrepair.component_psu_t3_broken'
+notes: '价值 96 C＝480÷5、占 1×1；仍挂 PCREPAIR_T3；修料通用电子 ×5 加线缆 ×5（约 245 C 按供货价）远高于回收预算 48 C（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:119-124、ProductionCatalog.cs:14-16）。'
+---

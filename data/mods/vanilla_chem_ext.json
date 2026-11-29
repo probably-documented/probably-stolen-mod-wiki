@@ -1,0 +1,1783 @@
+{
+  "id": "vanilla_chem_ext",
+  "name": "原版化学扩展 / Vanilla Chemistry Expansion",
+  "version": "1.11.1",
+  "author": "gdm56",
+  "prerequisites": [],
+  "description": "以原版化学系统为基础的扩展。梦魔菌毒素：梦帽菇和梦魇帽菇萃取液 1:1 混合，在 0.5–5% 酸度下冷藏生成，压制成合法医美注射剂，只有药用级以上才值钱；步骤收录在进阶化学手册里，卡特尔小贩出售。矿石化学：金属矿石可在装满 4 个化学模组的搅拌机里搅碎，制取生石灰和硅胶，用来去除酸碱里滤不掉的化学污染物和重金属，帮助药品做到实验室纯。另有淀粉基因、工业酒精（水解、酵母过夜发酵、冷冻浓缩）、勾兑葡萄酒（品质、双标签与欺诈机制）、啤酒（桶装、罐装、扎啤，分三档品质）、高级韧棉织物，核废料后处理（撬开核废料、萃取钚做成钚安瓿、玻璃固化裂变产物，小心辐射病）、空心灯（实验室辣椒，提纯成合法的失能剂，卖给上层区和治安部能冲减罪名和调查进度），电解食盐水（订购盐矿，电解出碱、氢气和氯气，合成氯化氢再溶成盐酸，批量自制纯净的酸碱），抗生素（培养枝顶孢霉菌、在发酵罐里选育菌种、打碎提取头孢菌素 C 压成抗生素片；同一组基因组卖多了会产生抗药性，得靠诱变换代），以及火药工业（用硝酸和甲苯制成三硝基甲苯，压成炸药；硝酸纤维素放进子弹复装机压制子弹）。 /An expansion built on the vanilla chemistry system. Dream Toxin: mix Dream Cap and Nightmare Cap extracts 1:1 with 0.5-5% acid and refrigerate to form it, then press legal cosmetic injectors that only sell at pharma grade or better; the steps are in the Advanced Chemistry Handbook sold by the Cartel Vendor. Ore chemistry: crush metal ore in a blender with all 4 chem modules to make quicklime and silica gel, which remove the unfilterable chemical contaminant and heavy metal from acid and base so drugs can reach lab-pure grade. Also adds starch genes, industrial alcohol (hydrolysis, overnight yeast fermentation, freeze concentration), blended wine with quality, two labels and fraud rules, beer (kegs, cans and draft beer in three quality tiers), an advanced Kotton fabric, nuclear waste reprocessing (pry open nuclear waste, extract plutonium into ampoules, vitrify the fission products, beware radiation sickness), and Hollow's Lantern (a lab-bred chili refined into a legal incapacitant that lowers your crimes and investigation progress when sold to the Upper Level or Security), brine electrolysis (order rock salt, electrolyse it into base, hydrogen and chlorine, burn the gases into hydrogen chloride and dissolve it into acid, for pure acid and base in bulk), and antibiotics (breed Acremonium strains in a fermenter, blend them for cephalosporin C and press antibiotic tablets; sell too much under one genome and resistance catches up with it, so you mutate your way to a new one), and explosives (nitrate toluene into TNT and press it into dynamite; load nitrocellulose into the Reloading Press for pistol rounds).",
+  "itemCount": 55,
+  "items": [
+    {
+      "id": "dream_toxin.injector",
+      "aliases": [],
+      "name": "梦魔菌毒素注射剂",
+      "mod": "vanilla_chem_ext",
+      "price": 150,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/dream_toxin_injector.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "上层区美容诊所的抢手货。将提纯后的梦魔菌毒素以微克级剂量注入面部肌肉，数小时内就能抚平皱纹，把表情定格在最上镜的那一刻。只有药用级以上的产品才能通过诊所的验收。",
+      "flavor": "微笑是可选配件。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:2 (injector_name) + ToxinProduct.cs:19",
+        "price": "declared:ToxinProduct.cs:22",
+        "icon": "declared:ToxinProduct.cs:18",
+        "description": "declared:zh.csv:3 (injector_desc) + ToxinProduct.cs:20",
+        "flavor": "declared:zh.csv:4 (injector_flavor) + ToxinProduct.cs:21",
+        "categories": "declared:ToxinProduct.cs:27,28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ToxinProduct.cs:18 + Textures/Items/dream_toxin_injector.png 64x16 (16px 格)"
+      }
+    },
+    {
+      "id": "ia.blended_wine",
+      "aliases": [],
+      "name": "勾兑荧光莓果酿",
+      "mod": "vanilla_chem_ext",
+      "price": 100,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "SUBSTANCE",
+        "ALCOHOL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "用酒精、水和乙酸乙酯勾兑的葡萄酒，标签如实注明。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:42 (blended_wine_name) + 原版 item_wine_bloomberry_name (荧光莓果酿) + BlendedWine.cs:246 (默认标为勾兑; 设置里打开「默认标为纯酿」时显示原版酒名)",
+        "price": "declared:BlendedWine.cs:244",
+        "icon": "vanilla-sprite:Items/items_winemaking/bottle5",
+        "description": "declared:zh.csv:43 (blended_wine_desc) + BlendedWine.cs:247 (默认标为勾兑时用 blended_wine_desc)",
+        "categories": "declared:BlendedWine.cs:252,253,256",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ia.beer_keg",
+      "aliases": [],
+      "name": "桶装啤酒",
+      "mod": "vanilla_chem_ext",
+      "price": 150,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/ia_beer_keg.png",
+      "categories": [
+        "SUBSTANCE",
+        "ALCOHOL",
+        "BREVAGE",
+        "WATER"
+      ],
+      "tags": [],
+      "description": "2升自酿啤酒。每次双击倒出一份：常温下是一罐啤酒（约333毫升），冷藏温度（2-8°C）下是一杯扎啤（500毫升）。",
+      "flavor": "桶底写着：请冷藏后饮用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:124 (beer_keg_name) + Beer.cs:95",
+        "price": "declared:Beer.cs:99 (整桶按剩余量重算, Beer.cs:343)",
+        "icon": "declared:Beer.cs:122",
+        "description": "declared:zh.csv:125 (beer_keg_desc) + Beer.cs:96",
+        "flavor": "declared:zh.csv:126 (beer_keg_flavor) + Beer.cs:97",
+        "categories": "declared:Beer.cs:180,181,182,183",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Beer.cs:122 + Textures/Items/ia_beer_keg.png 64x64 (16px 格)"
+      }
+    },
+    {
+      "id": "ia.beer_can",
+      "aliases": [],
+      "name": "罐装啤酒",
+      "mod": "vanilla_chem_ext",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/ia_beer_can.png",
+      "categories": [
+        "SUBSTANCE",
+        "ALCOHOL",
+        "BREVAGE",
+        "WATER"
+      ],
+      "tags": [],
+      "description": "一罐自酿啤酒。放进通电冰箱可以冰镇。",
+      "flavor": "开罐时的声音，最是悦耳。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:127 (beer_can_name) + Beer.cs:137",
+        "price": "declared:Beer.cs:142",
+        "icon": "declared:Beer.cs:145",
+        "description": "declared:zh.csv:128 (beer_can_desc) + Beer.cs:138",
+        "flavor": "declared:zh.csv:129 (beer_can_flavor) + Beer.cs:139",
+        "categories": "declared:Beer.cs:180,181,182,183",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Beer.cs:145 + Textures/Items/ia_beer_can.png 16x32 (16px 格)"
+      }
+    },
+    {
+      "id": "ia.draft_beer",
+      "aliases": [],
+      "name": "扎啤",
+      "mod": "vanilla_chem_ext",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/ia_beer_mug.png",
+      "categories": [
+        "SUBSTANCE",
+        "ALCOHOL",
+        "BREVAGE",
+        "WATER"
+      ],
+      "tags": [],
+      "description": "刚从冰桶里打出来的扎啤，泡沫还没消。放过一夜就会跑气。",
+      "flavor": "趁冰喝。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:130 (draft_beer_name) + Beer.cs:160",
+        "price": "declared:Beer.cs:165",
+        "icon": "declared:Beer.cs:168",
+        "description": "declared:zh.csv:131 (draft_beer_desc) + Beer.cs:161",
+        "flavor": "declared:zh.csv:132 (draft_beer_flavor) + Beer.cs:162",
+        "categories": "declared:Beer.cs:180,181,182,183",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Beer.cs:168 + Textures/Items/ia_beer_mug.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "ia.kotton_fabric_advanced",
+      "aliases": [],
+      "name": "高级韧棉织物",
+      "mod": "vanilla_chem_ext",
+      "price": 450,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/kotton_fabric_advanced.png",
+      "categories": [
+        "MATERIAL",
+        "FILTER",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "和韧棉织物一样滤掉大颗粒（孔径150），每天自动恢复1000点耐久。",
+      "flavor": "纤维里织进了自清洁涂层，无需清洗。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:73 (advanced_fabric_name) + AdvancedFabric.cs:23",
+        "price": "declared:AdvancedFabric.cs:27",
+        "icon": "declared:AdvancedFabric.cs:52",
+        "description": "declared:zh.csv:74 (advanced_fabric_desc) + AdvancedFabric.cs:24",
+        "flavor": "declared:zh.csv:75 (advanced_fabric_flavor) + AdvancedFabric.cs:25",
+        "categories": "declared:AdvancedFabric.cs:26 + 克隆原版 kotton_fabric 自带的 MATERIAL/FILTER",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AdvancedFabric.cs:52 + Textures/Items/kotton_fabric_advanced.png 48x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_xinke_seed",
+      "aliases": [],
+      "name": "新柯树种子",
+      "mod": "vanilla_chem_ext",
+      "price": 30,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_xinke_seed.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "一种常绿灌木的种子，耐旱，种下后可以反复采叶。每颗红色浆果里只有一枚种子。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:166 (xinke_seed_name) + Xinke.cs:218",
+        "price": "declared:Xinke.cs:223",
+        "icon": "declared:Xinke.cs:224",
+        "description": "declared:zh.csv:167 (xinke_seed_desc) + Xinke.cs:219",
+        "categories": "declared:Xinke.cs:222",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Xinke.cs:224 + Textures/Items/vce_xinke_seed.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_xinke_leaf",
+      "aliases": [],
+      "name": "新柯叶",
+      "mod": "vanilla_chem_ext",
+      "price": 11,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_xinke_leaf.png",
+      "categories": [
+        "NARCOTIC",
+        "SUBSTANCE"
+      ],
+      "tags": [],
+      "description": "新柯树的革质长椭圆叶片，含有少量生物碱，价格低廉，效力微弱。有些下层区的人会拿它咀嚼提神。",
+      "flavor": "嚼上半天，舌头发麻，然后就不觉得累了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:168 (xinke_leaf_name) + Xinke.cs:295",
+        "price": "declared:Xinke.cs:296",
+        "icon": "declared:Xinke.cs:297",
+        "description": "declared:zh.csv:171 (xinke_leaf_desc) + Xinke.cs:244",
+        "flavor": "declared:zh.csv:172 (xinke_leaf_flavor) + Xinke.cs:245",
+        "categories": "declared:Xinke.cs:246,247",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Xinke.cs:297 + Textures/Items/vce_xinke_leaf.png 16x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_crackine_vial",
+      "aliases": [],
+      "name": "一小瓶快克因",
+      "mod": "vanilla_chem_ext",
+      "price": 27,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_crackine_vial.png",
+      "categories": [
+        "NARCOTIC",
+        "SUBSTANCE"
+      ],
+      "tags": [],
+      "description": "从新柯叶里提纯出的淡黄色粉末，装在一个小玻璃瓶里。效力比咀嚼叶子更强烈，但价格也更昂贵。",
+      "flavor": "一点点就够了。然后你会想要再来一点点。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:174 (crackine_vial_name) + Crackine.cs:111 (nameKey = crackine_vial_name)",
+        "price": "declared:Crackine.cs:98 (第 4 个参数 27L)",
+        "icon": "declared:Crackine.cs:124",
+        "description": "declared:zh.csv:175 (crackine_vial_desc) + Crackine.cs:112",
+        "flavor": "declared:zh.csv:176 (crackine_vial_flavor) + Crackine.cs:113",
+        "categories": "declared:Crackine.cs:115,116",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Crackine.cs:124 + Textures/Items/vce_crackine_vial.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_crackine_vial_l",
+      "aliases": [],
+      "name": "一大瓶快克因",
+      "mod": "vanilla_chem_ext",
+      "price": 108,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_crackine_vial_l.png",
+      "categories": [
+        "NARCOTIC",
+        "SUBSTANCE"
+      ],
+      "tags": [],
+      "description": "从新柯叶里提纯出的淡黄色粉末，装在一个小玻璃瓶里。效力比咀嚼叶子更强烈，但价格也更昂贵。",
+      "flavor": "一点点就够了。然后你会想要再来一点点。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:177 (crackine_vial_l_name) + Crackine.cs:111 (nameKey = crackine_vial_l_name)",
+        "price": "declared:Crackine.cs:103 (第 4 个参数 108L)",
+        "icon": "declared:Crackine.cs:124",
+        "description": "declared:zh.csv:175 (crackine_vial_desc) + Crackine.cs:112",
+        "flavor": "declared:zh.csv:176 (crackine_vial_flavor) + Crackine.cs:113",
+        "categories": "declared:Crackine.cs:115,116",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Crackine.cs:124 + Textures/Items/vce_crackine_vial_l.png 16x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_dynamite",
+      "aliases": [],
+      "name": "一捆炸药",
+      "mod": "vanilla_chem_ext",
+      "price": 315,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_dynamite.png",
+      "categories": [
+        "WEAPON",
+        "MUNITION"
+      ],
+      "tags": [],
+      "description": "三根三硝基甲苯炸药，用胶带捆在一起，引信露在外面。在化学制剂成型机上用 250 毫升干燥的三硝基甲苯制成。",
+      "flavor": "包装还没做完。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:454 (dynamite_name) + Dynamite.cs:55",
+        "price": "declared:Dynamite.cs:58",
+        "icon": "declared:Dynamite.cs:66",
+        "description": "declared:zh.csv:455 (dynamite_desc) + Dynamite.cs:56",
+        "flavor": "declared:zh.csv:456 (dynamite_flavor) + Dynamite.cs:57",
+        "categories": "declared:Dynamite.cs:59,60",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Dynamite.cs:66 + Textures/Items/vce_dynamite.png 48x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_chlorine_tablets",
+      "aliases": [],
+      "name": "消毒片",
+      "mod": "vanilla_chem_ext",
+      "price": 50,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "压好的消毒片，马上会装进一盒净水片。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:448 (chlorine_tablets_name) + ChlorineTablets.cs:54",
+        "price": "declared:ChlorineTablets.cs:56",
+        "icon": "vanilla-sprite:Items/items_amenities/water_tablet_container",
+        "description": "declared:zh.csv:449 (chlorine_tablets_desc) + ChlorineTablets.cs:55",
+        "categories": "declared:ChlorineTablets.cs:57",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "nc.opened_waste",
+      "aliases": [],
+      "name": "打开的核废料",
+      "mod": "vanilla_chem_ext",
+      "price": null,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/nc_opened_waste.png",
+      "categories": [],
+      "tags": [],
+      "description": "装着500毫升乏燃料。有水、酒精、乙酸乙酯这类会蒸发的液体时，衰变热让它保持在70°C；乏燃料溶解完、把这些液体倒干后，会升到300°C以上。往外倒时只有钚萃取物和会蒸发的液体能出来，放射性物质、酸和其他杂质都留在桶里。只能放在主物品栏、展示柜和里/外柜台。",
+      "flavor": "别盯着看太久。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:89 (opened_waste_name) + Barrel.cs:53",
+        "icon": "declared:Barrel.cs:74",
+        "description": "declared:zh.csv:90 (opened_waste_desc) + Barrel.cs:54",
+        "flavor": "declared:zh.csv:91 (opened_waste_flavor) + Barrel.cs:55",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Barrel.cs:74 + Textures/Items/nc_opened_waste.png 48x64 (16px 格)"
+      }
+    },
+    {
+      "id": "nc.vitrified_waste",
+      "aliases": [],
+      "name": "玻璃固化体",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/nc_vitrified_waste.png",
+      "categories": [],
+      "tags": [],
+      "description": "裂变产物已经熔进玻璃，封存在不锈钢罐里。无害，可以丢弃。",
+      "flavor": "一万年后再打开。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:92 (vitrified_name) + Barrel.cs:110",
+        "price": "declared:Barrel.cs:122",
+        "icon": "declared:Barrel.cs:123",
+        "description": "declared:zh.csv:93 (vitrified_desc) + Barrel.cs:111",
+        "flavor": "declared:zh.csv:94 (vitrified_flavor) + Barrel.cs:112",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Barrel.cs:123 + Textures/Items/nc_vitrified_waste.png 48x64 (16px 格)"
+      }
+    },
+    {
+      "id": "nc.pu_ampoule",
+      "aliases": [],
+      "name": "钚安瓿",
+      "mod": "vanilla_chem_ext",
+      "price": 40,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/nc_pu_ampoule.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "0.1毫升钚溶液。可以对任何饮料或葡萄酒使用，使其价值+50，变成核子饮料；也可以对钚化学电池使用，使其每晚自充 2 kJ。",
+      "flavor": "标签上写着：请勿饮用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:95 (ampoule_name) + Ampoule.cs:22",
+        "price": "declared:Ampoule.cs:25",
+        "icon": "declared:Ampoule.cs:41",
+        "description": "declared:zh.csv:96 (ampoule_desc) + Ampoule.cs:23",
+        "flavor": "declared:zh.csv:97 (ampoule_flavor) + Ampoule.cs:24",
+        "categories": "declared:Ampoule.cs:26",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Ampoule.cs:41 + Textures/Items/nc_pu_ampoule.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_chili_seed",
+      "aliases": [],
+      "name": "空心灯种子",
+      "mod": "vanilla_chem_ext",
+      "price": 20,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_chili_seed.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "实验室培育的辣椒种子，产量高，但需要大量养分。根系会污染种植水。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:199 (lantern_seed_name) + Lantern.cs:283",
+        "price": "declared:Lantern.cs:287",
+        "icon": "declared:Lantern.cs:288",
+        "description": "declared:zh.csv:200 (lantern_seed_desc) + Lantern.cs:284",
+        "categories": "declared:Lantern.cs:286",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Lantern.cs:288 + Textures/Items/vce_chili_seed.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_chili",
+      "aliases": [],
+      "name": "空心灯",
+      "mod": "vanilla_chem_ext",
+      "price": 5,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_chili.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "实验室里提纯的辣椒。在酒精中加热会产出化学刺激剂，产物常用于高烈度的镇暴行动。",
+      "flavor": "因为长时间的提纯，已经几乎无法当调味料使用了。不过反正空间站里大多数人也买不起调味料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:201 (lantern_chili_name) + Lantern.cs:354",
+        "price": "declared:Lantern.cs:355",
+        "icon": "declared:Lantern.cs:356",
+        "description": "declared:zh.csv:204 (lantern_chili_desc) + Lantern.cs:308",
+        "flavor": "declared:zh.csv:205 (lantern_chili_flavor) + Lantern.cs:309",
+        "categories": "declared:Lantern.cs:310",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Lantern.cs:356 + Textures/Items/vce_chili.png 16x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_incapacitant_vial",
+      "aliases": [],
+      "name": "失能剂",
+      "mod": "vanilla_chem_ext",
+      "price": 28,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_incapacitant_vial.png",
+      "categories": [
+        "MEDICAL",
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "从空心灯里提纯出的辣酯，装在一个小玻璃瓶里。雾化之后，能让一整条街的人睁不开眼。治安部和上层区的私人安保都会采购。",
+      "flavor": "合法，正规，用途写在采购单上。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:208 (incapacitant_vial_name) + Lantern.cs:366",
+        "price": "declared:Lantern.cs:369",
+        "icon": "declared:Lantern.cs:365",
+        "description": "declared:zh.csv:209 (incapacitant_vial_desc) + Lantern.cs:367",
+        "flavor": "declared:zh.csv:210 (incapacitant_vial_flavor) + Lantern.cs:368",
+        "categories": "declared:Lantern.cs:370,371",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Lantern.cs:365 + Textures/Items/vce_incapacitant_vial.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_salt_ore",
+      "aliases": [],
+      "name": "盐矿石",
+      "mod": "vanilla_chem_ext",
+      "price": 15,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_salt_ore.png",
+      "categories": [
+        "MATERIAL",
+        "BASIC_MATERIAL"
+      ],
+      "tags": [],
+      "description": "从地下盐层开采的岩盐，主要成分是氯化钠，夹杂少量泥土和其他矿物。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:221 (salt_ore_name) + SaltOre.cs:74",
+        "price": "declared:SaltOre.cs:76",
+        "icon": "declared:SaltOre.cs:85",
+        "description": "declared:zh.csv:253 (salt_ore_desc) + SaltOre.cs:75",
+        "categories": "declared:SaltOre.cs:78,79",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:SaltOre.cs:85 + Textures/Items/vce_salt_ore.png 48x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_gas_canister",
+      "aliases": [],
+      "name": "空气罐",
+      "mod": "vanilla_chem_ext",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_gas_canister.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES",
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "一只小号钢瓶，带阀门，最多压进 5 升气体。拖到另一个气罐上可以把气体并过去；装着氯化氢或一氧化氮时拖到有水的容器上，可以溶成盐酸或硝酸；装着甲醇蒸气时拖到任意液体容器上，会冷凝成甲醇。装氢气放在加热板上加热到 150°C 以上，氢气会和空气里的二氧化碳生成甲醇蒸气。右键可以放气。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:223 (gas_canister_name) + GasCanister.cs:331 (Apply 按罐内气体选键, 空罐用 gas_canister_name)",
+        "price": "declared:GasCanister.cs:115",
+        "icon": "declared:GasCanister.cs:332 (Apply 的空罐分支)",
+        "description": "declared:zh.csv:228 (gas_canister_desc) + GasCanister.cs:114",
+        "categories": "declared:GasCanister.cs:116,117",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GasCanister.cs:332 + Textures/Items/vce_gas_canister.png 16x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_electrolyzer",
+      "aliases": [],
+      "name": "电解机",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_electrolyzer_000.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "电解食盐水，产出碱、氢气和氯气；产物 A 放液体容器时改为电解油脂，产出甲苯和氢气；原料栏空着时从空气里产出一氧化氮。需要电池组，每晚运行一次。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:241 (electrolyzer_name) + Electrolyzer.cs:156",
+        "price": "declared:Electrolyzer.cs:159",
+        "icon": "declared:Electrolyzer.cs:320 (默认 _000)",
+        "description": "declared:zh.csv:242 (electrolyzer_desc) + Electrolyzer.cs:157",
+        "flavor": "declared:Electrolyzer.cs:158 (flavorText = \"\")",
+        "categories": "declared:Electrolyzer.cs:160",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Electrolyzer.cs:320 + Textures/Items/vce_electrolyzer_000.png 48x48 (16px 格; Electrolyzer.cs:319 三个槽都空 → _000)"
+      }
+    },
+    {
+      "id": "vce_nitrocellulose_s",
+      "aliases": [],
+      "name": "一小份硝酸纤维素",
+      "mod": "vanilla_chem_ext",
+      "price": 54,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_nitrocellulose_s.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "用硝酸处理过的韧棉纤维，一团白色的絮状物，很容易烧起来。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:457 (nitrocellulose_s_name) + Nitrocellulose.cs:88",
+        "price": "declared:Nitrocellulose.cs:31 (value 参数 54L)",
+        "icon": "declared:Nitrocellulose.cs:93",
+        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "categories": "declared:Nitrocellulose.cs:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Nitrocellulose.cs:93 + Textures/Items/vce_nitrocellulose_s.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_nitrocellulose",
+      "aliases": [],
+      "name": "硝酸纤维素",
+      "mod": "vanilla_chem_ext",
+      "price": 69,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_nitrocellulose.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "用硝酸处理过的韧棉纤维，一团白色的絮状物，很容易烧起来。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:458 (nitrocellulose_name) + Nitrocellulose.cs:88",
+        "price": "declared:Nitrocellulose.cs:33 (value 参数 69L)",
+        "icon": "declared:Nitrocellulose.cs:93",
+        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "categories": "declared:Nitrocellulose.cs:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Nitrocellulose.cs:93 + Textures/Items/vce_nitrocellulose.png 32x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_nitrocellulose_l",
+      "aliases": [],
+      "name": "一大份硝酸纤维素",
+      "mod": "vanilla_chem_ext",
+      "price": 90,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_nitrocellulose_l.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "用硝酸处理过的韧棉纤维，一团白色的絮状物，很容易烧起来。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:459 (nitrocellulose_l_name) + Nitrocellulose.cs:88",
+        "price": "declared:Nitrocellulose.cs:35 (value 参数 90L)",
+        "icon": "declared:Nitrocellulose.cs:93",
+        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "categories": "declared:Nitrocellulose.cs:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Nitrocellulose.cs:93 + Textures/Items/vce_nitrocellulose_l.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_reloading_press",
+      "aliases": [],
+      "name": "子弹复装机",
+      "mod": "vanilla_chem_ext",
+      "price": 300,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_reloading_press.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "手动压制手枪子弹的小台子。硝酸纤维素倒进药斗作发射药，每颗耗用量等于子弹原价；穿甲弹还要从液体容器里取三硝基甲苯。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:461 (reloading_press_name) + ReloadingPress.cs:179",
+        "price": "declared:ReloadingPress.cs:182",
+        "icon": "declared:ReloadingPress.cs:186",
+        "description": "declared:zh.csv:462 (reloading_press_desc) + ReloadingPress.cs:180",
+        "flavor": "declared:ReloadingPress.cs:181 (flavorText = \"\")",
+        "categories": "declared:ReloadingPress.cs:183",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ReloadingPress.cs:186 + Textures/Items/vce_reloading_press.png 32x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_hplc",
+      "aliases": [],
+      "name": "高效液相色谱仪",
+      "mod": "vanilla_chem_ext",
+      "price": 1000,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/vce_hplc.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "按极性把混合液分成几份的分析仪器。左边放 99% 以上的甲醇作流动相，旁边放过滤好的样品；样品里的溶质按极性分进右边四个收集容器，极性低的在下面。运行时消耗甲醇，样品里极性最高的溶质越极性，消耗越多。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:499 (hplc_name) + Hplc.cs:187",
+        "price": "declared:Hplc.cs:190",
+        "icon": "declared:Hplc.cs:194",
+        "description": "declared:zh.csv:526 (hplc_desc) + Hplc.cs:188",
+        "flavor": "declared:Hplc.cs:189 (flavorText = \"\")",
+        "categories": "declared:Hplc.cs:191",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Hplc.cs:194 + Textures/Items/vce_hplc.png 48x64 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_sep_funnel",
+      "aliases": [],
+      "name": "分液漏斗",
+      "mod": "vanilla_chem_ext",
+      "price": 200,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/vce_sep_funnel.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES",
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装在铁架台上的梨形分液漏斗，容量 5 升。能当普通液体容器用；双击打开，可以把不相溶的两层液体分开：油相（油脂、甲苯、乙酸乙酯、辣酯）在上，水相（水、酒精、甲醇、乙酸）在下，从活塞放出。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:500 (sep_funnel_name) + SepFunnel.cs:227",
+        "price": "declared:SepFunnel.cs:233",
+        "icon": "declared:SepFunnel.cs:235",
+        "description": "declared:zh.csv:501 (sep_funnel_desc) + SepFunnel.cs:228",
+        "flavor": "declared:SepFunnel.cs:229 (flavorText = \"\")",
+        "categories": "declared:SepFunnel.cs:230,231",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:SepFunnel.cs:235 + Textures/Items/vce_sep_funnel.png 32x64 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_condenser",
+      "aliases": [],
+      "name": "冷凝器",
+      "mod": "vanilla_chem_ext",
+      "price": 600,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_condenser_dry.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES",
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工业冷凝单元，最多装 5 升冷凝液。拖液体容器到它上面可以倒入冷凝液，纯水效果最好；把它拖到加热板上，两者会合成一台蒸馏装置。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:559 (condenser_name) + Condenser.cs:190",
+        "price": "declared:Condenser.cs:197",
+        "icon": "declared:Condenser.cs:235 (空罐 → _dry)",
+        "description": "declared:zh.csv:560 (condenser_desc) + Condenser.cs:191",
+        "flavor": "declared:Condenser.cs:192 (flavorText = \"\")",
+        "categories": "declared:Condenser.cs:193,194",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Condenser.cs:235 + Textures/Items/vce_condenser_dry.png 48x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_still",
+      "aliases": [],
+      "name": "蒸馏装置",
+      "mod": "vanilla_chem_ext",
+      "price": 850,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_still_dry.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "装上冷凝器的加热板。加热板上的容器沸腾时，蒸汽先存进冷凝器的蒸汽室（5 升，先进先出，满了最早的蒸汽会散掉），再按所选模式冷凝进收集容器。拖液体容器到它上面可以补充冷凝液；双击打开，放入电池和收集容器、选择冷凝模式；右键可以拆下冷凝器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:581 (still_name) + Condenser.cs:318",
+        "price": "declared:Condenser.cs:353",
+        "icon": "declared:Condenser.cs:394 (无加热容器、空 → _dry)",
+        "description": "declared:zh.csv:582 (still_desc) + Condenser.cs:319",
+        "categories": "declared:Condenser.cs:352",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Condenser.cs:394 + Textures/Items/vce_still_dry.png 96x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_hose",
+      "aliases": [],
+      "name": "导流管",
+      "mod": "vanilla_chem_ext",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_hose.png",
+      "categories": [
+        "TOOL",
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "一卷带阀门的软管。拖到一个液体容器上接好一端，再拖到另一个液体容器上，前者的液体就会按设定的速度持续流进后者。右键选择「配置」可以调节每秒的输送量；右键已连接的容器选择「卸下」可以收回导流管。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:561 (hose_name) + Hose.cs:143",
+        "price": "declared:Hose.cs:146",
+        "icon": "declared:Hose.cs:185 (未连接 → vce_hose)",
+        "description": "declared:zh.csv:562 (hose_desc) + Hose.cs:144",
+        "flavor": "declared:Hose.cs:145 (flavorText = \"\")",
+        "categories": "declared:Hose.cs:147,148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Hose.cs:185 + Textures/Items/vce_hose.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_pu_battery",
+      "aliases": [],
+      "name": "钚化学电池",
+      "mod": "vanilla_chem_ext",
+      "price": 60,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_pu_battery100.png",
+      "categories": [
+        "ENERGY_CELL"
+      ],
+      "tags": [],
+      "description": "一节 200 kJ的电池，侧面开了个观察窗。对其使用钚安瓿，会让它每晚自充 2 kJ，最多 10 支。",
+      "flavor": "杰克逊博士声称这是化学电池而非核电池，但实际区别只在发票上。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:279 (pu_battery_name) + PuBattery.cs:67",
+        "price": "declared:PuBattery.cs:73",
+        "icon": "declared:PuBattery.cs:185",
+        "description": "declared:zh.csv:280 (pu_battery_desc) + PuBattery.cs:68",
+        "flavor": "declared:zh.csv:281 (pu_battery_flavor) + PuBattery.cs:69",
+        "categories": "declared:PuBattery.cs:71 (原版 InitPowerSourceItem 设 ENERGY_CELL)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:PuBattery.cs:185 + Textures/Items/vce_pu_battery100.png 16x32 (16px 格; 满电 100% → 后缀 100, 电量变化换成同尺寸的其它后缀)"
+      }
+    },
+    {
+      "id": "vce_strain",
+      "aliases": [],
+      "name": "枝顶孢霉菌菌种",
+      "mod": "vanilla_chem_ext",
+      "price": 60,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_strain.png",
+      "categories": [],
+      "tags": [],
+      "description": "培养皿里的枝顶孢霉菌。可以放进发酵罐繁育，也可以用搅拌机打碎提取头孢菌素 C。",
+      "flavor": "琼脂上那层奶白色的绒毛就是全部的产能。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:386 (strain_name) + Strain.cs:80",
+        "price": "declared:Strain.cs:83",
+        "icon": "declared:Strain.cs:102",
+        "description": "declared:zh.csv:387 (strain_desc) + Strain.cs:81",
+        "flavor": "declared:zh.csv:388 (strain_flavor) + Strain.cs:82",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Strain.cs:102 + Textures/Items/vce_strain.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_strain_frozen",
+      "aliases": [],
+      "name": "冷冻枝顶孢霉菌菌种",
+      "mod": "vanilla_chem_ext",
+      "price": 120,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_strain_frozen.png",
+      "categories": [
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "液氮冻存罐。双击取出一支与冻存时完全相同的菌种，可以无限次取用。",
+      "flavor": "母种库。整条产线的身家都在这个罐子里。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:389 (strain_frozen_name) + Strain.cs:117",
+        "price": "declared:Strain.cs:120",
+        "icon": "declared:Strain.cs:133",
+        "description": "declared:zh.csv:390 (strain_frozen_desc) + Strain.cs:118",
+        "flavor": "declared:zh.csv:391 (strain_frozen_flavor) + Strain.cs:119",
+        "categories": "declared:Strain.cs:121",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Strain.cs:133 + Textures/Items/vce_strain_frozen.png 48x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_fermenter",
+      "aliases": [],
+      "name": "发酵罐",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/vce_fermenter.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "培养枝顶孢霉菌的发酵罐，会从固定的饲料分配器里取用热量。标准性状下两晚一轮，一轮产出四支菌种。",
+      "flavor": "搅拌桨一夜不停，听久了会觉得它在呼吸。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:413 (fermenter_name) + Fermenter.cs:321",
+        "price": "declared:Fermenter.cs:128",
+        "icon": "declared:Fermenter.cs:210 (没有菌种 → vce_fermenter)",
+        "description": "declared:zh.csv:414 (fermenter_desc) + Fermenter.cs:322",
+        "flavor": "declared:zh.csv:415 (fermenter_flavor) + Fermenter.cs:323",
+        "categories": "declared:Fermenter.cs:129",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Fermenter.cs:210 + Textures/Items/vce_fermenter.png 48x64 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_antibiotic",
+      "aliases": [],
+      "name": "抗生素片",
+      "mod": "vanilla_chem_ext",
+      "price": 60,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_antibiotic.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "头孢菌素 C 压制的药片。只有药用级以上才能出售。也能放进饲料分配器打碎，当晚治好同笼牲畜的疾病。",
+      "flavor": "一板药片，一整条产线的尽头。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:400 (antibiotic_name) + Antibiotics.cs:127",
+        "price": "declared:Antibiotics.cs:130 (运行时按纯度重算, Antibiotics.cs:178)",
+        "icon": "declared:Antibiotics.cs:137",
+        "description": "declared:zh.csv:401 (antibiotic_desc) + Antibiotics.cs:128",
+        "flavor": "declared:zh.csv:402 (antibiotic_flavor) + Antibiotics.cs:129",
+        "categories": "declared:Antibiotics.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Antibiotics.cs:137 + Textures/Items/vce_antibiotic.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce.cartel_note",
+      "aliases": [],
+      "name": "字条",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_envelope.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一只对折的信封，黑色蜡封上压着一只眼睛。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:287 (cartel_note_name) + CartelNote.cs:52",
+        "price": "declared:CartelNote.cs:59",
+        "icon": "declared:CartelNote.cs:55",
+        "description": "declared:zh.csv:288 (cartel_note_desc) + CartelNote.cs:53",
+        "categories": "declared:CartelNote.cs:57",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelNote.cs:55 + Textures/Items/vce_cartel_envelope.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_acid",
+      "aliases": [],
+      "name": "酸整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 250,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_acid.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶酸，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_acid (酸) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[0] = 250L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_acid (酸), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_acid.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_base",
+      "aliases": [],
+      "name": "碱整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 250,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_base.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶碱，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_base (碱) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[1] = 250L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_base (碱), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_base.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_reducing_agent",
+      "aliases": [],
+      "name": "还原剂整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 500,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_reducing_agent.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶还原剂，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_reducing_agent (还原剂) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[2] = 500L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_reducing_agent (还原剂), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_reducing_agent.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_lipobond_agent",
+      "aliases": [],
+      "name": "脂合剂整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 500,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_lipobond_agent.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶脂合剂，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_lipobond_agent (脂合剂) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[3] = 500L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_lipobond_agent (脂合剂), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_lipobond_agent.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_alcohol",
+      "aliases": [],
+      "name": "酒精整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 250,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_alcohol.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶酒精，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_alcohol (酒精) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[4] = 250L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_alcohol (酒精), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_alcohol.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_cartel_pack_n_solution",
+      "aliases": [],
+      "name": "N-羟甲基碱整箱",
+      "mod": "vanilla_chem_ext",
+      "price": 500,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_cartel_pack_n_solution.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "收缩膜裹着的20瓶N-羟甲基碱，码在牛皮纸托盘上。双击拆开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:365 (cartel_pack_name) + 原版液体名 liquid_n_methylol_base (N-羟甲基碱) + CartelPack.cs:92",
+        "price": "declared:CartelPack.cs:55 (Prices[5] = 500L)",
+        "icon": "declared:CartelPack.cs:53",
+        "description": "declared:zh.csv:366 (cartel_pack_desc) + 原版液体名 liquid_n_methylol_base (N-羟甲基碱), {1}=20 (全新箱) + CartelPack.cs:94",
+        "categories": "declared:CartelPack.cs:54",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CartelPack.cs:53 + Textures/Items/vce_cartel_pack_n_solution.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce.advanced_chem_guide",
+      "aliases": [],
+      "name": "进阶化学手册",
+      "mod": "vanilla_chem_ext",
+      "price": 200,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一位退休化学家整理的工艺笔记合集。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:81 (guide_book_name) + GuideBook.cs:2271",
+        "price": "declared:GuideBook.cs:2279",
+        "icon": "vanilla-sprite:Items/items_misc/book2",
+        "description": "declared:zh.csv:82 (guide_book_desc) + GuideBook.cs:2272",
+        "categories": "declared:GuideBook.cs:2275",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "dream_toxin.formula",
+      "aliases": [],
+      "name": "梦魔菌毒素配方",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:5 (formula_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.ore_notes",
+      "aliases": [],
+      "name": "矿石化学笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:18 (ore_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ia.wine_making_notes",
+      "aliases": [],
+      "name": "勾兑酒酿造笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:50 (making_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ia.wine_selling_notes",
+      "aliases": [],
+      "name": "勾兑酒销售须知",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:57 (selling_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "nc.reprocessing_notes",
+      "aliases": [],
+      "name": "核废料后处理笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:109 (nc_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ia.beer_notes",
+      "aliases": [],
+      "name": "啤酒酿造笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:144 (beer_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ia.beer_quality_notes",
+      "aliases": [],
+      "name": "啤酒品质表",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:153 (beer_table_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.crackine_notes",
+      "aliases": [],
+      "name": "快克因提纯笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:190 (crackine_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.lantern_notes",
+      "aliases": [],
+      "name": "失能剂制取笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:270 (lantern_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.electrolysis_notes",
+      "aliases": [],
+      "name": "电解食盐水笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:260 (electrolysis_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.antibiotic_notes",
+      "aliases": [],
+      "name": "抗生素育种笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:427 (antibiotic_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.explosives_notes",
+      "aliases": [],
+      "name": "炸药制取笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:482 (explosives_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

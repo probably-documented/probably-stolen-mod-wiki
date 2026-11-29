@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.psu_power_t5'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '只作电源（component_psu）的电容位子件：1 只电源机体加 1–6 组电容在配件工作台装成整只电源，额定功率按各组瓦数相加；单组 1000 W，插满 6 组到 6000 W 仍是 T5（1000 W 起就是 T5）。装好的整只电源才能进机箱唯一的电源槽，散件本身插不进去。'
+    source: '据 ComponentRecipes.cs:186-190、ComponentRecipe.cs:37-48、ComponentRecipes.cs:405-424、MachineLayout.cs:186-198'
+  - type: 'use'
+    text: '电源面板会同时给出额定与可用功率：破损组仍计入额定瓦数与整只档位，可用功率却只累加完好组；一只装 1 组完好加 1 组破损 T5 电容的电源，额定 2000 W 仍是 T5，可用瓦数只有 1000 W。'
+    source: '据 ComponentAssembly.cs:188-191、ComponentAssembly.cs:122-141、WorkroomComponentParts.cs:229-235、zh.csv:311'
+  - type: 'craft'
+    text: '部件加工机 T5 配方：通用电子 ×26、线缆 ×5，加工费 21 C，工作量 50，每批 3 件，基础良率 85%；图纸 1800 C、难度 5，蓝图站第 55 天开卖，也能拿合格样品扫描学图。'
+    source: '据 ProductionCatalog.cs:232-236、ProductionRecipe.cs:58-78、zh.csv:439'
+  - type: 'sell'
+    text: '完好件只卖给手机装机佬；下层装机佬、上层区电脑收购商和洛夕都不收裸电容，破损件连手机装机佬也不接。'
+    source: '据 AssemblerTrading.cs:231-271、zh.csv:333-335'
+sources:
+  - source: '部件加工机量产'
+    detail: '按 T5 电容配方出件，通用电子与线缆从材料供货补；每批最多 3 件、基础良率 85%，失败时出破损组（240 C）。这台机器不耗溶液，加工费按件收 21 C（据 ProductionCatalog.cs:232-236、ProductionRuntime.cs:1310-1325、zh.csv:458-460）。'
+    probability: '每件 85% 完好'
+  - source: '拆自组电源'
+    detail: '标准 T5 电源的标配是 5 组 T2 电容（各 200 W），拆标准件拆不出 T5 组；只有装过 T5 电容的自组电源拆开时才按原组成退回这一组，拆的是完好整件就原样退回（据 ComponentRecipes.cs:186-190、ComponentRecipes.cs:281-286、ComponentAssembly.cs:353-362）。'
+related:
+  - 'pcrepair.psu_power_t5_broken'
+  - 'pcrepair.psu_power_t4_broken'
+  - 'pcrepair.psu_body'
+  - 'pcrepair.component_psu_t5'
+  - 'pcrepair.component_psu_t4'
+  - 'pcrepair.parts_mill'
+notes: '价值 1200 C、占 1×1；带 PCREPAIR_T5，不带 PCREPAIR_PSU，因为它只是电源的子件；破损版 240 C（1200÷5）。修一组破损 T5 电容要通用电子 ×13、线缆 ×13，按供货单价约 637 C，仍低于重造一组的材料费 938 C 加 21 C 加工费（据 ComponentItemDefinitions.cs:315-334、ComponentAssembly.cs:28-35、PartProcessing.cs:119-124、ProductionCatalog.cs:17-18）。'
+---

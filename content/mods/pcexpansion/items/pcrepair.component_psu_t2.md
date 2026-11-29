@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_psu_t2'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱电源槽给整机供电：200 W 由 2 组 T1 电容凑成，整机负载（平台 20 W + CPU + 显卡）不超过 200 W 时功率比就 ≥1，不会触发送电不足。'
+    source: '据 MachineLayout.cs:167-175、ComponentRecipes.cs:392-403、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'craft'
+    text: '自己装：电源通用机体 ×1 加 2 组 T1 电容（各 100 W）在配件工作台合成，总瓦数 200 W 即 T2，价值 15 + 2×120 = 255 C。'
+    source: '据 ComponentRecipes.cs:186-190、ComponentRecipes.cs:283-286、ComponentRecipes.cs:426-431、ComponentAssembly.cs:122-141'
+  - type: 'limit'
+    text: '电容组可以混装、最多 6 组，但档位只按总瓦数算：2 组 T1 与 1 组 T2 都是 200 W，装法不同、成品同档。'
+    source: '据 ComponentRecipe.cs:37-49、ComponentRecipes.cs:392-424、zh.csv:311'
+  - type: 'sell'
+    text: 'T2 不算高阶配件，下层装机佬和手机装机佬都收完好件；破损件两家都不收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:290-315'
+sources:
+  - source: '洛夕硬件预订（每日目录）'
+    detail: '每日目录从 8 类配件 × T1–T4 共 32 个型号里抽 10 款，T2 电源要正好被抽中；预订不扣款，洛夕次日送到柜台按行情议价付款（据 ServerOrderCatalog.cs:20-22、ServerOrderCatalog.cs:95-114、ServerOrderAdapter.cs:147-154、zh.csv:1240）。'
+  - source: '物资箱拆卸'
+    detail: '物资箱 12 个槽位里电源占 1 个；T2 箱以 T2–T4 为主，T1 箱也能向上偏到 T2（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-331、CrateLootPlanner.cs:347-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '机体成型机做电源通用机体（完好值 15 C，蓝图 60 C，第 6 天开卖）；部件加工机做 2 组 T1 电容组（每组通用电子 ×2、线缆 ×1），两件子件加机体合计 255 C，再在配件工作台合成（据 ProductionCatalog.cs:110、ProductionCatalog.cs:212-216、ComponentAssembly.cs:338-378）。'
+related:
+  - 'pcrepair.component_psu_t2_broken'
+  - 'pcrepair.component_psu_t1'
+  - 'pcrepair.component_psu_t3'
+  - 'pcrepair.psu_power_t1'
+  - 'pcrepair.computer_case_t2'
+notes: '价值 255 C、占 2×2；T2 档 = 200 W，标配 2 组 T1 电容，价值 15 + 2×120；破损 51 C 按 20% 四舍五入（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:186-190、ComponentCatalog.cs:141-149）。'
+---

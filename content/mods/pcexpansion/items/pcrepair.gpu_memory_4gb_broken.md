@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.gpu_memory_4gb_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '单件回收很吃亏：残值 6 C 按 50% 只有 3 C 预算，最便宜的废金属也要 10 C，换不出任何材料；把它并进其它破损件的回收清单里，才能多凑 3 C（「高效利用」perk 下 5 C）。'
+    source: '据 Recycling.cs:42-71、BatchRecyclingAdapter.cs:150-157、ProductionCatalog.cs:22'
+  - type: 'learn'
+    text: '当扫描样品研究 4 GB 显存图纸：15 C、50 点工作量，破损样品要求扫描仪品质加成 16；比花 60 C 买图纸便宜，是这颗坏颗粒最实用的出路。'
+    source: '据 ProductionRecipe.cs:58-78、ProductionCatalog.cs:113-117'
+  - type: 'limit'
+    text: '坏显存不算容量：整卡统计可用显存时会跳过破损件，装上去等于白占一个槽，还会把整卡判成破损。'
+    source: '据 ComponentAssembly.cs:176-186、MachineBenchmark.cs:62-69、ComponentAssembly.cs:360-378'
+  - type: 'limit'
+    text: '没有维修配方，部件处理界面把它归为只能回收的散件；洛夕核对部件状态后拒收，下层装机佬也不收散件。'
+    source: '据 PartProcessing.cs:75-126、AssemblerTrading.cs:231-247、AssemblerTrading.cs:255-270'
+sources:
+  - source: '芯片封装机'
+    detail: '4 GB 显存基础良率 90%，每 10 件约 1 件以破损状态入库，残值按 30 C 的 1/5 计（据 ProductionCatalog.cs:113-117、ProductionRuntime.cs:1321-1330、ComponentAssembly.cs:28-35）。'
+    probability: '约 10% 产出为破损件'
+  - source: '拆解破损整卡'
+    detail: '破损 T1–T4 整卡拆件时，显存与核心同为权重 3，最容易被判损；判损后容量不计入整卡（据 ComponentAssembly.cs:216-333、ComponentRecipe.cs:79-95）。'
+  - source: '破损机箱（盲盒）'
+    detail: '显卡槽给破损整卡的概率是四成，拆开才可能出现带着伤的显存组（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-316）。'
+    probability: '每格 65% 出件，出件中 40% 为破损整卡'
+related:
+  - 'pcrepair.gpu_memory_4gb'
+  - 'pcrepair.gpu_memory_8gb_broken'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.component_gpu_t2_broken'
+  - 'pcrepair.component_scanner'
+notes: '价值 6 C（完好 30 C 的 1/5）、占 1×1；挂 PCREPAIR_COMPONENT_PART、PCREPAIR_GPU_PART、PCREPAIR_GPU_PART_MEMORY 与 PCREPAIR_BROKEN，没有档位标签。3 C 的回收预算低于任何材料单价，单件永远是零产物（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-342、Recycling.cs:62-71）。'
+---

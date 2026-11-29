@@ -1,0 +1,33 @@
+---
+item_id: 'gsx_conversion_kit'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'mod'
+    text: '装到“守卫”10或“破暴”的特殊槽：火力 +75% 并额外 +8，可靠性 −10% 并额外 −3'
+    source: '据 GunsmithExpansion/LessLethal.cs:145-156'
+  - type: 'mod'
+    text: '装上后枪立刻多出违禁标记；把套件拆下来，标记仍留在枪上，枪照样算违禁品'
+    source: '据 GunsmithExpansion/LessLethal.cs:180-207'
+  - type: 'mod'
+    text: '店里有武器许可证 I 时，套件本身从违禁品变成受限物品；许可证没了又变回违禁品'
+    source: '据 GunsmithExpansion/LessLethal.cs:98-143'
+  - type: 'limit'
+    text: '只能装在“守卫”10和“破暴”上，其它枪的槽位不收'
+    source: '据 GunsmithExpansion/LessLethal.cs:26-32、154-155'
+  - type: 'sell'
+    text: '基础价值 90；维克丝的板子上标价 125 信用点，0 级货，不需要合同'
+    source: '据 GunsmithExpansion/LessLethal.cs:150；GunsmithExpansion/NightShop.cs:78、577-605'
+sources:
+  - source: '维克丝军械库'
+    detail: '夜间军火铺的货架，0 级货，每晚挂 1 件，标价 125 信用点'
+    probability: '每次到店 1 件（据 GunsmithExpansion/NightShop.cs:78、577-605）'
+  - source: '定制单'
+    detail: '定制买家可能要求把非致命枪改成实弹，套件是这类订单的达成条件之一'
+    probability: '订单类型由买家随机，具体概率待补充（据 GunsmithExpansion/LessLethal.cs:209-222、224-240）'
+related:
+  - 'gsx_ll_pistol'
+  - 'gsx_riot_gun'
+  - 'gsx_commission_slip'
+  - 'gsx_gunsmith_guide'
+notes: '价值 90；GUN_MOD、特殊槽；装上后枪的违禁等级按枪种升到 1 级（守卫10）或 2 级（破暴）（据 GunsmithExpansion/LessLethal.cs:26-30、150-156）。'
+---

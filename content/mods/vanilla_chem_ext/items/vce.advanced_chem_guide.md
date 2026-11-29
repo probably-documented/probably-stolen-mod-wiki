@@ -1,0 +1,31 @@
+---
+item_id: 'vce.advanced_chem_guide'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'use'
+    text: '在货架或物品栏里激活即可翻阅(需要能阅读),打开的是纸本书「进阶化学手册」,页面按 314x402 设计、628x804 显示。'
+    source: '据 GuideBook.cs:427-465,2266-2290'
+  - type: 'learn'
+    text: '目录先是一页工艺简介,再按 12 篇笔记分章:梦魔菌毒素、矿石化学、勾兑酒酿造与销售、核废料后处理、啤酒酿造与品质表、快克因提纯、失能剂制取、电解食盐水、抗生素育种、炸药制取等,每章都是一份完整的操作步骤。'
+    source: '据 GuideBook.cs:443-447;Notes.cs:3-128;zh.csv:83(guide_book_intro)'
+  - type: 'learn'
+    text: '每章正文就是对应独立笔记的全文,书签按笔记名跳转;想查勾兑酒评分、废料后处理或电解参数时直接翻对应章节即可。'
+    source: '据 GuideBook.cs:443-450,807-820'
+  - type: 'mod'
+    text: '如果启用的其它 mod 在本地化里写了 vce_handbook_title 和 vce_handbook_line_1..200,手册会在末尾自动追加这些 mod 的章节;没写就不追加。'
+    source: '据 GuideBook.cs:449,466-505'
+sources:
+  - source: '化学家开局'
+    detail: '新游戏选化学家出身时,开局把一本手册放进主物品栏;已经有手册就不重复给。(据 DreamToxinMod.cs:174-177;GuideBook.cs:2304-2322)'
+  - source: '卡特尔小贩'
+    detail: '来店摆货时,玩家还没有手册就先摆一本,售价 200;已经有就不再上架。(据 CartelVendor.cs:110-114;GuideBook.cs:2295-2302)'
+  - source: '调试菜单'
+    detail: '调试菜单的「Spawn handbook」直接给一本。(据 DebugKit.cs:26-29)'
+related:
+  - 'ia.wine_selling_notes'
+  - 'nc.reprocessing_notes'
+  - 'vce.crackine_notes'
+  - 'vce.electrolysis_notes'
+  - 'vce.antibiotic_notes'
+notes: '价格 200,DOCUMENT 品类;带 GUIDE_PAPER_TAG 与 IMPORTANT_TAG,是纸本书而不是普通文件。(据 GuideBook.cs:2271-2279;zh.csv:81-82)'
+---

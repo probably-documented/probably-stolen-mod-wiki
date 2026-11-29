@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.fan_rotor_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '配一个风扇通用机体就是一台 T1 风扇：档位取转子的 T1，整件价值 20 + 30 = 50 C；这台风扇装进机箱后会把整机档位压到 1。'
+    source: '据 ComponentAssembly.cs:110-141、HardwareEconomyPrices.cs:61-77、MachineAssessment.cs:46-49'
+  - type: 'process'
+    text: '破损后要线缆 ×1 修回 30 C，是五档转子里最便宜的一次维修；转子含电机、轴承与扇叶，不单独拆出轴承。'
+    source: '据 PartProcessing.cs:103-106、WorkroomComponentParts.cs:207-210、zh.csv:1777'
+  - type: 'learn'
+    text: '完好 T1 转子可以直接当扫描样品：第一次实际推进扣 15 C，50 点工作量后学会图纸；破损样品要求设备品质至少 16。'
+    source: '据 ProductionRecipe.cs:60-78、zh.csv:438'
+  - type: 'sell'
+    text: '完好转子只有手机装机佬收，下层装机佬只收整件；破损转子没人收，只能修或回收材料。'
+    source: '据 AssemblerTrading.cs:23-45、AssemblerTrading.cs:265-270、AssemblerCommerceRules.cs:77-88、Recycling.cs:16-31'
+sources:
+  - source: '部件加工机'
+    detail: 'T1 转子图纸配线缆 ×1：工作量 4、单批上限 24、基础良率 90%、加工费 7 C，不需要溶液（据 ProductionCatalog.cs:237、ProductionRecipe.cs:84-96、zh.csv:451）。'
+    probability: '基础良率 90%'
+  - source: '拆解 T1 风扇'
+    detail: 'T1 风扇整件拆成机体与转子；完好整件拆出的转子完好，破损整件拆出的转子按损坏种子判损（据 ComponentAssembly.cs:354-362、ComponentAssembly.cs:216-335）。'
+  - source: '洛夕硬件预订'
+    detail: '每日配件目录会随机给出 T1–T4 的风扇整件，T1 型号按目录刷新出现，订下后次日到货付款，拆开就得到这件转子（据 ServerOrderCatalog.cs:95-131、zh.csv:1244）。'
+related:
+  - 'pcrepair.fan_rotor_t1_broken'
+  - 'pcrepair.fan_body'
+  - 'pcrepair.component_fan_t1'
+  - 'pcrepair.parts_mill'
+notes: '价值 30 C、占 1×1；带 PCREPAIR_T1，整件档位取它；破损件 6 C（30 C 的 1/5，向下取整）（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:326-334）。'
+---

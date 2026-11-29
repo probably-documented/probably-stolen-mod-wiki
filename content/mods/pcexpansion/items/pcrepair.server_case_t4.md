@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.server_case_t4'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上架到机房空机位：T4 箱要求机房扩建完成 3 个阶段、开放 6 个机位并允许上 T4；同一机位只收一台，机箱和已装好的配件一起保存、一起出售。'
+    source: '据 ServerRoomState.cs:406-429、ServerRoomRackRules.cs:117-136、zh.csv:1240'
+  - type: 'use'
+    text: 'T4 箱 3 个 CPU 位、8 个内存位；三颗 T4 CPU 各要 48GB，合计 144GB。若只用 16GB 条，8 个位子只有 128GB，有效算力会被压到约 88.9%（117 → 约 104）；换 32GB 以上的条才能补满。'
+    source: '据 ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:181-193、ServerRoomCapacity.cs:249-256'
+  - type: 'use'
+    text: '租约按有效算力 ×2.5× 天数，三／五／七日加成 0%／3%／5%，签约当天预扣全期电费。三颗 T4 CPU 加 8 根 16GB 内存约 469 W，电价系数 1 时约 22 C/日；无藏品加成时三日毛租约 780 C、净到账约 713 C。'
+    source: '据 ServerRoomLeaseContract.cs:9-33、ServerRoomCapacity.cs:187-193、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:112-120'
+  - type: 'limit'
+    text: 'T4 机体 32 W，每颗 T4 CPU 135 W、每根 16GB 内存 4 W；这台是三 CPU 机型，功耗比 T3 接近翻倍，扩建供电与散热要按满载留余量。'
+    source: '据 ServerRoomCapacity.cs:187-193、ServerRoomEconomy.cs:212-245'
+  - type: 'sell'
+    text: '洛夕只收完好整机，售价须正好等于机体 1040 C 加各配件价值；拆掉配件只卖空箱时，价格就是 1040 C。'
+    source: '据 AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186、HardwareEconomyPrices.cs:14-16'
+sources:
+  - source: '洛夕机箱预订'
+    detail: '机箱目录里的 T4 服务器箱基价 1040 C，机房可上档位到 T4 才会解锁卡片；下单不付款，次日洛夕送到柜台再按原版加价与议价结算。完成洛夕剧情解锁后机体按 9 折显示（据 ServerRoomView.cs:2445-2494、ServerOrderAdapter.cs:83、zh.csv:1113）。'
+    probability: '目录固定含 T4 服务器箱'
+related:
+  - 'pcrepair.server_case_t3'
+  - 'pcrepair.server_case_t5'
+  - 'pcrepair.mining_case_t4'
+  - 'pcrepair.component_cpu_t4'
+  - 'pcrepair.component_ram_t4'
+notes: '价值 1040 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_SERVER_HARDWARE 与 PCEXPANSION_SERVER_BODY；3 CPU 位、8 内存位、机体 32 W（据 HardwareItemDefinitions.cs:188-228、ServerRoomMachineCatalog.cs:63-75、HardwareEconomyPrices.cs:14-16）。'
+---

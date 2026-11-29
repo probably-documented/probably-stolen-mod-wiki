@@ -1,0 +1,142 @@
+{
+  "id": "vanilla.brewing.expansion",
+  "name": "原版酿酒拓展",
+  "version": "1.9.28",
+  "author": "不豪寺五花",
+  "prerequisites": [],
+  "description": "在《深空当铺》中加入“果儿酿药酒”“镭闪菇酿”“青草莫士忌”与“液体好运”：用原版酒瓶、6L 水桶或瓶装水（微型）酿造，按评分产出六档品质；支持食用帽菇无违禁标签、奢侈品/医疗品类型，以及瓶装水（微型）与金属锭的液体好运配方；另含可升级的合成/超级酵母生物反应器与开局赠送的配方书。",
+  "itemCount": 4,
+  "items": [
+    {
+      "id": "vbe_synth_bioreactor",
+      "aliases": [],
+      "name": "合成酵母生物反应器",
+      "mod": "vanilla.brewing.expansion",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla.brewing.expansion/vbe_synth_bioreactor.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "合成酵母的无限来源",
+      "flavor": "一个已被合成酵母占领的培养缸，可以自我维持并源源不断产出合成酵母。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:27 (flag 真分支 (identifier == \"vbe_synth_bioreactor\")) + Localization/zh.csv:94",
+        "price": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:32 (flag 真分支 (identifier == \"vbe_synth_bioreactor\"))",
+        "icon": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:30 (flag 真分支 (identifier == \"vbe_synth_bioreactor\") sprite)",
+        "description": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:28 (shortDescription, flag 真分支 (identifier == \"vbe_synth_bioreactor\")) + Localization/zh.csv:95",
+        "flavor": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:29 (flag 真分支 (identifier == \"vbe_synth_bioreactor\")) + Localization/zh.csv:96",
+        "categories": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:31"
+      }
+    },
+    {
+      "id": "vbe_super_bioreactor",
+      "aliases": [],
+      "name": "超级酵母生物反应器",
+      "mod": "vanilla.brewing.expansion",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla.brewing.expansion/vbe_super_bioreactor.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "超级酵母的无限来源",
+      "flavor": "一个充满超级酵母的培养缸，可以自我维持并源源不断产出超级酵母。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:27 (flag 假分支 (identifier == \"vbe_super_bioreactor\")) + Localization/zh.csv:97",
+        "price": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:32 (flag 假分支 (identifier == \"vbe_super_bioreactor\"))",
+        "icon": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:30 (flag 假分支 (identifier == \"vbe_super_bioreactor\") sprite)",
+        "description": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:28 (shortDescription, flag 假分支 (identifier == \"vbe_super_bioreactor\")) + Localization/zh.csv:98",
+        "flavor": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:29 (flag 假分支 (identifier == \"vbe_super_bioreactor\")) + Localization/zh.csv:99",
+        "categories": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:VanillaBrewingExpansion.Items/Bioreactors.cs:31"
+      }
+    },
+    {
+      "id": "vbe_wine_case",
+      "aliases": [],
+      "name": "VBE酒箱",
+      "mod": "vanilla.brewing.expansion",
+      "price": 5,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/vanilla.brewing.expansion/vbe_wine_case.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "可存放 4×6 件酿酒成品或其他物品的储藏箱。",
+      "flavor": "可存放 4×6 件酿酒成品或其他物品的储藏箱。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:VanillaBrewingExpansion.Items/WineCase.cs:140 + Localization/zh.csv:118",
+        "price": "declared:VanillaBrewingExpansion.Items/WineCase.cs:145",
+        "icon": "declared:VanillaBrewingExpansion.Items/WineCase.cs:143",
+        "description": "declared:VanillaBrewingExpansion.Items/WineCase.cs:141 (shortDescription) + Localization/zh.csv:119",
+        "flavor": "declared:VanillaBrewingExpansion.Items/WineCase.cs:142 (flavorText 与 shortDescription 同键 vbe_wine_case_desc) + Localization/zh.csv:119",
+        "categories": "declared:VanillaBrewingExpansion.Items/WineCase.cs:146",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:VanillaBrewingExpansion.Items/WineCase.cs:144"
+      }
+    },
+    {
+      "id": "vbe_recipe_book",
+      "aliases": [],
+      "name": "原版酿酒拓展配方书",
+      "mod": "vanilla.brewing.expansion",
+      "price": 25,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/vanilla.brewing.expansion/vbe_recipe_book.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一本收录了原版酿酒拓展全部规则的配方书。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:103 (vbe_recipe_book_name via 书页框架 CreateItem)",
+        "price": "declared:Books/recipe_book.json (item.value; 框架写进 unitValue)",
+        "icon": "declared:Books/recipe_book.json (item.sprite \"vbe_recipe_book\") + Textures/Items/vbe_recipe_book.png 32x48px / 16 (SetSpriteAndShapeFromMod, 默认格子 16px)",
+        "description": "declared:Localization/zh.csv:104 (vbe_recipe_book_desc via 书页框架 CreateItem)",
+        "categories": "declared:PaperBookRegistry.cs:698 (书页框架对每个书页物品 SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Books/recipe_book.json (item.sprite \"vbe_recipe_book\") + Textures/Items/vbe_recipe_book.png 32x48px / 16 (SetSpriteAndShapeFromMod, 默认格子 16px)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "id": "upper.blackglove",
+  "name": "深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion",
+  "version": "1.0.558",
+  "author": "207自由人(联机名称:猪咪#2TPDJJ）",
+  "prerequisites": [],
+  "description": "给“销赃人”开局加一条完整的黑活线：上层区的奴仆每周上门派活，关店后花钱雇人处理，第二天柜台上收到纸条和从目标身上搜来的东西，下周结算。声望够高时，老板会亲自来见你，再往后王尔德会带着他的条件找上门。\nA full black-work storyline for the Fence origin. The servant drops by weekly with contracts; after closing you pay someone to handle them; next morning a note and the loot wait on your counter; the week after, the servant collects. Get far enough and the boss of the upper district comes himself - then Wilde shows up with his own terms.",
+  "itemCount": 17,
+  "items": [
+    {
+      "id": "bg_forged_keycard",
+      "aliases": [],
+      "name": "伪造通行证",
+      "mod": "upper.blackglove",
+      "price": 260,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/forged_keycard.png",
+      "categories": [
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "一张假的治安部通行证，名字和照片都是假的。效果：今晚暗杀成功率 +10%，用掉一张。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:341 (bg_item_keycard_name via UpperBlackGlove/Contraband.cs:238)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:240 (unitValue = 260L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:245 (SetSpriteAndShapeFromMod \"forged_keycard\")",
+        "description": "declared:Localization/zh.csv:342 (bg_item_keycard_desc via UpperBlackGlove/Contraband.cs:239)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:252 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/forged_keycard.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:245 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_black_ledger",
+      "aliases": [],
+      "name": "黑账本",
+      "mod": "upper.blackglove",
+      "price": 840,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/black_ledger.png",
+      "categories": [
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "记着治安部内部交易的账本。效果：一次烧掉最多 2000 信用点的罪证（从最大的罪名开始烧），账本同时烧掉。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:348 (bg_item_ledger_name via UpperBlackGlove/Contraband.cs:746)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:748 (unitValue = 840L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:753 (SetSpriteAndShapeFromMod \"black_ledger\")",
+        "description": "declared:Localization/zh.csv:349 (bg_item_ledger_desc via UpperBlackGlove/Contraband.cs:747)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:761 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/black_ledger.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:753 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_flip_phone",
+      "aliases": [],
+      "name": "触屏手机",
+      "mod": "upper.blackglove",
+      "price": 520,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/upper.blackglove/flip_phone.png",
+      "categories": [
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "没登记过的触屏手机，还留着上一位机主的通话记录。效果：下一单必定是上层区加急。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:351 (bg_item_phone_name via UpperBlackGlove/Contraband.cs:767)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:769 (unitValue = 520L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:774 (SetSpriteAndShapeFromMod \"flip_phone\")",
+        "description": "declared:Localization/zh.csv:352 (bg_item_phone_desc via UpperBlackGlove/Contraband.cs:768)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:782 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/flip_phone.png 48x32 / 16 (UpperBlackGlove/Contraband.cs:774 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_fried_chicken",
+      "aliases": [],
+      "name": "一桶炸鸡",
+      "mod": "upper.blackglove",
+      "price": 250,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/fried_chicken.png",
+      "categories": [
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "还温着的一桶炸鸡。效果：今晚雇人便宜 10%，用掉一桶。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:384 (bg_item_chicken_name via UpperBlackGlove/Contraband.cs:628)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:630 (unitValue = 250L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:635 (SetSpriteAndShapeFromMod \"fried_chicken\")",
+        "description": "declared:Localization/zh.csv:385 (bg_item_chicken_desc via UpperBlackGlove/Contraband.cs:629)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:642 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/fried_chicken.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:635 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_bingbong",
+      "aliases": [],
+      "name": "宾邦",
+      "mod": "upper.blackglove",
+      "price": 600,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/bingbong.png",
+      "categories": [],
+      "tags": [],
+      "description": "一只缝线松了的绿玩偶，左眼比右眼大一圈。效果：投骰点数 +1。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:480 (bg_item_bingbong_name via UpperBlackGlove/Contraband.cs:258)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:260 (unitValue = 600L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:265 (SetSpriteAndShapeFromMod \"bingbong\")",
+        "description": "declared:Localization/zh.csv:481 (bg_item_bingbong_desc via UpperBlackGlove/Contraband.cs:259)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/bingbong.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:265 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_golden_idol",
+      "aliases": [],
+      "name": "黄金宾邦",
+      "mod": "upper.blackglove",
+      "price": 888,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/golden_bingbong.png",
+      "categories": [],
+      "tags": [],
+      "description": "一尊巴掌大的宾邦金像，底下还连着一块金盘。沉得压手，纯金的。效果：投骰点数 +2，可与普通宾邦叠加（各只算一个）。只在补给箱里出现。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:482 (bg_item_golden_idol_name via UpperBlackGlove/Contraband.cs:336)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:338 (unitValue = 888L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:343 (HardShape \"golden_bingbong\")",
+        "description": "declared:Localization/zh.csv:483 (bg_item_golden_idol_desc via UpperBlackGlove/Contraband.cs:337)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:343 HardShape)"
+      }
+    },
+    {
+      "id": "bg_rare_hat",
+      "aliases": [],
+      "name": "稀有礼帽",
+      "mod": "upper.blackglove",
+      "price": 1500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/rare_hat.png",
+      "categories": [],
+      "tags": [],
+      "description": "橄榄黄的宽檐礼帽，压着一条藏青缎带。摆在店里，客人会觉得这地方有排面，掏钱也更大方。效果：所有顾客预算 +25%（向上取整，只算一顶）。只能在补给品箱子里开出。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:484 (bg_item_rare_hat_name via UpperBlackGlove/Contraband.cs:356)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:358 (unitValue = 1500L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:370 (HardShape \"rare_hat\")",
+        "description": "declared:Localization/zh.csv:485 (bg_item_rare_hat_desc via UpperBlackGlove/Contraband.cs:357)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:370 HardShape)"
+      }
+    },
+    {
+      "id": "bg_cloth_fruit",
+      "aliases": [],
+      "name": "布质果实",
+      "mod": "upper.blackglove",
+      "price": 600,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/cloth_fruit.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "一捧用布和线缝出来的假果子，摆着好看。效果：店里卖出的食物价格翻一倍（多件只算一次）。只有三个卖种子的农夫都没被你举报，最后一个农夫才会送来。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:486 (bg_item_cloth_fruit_name via UpperBlackGlove/Contraband.cs:388)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:390 (unitValue = 600L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:394 (HardShape \"cloth_fruit\")",
+        "description": "declared:Localization/zh.csv:487 (bg_item_cloth_fruit_desc via UpperBlackGlove/Contraband.cs:389)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:393 (SetGameItemType(\"FOOD\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:394 HardShape)"
+      }
+    },
+    {
+      "id": "bg_lover_tape",
+      "aliases": [],
+      "name": "音乐磁带 - Funeral Blues",
+      "mod": "upper.blackglove",
+      "price": 150,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "ART",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperBlackGlove/Lover.cs:50 (MusicCassette 的 name 参数) + 本体 MiscItemDirectory.cs:1334 (item_cassette_prefix \"音乐磁带 - \")",
+        "price": "declared:本体 MiscItemDirectory.cs:1341-1343 (MusicCassette state 0: unitValue = 150L; UpperBlackGlove/Lover.cs:50 传 state 0)",
+        "icon": "vanilla-sprite:Items/items_amenities/cassette5",
+        "categories": "declared:本体 MiscItemDirectory.cs:1338,1344 (SetGameItemType ART; state 0 再加 LUXURY_ITEM)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "bg_assassin_card",
+      "aliases": [],
+      "name": "刺客的名片",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/upper.blackglove/assassin_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张烫金黑卡，背面只有一行手写号码：4444。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:882 (bg_assassin_card_name via UpperBlackGlove/AssassinBroker.cs:61)",
+        "price": "declared:UpperBlackGlove/AssassinBroker.cs:63 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/AssassinBroker.cs:75 (SetSpriteAndShapeFromMod \"assassin_card\")",
+        "description": "declared:Localization/zh.csv:883 (bg_assassin_card_desc via UpperBlackGlove/AssassinBroker.cs:62)",
+        "categories": "declared:UpperBlackGlove/AssassinBroker.cs:66 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/assassin_card.png 32x16 / 16 (UpperBlackGlove/AssassinBroker.cs:75 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_peer_card",
+      "aliases": [],
+      "name": "同行的名片",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/upper.blackglove/peer_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张墨绿色的小卡片，背面手写着一个号码：7777。打过去，他第二天就会来。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:978 (bg_peer_card_name via UpperBlackGlove/PeerCard.cs:47)",
+        "price": "declared:UpperBlackGlove/PeerCard.cs:49 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/PeerCard.cs:61 (SetSpriteAndShapeFromMod \"peer_card\")",
+        "description": "declared:Localization/zh.csv:979 (bg_peer_card_desc via UpperBlackGlove/PeerCard.cs:48)",
+        "categories": "declared:UpperBlackGlove/PeerCard.cs:52 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/peer_card.png 32x16 / 16 (UpperBlackGlove/PeerCard.cs:61 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_pasteur_card",
+      "aliases": [],
+      "name": "帕斯泰尔名片",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/upper.blackglove/pasteur_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张象牙白的名片，正面只有一行号码：8887。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:924 (bg_pasteur_card_name via UpperBlackGlove/PasteurArc.cs:250)",
+        "price": "declared:UpperBlackGlove/PasteurArc.cs:252 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/PasteurArc.cs:264 (SetSpriteAndShapeFromMod \"pasteur_card\")",
+        "description": "declared:Localization/zh.csv:925 (bg_pasteur_card_desc via UpperBlackGlove/PasteurArc.cs:251)",
+        "categories": "declared:UpperBlackGlove/PasteurArc.cs:255 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/pasteur_card.png 32x16 / 16 (UpperBlackGlove/PasteurArc.cs:264 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_supply_box",
+      "aliases": [],
+      "name": "补给箱",
+      "mod": "upper.blackglove",
+      "price": 888,
+      "shape": [
+        6,
+        4
+      ],
+      "icon": "items/upper.blackglove/supply_card.png",
+      "categories": [],
+      "tags": [],
+      "description": "封得严严实实的手提箱。里面装着四到六件值钱货，得用一次性钥匙卡（补给）才能打开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1033 (bg_supply_box_name via UpperBlackGlove/SupplyMerchant.cs:152)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:154 (unitValue = 888L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:158 (BindSprite \"supply_card\")",
+        "description": "declared:Localization/zh.csv:1034 (bg_supply_box_desc via UpperBlackGlove/SupplyMerchant.cs:153)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/supply_card.png 96x64 / 16 (UpperBlackGlove/SupplyMerchant.cs:158 BindSprite)"
+      }
+    },
+    {
+      "id": "bg_blank_card",
+      "aliases": [],
+      "name": "空白名片",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/upper.blackglove/blank_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "唯有能破解谜题者，才能来找寻我的踪迹。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1029 (bg_blank_card_name via UpperBlackGlove/SupplyMerchant.cs:1033)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1035 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1045 (BindSprite \"blank_card\")",
+        "description": "declared:Localization/zh.csv:1030 (bg_blank_card_desc via UpperBlackGlove/SupplyMerchant.cs:1034)",
+        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1038 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/blank_card.png 32x16 / 16 (UpperBlackGlove/SupplyMerchant.cs:1045 BindSprite)"
+      }
+    },
+    {
+      "id": "bg_sudoku_note",
+      "aliases": [],
+      "name": "数独纸条",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/sudoku_note.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "九宫里挖空了六格，都画了红点。把这六格的数字从上往下一行一行读，每行里从左到右，读出来的六位数就是我要的号码。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1031 (bg_sudoku_name via UpperBlackGlove/SupplyMerchant.cs:1052)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1054 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1064 (BindSprite \"sudoku_note\")",
+        "description": "declared:Localization/zh.csv:1032 (bg_sudoku_desc via UpperBlackGlove/SupplyMerchant.cs:1053)",
+        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1057 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/sudoku_note.png 48x48 / 16 (UpperBlackGlove/SupplyMerchant.cs:1064 BindSprite)"
+      }
+    },
+    {
+      "id": "bg_rev_badge",
+      "aliases": [],
+      "name": "革命军徽章",
+      "mod": "upper.blackglove",
+      "price": 800,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/upper.blackglove/rev_badge.png",
+      "categories": [
+        "MISC"
+      ],
+      "tags": [],
+      "description": "绿绶带的革命军徽章。摆进店里的展示柜，革命军的人会闻讯上门光顾，愿意花钱买你的货。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1118 (bg_odin_badge_name via UpperBlackGlove/OdinOps.cs:62)",
+        "price": "declared:UpperBlackGlove/OdinOps.cs:64 (unitValue = 800L)",
+        "icon": "declared:UpperBlackGlove/OdinOps.cs:67 (SetSpriteAndShapeFromMod \"rev_badge\")",
+        "description": "declared:Localization/zh.csv:1119 (bg_odin_badge_desc via UpperBlackGlove/OdinOps.cs:63)",
+        "categories": "declared:UpperBlackGlove/OdinOps.cs:61 (SetGameItemType(\"MISC\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/rev_badge.png 16x32 / 16 (UpperBlackGlove/OdinOps.cs:67 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_forged_deed",
+      "aliases": [],
+      "name": "伪造的房契",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "一张伪造的房契。真房契跟着房东一起埋了，这一张足够让所有人相信这家店是你的。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1232 (bg_item_deed_name via UpperBlackGlove/DeedHandover.cs:37)",
+        "price": "declared:UpperBlackGlove/DeedHandover.cs:39 (unitValue = 0L)",
+        "icon": "vanilla-sprite:Items/items_misc/deed",
+        "description": "declared:Localization/zh.csv:1233 (bg_item_deed_desc via UpperBlackGlove/DeedHandover.cs:38)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

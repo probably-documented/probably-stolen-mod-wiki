@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_ram_t2_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '装不进整机：检测先扫破损件，内存坏一根整机就停在内部坏件；内存同档检查排在坏件之后，连触发都轮不上。'
+    source: '据 MachineAssessment.cs:27-30'
+  - type: 'process'
+    text: '拆件得到内存机体与 2 条 8GB 颗粒。拆解预算按完好价 340 C 分（机体 20/340、颗粒各 160/340），再按种子把 25%、50% 或 75% 的子件判损；判损的颗粒不会被修回来，8GB 颗粒没有维修配方。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentAssembly.cs:216-335、PartProcessing.cs:82-94'
+  - type: 'process'
+    text: '唯一能救的是内存机体：3D打印耗材 ×1 修好后回配件工作台，配上 2 条完好 8GB 颗粒重装成 16GB 的 T2 整条；颗粒不齐就只能装出更小容量的 T1。'
+    source: '据 PartProcessing.cs:90-94、ComponentAssembly.cs:122-141、ComponentAssembly.cs:364-378'
+  - type: 'sell'
+    text: '破损整件没人收；拆出的完好颗粒能按散件卖，带伤颗粒只能回收或报废，批量拆修机的回收率基础 50%。'
+    source: '据 AssemblerCommerceRules.cs:77-89、Recycling.cs:42-52、BatchRecyclingAdapter.cs:150-157'
+sources:
+  - source: '下层装机佬货单'
+    detail: '破损整件每次随机 3–4 件，档位 T1–T3，内存是候选；这是不拆箱子拿到破损 T2 内存的常规路子（据 NpcCommerceRuntime.cs:324-330、AssemblerCommerceRules.cs:90-119）。'
+    probability: '每店 3–4 件破损整件'
+  - source: '破损机箱（盲盒）'
+    detail: '内存占 4 格，出件中 40% 为破损；T2 箱把内存抽在 T2 档的概率约 45%（据 CaseContents.cs:5-9、CrateLootPlanner.cs:318-364、CrateLootPlanner.cs:80-100）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '电脑零件小偷'
+    detail: '小偷只出 T4、T5，不产 T2 破损件；T2 以下的破损内存只能靠箱子、下层货单或自己拼装（据 NpcSupplyPlan.cs:64-78）。'
+related:
+  - 'pcrepair.component_ram_t2'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.ram_memory_8gb_broken'
+  - 'pcrepair.component_ram_t1_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 68 C（完好 340 C 的 20%）、占 1×3；PCREPAIR_BROKEN。拆件预算按生成时记下的完好价还原，机体与颗粒的份额加起来仍是 340 C 的量级，只有被判损的子件按 20% 计价（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:20-25、ComponentAssembly.cs:193-215）。'
+---

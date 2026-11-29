@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_hdd_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进主板的固态位：T1–T3 主板各 1 个位，T4/T5 各 2 个；主板单独检测不看存储，但整机检测把 storage 列为必需件，缺盘直接判缺件。'
+    source: '据 MachineLayout.cs:175、MachineLayout.cs:184-192、MachineAssessment.cs:31-35、zh.csv:298'
+  - type: 'craft'
+    text: '自制一盘要走三件：机箱成型机用打印耗材 ×1 做固态通用机体，芯片封装机用固态主控裸片 ×1、金属锭 ×1 做主控 T1，再用存储裸片 ×1 封装闪存组 · 256GB，最后在配件工作台装配。'
+    source: '据 ProductionCatalog.cs:109、ProductionCatalog.cs:140、ProductionCatalog.cs:183-187、ComponentAssembly.cs:338-378'
+  - type: 'use'
+    text: '接固态整机订单时按额定容量判定：T1 固态订单要 256GB，T1 办公整机也是 256GB；容量不是标签，是闪存组按实物相加的结果。'
+    source: '据 ProductionContractRules.cs:161-164、ProductionContractRules.cs:256-282、ComponentAssembly.cs:143-146'
+  - type: 'process'
+    text: '在配件工作台拆开，回到固态通用机体、固态主控 T1、闪存组 · 256GB 各一件；三件完好值相加就是整盘的 140 C，档位取主控的 T1。'
+    source: '据 ComponentAssembly.cs:122-141、ComponentAssembly.cs:338-362、ComponentAssembly.cs:148-151'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '洛夕剧情解锁后，机房电脑每天给 10 款 T1–T4 配件，固态硬盘是其中一个品类，每型号限订一件、次日到柜议价付款（据 ServerOrderAdapter.cs:83、ServerOrderCatalog.cs:26、ServerOrderCatalog.cs:95-114、ServerOrdersRuntime.cs:402、zh.csv:1244）。'
+  - source: '物资箱拆卸'
+    detail: '物资箱 12 个槽位里有 2 个存储槽位，同一只箱子可能同时开出两块固态；完好件可直接装机，破损件要先拆件（据 CaseContents.cs:5-9、CrateLootPlanner.cs:87-100）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '固态通用机体、固态主控与闪存组分别由机箱成型机和芯片封装机产出，裸片从机房电脑的芯片公司订购，集齐后到配件工作台装配（据 ProductionCatalog.cs:109、ProductionCatalog.cs:140、ProductionCatalog.cs:183-187、zh.csv:459）。'
+related:
+  - 'pcrepair.component_hdd_t1_broken'
+  - 'pcrepair.component_hdd_t2'
+  - 'pcrepair.ssd_body'
+  - 'pcrepair.ssd_controller_t1'
+  - 'pcrepair.ssd_flash_256gb'
+  - 'pcrepair.component_motherboard_t1'
+notes: '价值 140 C、占 3×1；档位 T1、额定容量 256GB（1 组 256GB 闪存）；子件 30 + 95 + 15 正好合计 140；物品标识沿用 component_hdd 的旧名，显示与贴图都按固态硬盘处理（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:312-318、ComponentRecipes.cs:426-431、ComponentItemText.cs:8-12）。'
+---
