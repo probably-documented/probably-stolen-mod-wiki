@@ -1,0 +1,30 @@
+---
+item_id: 'be_chili_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 30 卡路里'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:46,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗辣椒、酵母和 750 毫升水发酵, 两颗同种出辣椒酒(基础价 115); 与柠檬、花椒、杨梅、荔枝各有一款双果配方, 配对不分先后'
+    source: '据 BarrelWine.cs:173-176,217-218,259-262,291-294,355-358;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '压原浆: 四颗同种辣椒一起放进原浆浓缩器的普通果实区, 出一份辣椒原浆; 一份原浆有 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:288-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:41,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗辣椒种子过夜产 1 颗辣椒, 并单独抽品质分; 无证书时每夜最多 2 颗, 初级证书 5 颗（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '辣椒是第 1 档作物, 单轮基础产量 4、耗水 120, 收获时按植株健康把份额拆成正常果与迷你果, 健康 ≥96 时每颗另有概率换成巨大辣椒（据 BrewingHydroponics.cs:46,66,316-333）'
+related:
+  - 'be_chili_seed'
+  - 'be_chili_fruit_huge'
+  - 'be_chili_fruit_small'
+  - 'be_chili_wine'
+  - 'be_lava_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 30, 占 2×2 格; 品质分记 -1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:41,92,94)'
+---

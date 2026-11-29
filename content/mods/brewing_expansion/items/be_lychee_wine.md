@@ -1,0 +1,31 @@
+---
+item_id: 'be_lychee_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗荔枝塞进原版空酒瓶, 再加一份酵母和 750 毫升水发酵, 出来就是荔枝酒; 荔枝是远来档果实, 单酿只此一款, 两颗不分先后'
+    source: '据 BarrelWine.cs:235-236;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 荔枝压成原浆后两份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9;BrewingFruits.cs:50'
+  - type: 'sell'
+    text: '基础价 220, 与茉莉酒、青提酒同为远来档的 220 一档; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:33-35,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质只看投进去的两颗荔枝: 两颗 2 分果得 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 满 6 分升琼浆玉液(+75%), 满 7 分升云液玉髓(+100%), 分数不够就按原价卖'
+    source: '据 zh.csv:644;BrewingWineQuality.cs:10,110-121'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗荔枝是它唯一的主配方; 荔枝配水稻、苦艾、辣椒、甘蔗、柠檬各出另一款 180 的酒, 配桂花是 300 的桂荔荔, 别把混酿当成这一瓶（据 BarrelWine.cs:165-168,209-212,283-294,327-330）'
+  - source: '酿造桶批量'
+    detail: '荔枝先压原浆(4 颗一份, 一份 4 次用量), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 两种果实照旧决定出哪一款（据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_lychee_seed'
+  - 'be_lychee_rice_wine'
+  - 'be_lychee_wormwood_wine'
+  - 'be_sweet_dream_puzzle_wine'
+  - 'be_gui_lili_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 220, 成品占 1×4 格; 配方收在《酿酒手册》的远来之酿一章, 是该章 4 条里的第 1 条。(据 BarrelWine.cs:33,442;BrewingManualRecipes.cs:212-218,214)'
+---

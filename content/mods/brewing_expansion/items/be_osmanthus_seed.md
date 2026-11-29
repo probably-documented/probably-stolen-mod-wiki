@@ -1,0 +1,31 @@
+---
+item_id: 'be_osmanthus_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的种子输入区, 电源槽装上够电的电池, 过夜每颗种子出 1 颗桂花; 一晚能处理几颗看证书: 无证书 2 颗, 初级 5, 中级 7, 高级 18, 顶级 24, 每个成功产出的夜晚整台耗 12 kJ'
+    source: '据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:14;Localization/zh.csv:421'
+  - type: 'process'
+    text: '也能水培: 第 3 档作物, 生长进度 40, 单轮基础产量 3, 每轮耗水 180、养分 150(范围 50)、矿物质 50; 收获按植株健康拆成正常果与小果, 健康 96 以上还有 20%～40% 的机会先出一颗巨大桂花'
+    source: '据 BrewingHydroponics.cs:58,64-70,124-128,316-333'
+  - type: 'sell'
+    text: '基础价 120, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:42,57-61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '她每次来店摆出一批种子, 颗数按证书 4/7/9/13/16; 桂花属情思档, 与杨梅各占这一档的一半。情思档从 3% 起步, 中级证书乘 1.3 到 3.9%～10.4%, 高级与顶级乘 1.6 到 4.8%～12.8%, 连续抽不中时还会逐次上调（据 FormalVisitors.cs:335-347,381-390,536-548;Localization/zh.csv:247,251）'
+    probability: '每颗约 1.5%～6.4%'
+  - source: '情思盲盒'
+    detail: '双击 520 的情思盲盒开出两颗种子, 每颗都在桂花与杨梅之间等概率, 所以两颗可能同种（据 RemainingConsumables.cs:171,181-185）'
+    probability: '每颗 50%'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 桂花是第 3 档, 要领到高级酿酒证书才解除不育（据 BrewingHydroponics.cs:168,326-333;NiniCertificates.cs:162-164;Localization/zh.csv:565）'
+related:
+  - 'be_osmanthus_fruit'
+  - 'be_osmanthus_fruit_huge'
+  - 'be_osmanthus_fruit_small'
+  - 'be_osmanthus_wine'
+  - 'be_incubator'
+  - 'be_premium_blindbox'
+notes: '种子价 120, 占 1×2 格; 类型 SEED, 不能吃也不能直接酿酒。(据 BrewingSeeds.cs:42,58-60)'
+---

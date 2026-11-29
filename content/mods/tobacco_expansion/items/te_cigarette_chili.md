@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigarette_chili'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '在制烟机提取液区放 1 剂辣椒提取液, 烟丝区放 1 份烟丝, 烟纸区备够 2 张卷烟纸, 再扣 4 点电, 做 1 包; 烟丝受潮时这包直接带不可修复瑕疵'
+    source: '据 Machines.cs:331-379、382-386;GameplaySettings.cs:15-17'
+  - type: 'sell'
+    text: '基础价 180, 凡间档; 凡间风味烟没有独立包装, 永远按正品算, 不会判赝品, 只有烟况这一层折价(瑕疵 -30%)'
+    source: '据 GameplaySettings.cs:27;Flavor.cs:14;Items.cs:260-264;Items.cs:409'
+  - type: 'order'
+    text: '保底委托的两种交法之一是 2 包任意凡间风味烟, 这一包能顶一件; 首次提交后锁定方案, 之后只能继续交凡间风味烟或改交 4 包基础烟'
+    source: '据 OrderGeneration.cs:134-159;zh.csv:425'
+  - type: 'use'
+    text: '尼古丁成瘾时右键摄入, 摄入强度 3; 双击打开的窗口里可以检查烟况, 检查贴牌只在带了一次性贴牌时才用得上'
+    source: '据 CigaretteActions.cs:22、26-45;ConditionMenu.cs:35-65'
+sources:
+  - source: '自制'
+    detail: '空针管拖到 1 颗辣椒果实上抽 1 剂, 直接抽果实的针管用掉这剂就消失; 也可拖到酿酒剩下的原浆上每次抽四分之一, 每包只消耗 1 剂（据 ToolActions.cs:146-154、244-271;State.cs:25-32）'
+  - source: '烟贩'
+    detail: '烟贩按档抽货, 凡间档约占 81%, 抽到后在同档辣椒、柠檬、黄瓜三款里再随机; 凡间烟不会出赝品, 只可能带瑕疵(下层烟贩 40%、其余 20%), 另有 30% 概率带一次性贴牌（据 Visitors.cs:484-500;VendorOddsRules.cs:7-13）'
+    probability: '凡间档约 81%, 同档三款再随机'
+related:
+  - 'te_cigarette_lemon'
+  - 'te_cigarette_cucumber'
+  - 'be_chili_fruit'
+  - 'be_chili_wine'
+  - 'te_cigarette_machine'
+  - 'te_extract_syringe'
+notes: '价格 180, 占 2×2 格, 与柠檬、黄瓜同为凡间 180 一档; 默认手工自制 -20%, 一次性贴牌与印章可改公司档位。(据 GameplaySettings.cs:27、29;Items.cs:148、190-200)'
+---

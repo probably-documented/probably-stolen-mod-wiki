@@ -1,0 +1,33 @@
+---
+item_id: 'be_osmanthus_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗桂花果实塞进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是桂魄流金; 两颗必须同种, 桂花配柠檬、杨梅、荔枝都各换一款酒'
+    source: '据 BarrelWine.cs:213,241-242;Localization/zh.csv:653'
+  - type: 'process'
+    text: '压原浆走酿造桶: 4 颗桂花浓缩成 1 份原浆, 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶, 品质分取两份原浆总分除以 4 后四舍五入'
+    source: '据 BrewingBarrel.cs:310-320,444-448,485-489;FruitPulp.cs:9;Localization/zh.csv:415'
+  - type: 'process'
+    text: '成酒放进流年酒柜按夜陈化, 每晚加 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3 并带上冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 380, 与绛珠凝露同为 380 一档, 往上才是 815 的中秋月桂和 880 的遗光双酒; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:36-39,445-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质只看果实与辅料: 两颗 2 分的桂花得 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%)'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:106-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '桂花配桂花是它唯一的主配方, 收在手册情思手记一章第 1 条; 同章的桂花柠檬是桂信迟酸, 桂花杨梅是错季书, 桂花荔枝是桂荔荔（据 BarrelWine.cs:241-242,347-350,359-362;Localization/zh.csv:383）'
+  - source: '酿造桶批量'
+    detail: '桂花可压原浆, 两份原浆按果实 id 结算配方, 与单瓶发酵出同一款酒; 一份原浆 4 次用量, 用完即弃（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_osmanthus_fruit'
+  - 'be_osmanthus_seed'
+  - 'be_gui_lili_wine'
+  - 'be_cuoji_shu_wine'
+  - 'be_midautumn_osmanthus_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 380, 成品占 1×4 格; 载入时补齐容量、价格与 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三个类型。(据 BarrelWine.cs:36,442-452)'
+---

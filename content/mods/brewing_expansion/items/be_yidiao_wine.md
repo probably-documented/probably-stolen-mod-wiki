@@ -1,0 +1,31 @@
+---
+item_id: 'be_yidiao_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '错配兜底: 空瓶里放两颗果实, 只要最高只到远来档、而这一对又不在配方表里, 出来的就是异调; 例如珍妮莫罗+茉莉花、青提+荔枝、青提+甘蔗、赞赞果+柠檬'
+    source: '据 BarrelWine.cs:410-419;Localization/zh.csv:653,371'
+  - type: 'process'
+    text: '酿造桶也按同一套配方解析: 两份原浆的组合若没有专有酒, 同样落进异调; 因此别把不配套的远来果子混进同一批'
+    source: '据 BrewingBarrel.cs:449;BarrelWine.cs:410-419'
+  - type: 'sell'
+    text: '基础价 115, 与凡间单酿同价; 用远来档果实错配只卖到凡间价, 比青提、茉莉、荔枝单酿的 220 低近一半'
+    source: '据 BarrelWine.cs:34-35,41,69;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '配方错误按最高档定性: 凡间错配落杂酿(80), 远来错配落异调(115), 情思错配落错付(220), 遗光错配落余烬(460); 异调没有固定组合, 手册只给判定规则'
+    source: '据 Localization/zh.csv:370-371;BarrelWine.cs:68-71,410-419'
+sources:
+  - source: '失败手札'
+    detail: '《酿酒手册》第一页失败手札把四种错配并列, 异调对应远来材料错配; 页上写着这是学徒最该读的一页（据 BrewingManualRecipes.cs:339-357;Localization/zh.csv:371）'
+  - source: '空酒瓶发酵'
+    detail: '能被判成异调的只有远来档之间的乱配, 或远来档配凡间档而该组合没有专酒; 掺进虚空李、星尘莓就升到余烬（据 BarrelWine.cs:410-419）'
+related:
+  - 'be_lychee_wine'
+  - 'be_jasmine_wine'
+  - 'be_green_grape_wine'
+  - 'be_zanzan_fruit'
+  - 'be_misc_wine'
+  - 'be_cuofu_wine'
+  - 'be_yujin_wine'
+notes: '价格 115, 成品占 1×4 格; 同样是错配, 遗光档的余烬是它的四倍; 品质分照常适用。(据 BarrelWine.cs:69,71,442)'
+---

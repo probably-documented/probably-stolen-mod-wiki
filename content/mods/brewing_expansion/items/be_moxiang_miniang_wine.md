@@ -1,0 +1,30 @@
+---
+item_id: 'be_moxiang_miniang_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '茉莉花配水稻, 花与米一起入空酒瓶, 加酵母和 750 毫升水发酵就是茉香米酿; 米酒的甜先把花香盖住, 回味才散出来'
+    source: '据 BarrelWine.cs:50,295-298;Localization/zh.csv:653'
+  - type: 'process'
+    text: '批量酿: 茉莉花原浆与水稻原浆各一份, 每瓶扣两份各 1 次用量、1 个空瓶、1 份酵母、750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-320,444-461;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 与茉柠清晓、茉白清露、花蔗流年同价; 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:50,52,54,78,450-451;CertificateCustomerSale.cs:10-12'
+  - type: 'limit'
+    text: '水稻单酿是 115 的米酒, 配小麦成故穗也是 115; 只有配远来档的茉莉花才抬到 180, 价差来自花'
+    source: '据 BarrelWine.cs:25,257,295-298'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '茉莉花配水稻是远凡交汇 16 条里的第 4 条; 同为茉莉花, 配柠檬是 180 的茉柠清晓、配甘蔗是 180 的花蔗流年、配青提是 220 的茉莉青提 (据 BrewingManualRecipes.cs:224;BarrelWine.cs:299-306,343-346)'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区、空瓶与酵母各就位, 加水点开始; 每瓶扣两份各 1 次用量与 750 毫升水, 果实品质总分除以 4 四舍五入算进每瓶 (据 BrewingBarrel.cs:310-320,444-461,485-490)'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_rice_fruit'
+  - 'be_rice_seed'
+  - 'be_moning_qingxiao_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章, 是该章 16 条里的第 4 条. (据 BarrelWine.cs:50,442;BrewingManualRecipes.cs:224)'
+---

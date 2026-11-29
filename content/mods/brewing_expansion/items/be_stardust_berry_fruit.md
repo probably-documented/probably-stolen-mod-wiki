@@ -1,0 +1,33 @@
+---
+item_id: 'be_stardust_berry_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 70 卡路里'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:61,236-256'
+  - type: 'craft'
+    text: '酿酒原料: 两颗星尘莓塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是余光未冷(基础价 880); 瓶里只放一颗会按遗光档兜底成余烬(基础价 460)'
+    source: '据 BarrelWine.cs:247-248,410-419;FormalRecipeFermentation.cs:16-30'
+  - type: 'craft'
+    text: '与其它果实配还有六款专有酒: 配茉莉出梦见电子羊、配小麦出星落麦田、配柠檬出冷星入盏、配青提出星坠青藤、配杨梅出绝望的白鸽、配虚空李出星尘挽歌, 配对不分先后'
+    source: '据 BarrelWine.cs:149-152,189-192,205-208,371-378,383-390'
+  - type: 'process'
+    text: '压原浆: 四颗同种星尘莓一起放进原浆浓缩器的普通果实区, 出一份星尘莓原浆; 一份记 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:281-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 320, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:56,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗星尘莓种子过夜产 1 颗星尘莓, 并单独抽品质分: 无证书为 −1／1／2 分各 30%／50%／20%, 顶级证书固定 2 分（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '星尘莓是第 4 档作物, 单轮基础产量 2、每轮耗水 200; 收获时按植株健康把份额拆成正常果与迷你星尘莓, 健康 ≥96 时每颗另有概率换成巨大星尘莓（据 BrewingHydroponics.cs:61,64-70,316-333）'
+related:
+  - 'be_stardust_berry_seed'
+  - 'be_stardust_berry_fruit_small'
+  - 'be_stardust_berry_fruit_huge'
+  - 'be_stardust_berry_wine'
+  - 'be_desperate_dove_wine'
+  - 'be_fruit_pulp_concentrator'
+notes: '价格 320, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:56,92,94)'
+---

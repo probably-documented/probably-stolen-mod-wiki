@@ -1,0 +1,30 @@
+---
+item_id: 'be_huazhe_liunian_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一簇茉莉花配一节甘蔗, 两颗放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是花蔗流年, 投料顺序随意'
+    source: '据 BarrelWine.cs:52,303-306'
+  - type: 'process'
+    text: '两种果实都能压原浆, 可以走酿造桶批量: 茉莉原浆与甘蔗原浆各一份进原料区, 空瓶、酵母各就位, 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:305-320,444-448;FruitPulp.cs:9'
+  - type: 'process'
+    text: '成酒放进流年酒柜能继续陈化: 每晚按 1 加 整数部分(质量÷125) 的天数加龄, 每加 1 天价值 +3, 并按夜温带上冰镇'
+    source: '据 LiunianWineAge.cs:33,43'
+  - type: 'sell'
+    text: '基础价 180, 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:52,450-451;CertificateCustomerSale.cs:9-12'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '茉莉花配甘蔗是它的唯一配方; 单投两朵茉莉出的是夜香浮雪(220), 茉莉配水稻、柠檬则出茉香米酿、茉柠清晓, 都是 180 同价但不同瓶（据 BarrelWine.cs:34,295-306;Localization/zh.csv:88,104-106）'
+  - source: '酿造桶批量'
+    detail: '茉莉花与甘蔗都要先压成原浆(各 4 颗一份), 原浆在浓缩器里带品质分, 兑进酒里直接影响成酒分数（据 PulpConcentrator.cs:288-300,333-336;BrewingBarrel.cs:486-496）'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_sugarcane_fruit'
+  - 'be_jasmine_wine'
+  - 'be_moxiang_miniang_wine'
+  - 'be_moning_qingxiao_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方收在《酿酒手册》远凡交汇一章, 是该章 16 条里的第 6 条。(据 BarrelWine.cs:52,442;BrewingManualRecipes.cs:226)'
+---

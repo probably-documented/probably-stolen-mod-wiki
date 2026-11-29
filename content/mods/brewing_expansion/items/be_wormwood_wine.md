@@ -1,0 +1,30 @@
+---
+item_id: 'be_wormwood_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两株苦艾草一起塞进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是苦艾酒, 两株不分先后; 苦艾草压成原浆走酿造桶, 出的是同一瓶'
+    source: '据 BarrelWine.cs:223-224;BrewingBarrel.cs:444-449'
+  - type: 'process'
+    text: '陈化放进流年酒柜: 每个有效夜晚按 1 加 整数部分(质量÷125) 加陈化天数, 每加 1 天价值 +3, 同时带上冰镇; 基础耗电 24kJ 按整台机器算'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 115, 与凡间单酿另外 8 款(辣椒、水稻、小麦、花椒、柠檬、黄葡萄、甘蔗、黄瓜)同价; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:24-32,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质只看投进去的两株苦艾草: 两颗 2 分果得 4 分, 用了两颗再加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%), 分数不够就按原价卖'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:106-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两株同种苦艾草是它唯一的主配方; 苦艾草配黄瓜、柠檬、小麦各出另一款 115 的酒, 配荔枝、青提各出 180, 配虚空李出 500 的空谷苦艾, 别把混酿当成这一瓶（据 BarrelWine.cs:153-156,169-172,223-224,271-274,287-290,319-322,367-370）'
+  - source: '酿造桶批量'
+    detail: '苦艾草先压原浆(4 株一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9）'
+related:
+  - 'be_wormwood_fruit'
+  - 'be_wormwood_fruit_huge'
+  - 'be_wormwood_seed'
+  - 'be_banzhan_suanku_wine'
+  - 'be_old_fabric_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方收在《酿酒手册》的凡间单酿一章, 是该章 9 条里的第 4 条。(据 BarrelWine.cs:27,442;BrewingManualRecipes.cs:183-194)'
+---

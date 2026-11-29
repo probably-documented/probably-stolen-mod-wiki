@@ -1,0 +1,30 @@
+---
+item_id: 'be_rice_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 180 卡路里, 是本模组所有作物里卡路里最高的一档'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:44-62,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗水稻、酵母和 750 毫升水发酵出米酒(基础价 115); 与小麦、花椒、黄葡萄各出一款 115 的双果酒, 与荔枝、茉莉花、珍妮莫罗各出 180 的一款, 与虚空李出 500 的沉渊米酿'
+    source: '据 BarrelWine.cs:25,40,45,47,50,61,82,94,177-180,197-200,255-258,275-278,283-286,295-298,363-366;Localization/zh.csv:653'
+  - type: 'process'
+    text: '压原浆: 四颗同种水稻一起放进原浆浓缩器的普通果实区, 出一份水稻原浆; 一份原浆有 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:281-300,324-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:42,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗水稻种子过夜产 1 颗水稻, 并单独抽品质分; 无证书时每夜最多 2 颗, 初级证书 5 颗（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '水稻是第 1 档作物, 单轮基础产量 4、耗水 120, 收获时按植株健康把份额拆成正常果与迷你果, 健康 ≥96 时每颗另有概率换成巨大水稻（据 BrewingHydroponics.cs:47,64-70,316-333）'
+related:
+  - 'be_rice_seed'
+  - 'be_rice_fruit_huge'
+  - 'be_rice_fruit_small'
+  - 'be_rice_wine'
+  - 'be_gusui_wine'
+  - 'be_daopo_shuanggan_wine'
+notes: '价格 30, 占 2×2 格; 水培收获时按健康抽品质分 -1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:42,92;BrewingHydroponics.cs:286-314)'
+---

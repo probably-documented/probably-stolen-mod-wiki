@@ -1,0 +1,30 @@
+---
+item_id: 'be_yingfei_filter'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '当滤芯用: 带滤芯槽的容器(清酿澄水桶、清酿澄水箱、暖心杯、甜心杯、四十七爱心杯)都能装, 过滤时按原版规则扣耐久, 耐久见底就报废; 三款 xuxu 水瓶没有滤芯槽'
+    source: '据 RemainingItems.cs:50,167-173;WaterContainers.cs:11-17,69-72'
+  - type: 'process'
+    text: '自己的店里有它时, 每个有效夜晚自动回 100 点耐久, 同一天只结算一次, 回满 1000 即止; 从空到满要十个夜晚'
+    source: '据 RemainingItems.cs:409-428'
+  - type: 'sell'
+    text: '基础价 2000, 走耐久计价模式, 剩余耐久越高越接近 2000; 也可以当奢侈品直接卖'
+    source: '据 RemainingItems.cs:50,152,168-169'
+  - type: 'limit'
+    text: '三档滤芯里最高: 青筠 600 耐久每晚回 60, 凝露 800 回 80, 樱绯 1000 回 100; 高级便携净水器也是 1000 与 100, 但那是整台设备自带, 与滤芯两条线'
+    source: '据 RemainingItems.cs:48-50,112,167-179,409-428'
+sources:
+  - source: '四十七的酿酒商店'
+    detail: '货架(12,9)上摆一件, 基础价 2000, 每次进店补货; 同一排前两格是 800 的青筠与 1200 的凝露（据 FormalShopLayout.cs:58-60;FormalShop.cs:266-324）'
+  - source: '可装容器'
+    detail: '五款带槽容器里, 清酿澄水桶与清酿澄水箱来自 water_pitcher 模板, 三款水瓶则显式摘掉滤芯槽; 装不进去就没有过滤耐久可扣（据 WaterContainers.cs:11-17,37-52,69-72）'
+related:
+  - 'be_qingyun_filter'
+  - 'be_ninglu_filter'
+  - 'be_clear_brew_water_bucket'
+  - 'be_clear_water_tank'
+  - 'be_47_love_cup'
+  - 'be_xuxu_water_purifier_advanced'
+notes: '价格 2000, 占 1×3 格; 类型只有 LUXURY_ITEM, 耐久上限 1000, 每晚回 100, 见底后要十个夜晚才回满。(据 RemainingItems.cs:50,167-173,409-428)'
+---

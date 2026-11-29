@@ -1,0 +1,30 @@
+---
+item_id: 'be_rice_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗水稻塞进空酒瓶, 再加一份酵母和 750 毫升水, 过夜就发酵成米酒; 两颗果实不分先后, 把水稻压成原浆走酿造桶, 出的也是同一款'
+    source: '据 BarrelWine.cs:219-220;zh.csv:653'
+  - type: 'craft'
+    text: '水稻还能与别的果实混酿: 配小麦出故穗、配花椒出英雄、配荔枝出荔枝糯米冰酿、配茉莉出茉香米酿、配黄葡萄出稻珀双甘、配虚空李出沉渊米酿、配珍妮莫罗出花嫁, 顺序不分先后'
+    source: '据 BarrelWine.cs:177-180,197-200,255-258,275-278,283-286,295-298,363-366'
+  - type: 'sell'
+    text: '基础价 115, 与辣椒酒、小麦酒、苦艾酒同价, 除 80 的杂酿外是全书最低一档; 进流年酒柜陈化, 每加 1 天价值 +3; 卖给客人(周行商人除外, 买走数量大于 0)按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:25,450-451;LiunianWineAge.cs:35-43;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质分只看投进去的两颗水稻: 各 2 分共 4 分, 用两颗再加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%), 分数不够就按原价卖'
+    source: '据 BrewingFruits.cs:93-94;BrewingWineQuality.cs:118-145;zh.csv:644'
+sources:
+  - source: '空瓶发酵'
+    detail: '两颗水稻同酿是它的唯一主配方, 空瓶里必须正好两颗果实; 水稻配小麦、花椒、荔枝、茉莉、黄葡萄、虚空李、珍妮莫罗则各出另一款（据 BarrelWine.cs:177-200,219-220,255-298,363-366）'
+  - source: '酿造桶批量'
+    detail: '水稻先压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_rice_fruit'
+  - 'be_rice_seed'
+  - 'be_rice_fruit_huge'
+  - 'be_gusui_wine'
+  - 'be_hero_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方收在《酿酒手册》凡间单酿一章, 是该章 9 条里的第 2 条, 排在辣椒酒之后。(据 BarrelWine.cs:25,442;BrewingManualRecipes.cs:183-194)'
+---

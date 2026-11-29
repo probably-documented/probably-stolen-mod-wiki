@@ -1,0 +1,30 @@
+---
+item_id: 'be_lengxing_ruzhan_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗星尘莓配一颗柠檬, 再加一份酵母和 750 毫升水在空酒瓶里发酵, 出来就是冷星入盏, 两颗不分先后; 两种果实各压成原浆走酿造桶, 出的是同一款'
+    source: '据 BarrelWine.cs:64,375-378;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '陈化交给流年酒柜: 每晚 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3, 并附上冰镇; 空柜或没电的夜晚不陈化'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 500, 与沉渊米酿、空谷苦艾、星落麦田同价; 卖给任何客人都按基础价值累计证书进度, 泥泥的烟酒收购预算更高'
+    source: '据 BarrelWine.cs:61-64,450-451;CertificateCustomerSale.cs:9-13;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '主料是遗光档的星尘莓(种子 300、果实 320), 所以配方收在《酿酒手册》遗光残页, 是该章 13 条里的第 6 条; 品质算法与凡间酒相同, 走酿造桶时果实分最高 4 分(+25%)'
+    source: '据 BrewingManualRecipes.cs:252-267;Localization/zh.csv:384,644;BrewingBarrel.cs:485-490'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '星尘莓配柠檬是遗光残页里的这一条; 星尘莓配小麦是星落麦田(同价 500), 配青提是星坠青藤(560), 配茉莉是梦见电子羊, 配虚空李是星尘挽歌(1200), 两份星尘莓则是余光未冷（据 Localization/zh.csv:384;BarrelWine.cs:149-152,247-248,371-390）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量与 750 毫升水; 果实品质分相加后除以 4 四舍五入, 加到每瓶酒上（据 BrewingBarrel.cs:444-448,485-490;FruitPulp.cs:9）'
+related:
+  - 'be_stardust_berry_fruit'
+  - 'be_stardust_berry_seed'
+  - 'be_lemon_fruit'
+  - 'be_lemon_seed'
+  - 'be_xingluo_maitian_wine'
+  - 'be_xingchen_wange_wine'
+notes: '价格 500, 成品占 1×4 格; 同时属于 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三类。(据 BarrelWine.cs:64,442,455-457)'
+---

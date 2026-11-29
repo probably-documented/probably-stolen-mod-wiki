@@ -1,0 +1,33 @@
+---
+item_id: 'be_large_brewing_barrel'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '原浆区放 2 份有效原浆, 空瓶区放原版空酒瓶, 酵母区放可用酵母, 再存 3000 毫升水, 点「开始发酵」; 每瓶扣 750 毫升水与两份原浆各 1 次用量, 一批最多 4 瓶, 实际瓶数取两份原浆剩余用量的较小值'
+    source: '据 BrewingBarrel.cs:294-322,374-448;zh.csv `be_large_brewing_barrel_guide_body`'
+  - type: 'process'
+    text: '两份原浆的品质分相加 ÷4 四舍五入, 作为每瓶酒的果实加分, 同批酒加分一致; 果实组合决定出哪款酒, 发酵剩余时间被直接改成 1, 完成后才算成品'
+    source: '据 BrewingBarrel.cs:449,476-490'
+  - type: 'process'
+    text: '收集是自动的: 上床和起床两个时点都会把空瓶区里已完成的酒挪进成品区; 成品区满了就留在空瓶区等腾出空间'
+    source: '据 BrewingBarrel.cs:241-260;ModEntry.cs:88-89'
+  - type: 'limit'
+    text: '桶里只能装水: 往里倒带水特性的东西才收, 酒或酒精类一律不收; 空瓶必须是没装过东西的原版空酒瓶, 酵母每次只认 1 个'
+    source: '据 BarrelWaterOnly.cs:7-15;BrewingBarrel.cs:76-83,136-138'
+  - type: 'use'
+    text: '传输线可连原浆浓缩器、酒瓶打印机和水容器, 两端顺序不限; 缺水自动补, 原浆与空瓶按空位补; 桶内打印按钮经相连打印机供电, 每次 4 瓶、20 kJ'
+    source: '据 BrewingBarrel.cs:216-239;MachineConnections.cs:117,244;zh.csv `be_large_brewing_barrel_guide_body`, `wine_printer_print_linked`'
+sources:
+  - source: '四十七的酿酒商店'
+    detail: '夜晚开店时摆在货架坐标 6,0, 自带价 0; 每次进店补一台, 买走后要等下一趟（据 FormalShopLayout.cs:30;FormalShop.cs:283-320;BrewingBarrel.cs:115）'
+  - source: '原浆浓缩器'
+    detail: '4 颗同种果实压一份原浆, 一份 4 次用量; 接入传输线后原浆会自动补进相连的桶, 桶里每人次只取 1 次用量（据 zh.csv `be_fruit_pulp_concentrator_guide_body`;BrewingBarrel.cs:136,310-320）'
+related:
+  - 'be_brewing_fruit_pulp'
+  - 'be_fruit_pulp_concentrator'
+  - 'be_wine_printer'
+  - 'be_xuxu_connection_pliers'
+  - 'be_bayberry_wine'
+  - 'be_brewing_manual'
+notes: '价格 0, 占 2×3 格; 储水 3000 毫升(容器基础价标签 2000), 原料区 4×2、空瓶区 4×4、酵母区 4×2、成品区 4×4; 酿造本身不耗电, 自身不装电池。(据 BrewingBarrel.cs:105-138)'
+---

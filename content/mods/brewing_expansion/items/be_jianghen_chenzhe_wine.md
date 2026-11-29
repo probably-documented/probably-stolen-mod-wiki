@@ -1,0 +1,30 @@
+---
+item_id: 'be_jianghen_chenzhe_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗杨梅配一根甘蔗塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是绛痕沉蔗; 杨梅是情思档、甘蔗是凡间档, 两颗先后不影响配方'
+    source: '据 BarrelWine.cs:351-354;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 杨梅原浆与甘蔗原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 250, 与灼泪衔丹、在路上、猩红马戏团同为 250 一档; 同章里的绛珠凝露 380、粉色信号 300、错季书 520 都比它贵'
+    source: '据 BarrelWine.cs:37,58-60,90,95-96,359-362,450-451'
+  - type: 'limit'
+    text: '杨梅配错了只到错付(基础价 220), 情思档的错配按最高档结算, 杨梅配青提、配虚空李都成不了这一瓶; 成酒的品质另算, 两颗果实本身 4 分、再用的两颗共 +1 分, 酵母与优质水各 +1 分, 6 分升琼浆玉液、7 分升云液玉髓'
+    source: '据 BarrelWine.cs:351-362,410-418;zh.csv `be_manual_quality_rules`'
+sources:
+  - source: '空瓶发酵'
+    detail: '杨梅配甘蔗是情思手记 10 条里的第 4 条; 杨梅×2 是绛珠凝露, 配辣椒是灼泪衔丹、配桂花是错季书、配茉莉是粉色信号、配小麦是在路上、配花椒是猩红马戏团（据 BrewingManualRecipes.cs:239-251;BarrelWine.cs:161-164,181-192,241-244,355-362）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分 ÷4 四舍五入, 作为每瓶酒的果实加分（据 BrewingBarrel.cs:444-449,485-490）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_sugarcane_fruit'
+  - 'be_bayberry_wine'
+  - 'be_sugarcane_wine'
+  - 'be_cuoji_shu_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 250, 成品占 1×4 格; 配方在《酿酒手册》的情思手记一章, 是该章 10 条里的第 4 条。(据 BarrelWine.cs:58,442;BrewingManualRecipes.cs:239-251)'
+---

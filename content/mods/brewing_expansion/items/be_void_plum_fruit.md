@@ -1,0 +1,30 @@
+---
+item_id: 'be_void_plum_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 一颗 80 卡路里; 与荔枝同为 80, 在四档果实里已算高热量'
+    source: '据 BrewingFruits.cs:55;BrewingHydroponics.cs:55,60,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗虚空李、一份酵母和 750 毫升水发酵, 两颗同种出坠羽晨雾(基础价 880); 配水稻是沉渊米酿, 配苦艾草是空谷苦艾, 配茉莉是夜香沉寂, 配星尘莓是星尘挽歌, 配珍妮莫罗是左耳'
+    source: '据 BarrelWine.cs:245-246,363-390,201-204'
+  - type: 'process'
+    text: '压原浆: 四颗虚空李一起放进原浆浓缩器的普通果实区, 出一份虚空李原浆; 一份原浆记 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:281-333;FruitPulp.cs:9,38'
+  - type: 'sell'
+    text: '基础价 320, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:55,89,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗虚空李种子过夜出 1 颗虚空李; 品质分按持有证书抽, 顶级证固定 2 分, 高级证为 0%／30%／70%, 无证书 30%／50%／20%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:228-230;IncubatorFruitQuality.cs:6-16）'
+  - source: '水培收获'
+    detail: '虚空李是第 4 档作物, 单轮基础产量 2, 每轮耗水 200、矿物质 50; 收获时按植株健康把份额拆成整颗与迷你虚空李, 健康 ≥96 时每颗另有概率换成巨大虚空李（据 BrewingHydroponics.cs:60,69,316-333）'
+related:
+  - 'be_void_plum_fruit_huge'
+  - 'be_void_plum_fruit_small'
+  - 'be_void_plum_seed'
+  - 'be_void_plum_wine'
+  - 'be_brewing_fruit_pulp'
+  - 'be_fruit_pulp_concentrator'
+notes: '价格 320, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分; 遗光档是四档果实里最高的一档, 种子要先有顶级证书才解除不育。(据 BrewingFruits.cs:55,92,94;BrewingHydroponics.cs:60,168)'
+---

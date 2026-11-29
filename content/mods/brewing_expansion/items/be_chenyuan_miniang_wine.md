@@ -1,0 +1,30 @@
+---
+item_id: 'be_chenyuan_miniang_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '虚空李配水稻, 两颗果实加酵母与 750 毫升水在空酒瓶里发酵, 出来就是沉渊米酿; 把虚空李和水稻压成原浆, 酿造桶里也是同一款'
+    source: '据 BarrelWine.cs:61,363-366;BrewingBarrel.cs:444-448'
+  - type: 'sell'
+    text: '基础价 500, 与空谷苦艾、星落麦田、冷星如湛同价, 只比错季书(520)低一档; 卖酒按基础价值累计证书进度, 泥泥的烟酒收购预算更高'
+    source: '据 BarrelWine.cs:60-65,450-451;CertificateCustomerSale.cs:9-12;Localization/zh.csv:655'
+  - type: 'process'
+    text: '进流年酒柜后每晚加陈化天数, 默认每天价值 +3; 深度陈化时机器按 1 加 整数部分(质量÷125) 的天数结算, 不是固定一夜一天'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'limit'
+    text: '虚空李是遗光档果实(种子 300), 水稻只是凡间档, 所以这条配方落在手册的遗光残页; 同章的虚空李配苦艾是空谷苦艾, 不是这一瓶'
+    source: '据 BrewingManualRecipes.cs:252-267;BarrelWine.cs:363-370'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '虚空李配水稻是遗光残页 13 条里的一条; 虚空李配苦艾、茉莉、星尘莓以及两份虚空李也都另有酒（据 BrewingManualRecipes.cs:252-267;BarrelWine.cs:363-390）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 果实品质分相加后除以 4 四舍五入, 加到每瓶酒上（据 BrewingBarrel.cs:444-448,485-490）'
+related:
+  - 'be_void_plum_fruit'
+  - 'be_void_plum_seed'
+  - 'be_rice_fruit'
+  - 'be_rice_seed'
+  - 'be_konggu_kuai_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 500, 成品占 1×4 格; 配方在手册遗光残页一章, 是该章 13 条里的第 3 条。(据 BarrelWine.cs:61,442;BrewingManualRecipes.cs:256)'
+---

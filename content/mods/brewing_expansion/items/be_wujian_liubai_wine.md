@@ -1,0 +1,30 @@
+---
+item_id: 'be_wujian_liubai_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一簇茉莉配一把小麦塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是雾笺留白; 茉莉是远来档、小麦是凡间档, 两颗先后不影响配方'
+    source: '据 BarrelWine.cs:323-326;FormalRecipeFermentation.cs:26-45'
+  - type: 'process'
+    text: '大批量走酿造桶: 茉莉原浆与小麦原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 远凡交汇这一章 16 条全是 180; 卖给客人按基础价值累计证书进度, 陈化每夜只加 3 点价值'
+    source: '据 BarrelWine.cs:47-49,75,450-451;CertificateCustomerSale.cs:9-12;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '茉莉单酿是 220 的夜香浮雪, 小麦单酿是 115 的啤酒; 搭上表外果实就按稀有度高的一边兜底, 茉莉属远来档, 错配落成 115 的异调'
+    source: '据 BarrelWine.cs:26,34,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '茉莉配小麦是远凡交汇 16 条里的第 11 条; 茉莉还配水稻出茉香米酿、配柠檬出茉柠清晓、配甘蔗出花蔗流年、配黄瓜出茉白清露、配青提出茉莉青提, 小麦还配水稻出故穗、配甘蔗出麦甘酿（据 BrewingManualRecipes.cs:219-237;BarrelWine.cs:255-258,279-282,295-338）'
+  - source: '酿造桶批量'
+    detail: '茉莉与小麦都能浓缩, 各 4 颗一份原浆、一份 4 次用量; 两种原浆剩余用量的较小值就是这批能出的瓶数（据 BrewingFruits.cs:44,51;FruitPulp.cs:9;BrewingBarrel.cs:315-320）'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_wheat_fruit'
+  - 'be_jasmine_seed'
+  - 'be_wheat_seed'
+  - 'be_moli_qingti_wine'
+  - 'be_moxiang_miniang_wine'
+notes: '价格 180, 成品占 1×4 格; 配方在《酿酒手册》的远凡交汇一章, 是该章 16 条里的第 11 条。(据 BarrelWine.cs:75,442;BrewingManualRecipes.cs:219-237)'
+---

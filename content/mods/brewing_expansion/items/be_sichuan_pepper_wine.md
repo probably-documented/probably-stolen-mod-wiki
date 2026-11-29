@@ -1,0 +1,33 @@
+---
+item_id: 'be_sichuan_pepper_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗花椒一起放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是花椒酒(基础价 115); 花椒配辣椒出赤麻渡、配水稻出英雄、配杨梅出猩红马戏团, 配对不分先后'
+    source: '据 BarrelWine.cs:177-180,185-188,225-226,259-262'
+  - type: 'craft'
+    text: '瓶里只放一颗花椒, 或与配方表里没列出的果实混酿, 都按稀有度兜底: 花椒是凡间档, 结果一律是杂酿(基础价 80)'
+    source: '据 BarrelWine.cs:395,410-419;FormalRecipeFermentation.cs:16-30'
+  - type: 'process'
+    text: '批量酿: 花椒压成原浆后, 两份花椒原浆进酿造桶原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 每瓶配 750 毫升水; 每瓶各扣两份原浆 1 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与九种凡间果实的独酿同价; 卖给任何客人都按基础价值累计酿酒证书进度, 进流年酒柜每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:24-32,445-451;NiniCertificates.cs:15-34;LiunianWineAge.cs:15,33'
+  - type: 'limit'
+    text: '品质只看果实与辅料: 两颗 2 分花椒得 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%)'
+    source: '据 zh.csv `be_manual_quality_rules`;BrewingWineQuality.cs:10,110-121'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '花椒配花椒是它唯一的主配方, 两颗果实谁先放都一样; 花椒辣椒是赤麻渡、花椒水稻是英雄, 杨梅花椒是猩红马戏团（据 BarrelWine.cs:177-180,185-188,225-226,259-262）'
+  - source: '酿造桶批量'
+    detail: '花椒可压原浆: 四颗花椒出一份, 两份原浆按果实 id 结算配方, 与单瓶发酵出同一款酒, 一份原浆 4 次用量（据 PulpConcentrator.cs:281-300;BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_sichuan_pepper_fruit'
+  - 'be_sichuan_pepper_seed'
+  - 'be_chimadu_wine'
+  - 'be_hero_wine'
+  - 'be_scarlet_circus_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 花椒是凡间档里唯一带麻味的一味。(据 BarrelWine.cs:28,442;Localization/zh.csv:82)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'te_tobacco_leaf'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '送进烘干机原料区, 点一次「开始加工」整批烘成干烟草, 潮气清零；每批固定耗 6 电, 生叶烘完价值从 25 升到 35。'
+    source: '据 Machines.cs:495-510、531-548;ItemDefinitions.cs:13'
+  - type: 'process'
+    text: '没有烘干机时放外面过两晚也会自己变成受潮的干烟草, 可直接切丝, 但湿烟丝做出的烟带不可修复的瑕疵、价值降 30%。'
+    source: '据 NaturalDrying.cs:9、11-27;NightProcessing.cs:80-89;Rules.cs:368-371'
+  - type: 'drag-target'
+    text: '鲜叶本身不能直接切: 只有干烟草吃刀具, 普通刀出 1 份烟丝、xuxu 小刀出 2 份, 切出的烟丝继承原料潮气。'
+    source: '据 ToolActions.cs:60-105、293-306;Rules.cs:354-366'
+  - type: 'limit'
+    text: '收在防潮盒里的鲜叶当晚不推进风干, 拿出来才继续按夜计数；受潮状态也因此不会传给盒里的存货。'
+    source: '据 NightProcessing.cs:80-89;MoistureBox.cs:76-90'
+sources:
+  - source: '水培收成'
+    detail: '种下烟草种子后在原版水培机里过夜生长, 基础收成 2 片；健康 ≥51% 时全为普通烟叶, 健康越低迷你烟叶占比越高, 16–30% 时约七成是迷你。(据 TobaccoHydroponics.cs:34、140-142;Localization/zh.csv:461)'
+  - source: '种子孵化器'
+    detail: '前置 mod 的种子孵化器把烟草登记为产物, 每份孵出 1 片普通烟叶, 不产迷你或大叶。(据 CompanionIncubator.cs:18;Localization/zh.csv:2)'
+related:
+  - 'te_tobacco_leaf_small'
+  - 'te_tobacco_leaf_large'
+  - 'te_dry_tobacco'
+  - 'te_tobacco_dryer'
+  - 'te_tobacco_seed'
+  - 'te_xuxu_knife'
+notes: '价格 25, 占 2×2 格；同族的迷你 1×1、大 3×3 同价；三种鲜叶都被剥掉食材标签, 不能当菜吃。(据 ItemDefinitions.cs:10-12;TobaccoHydroponics.cs:112-123)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'te_cigarette_wheat'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '小麦提取液 1 份、烟丝 1 份、卷烟纸 2 张, 4 电出一包; 提取液放不提液区就只出基础烟, 口味全看针管里装的是哪一款果实'
+    source: '据 Machines.cs:355-386'
+  - type: 'process'
+    text: '新鲜烟叶放两晚会自然变成潮湿干烟草, 带潮的烟丝直接卷烟必出不可修复瑕疵; 进烘干机整批耗 6 电（过夜自动烘一份也 6 电）后再切丝卷'
+    source: '据 NaturalDrying.cs:11-28;Machines.cs:495-545;GameplaySettings.cs:13'
+  - type: 'order'
+    text: '凡间档委托会点到它; 第 1 枚印章的特殊委托收 5 件凡间档烟酒, 混着酒交也可以'
+    source: '据 OrderGeneration.cs:186-190;SpecialCommissions.cs:74-91'
+  - type: 'use'
+    text: '尼古丁成瘾时右键「摄入」, 一包 3 次用量; 没成瘾时右键只弹烟况菜单'
+    source: '据 CigaretteActions.cs:16-45'
+sources:
+  - source: '制烟机'
+    detail: '小麦是凡间档里最普通的一类, 底价 180; 一包固定吃 1 份烟丝、2 张纸、4 电（据 GameplaySettings.cs:15,17,27;Flavor.cs:16-24）'
+  - source: '烟贩'
+    detail: '凡间档每款在烟贩库存里约占 8%; 抽中档位后由随机数在八款凡间风味里挑一款, 五分之一机会直接给基础烟（据 Visitors.cs:488-492;VendorOddsRules.cs:9-12）'
+related:
+  - 'te_cigarette_rice'
+  - 'te_cigarette_sugarcane'
+  - 'be_wheat_fruit'
+  - 'be_wheat_seed'
+  - 'te_tobacco_dryer'
+  - 'te_cigarette_machine'
+notes: '底价 180, 占 2×2 格, 品类 SUBSTANCE、LUXURY_ITEM; 出厂「手工自制」-20%（180 → 144）; 湿料做的瑕疵 -30% 且治不好; 凡间档不判真伪。(据 GameplaySettings.cs:27,29;ProducerLabels.cs:51-65,133;Items.cs:148,190-200;Rules.cs:368-371)'
+---

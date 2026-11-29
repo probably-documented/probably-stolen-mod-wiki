@@ -1,0 +1,31 @@
+---
+item_id: 'be_qingti_weifeng_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗青提配一颗柠檬, 顺序不分先后, 空酒瓶加酵母和 750 毫升水发酵, 出来是青提微风'
+    source: '据 BarrelWine.cs:331-334;Localization/zh.csv:653'
+  - type: 'process'
+    text: '青提与柠檬都能压原浆: 4 颗浓缩一份, 两份原浆进酿造桶原料区, 空瓶与酵母按瓶数备齐, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9;Localization/zh.csv:415'
+  - type: 'sell'
+    text: '基础价 180, 与远凡交汇的大多数果酒同档(荔枝糯米冰酿、茉香米酿、碧麦流金等), 比 220 的茉莉系低一档; 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:47-56,77,445-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '青提配小麦是碧麦流金, 配黄瓜是翠玉清珠, 配苦艾草是青隙留春, 配茉莉花是茉莉青提; 只有配柠檬才出这一瓶'
+    source: '据 BarrelWine.cs:307-322,331-334,343-346'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '青提配柠檬是它唯一的主配方, 收在手册远凡交汇一章第 12 条; 同一章里青提苦艾草是青隙留春, 青提小麦是碧麦流金（据 BarrelWine.cs:331-334;BrewingManualRecipes.cs:219-237）'
+  - source: '酿造桶批量'
+    detail: '两种果实都可压原浆, 两份原浆按果实 id 结算配方, 单瓶与批量出同一款酒; 一份原浆 4 次用量（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_lemon_fruit'
+  - 'be_qingxi_liuchun_wine'
+  - 'be_moli_qingti_wine'
+  - 'be_bimai_liujin_wine'
+  - 'be_recipe_5'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章的 16 条里排第 12。(据 BarrelWine.cs:77,442;BrewingManualRecipes.cs:219-237)'
+---

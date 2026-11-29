@@ -1,0 +1,30 @@
+---
+item_id: 'be_lychee_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 80 卡路里, 在果实里算高的, 比杨梅、青提都多一截'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:55,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里两颗荔枝、一份酵母、750 毫升水, 发酵出荔枝酒(基础价 220); 配水稻是荔枝糯米冰酿、配苦艾是箬叶幽香、配辣椒是清荔流霞、配甘蔗是荔语微甜、配柠檬是美梦拼图、配桂花是桂荔荔, 配对不分先后'
+    source: '据 BarrelWine.cs:33,165-168,209-212,235-236,283-294,327-330'
+  - type: 'process'
+    text: '压原浆: 四颗同种荔枝一起放进原浆浓缩器的普通果实区, 换一份荔枝原浆; 一份原浆有 4 次用量, 酿造桶每瓶取 1 次'
+    source: '据 PulpConcentrator.cs:288-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 60, 自带顾客收购特性, 不酿酒也可以直接摆柜台卖给客人'
+    source: '据 BrewingFruits.cs:50,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗荔枝种子过夜产 1 颗荔枝, 果实单独抽品质分: 无证书时 −1／1／2 分按 30%／50%／20%, 初级证书 10%／60%／30%, 中级证书 5%／50%／45%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '荔枝是第 2 档作物, 单轮基础产量 3, 耗水 160、养分 150(范围 50)、矿物质 50; 收获按植株健康把份额拆成正常果与迷你荔枝, 健康 ≥96 时每颗另有概率换成巨大荔枝（据 BrewingHydroponics.cs:55,67,316-333）'
+related:
+  - 'be_lychee_seed'
+  - 'be_lychee_fruit_huge'
+  - 'be_lychee_fruit_small'
+  - 'be_lychee_wine'
+  - 'be_lychee_rice_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 60, 占 2×2 格; 属远来一档, 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:50,92,94)'
+---

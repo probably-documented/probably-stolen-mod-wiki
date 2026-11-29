@@ -1,0 +1,31 @@
+---
+item_id: 'be_guixin_chisu_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗桂花配一颗柠檬, 顺序不分先后, 进空酒瓶加酵母和 750 毫升水发酵, 出来就是桂信迟酸'
+    source: '据 BarrelWine.cs:57,347-350'
+  - type: 'process'
+    text: '批量酿: 桂花原浆与柠檬原浆各一份进酿造桶, 空瓶与酵母按瓶数备齐, 每瓶扣两份原浆各 1 次用量与 750 毫升水'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 250, 与绛痕沉蔗、灼泪衔丹同为 250 一档; 放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:57-59,450-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '它是专属配方而不是兜底: 桂花配黄瓜之类的未列出组合才会落到错付, 桂花配柠檬固定出这一瓶'
+    source: '据 BarrelWine.cs:347-350,395,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗果实定配方, 桂花配柠檬是唯一来源; 桂花单酿是桂魄流金, 柠檬单酿是柠檬酒, 桂花配荔枝是桂荔荔（据 BarrelWine.cs:241-251,347-350;Localization/zh.csv:383）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两种果实各自压成原浆后按果实 id 结算配方; 每瓶加的品质分等于两份原浆总分除以 4 后四舍五入（据 BrewingBarrel.cs:449,485-489）'
+related:
+  - 'be_osmanthus_fruit'
+  - 'be_lemon_fruit'
+  - 'be_osmanthus_seed'
+  - 'be_osmanthus_wine'
+  - 'be_gui_lili_wine'
+  - 'be_cuoji_shu_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 250, 成品占 1×4 格; 配方在手册情思手记一章, 是该章 10 条里的第 3 条。(据 BarrelWine.cs:57,442;BrewingManualRecipes.cs:243)'
+---

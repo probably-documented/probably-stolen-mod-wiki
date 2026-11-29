@@ -1,0 +1,30 @@
+---
+item_id: 'be_xuxu_small_water_bottle'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '当储水容器用, 容量 6 L; 模板是原版水罐 water_jug, 装不了滤芯, 水位随水量换贴图'
+    source: '据 WaterContainers.cs:13,40,61-72,77-98'
+  - type: 'use'
+    text: '接上 xuxu传输线后算储水来源, 可以自动给相连的酿造桶补水; 水龙头和下水这类设备不算'
+    source: '据 MachineConnections.cs:65-79,560-570;Localization/zh.csv:204'
+  - type: 'process'
+    text: '从 xuxu水瓶打印机打印: 打印机一级就能打它, 每次扣 20kJ, 输出区要留得下 1×3'
+    source: '据 WaterBottlePrinter.cs:37-39,65-78,307-340;Localization/zh.csv:19'
+  - type: 'limit'
+    text: '集水时本 mod 只接管基础水、优质水、纯水、鬼水、锈水、沟流水六种水质, 灌到剩余容量为止; 其它水质交回原版处理'
+    source: '据 WaterContainers.cs:166-180;ModCollectionCapacity.cs:4-18'
+sources:
+  - source: 'xuxu水瓶打印机'
+    detail: '打印机控制面板第一档就是它, 按钮写着「打印xuxu小水瓶（20电）」; 打印前电池槽里必须有电（据 WaterBottlePrinter.cs:37-39,307-340;Localization/zh.csv:19）'
+    probability: '同一种批次只有这一档, 打出来的必定是小水瓶'
+  - source: '买下打印机'
+    detail: '打印机在四十七的货架(12,0)上, 基础价 300; 买回来装上电池才能开工（据 FormalShopLayout.cs:29;WaterBottlePrinter.cs:140-168）'
+related:
+  - 'be_xuxu_slim_water_bottle'
+  - 'be_xuxu_super_water_bottle'
+  - 'be_xuxu_water_bottle_printer'
+  - 'be_clear_brew_water_bucket'
+  - 'be_clear_water_tank'
+notes: '价格 20, 容量 6 L, 占 1×3 格; 同系列细水瓶 12 L／40、超级水瓶 18 L／60。(据 WaterContainers.cs:11-16)'
+---

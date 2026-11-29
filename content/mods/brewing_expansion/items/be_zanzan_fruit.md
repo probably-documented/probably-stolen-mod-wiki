@@ -1,0 +1,30 @@
+---
+item_id: 'be_zanzan_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗赞赞果进空酒瓶, 加酵母与 750 毫升水, 酿出 100k 订阅纪念酒; 配任何别的果实都算错配, 会按最高档落进异调或余烬'
+    source: '据 BarrelWine.cs:145-148,410-419;Localization/zh.csv:653'
+  - type: 'process'
+    text: '不能压原浆: 赞赞果不在可浓缩名单里, 原浆浓缩器不收, 酿造桶那条批量路线也就用不上它'
+    source: '据 BrewingFruits.cs:59;PulpConcentrator.cs:281-288'
+  - type: 'mod'
+    text: '100k 订阅纪念活动的赠品: 四十七的货架(4,15)上摆一颗, 基础价 0, 每次进店补一颗; 走两趟就能凑够一瓶'
+    source: '据 FormalShopLayout.cs:76;FormalShop.cs:171,266-324;AnniversaryGifts.cs:5-7'
+  - type: 'limit'
+    text: '价值被固定为 0: 系统把果实和纪念酒的价格都清零, 纪念酒还不吃流年陈化, 两样都卖不出钱'
+    source: '据 AnniversaryGifts.cs:9-29;FormalCollectorAgeEligibility.cs:10'
+sources:
+  - source: '四十七的酿酒商店'
+    detail: '货架最下一排(4,15)是它, 与种子袋、盲盒同店; 每次进店都重新上货, 买过之后再进店还会有一颗（据 FormalShopLayout.cs:76;FormalShop.cs:171,248-264,266-324）'
+  - source: '纪念活动'
+    detail: '物品说明直接写明两颗可酿 100k 订阅纪念酒; 纪念酒同样零价值、不可陈化（据 Localization/zh.csv:757-758;AnniversaryGifts.cs:5-29）'
+related:
+  - 'be_100k_anniversary_wine'
+  - 'be_yidiao_wine'
+  - 'be_yujin_wine'
+  - 'be_large_brewing_barrel'
+  - 'be_brewing_manual'
+  - 'be_jeanne_moreau_fruit'
+notes: '价格 0, 占 2×2 格; 不能卖钱、不能浓缩, 纪念酒也不能陈化, 唯一用途是凑两颗换纪念酒。(据 BrewingFruits.cs:59,91-94;AnniversaryGifts.cs:5-29)'
+---

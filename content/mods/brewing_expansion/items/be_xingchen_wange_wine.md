@@ -1,0 +1,30 @@
+---
+item_id: 'be_xingchen_wange_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗虚空李配一颗星尘莓塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是星尘挽歌; 两颗都是遗光档, 先后不影响配方'
+    source: '据 BarrelWine.cs:387-390;FormalRecipeFermentation.cs:26-45'
+  - type: 'process'
+    text: '酿造桶: 虚空李原浆与星尘莓原浆各一份进原料区, 每瓶扣两份各 1 次用量和 750 毫升水, 一批最多 4 瓶; 两份原浆的品质分相加除以 4 四舍五入, 就是每瓶的果实加分'
+    source: '据 BrewingBarrel.cs:310-320,444-449,485-490;Localization/zh.csv:415'
+  - type: 'sell'
+    text: '基础价 1200, 是 74 款配方酒里最贵的一瓶(次高的绝望的白鸽 700); 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:67,97,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '两颗同种不是这一瓶: 虚空李×2 是 880 的坠羽晨雾, 星尘莓×2 是 880 的余光未冷; 遗光档配到表外果实按 460 的余烬兜底'
+    source: '据 BarrelWine.cs:245-248,410-418'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '虚空李配星尘莓是遗光残页 13 条里的第 9 条; 虚空李还配水稻出沉渊米酿、配苦艾出空谷苦艾、配茉莉出夜香沉寂, 星尘莓还配小麦出星落麦田、配柠檬出冷星入盏、配青提出星坠青藤（据 BrewingManualRecipes.cs:252-267;BarrelWine.cs:363-386）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 空瓶与酵母按瓶数备齐; 成酒自动收到成品区, 上一批成品没清空前启动不了下一批（据 BrewingBarrel.cs:306-322,444-449;Localization/zh.csv:415）'
+related:
+  - 'be_void_plum_fruit'
+  - 'be_stardust_berry_fruit'
+  - 'be_void_plum_seed'
+  - 'be_stardust_berry_seed'
+  - 'be_xingluo_maitian_wine'
+  - 'be_konggu_kuai_wine'
+notes: '价格 1200, 成品占 1×4 格; 配方在《酿酒手册》的遗光残页一章, 是该章 13 条里的第 9 条; 同章里只有它上到四位数。(据 BarrelWine.cs:67,442;BrewingManualRecipes.cs:252-267)'
+---

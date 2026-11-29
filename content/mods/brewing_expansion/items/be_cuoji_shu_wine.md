@@ -1,0 +1,32 @@
+---
+item_id: 'be_cuoji_shu_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一串桂花配一颗杨梅(顺序不限), 放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是错季书; 这是两种情思档果实唯一的双果专属配方'
+    source: '据 BarrelWine.cs:60,359-362,439-442'
+  - type: 'process'
+    text: '批量酿: 桂花原浆与杨梅原浆各一份进酿造桶, 每瓶各取 1 次用量、耗 750 毫升水, 一批最多 4 瓶; 果实加分按两份原浆总分除以 4 四舍五入'
+    source: '据 BrewingBarrel.cs:315-319,444-448,485-489'
+  - type: 'sell'
+    text: '基础价 520, 比单酿的桂花酒、杨梅酒(各 380)高一档; 放进流年陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:36-37,60,448-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '桂花与杨梅都是第 3 档作物, 要拿到高级酿酒证书才解除不育、水培收获才返种; 没有证书时只能靠四十七的种子袋或情思盲盒'
+    source: '据 BrewingHydroponics.cs:58-59,168,316-339;NiniCertificates.cs:162-164'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '空瓶两颗果实 + 酵母 + 750 毫升水; 桂花配杨梅正是这瓶的专属组合, 桂花配黄瓜一类没有专属配方的才会落到错付（据 BarrelWine.cs:359-362,410-419）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两种情思果实各自压成原浆, 在酿造桶里按原浆果实 id 结算, 不用一瓶瓶塞果实（据 BrewingBarrel.cs:444-449;FruitPulp.cs:9）'
+related:
+  - 'be_osmanthus_fruit'
+  - 'be_bayberry_fruit'
+  - 'be_osmanthus_seed'
+  - 'be_bayberry_seed'
+  - 'be_osmanthus_wine'
+  - 'be_bayberry_wine'
+  - 'be_cuofu_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 520, 成品占 1×4 格; 情思档里最贵的常规配方酒, 比单果酿的 380 贵 140。(据 BarrelWine.cs:36-37,60,442)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'be_neon_illusion_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '开收藏酒盲盒抽: 12 款等概率, 与霓虹残梦是池里仅有的两款霓虹主题; 盒价 1600, 它自己的标价只有 666'
+    source: '据 RemainingConsumables.cs:14-16,173;RemainingItems.cs:77,89'
+  - type: 'sell'
+    text: '基础价 666, 与另外 8 款收藏酒同价; 酒卖给任何顾客都按基础价值累计证书进度, 泥泥上门时也收这件 SUBSTANCE'
+    source: '据 RemainingItems.cs:77,241-249;CertificateCustomerSale.cs:8-14;FormalVisitors.cs:264'
+  - type: 'process'
+    text: '可以陈化: 进流年酒柜按夜加龄, 每加 1 天价值 +3; 收藏酒不参与发酵, 只按成品酒结算陈化'
+    source: '据 FormalCollectorAgeEligibility.cs:8-18;LiunianWineAge.cs:20-43'
+  - type: 'limit'
+    text: '不是配方酒: 果实配得再对也酿不出它, 它只存在于盲盒池里; 也没有配方酒的品质特性, 标价固定为 666'
+    source: '据 BarrelWine.cs:22-98;RemainingItems.cs:241-249'
+sources:
+  - source: '收藏酒盲盒'
+    detail: '夜晚去四十七酿酒商店, 盲盒摆在货架坐标 (0,13), 基础价 1600; 激活开盒只出 1 瓶, 12 款等概率, 每次进店补一次货（据 FormalShopLayout.cs:67;RemainingConsumables.cs:173;RemainingItems.cs:89;Localization/zh.csv:350-351）'
+    probability: '约 8.3%'
+  - source: '同价的其他款'
+    detail: '9 款 666 里包含双清酿、南风旧酿、绯莓春酿、理想的尽头、罗浮梦、神奇猪猪、海蓝幻梦、彩虹配方, 加上这一瓶; 更高的 999 只有霓虹残梦（据 RemainingItems.cs:73-82;Localization/zh.csv:324-340）'
+related:
+  - 'be_neon_dream_wine'
+  - 'be_wine_blindbox'
+  - 'be_liunian_ager'
+  - 'be_shuangqing_wine'
+  - 'be_nanfeng_wine'
+notes: '价格 666, 成品占 1×4 格; 载入时按收藏酒挂上酒液化学数据, 并抹掉自定义名字。(据 RemainingItems.cs:77,241-249,304-307;BrewingWineText.cs:34-53)'
+---

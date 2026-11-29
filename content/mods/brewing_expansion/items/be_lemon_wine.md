@@ -1,0 +1,30 @@
+---
+item_id: 'be_lemon_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗柠檬塞进空酒瓶, 再放一份酵母和 750 毫升水, 发酵出来就是柠檬酒, 两颗不分先后; 把柠檬压成原浆走酿造桶, 出的是同一款'
+    source: '据 BarrelWine.cs:29,227-228;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '成品放进流年酒柜按夜陈化: 每晚按 1 加 整数部分(质量÷125) 的天数加龄, 每加 1 天价值 +3, 同时带上冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 115, 与辣椒酒、米酒、啤酒同属凡间单酿的 115 一档; 卖给任何客人(只要买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:24-29,450-451;CertificateCustomerSale.cs:9-13'
+  - type: 'limit'
+    text: '品质分封顶 7: 两颗 2 分柠檬合 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%); 走酿造桶时果实分只按两份原浆总分除以 4 四舍五入, 最高 4 分(+25%)'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:118-145;BrewingBarrel.cs:485-490'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗柠檬是它唯一的主配方; 柠檬配甘蔗、苦艾草、黄瓜、荔枝、辣椒、茉莉、青提、桂花、星尘莓则各出另一款酒, 别把混酿当成这一瓶（据 BarrelWine.cs:161-196,263-274,299-302,331-334,347-350,375-378）'
+  - source: '酿造桶批量'
+    detail: '柠檬先压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_lemon_fruit'
+  - 'be_lemon_seed'
+  - 'be_suantian_banzhan_wine'
+  - 'be_banzhan_suanku_wine'
+  - 'be_moning_qingxiao_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方收在《酿酒手册》凡间单酿一章, 是该章 9 条里的第 6 条。(据 BarrelWine.cs:29,442;BrewingManualRecipes.cs:183-194;Localization/zh.csv:372)'
+---

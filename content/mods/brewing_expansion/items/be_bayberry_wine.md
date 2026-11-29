@@ -1,0 +1,30 @@
+---
+item_id: 'be_bayberry_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗杨梅果实塞进空酒瓶, 再放一份酵母和 750 毫升水, 发酵出来就是绛珠凝露, 两颗果子不分先后; 把杨梅压成原浆走酿造桶, 出的是同一款酒'
+    source: '据 BarrelWine.cs:37,243-244;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '成酒放进流年酒柜按夜陈化: 每晚按 1 加 整数部分(质量÷125) 的天数加龄, 每加 1 天价值 +3, 同时带上冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 380, 与桂花酿同为 380 一档, 再往上是 815 的中秋月桂和 880 的虚空李／星尘莓; 卖给任何客人(只要买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:36-37,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质只看投进去的两颗杨梅: 两颗 2 分果得 4 分, 用了两颗再加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%), 分数不够就按原价卖'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:103-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗杨梅是它唯一的主配方; 杨梅配茉莉、小麦、甘蔗、辣椒、桂花、花椒、星尘莓则各出另一款酒, 别把混酿当成这一瓶（据 BarrelWine.cs:161-164,181-192,243-244,351-362）'
+  - source: '酿造桶批量'
+    detail: '杨梅先压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_bayberry_fruit_huge'
+  - 'be_bayberry_fruit_small'
+  - 'be_bayberry_seed'
+  - 'be_pink_signal_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 380, 成品占 1×4 格; 配方收在《酿酒手册》的情思手记一章, 是该章 10 条里的第 2 条。(据 BarrelWine.cs:37,442;BrewingManualRecipes.cs:239-251)'
+---

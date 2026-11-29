@@ -1,0 +1,30 @@
+---
+item_id: 'be_wheat_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗小麦; 一晚能处理几颗由证书决定: 无证书 2 颗, 初级 5 颗, 中级 7 颗, 高级 18 颗, 顶级 24 颗; 一晚成功产出一次整台耗 12 kJ'
+    source: '据 BrewingSeeds.cs:32;IncubatorRecipes.cs:47-51;SeedIncubator.cs:14,172,191,236-252;BrewingCertificates.cs:12'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 1 档作物, 工作量 16(全档最快), 单轮基础产量 4(全档最高), 每轮耗水 120、养分 150(容差 75)、矿物质 50; 领到初级证书后解除不育, 非多年生植株每轮固定返 1 颗种子'
+    source: '据 BrewingHydroponics.cs:48,64-70,124-128,168,316-339'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:32,61'
+  - type: 'limit'
+    text: '只带 SEED 品类, 不能吃也不能酿酒: 它不在酿酒果实表里, 原浆浓缩器不收; 拿到初级证书之前种子带着证书锁, 种下去也不留种'
+    source: '据 BrewingSeeds.cs:58,82-104;BrewingFruits.cs:39-60;BrewingHydroponics.cs:203-210'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时摆出一批种子, 颗数按证书 4/7/9/13/16; 小麦属凡间档, 袋里凡间档占七成多, 档内九种种子等概率（据 FormalVisitors.cs:335-347,380-390,536-548）'
+    probability: '每颗约 9%'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 小麦是第 1 档, 领到初级酿酒证书便解除不育、能留种（据 BrewingHydroponics.cs:168,316-339;NiniCertificates.cs:162-164）'
+related:
+  - 'be_wheat_fruit'
+  - 'be_wheat_fruit_huge'
+  - 'be_wheat_fruit_small'
+  - 'be_wheat_wine'
+  - 'be_basic_cert'
+notes: '种子价 20, 占 1×2 格; 凡间档九种种子同价 20, 是最省事的一档。(据 BrewingSeeds.cs:30-38,60)'
+---

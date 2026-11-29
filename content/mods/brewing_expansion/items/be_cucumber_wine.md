@@ -1,0 +1,30 @@
+---
+item_id: 'be_cucumber_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两根黄瓜一起放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是黄瓜酒; 配方只认黄瓜自己, 换成别的果实会变成对应的酒'
+    source: '据 BarrelWine.cs:32,233-234,439-442'
+  - type: 'process'
+    text: '批量酿: 黄瓜原浆两份放进酿造桶的原浆区, 空瓶区放原版空酒瓶, 酵母区放酵母, 桶里备足水; 每瓶耗 750 毫升水与两份原浆各 1 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-319,444-448'
+  - type: 'sell'
+    text: '基础价 115, 可以卖; 放进流年陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:32,448-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '瓶酿的品质分 = 两根黄瓜的得分 + 两颗果再加 1 + 酵母 1 + 水质分; 两根 2 分黄瓜配好酵母好水才到 7 分云液玉髓(+100%), 6 分是琼浆玉液(+75%)。走酿造桶时果实加分按两份原浆总分除以 4 四舍五入, 最高只到 4 分量产(+25%)'
+    source: '据 BrewingWineQuality.cs:8,113-118;BrewingBarrel.cs:485-489;Localization/zh.csv:644'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '空瓶里放两根黄瓜、酵母和 750 毫升水即可开酿, 果实组合决定成品配方; 黄瓜配黄瓜正是这瓶（据 BarrelWine.cs:233-234,421-460;Localization/zh.csv:653）'
+  - source: 'xuxu酿造桶批量'
+    detail: '黄瓜压成原浆后在酿造桶里酿: 两份原浆可出四瓶同款, 酒的 identifier 直接按配方改写, 不用逐瓶点（据 BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_cucumber_fruit'
+  - 'be_cucumber_seed'
+  - 'be_cuiyu_qingzhu_wine'
+  - 'be_three_minute_phone_wall_wine'
+  - 'be_suan_huanggua_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 是黄瓜系配方里最基础的一瓶, 同价段还有酸黄瓜与三分钟电话墙。(据 BarrelWine.cs:32,442,153-155,193-195)'
+---

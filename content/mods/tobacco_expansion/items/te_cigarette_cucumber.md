@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigarette_cucumber'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '制烟机里 1 份烟丝、2 张卷烟纸、4 点电, 提取液区放 1 剂黄瓜提取液, 出 1 包; 不放提取液就出基础烟'
+    source: '据 Machines.cs:331-355、365-373;GameplaySettings.cs:15-17'
+  - type: 'sell'
+    text: '基础价 180, 凡间档; 没有包装真伪, 恒为正品, 价值只看烟况(瑕疵 -30%)与公司档位(默认手工自制 -20%)'
+    source: '据 GameplaySettings.cs:27、29;Items.cs:260-264、409'
+  - type: 'order'
+    text: '可以交保底委托的凡间风味烟方案(2 包); 委托验收按真实状态查, 带瑕疵的会被拒收, 检查烟况后再交更稳'
+    source: '据 OrderGeneration.cs:134-159;OrderLine.cs:28-43;zh.csv:425'
+  - type: 'use'
+    text: '双击打开烟况窗口, 成瘾后右键摄入, 摄入强度 3; 包装没有独立美术, 放大镜对它没有可对照的真品图样'
+    source: '据 CigaretteActions.cs:16-45;Packaging.cs:12-19;zh.csv:31'
+sources:
+  - source: '自制'
+    detail: '空针管拖 1 颗黄瓜果实换 1 剂, 用掉这剂后针管消失; 也可从黄瓜原浆每次抽四分之一, 一支针管最多 2 次, 余液不能混入其它口味（据 ToolActions.cs:146-154、244-271;Rules.cs:373-388）'
+  - source: '烟贩'
+    detail: '烟贩货里凡间档约 81%, 同档再随机到这一款; 凡间烟不会生成赝品包装, 只有 20%(下层 40%)瑕疵率和 30% 贴牌率（据 Visitors.cs:484-500;VendorOddsRules.cs:7-13）'
+    probability: '凡间档约 81%, 同档三款再随机'
+related:
+  - 'te_cigarette_chili'
+  - 'te_cigarette_lemon'
+  - 'be_cucumber_fruit'
+  - 'be_suan_huanggua_wine'
+  - 'te_cigarette_machine'
+  - 'te_rolling_paper'
+notes: '价格 180, 占 2×2 格; 凡间三款里它和辣椒都走「凉/热」的直接体感, 原料都来自酿酒拓展的对应果实。(据 GameplaySettings.cs:27;Flavor.cs:6-14;Items.cs:148)'
+---

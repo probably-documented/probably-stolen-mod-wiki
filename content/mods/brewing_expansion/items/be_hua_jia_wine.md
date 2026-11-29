@@ -1,0 +1,30 @@
+---
+item_id: 'be_hua_jia_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一朵珍妮莫罗配一颗水稻, 两颗一起放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是花嫁; 谁先谁后不影响结果'
+    source: '据 BarrelWine.cs:82,197-200;FormalRecipeFermentation.cs:20-31'
+  - type: 'limit'
+    text: '只能空瓶直投: 珍妮莫罗没有压原浆的资格, 酿造桶的原料区收不了它, 批量酿这条路上根本凑不出这一瓶'
+    source: '据 BrewingFruits.cs:58;PulpConcentrator.cs:288-300;BrewingBarrel.cs:444-448'
+  - type: 'limit'
+    text: '珍妮莫罗每晚只上架一朵: 货架坐标(12,7)那格卖 60, 当天买过就不再补货, 想再酿一瓶得等第二天'
+    source: '据 FormalShopLayout.cs:50;FormalShop.cs:255,287'
+  - type: 'sell'
+    text: '基础价 180, 卖给任意客人都按基础价值累计酿酒证书进度; 先放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:82,450-451;NiniCertificates.cs:16-23;LiunianWineAge.cs:33'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '珍妮莫罗配水稻是花嫁的唯一配方; 珍妮莫罗自己配自己出洁瓣余息, 配虚空李、星尘莓则分别出左耳、右耳, 两瓶都是 521 的高价收藏款（据 BarrelWine.cs:83-84,201-208,251-253;Localization/zh.csv:134,751,753）'
+  - source: '四十七的酿酒商店'
+    detail: '夜晚进店, 珍妮莫罗就摆在货架坐标(12,7), 基础价 60; 它不产自水培也不进孵化器, 整条线上只有这一处货源（据 FormalShopLayout.cs:50;FormalShop.cs:255,287;BrewingFruits.cs:58）'
+related:
+  - 'be_jeanne_moreau_fruit'
+  - 'be_rice_fruit'
+  - 'be_jieban_yuxi_wine'
+  - 'be_zuo_er_wine'
+  - 'be_you_er_wine'
+  - 'be_liunian_ager'
+notes: '价格 180, 成品占 1×4 格; 配方收在《酿酒手册》远凡交汇一章, 是该章 16 条里的第 15 条。(据 BarrelWine.cs:82,442;BrewingManualRecipes.cs:235)'
+---

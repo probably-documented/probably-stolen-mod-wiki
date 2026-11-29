@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigarette_bayberry'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '1 剂杨梅提取液 + 1 份烟丝 + 2 张卷烟纸 + 4 点电, 制烟机出 1 包; 杨梅是情思档, 本批七款果味烟里基础价最高的就是它'
+    source: '据 Machines.cs:331-373、382-386;GameplaySettings.cs:27;Flavor.cs:16-24'
+  - type: 'sell'
+    text: '基础价 450; 赝品按 0.5 倍、瑕疵按 0.7 倍, 两样都占只剩 0.35 倍; 顾客偏好命中本口味再 +10%, 但被识破仍每件扣 2 点声望'
+    source: '据 GameplaySettings.cs:27;Rules.cs:368-371;BuyerPreferences.cs:318-361;RegionalInspection.cs:179-184'
+  - type: 'use'
+    text: '放大镜对照手册第 9-10 页的真品包装与商标; 手册只判断真伪, 受潮瑕疵与一次性贴牌要回双击窗口分别查'
+    source: '据 InspectionGuide.cs:34-43、63-72;ConditionMenu.cs:35-75;zh.csv:66'
+  - type: 'order'
+    text: '情思档能交珍稀委托; 情思档特殊委托要 5 件同档烟酒, 完成后发开普勒印章(+40%), 因此它也是凑印章的货'
+    source: '据 OrderGeneration.cs:178-190;SpecialCommissions.cs:74-91;GameplaySettings.cs:29、41'
+sources:
+  - source: '自制'
+    detail: '空针管拖 1 颗杨梅果实得 1 剂, 用掉后针管消失; 也可从杨梅原浆每次抽四分之一, 一支针管最多 2 剂且只能同一口味（据 ToolActions.cs:146-154、244-271;Rules.cs:373-388）'
+  - source: '烟贩'
+    detail: '情思档只占烟贩货的约 3%, 还要在同档两款(杨梅、桂花)里随机; 赝品率上层前半批必赝、下层 80%、暗巷 50%, 瑕疵率 20-40%, 30% 概率带贴牌（据 Visitors.cs:484-500;VendorOddsRules.cs:7-13）'
+    probability: '情思档约 3%, 同档两款再随机'
+related:
+  - 'te_cigarette_osmanthus'
+  - 'te_cigarette_lychee'
+  - 'te_cigarette_inspection_guide'
+  - 'be_bayberry_fruit'
+  - 'be_bayberry_wine'
+  - 'te_producer_stamp_3'
+notes: '价格 450, 占 2×2 格, 情思档; 手册第 9-10 页是它的真品图样。默认手工自制 -20%, 印章 3 级(开普勒)+40%。(据 GameplaySettings.cs:27、29;InspectionGuide.cs:34-43;Items.cs:148)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'be_yujin_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '错配兜底: 两颗果实里最高到遗光档、而这一对没有专酒, 出来就是余烬; 例如虚空李+辣椒、虚空李+黄瓜、星尘莓+甘蔗、赞赞果+星尘莓'
+    source: '据 BarrelWine.cs:410-419;Localization/zh.csv:653,371'
+  - type: 'process'
+    text: '酿造桶也用同一套解析, 两份原浆的组合不在表里就照样落进余烬; 想避开兜底, 得照手册把遗光档配到指定的那几样上'
+    source: '据 BrewingBarrel.cs:449;BarrelWine.cs:363-390,410-419'
+  - type: 'sell'
+    text: '基础价 460, 比凡间、远来、情思三档的错配都高, 但仍低于虚空李或星尘莓单酿的 880, 也不到星尘挽歌 1200 的一半'
+    source: '据 BarrelWine.cs:38-39,67,71;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '错配四档按最高档定性: 杂酿 80、异调 115、错付 220、余烬 460; 余烬是唯一用遗光果实却只卖到 460 的兜底, 亏在原料上'
+    source: '据 Localization/zh.csv:370-371;BarrelWine.cs:410-419'
+sources:
+  - source: '失败手札'
+    detail: '《酿酒手册》失败手札把它列在最后一格, 对应遗光材料错配; 四格按凡间、远来、情思、遗光从低到高排（据 BrewingManualRecipes.cs:339-357;Localization/zh.csv:371）'
+  - source: '空酒瓶发酵'
+    detail: '虚空李与星尘莓各有专酒的组合占掉大半, 剩下的乱配才落到它; 同为兜底, 错付只收情思档, 别混着看（据 BarrelWine.cs:363-390,410-419）'
+related:
+  - 'be_void_plum_fruit'
+  - 'be_stardust_berry_fruit'
+  - 'be_yidiao_wine'
+  - 'be_cuofu_wine'
+  - 'be_misc_wine'
+  - 'be_xingchen_wange_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 460, 成品占 1×4 格; 同样两颗遗光果实按对配方能卖 880, 错配只剩 460; 陈化每晚 +3。(据 BrewingFruits.cs:55-56;BarrelWine.cs:38-39,71,442)'
+---

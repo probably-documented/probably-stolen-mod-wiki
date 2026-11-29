@@ -1,0 +1,30 @@
+---
+item_id: 'be_cucumber_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每根 30 卡路里'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:54,236-256'
+  - type: 'craft'
+    text: '酿酒原料: 两根黄瓜放进空酒瓶, 加酵母和 750 毫升水发酵出黄瓜酒; 与别的果实配还有专属酒, 配苦艾草出三分钟电话墙、配柠檬出酸黄瓜、配黄葡萄出碧珀流光、配青提出翠玉清珠、配茉莉出茉白清露'
+    source: '据 BarrelWine.cs:153-156,193-196,233-234,267-270,311-314,335-338'
+  - type: 'process'
+    text: '压原浆: 四根黄瓜一起放进原浆浓缩器的普通果实区, 出一份黄瓜原浆; 一份 4 次用量, 送进酿造桶可批量酿酒'
+    source: '据 PulpConcentrator.cs:283-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:49,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗黄瓜种子过夜产 1 根黄瓜; 品质分按持有证书抽, 无证书为 −1／1／2 分各 30%／50%／20%, 初级证书各 10%／60%／30%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '黄瓜是第 1 档作物, 单轮基础产量 4, 收获时按植株健康把份额拆成正常果与迷你黄瓜, 健康 ≥96 时每份另有概率换成巨大黄瓜（据 BrewingHydroponics.cs:54,316-333）'
+related:
+  - 'be_cucumber_seed'
+  - 'be_cucumber_fruit_small'
+  - 'be_cucumber_fruit_huge'
+  - 'be_cucumber_wine'
+  - 'be_cuiyu_qingzhu_wine'
+  - 'be_three_minute_phone_wall_wine'
+notes: '价格 30, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:49,92,94)'
+---

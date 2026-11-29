@@ -1,0 +1,30 @@
+---
+item_id: 'be_jeanne_moreau_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以生吃, 每朵 20 卡路里; 它不在水培作物表里, 也就没有种子与大小果之分, 这一朵就是商店卖的那一朵'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 两朵珍妮莫罗进空酒瓶, 加酵母和 750 毫升水, 出洁瓣余息; 配水稻是花嫁、配虚空李是左耳、配星尘莓是右耳, 配对不分先后'
+    source: '据 BarrelWine.cs:197-208,251-252;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'sell'
+    text: '基础价 60, 自带顾客收购特性, 可以摆进柜台卖给客人; 买它要花 60, 直接卖掉只回本不赚, 值钱的是它酿出的酒'
+    source: '据 BrewingFruits.cs:58,95'
+  - type: 'limit'
+    text: '不可浓缩: 果实表里只有它不能压成原浆(BrewingFruits.cs:58), 所以酿造桶的原料区收不进去, 用它酿酒只能走空酒瓶一瓶一瓶发酵'
+    source: '据 BrewingFruits.cs:58,72-83;BrewingBarrel.cs:136'
+sources:
+  - source: '四十七的酿酒商店'
+    detail: '夜晚开店时摆在货架坐标 12,7, 基础价 60; 一天只补一朵, 当天买过之后再进店就不再上架（据 FormalShopLayout.cs:50;FormalShop.cs:255,283-320）'
+  - source: '错配去向'
+    detail: '它属于远来档; 和表里没有的果实凑一瓶时, 按远来档落到异调(基础价 115), 而不是洁瓣余息（据 BarrelWine.cs:410-418）'
+related:
+  - 'be_jieban_yuxi_wine'
+  - 'be_hua_jia_wine'
+  - 'be_zuo_er_wine'
+  - 'be_you_er_wine'
+  - 'be_brewing_manual'
+  - 'be_recipe_4'
+notes: '价格 60, 占 2×2 格; 远来档, 默认品质分 2, 不能浓缩成原浆。(据 BrewingFruits.cs:58,92-94)'
+---

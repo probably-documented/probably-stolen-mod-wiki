@@ -1,0 +1,31 @@
+---
+item_id: 'te_producer_stamp_3'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'drag-target'
+    text: '在印章机里激活这枚，再把印章机拖到自己的一包自制香烟上，公司换成「开普勒」，价格按 +40% 走。'
+    source: '据 StampMachine.cs:150-204'
+  - type: 'sell'
+    text: '加成 40%，基础烟 100 → 140；比远日点星际再高两成，四枚里只有 xuxu 外环公司（80%）压得住它。'
+    source: '据 GameplaySettings.cs:29;ProducerLabels.cs:65'
+  - type: 'use'
+    text: '一台印章机有四格，四枚印章可以同时摆在机器里，右侧四个下拉框就是四个开关，随时切换激活项来换公司。'
+    source: '据 StampMachine.cs:60-83,235-274'
+  - type: 'order'
+    text: '第三枚印章的单要 5 支情思档香烟；这一周没交满 7 个委托就不会出现，错过这周得等下周重新攒单。'
+    source: '据 SpecialCommissions.cs:60-93;Orders.cs:76-93'
+  - type: 'limit'
+    text: '同一包烟反复盖不同的章，只有最后激活的那一家算数，早先生效的公司价被直接替换；印章本身不会被扣掉。'
+    source: '据 ProducerLabels.cs:68-83;StampMachine.cs:189-204'
+sources:
+  - source: 'xuxu 的特殊委托'
+    detail: '情思档特殊单：5 支同档香烟，须为真品且无瑕疵；接单后 3 天内交货，奖励只有这枚印章、4 颗种子和 5 点外环区声望。(据 SpecialCommissions.cs:74-93;GameplaySettings.cs:41,65;OrderLine.cs:26-38)'
+related:
+  - 'te_producer_stamp_1'
+  - 'te_producer_stamp_2'
+  - 'te_producer_stamp_4'
+  - 'te_producer_stamp_machine'
+  - 'te_disposable_producer_label_3'
+  - 'te_cigarette_regular'
+notes: '价格 0，占 2×2 格；+40% 换算到基础烟是 100 → 140；印章要放进机器槽位并由下拉框激活才生效，拿在手上拖烟没有用。(据 GameplaySettings.cs:29;StampMachine.cs:139-204)'
+---

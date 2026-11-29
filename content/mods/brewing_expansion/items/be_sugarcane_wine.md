@@ -1,0 +1,30 @@
+---
+item_id: 'be_sugarcane_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两段甘蔗一起放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是朗姆酒; 配方只认甘蔗自己, 换成别的果实会变成对应的酒'
+    source: '据 BarrelWine.cs:31,231-232,439-442'
+  - type: 'process'
+    text: '批量酿: 甘蔗原浆两份放进酿造桶的原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 桶里备足水; 每瓶耗 750 毫升水与两份原浆各 1 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-319,444-448'
+  - type: 'sell'
+    text: '基础价 115, 可以卖; 放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:31,448-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '瓶酿品质分 = 两段甘蔗的得分 + 两颗果再加 1 + 酵母 1 + 水质分; 两段 2 分甘蔗配好酵母好水才到 7 分云液玉髓(+100%), 6 分是琼浆玉液(+75%)。走酿造桶时果实加分按两份原浆总分除以 4 四舍五入, 最高只到 4 分量产(+25%)'
+    source: '据 BrewingWineQuality.cs:8,113-118;BrewingBarrel.cs:485-489;Localization/zh.csv:644'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '甘蔗配甘蔗是它唯一的主配方, 收在手册凡间单酿一章第 8 条; 与柠檬合酿是酸甜半盏、小麦是麦甘酿、黄葡萄是蜜金晚照, 都同为 115 一档（据 BarrelWine.cs:231-232,263-266,279-282,339-342;BrewingManualRecipes.cs:192;Localization/zh.csv:373）'
+  - source: '酿造桶批量'
+    detail: '甘蔗压成原浆后在酿造桶里酿: 两份原浆可出四瓶同款, 酒的 identifier 直接按配方改写, 不用逐瓶点（据 BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_sugarcane_fruit'
+  - 'be_sugarcane_seed'
+  - 'be_suantian_banzhan_wine'
+  - 'be_maigan_niang_wine'
+  - 'be_mijin_wanzhao_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 凡间单酿的九瓶同价, 这是甘蔗系里最基础的一瓶; 甘蔗配茉莉与荔枝的合酿则跳到 180。(据 BarrelWine.cs:31,303-306,327-330,442)'
+---

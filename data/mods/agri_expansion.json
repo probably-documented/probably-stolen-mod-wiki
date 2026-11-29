@@ -1,10 +1,10 @@
 {
   "id": "agri_expansion",
   "name": "深空当铺／可能是牧场物语 / Probably a Farm Story",
-  "version": "2.0.12",
+  "version": "2.0.14",
   "author": "竹取",
   "prerequisites": [],
-  "description": "可能是牧场物语 2.0.12。新增批量酿酒、酒曲、酒桶陈化和批量装瓶。修复挤奶器重复打包，采集剪可用工具箱快捷键。 Probably a Farm Story 2.0.12 adds batch winemaking, starters, keg aging and bottling, fixes duplicate milk packing and adds toolbox support for Harvest Shears.",
+  "description": "可能是牧场物语 2.0.14。修复金属锭无法为酿酒终端扩容，包含料理成品归仓、夜间厨师和物资销毁。 Probably a Farm Story 2.0.14 fixes brewing terminal upgrades with metal ingots and includes warehouse delivery, the overnight chef and stock disposal.",
   "itemCount": 331,
   "items": [
     {

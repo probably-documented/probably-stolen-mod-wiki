@@ -1,0 +1,31 @@
+---
+item_id: 'be_lychee_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗荔枝; 一晚处理几颗看手上最高一张酿酒证书, 无证书 2 颗、初级 5 颗、中级 7 颗, 成功产出的那一晚整台耗 12 kJ'
+    source: '据 BrewingSeeds.cs:39;IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230,248;BrewingCertificates.cs:10'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 2 档作物, 工作量 24, 单轮基础产量 3, 每轮耗水 160、养分 150(范围 50)、矿物质 50; 拿到中级证书才解除不育, 之后非多年生植株每轮固定返 1 颗种子'
+    source: '据 BrewingHydroponics.cs:55,67,124-128,168,316-339'
+  - type: 'sell'
+    text: '基础价 45, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:39,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时摆出一批种子, 颗数按证书 4/7/9/13/16 起算; 远来档固定占 15% 权重, 在荔枝、茉莉、青提三种里等分, 荔枝约 5% 一颗（据 FormalVisitors.cs:337-347,382-390,536-548）'
+    probability: '约 5% 一颗'
+  - source: '远来盲盒'
+    detail: '双击远来盲盒(基础价 150)开出两颗种子, 在荔枝、茉莉、青提之间独立抽两次, 两格都可能落在荔枝上（据 RemainingConsumables.cs:170,181-185;RemainingItems.cs:86）'
+    probability: '每颗 1/3'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 荔枝是第 2 档, 要领到中级酿酒证书才解除不育、能留种（据 BrewingHydroponics.cs:168,336-339;NiniCertificates.cs:159-171）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_lychee_fruit_huge'
+  - 'be_lychee_fruit_small'
+  - 'be_mid_blindbox'
+  - 'be_mid_cert'
+  - 'be_incubator'
+notes: '种子价 45, 占 1×2 格; 与果实不同, 它不能吃也不能下酒瓶。(据 BrewingSeeds.cs:39,60)'
+---

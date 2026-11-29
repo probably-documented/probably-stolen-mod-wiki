@@ -1,0 +1,30 @@
+---
+item_id: 'be_three_minute_phone_wall_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一株苦艾草配一根黄瓜, 塞进空酒瓶加酵母和 750 毫升水发酵, 出来就是三分钟电话墙, 两颗不分先后'
+    source: '据 BarrelWine.cs:153-156,439-442'
+  - type: 'process'
+    text: '批量酿: 苦艾草与黄瓜各压一份原浆, 两份原浆进酿造桶的原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 加水点开始; 每瓶耗 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 可以卖; 放进流年酒柜陈化, 每晚加 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3'
+    source: '据 BarrelWine.cs:88,448-451;LiunianWineAge.cs:33,43'
+  - type: 'limit'
+    text: '配方收在《酿酒手册》凡间双穗一章的 14 条里, 排第 10 条; 苦艾草配小麦是旧布料, 配柠檬是半盏酸苦, 黄瓜配柠檬是酸黄瓜, 黄瓜配黄葡萄是碧珀流光, 都同为 115 一档但各是各的瓶'
+    source: '据 BrewingManualRecipes.cs:195-211;BrewingWineQuality.cs:8,113-118'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '苦艾草配黄瓜是凡间双穗里的这一条; 两颗都是 30 基础价的凡间果实, 合酿出来仍是 115 一档（据 BarrelWine.cs:153-156;BrewingManualRecipes.cs:206;BrewingFruits.cs:44,49）'
+  - source: '酿造桶批量'
+    detail: '苦艾草与黄瓜都能压原浆, 两份原浆按果实 id 结算配方; 品质分等于两份原浆总分除以 4 后四舍五入, 走桶时最高只到 4 分(+25%)（据 BrewingBarrel.cs:444-448,485-489）'
+related:
+  - 'be_wormwood_fruit'
+  - 'be_cucumber_fruit'
+  - 'be_wormwood_wine'
+  - 'be_cucumber_wine'
+  - 'be_suan_huanggua_wine'
+  - 'be_banzhan_suanku_wine'
+notes: '价格 115, 成品占 1×4 格; 苦艾草单酿与黄瓜单酿也都卖 115, 三瓶同价。(据 BarrelWine.cs:24,32,88,442)'
+---

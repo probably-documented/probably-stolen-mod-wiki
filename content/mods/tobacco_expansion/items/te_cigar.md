@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigar'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '在制烟机的烟纸区放 1 片巨大干烟叶当茄衣, 烟丝区放 4 份烟丝, 扣 4 点电, 出一支; 只要纸区里有茄衣就优先走雪茄线, 不消耗卷烟纸、提取液和梦尘区药品'
+    source: '据 Machines.cs:311-315、437-472;GameplaySettings.cs:21-23'
+  - type: 'use'
+    text: '双击查看烟况, 点检查烟况才显示完好还是瑕疵; 尼古丁成瘾时可右键摄入, 摄入强度 3。雪茄没有真伪标签, 恒为正品, 用放大镜也判不出赝品'
+    source: '据 CigaretteActions.cs:16-45;Items.cs:254-259;zh.csv:42'
+  - type: 'sell'
+    text: '基础价 1050, 新做出来默认落在手工自制档 -20%, 可用印章机改公司档位; 瑕疵再降 30%, 但没有赝品折价。上层区顾客与游客可能把雪茄列为喜好, 命中再 +10%'
+    source: '据 ItemDefinitions.cs:23;GameplaySettings.cs:29;Items.cs:409;Rules.cs:368-371;BuyerPreferences.cs:149-157、329-361'
+  - type: 'limit'
+    text: '在防潮盒外累计放两晚就转成瑕疵, 价值降低 30%, 烘干机不收雪茄, 无法修复; 想保住原价就整支收进防潮盒'
+    source: '据 NightProcessing.cs:91-101;GameplaySettings.cs:25;Items.cs:409'
+  - type: 'order'
+    text: '稀有与珍稀的烟类委托有 25% 点名收雪茄, 数量等于委托稀有度(1 或 2 支), 按实际烟况估值; 雪茄委托只会由抽雪茄的委托人发布'
+    source: '据 GameplaySettings.cs:43-45;OrderGeneration.cs:9-12、178-190'
+sources:
+  - source: '制烟机卷制'
+    detail: '1 片巨大干烟叶做茄衣、4 份烟丝做填料、4 点电, 茄衣或烟丝受潮都会直接出瑕疵; 这是它唯一的产出途径, 烟贩的随机货与辰子商店的货架都不含雪茄（据 Machines.cs:311-315、437-470;Visitors.cs:484-500;TobaccoShopLayout.cs:67-238）'
+related:
+  - 'te_dry_tobacco_large'
+  - 'te_tobacco_shred'
+  - 'te_cigarette_machine'
+  - 'te_moisture_box'
+  - 'te_producer_stamp_4'
+  - 'te_cigarette_regular'
+notes: '价格 1050, 占 1×3 格, 品类 SUBSTANCE + LUXURY_ITEM; 没有真伪特性, 只有烟况。默认手工自制 -20%, 公司档位与瑕疵各自计价。(据 ItemDefinitions.cs:23;Items.cs:254-259、192-193、409)'
+---

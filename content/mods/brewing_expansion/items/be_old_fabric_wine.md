@@ -1,0 +1,31 @@
+---
+item_id: 'be_old_fabric_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '小麦配苦艾草, 顺序不限: 两颗果实进空酒瓶, 加酵母与 750 毫升水发酵, 出来就是旧布料'
+    source: '据 BarrelWine.cs:92,169-172'
+  - type: 'process'
+    text: '批量酿: 小麦原浆与苦艾原浆各一份进酿造桶, 空瓶与酵母按瓶数备齐, 每瓶各取 1 次用量、扣 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 落在配方酒的低价档, 与小麦酒、苦艾酒、故穗同价, 只比兜底的杂酿(80)高一档; 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:26-27,40,92,450-451;CertificateCustomerSale.cs:8-14'
+  - type: 'process'
+    text: '陈化: 进流年酒柜按夜加龄, 每加 1 天价值 +3; 115 的底价靠陈化也能一点点抬起来'
+    source: '据 LiunianWineAge.cs:20-43;LiunianCabinet.cs:444-461'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '小麦配苦艾草是这条专属配方; 小麦单酿是 115 的小麦酒, 配水稻是故穗、配甘蔗是麦甘酿、配黄葡萄是爵士, 苦艾单酿也是 115（据 BarrelWine.cs:26-27,40,46,89,156-172,255-258）'
+  - source: '酿造桶批量'
+    detail: '两种果实各自压成原浆, 桶里按原浆的果实 id 结算配方; 两份原浆剩余用量的较小值就是这批瓶数（据 BrewingBarrel.cs:310-320,444-449）'
+related:
+  - 'be_wheat_fruit'
+  - 'be_wormwood_fruit'
+  - 'be_wheat_seed'
+  - 'be_wormwood_seed'
+  - 'be_gusui_wine'
+  - 'be_jazz_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在《酿酒手册》凡间双穗一章, 是该章 14 条里的第 12 条, 前一条是同页的小麦配黄葡萄。(据 BarrelWine.cs:92,442;BrewingManualRecipes.cs:207-208)'
+---

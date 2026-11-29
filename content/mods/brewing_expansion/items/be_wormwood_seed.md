@@ -1,0 +1,31 @@
+---
+item_id: 'be_wormwood_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 株苦艾草; 一晚处理几颗按证书: 无证书 2 颗、初级 5 颗、中级 7 颗、高级 18 颗、顶级 24 颗, 成功产出一次整台耗 12kJ'
+    source: '据 BrewingSeeds.cs:43;IncubatorRecipes.cs:47-51;SeedIncubator.cs:14,191,248;BrewingCertificates.cs:26-32'
+  - type: 'process'
+    text: '也能种进水培机: 第 1 档作物, 生长进度 16、单轮基础产量 4, 每轮耗水 120、养分 150(范围 75)、矿物质 50; 收获按植株健康拆成正常果与小果, 健康够高时还有机会出巨大苦艾草'
+    source: '据 BrewingHydroponics.cs:49,64-70,124-128,316-333'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:43,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时会摆出一批种子, 颗数按证书 4/7/9/13/16; 苦艾草属凡间档, 每颗先抽档, 稀有档之外的概率由 9 种凡间种子平分（据 FormalVisitors.cs:335-347,370-390,536-548）'
+    probability: '每颗约 9%'
+  - source: '凡间盲盒'
+    detail: '双击凡间盲盒(基础价 70)开出两颗种子, 在前 9 种凡间种子里等概率取, 苦艾草是第 4 种; 盒里只出凡间种子（据 RemainingConsumables.cs:169,181-185;RemainingItems.cs:85）'
+    probability: '每颗 1/9'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 苦艾草是第 1 档, 领到初级证书就解除不育、能留种（据 BrewingHydroponics.cs:168,336-339;Localization/zh.csv:559）'
+related:
+  - 'be_wormwood_fruit'
+  - 'be_wormwood_fruit_huge'
+  - 'be_wormwood_fruit_small'
+  - 'be_wormwood_wine'
+  - 'be_incubator'
+  - 'be_low_blindbox'
+notes: '种子价 20, 占 1×2 格; 与果实不同, 不能吃也不能酿酒, 只能在孵化器与水培机里种。(据 BrewingSeeds.cs:33,43,60,82-104)'
+---

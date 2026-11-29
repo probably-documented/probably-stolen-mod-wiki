@@ -1,0 +1,32 @@
+---
+item_id: 'be_brewing_manual'
+mod: 'brewing_expansion'
+usage:
+  - type: 'learn'
+    text: '双击开书: 目录列出 8 章配方纸, 已解锁的能点进去翻配方, 未解锁的只显示灰条; 第 2 页是四步酿酒流程、品质卡和配方收集进度'
+    source: '据 BrewingManual.cs:186-257;Localization/zh.csv:650-655'
+  - type: 'process'
+    text: '持有手册时买到配方纸会自动收录并销毁纸本身; 先买纸再拿手册也行, 手册会把包里的配方一次性补录进去'
+    source: '据 BrewingManual.cs:68-89,101-128;BrewingManualPurchase.cs:6-13'
+  - type: 'limit'
+    text: '手册只负责查阅与收录, 不决定能不能酿: 没解锁的配方照样能按组合放料酿出来, 解锁只是让手册里能翻到'
+    source: '据 BrewingManual.cs:59-66;BarrelWine.cs:143-408'
+  - type: 'limit'
+    text: '书要角色能读才打得开(健康状态判定); 目录底部会显示已收录几章, 例如 3/8, 分母固定是 8 章'
+    source: '据 BrewingManual.cs:19-31,257'
+sources:
+  - source: '新人酿酒师开局'
+    detail: '选这个开局会在装备里直接给一本手册(和水培手册一起), 不用另外买（据 FormalTraits.cs:117-118;Localization/zh.csv:434）'
+  - source: '丢失补发'
+    detail: '起床或提前开店时, 如果身上一件手册都没有, 会补一本放到柜台; 补发时价值被强制写成 0（据 BrewingManualDelivery.cs:22-60,9-19;ModEntry.cs:85-86）'
+  - source: '四十七的配方纸'
+    detail: '她每次来店会随机上架一张还没拥有、也没收录的配方纸, 单价 50; 没有手册就只是纸, 有手册才会自动归档（据 FormalVisitors.cs:478-492;RemainingItems.cs:99-106）'
+related:
+  - 'be_brewing_hydroponic_guide'
+  - 'be_recipe_2'
+  - 'be_recipe_3'
+  - 'be_recipe_7'
+  - 'be_recipe_8'
+  - 'be_large_brewing_barrel'
+notes: '价格 0(载入时强制归零), 占 2×3 格; 类型是 DOCUMENT, 全 8 章合计 67 条配方。(据 RemainingItems.cs:67,215;BrewingManualRecipes.cs:182-267)'
+---

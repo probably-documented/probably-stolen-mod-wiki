@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigarette_green_grape'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '1 剂青提提取液 + 1 份烟丝 + 2 张卷烟纸 + 4 点电, 制烟机出 1 包; 提取液同样能从青提原浆里抽, 每四分之一原浆换 1 剂'
+    source: '据 Machines.cs:331-386;ToolActions.cs:231-258;GameplaySettings.cs:15-17'
+  - type: 'sell'
+    text: '基础价 260, 远来档; 赝品 0.5 倍、瑕疵 0.7 倍; 手工自制公司 -20%, 贴牌或印章改档后才回到原价以上'
+    source: '据 GameplaySettings.cs:27、29;Rules.cs:368-371;Overlabels.cs:102-139'
+  - type: 'use'
+    text: '放大镜对照手册第 5-6 页, 看盒型、字样、商标、封条、颜色五项; 有任意一项对不上就是赝品, 别拿它去交要求真品的委托'
+    source: '据 InspectionGuide.cs:34-43、63-72;Packaging.cs:21-62;Items.cs:280-293'
+  - type: 'order'
+    text: '远来档能交稀有委托; 一周做满 7 个委托后出现的远来档特殊委托要 5 件同档烟酒, 它算其中一件, 完成后拿到远日点星际印章'
+    source: '据 SpecialCommissions.cs:60-93;GameplaySettings.cs:41;OrderGeneration.cs:178-190'
+sources:
+  - source: '自制'
+    detail: '空针管拖 1 颗青提果实得 1 剂, 用掉后针管消失; 也可从剩余原浆每次抽四分之一, 但余液不能混入别的口味（据 ToolActions.cs:146-154、244-271;Rules.cs:373-388）'
+  - source: '烟贩'
+    detail: '远来档约占 15%; 上层烟贩的前半批必为赝品, 下层 80%、暗巷 50%, 瑕疵率 20-40%, 30% 概率带一次性贴牌; 同一档三款随机发出（据 Visitors.cs:484-500;VendorOddsRules.cs:7-13）'
+    probability: '远来档约 15%, 同档三款再随机'
+related:
+  - 'te_cigarette_lychee'
+  - 'te_cigarette_jasmine'
+  - 'be_green_grape_fruit'
+  - 'be_moli_qingti_wine'
+  - 'be_qingti_weifeng_wine'
+  - 'te_cigarette_inspection_guide'
+notes: '价格 260, 占 2×2 格, 远来档; 手册第 5-6 页是它的真品图样。青提在酿酒拓展里同时用于茉莉青提酒与青提微风酒。(据 GameplaySettings.cs:27;InspectionGuide.cs:34-43;Items.cs:148)'
+---

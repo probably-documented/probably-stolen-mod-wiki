@@ -1,0 +1,31 @@
+---
+item_id: 'be_yexiang_chenji_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '虚空李配茉莉花: 一颗遗光档、一颗远来档, 两颗果实加酵母与 750 毫升水进空酒瓶, 出夜香沉寂; 配对不分先后'
+    source: '据 BarrelWine.cs:65,379-382;Localization/zh.csv:653'
+  - type: 'process'
+    text: '走酿造桶可以把零散果子的品质摊平: 虚空李与茉莉各压一份原浆, 两份各扣 1 次用量, 品质分相加除以 4 四舍五入后整批同分'
+    source: '据 BrewingBarrel.cs:444-448,485-490;PulpConcentrator.cs:288-300'
+  - type: 'sell'
+    text: '基础价 560, 与星坠青藤、梦见电子羊同为 560 一档, 低于星尘挽歌的 1200; 卖酒按基础价值累计证书信用'
+    source: '据 BarrelWine.cs:65-67,87;NiniCertificates.cs:16-24;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '遗光残页 13 条里虚空李出现 6 次, 配茉莉只有这一次; 同章的虚空李+水稻、+苦艾草、+星尘莓、+珍妮莫罗各是别的酒'
+    source: '据 BarrelWine.cs:363-390;BrewingManualRecipes.cs:252-267'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '收在《酿酒手册》遗光残页一章, 是该章 13 条里的第 7 条, 夹在星尘莓+柠檬与星尘莓+青提之间（据 BrewingManualRecipes.cs:252-267）'
+  - source: '酿造桶批量'
+    detail: '两份原浆、空瓶、酵母、750 毫升水一套齐了才开酿, 一批最多 4 瓶; 果实组合定配方, 与投料顺序无关（据 BrewingBarrel.cs:444-448;Localization/zh.csv:415）'
+related:
+  - 'be_void_plum_fruit'
+  - 'be_void_plum_seed'
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_xingzhui_qingteng_wine'
+  - 'be_xingchen_wange_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 560, 成品占 1×4 格; 虚空李果实 320 一颗、种子 300, 是高投入的一条线; 陈化每晚 +3。(据 BrewingFruits.cs:55;BrewingSeeds.cs:44;BarrelWine.cs:65,442)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'be_qingxi_liuchun_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗青提配一颗苦艾草果实, 顺序不分先后, 空酒瓶加酵母和 750 毫升水发酵, 出来是青隙留春'
+    source: '据 BarrelWine.cs:319-322;Localization/zh.csv:653'
+  - type: 'process'
+    text: '批量酿: 青提与苦艾草各压一份原浆(4 颗一份), 两份原浆进酿造桶原料区, 空瓶与酵母按瓶数备齐, 加水点开始; 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9;Localization/zh.csv:415'
+  - type: 'sell'
+    text: '基础价 180, 与青提微风、碧麦流金、雾笺留白等远凡交汇果酒同档; 卖给任何客人(买走数量大于 0)都按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:54-56,74,445-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '青提配小麦是碧麦流金, 配黄瓜是翠玉清珠, 配黄葡萄是紫露金风, 配柠檬是青提微风; 苦艾草单酿是苦艾酒, 配柠檬是半盏酸苦, 配黄瓜是三分钟电话墙。只有青提加苦艾草才出这一瓶'
+    source: '据 BarrelWine.cs:271-274,307-322,331-334,153-156'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '青提配苦艾草是它唯一的主配方, 收在手册远凡交汇一章第 10 条; 前一条是青提黄葡萄的紫露金风, 后一条是茉莉小麦的雾笺留白（据 BarrelWine.cs:319-322;BrewingManualRecipes.cs:219-237）'
+  - source: '酿造桶批量'
+    detail: '两种果实都可压原浆, 两份原浆按果实 id 结算配方; 品质分取两份原浆总分除以 4 后四舍五入, 与单瓶路线出同一款酒（据 BrewingBarrel.cs:444-448,485-489;Localization/zh.csv:415）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_wormwood_fruit'
+  - 'be_qingti_weifeng_wine'
+  - 'be_bimai_liujin_wine'
+  - 'be_recipe_5'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章的 16 条里排第 10。(据 BarrelWine.cs:74,442;BrewingManualRecipes.cs:219-237)'
+---

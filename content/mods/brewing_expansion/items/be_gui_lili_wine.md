@@ -1,0 +1,30 @@
+---
+item_id: 'be_gui_lili_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗桂花配一颗荔枝, 顺序不分先后, 进空酒瓶加酵母和 750 毫升水发酵, 出来就是桂荔荔'
+    source: '据 BarrelWine.cs:85,209-212'
+  - type: 'process'
+    text: '批量酿: 桂花原浆与荔枝原浆各一份放进酿造桶, 空瓶区放原版空酒瓶、酵母区放酵母; 每瓶取两份原浆各 1 次用量配 750 毫升水, 一瓶的投入记作两份原浆各 1/4'
+    source: '据 BrewingBarrel.cs:310-320,444-448,485-489;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 300, 不落在 115／180／220／250 这些常规档上, 与粉色信号同为 300; 卖给任意客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:85,90,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'process'
+    text: '配方收在《酿酒手册》的情思手记一章: 桂花是情思档、荔枝是远来档, 这条是专属组合, 不会落到兜底的错付'
+    source: '据 BrewingManualRecipes.cs:239-251;BarrelWine.cs:395,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '桂花配荔枝是这条专属配方; 桂花配柠檬是桂信迟酸、配杨梅是错季书, 荔枝配水稻/苦艾/辣椒/甘蔗/柠檬各有别的酒（据 BarrelWine.cs:209-212,283-294,327-330,347-350,359-362）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两种果实各自压成原浆, 在酿造桶里按原浆的果实 id 结算配方; 每瓶加的品质分等于两份原浆总分除以 4 后四舍五入（据 BrewingBarrel.cs:449,485-489）'
+related:
+  - 'be_osmanthus_fruit'
+  - 'be_lychee_fruit'
+  - 'be_guixin_chisu_wine'
+  - 'be_cuoji_shu_wine'
+  - 'be_pink_signal_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 300, 成品占 1×4 格; 配方在手册情思手记一章, 是该章 10 条里的第 7 条。(据 BarrelWine.cs:85,442;BrewingManualRecipes.cs:247)'
+---

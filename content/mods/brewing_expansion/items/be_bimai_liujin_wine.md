@@ -1,0 +1,30 @@
+---
+item_id: 'be_bimai_liujin_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '青提配小麦, 不分先后: 两颗果实放进空酒瓶, 加酵母与 750 毫升水发酵, 出来就是碧麦流金; 两种果实各压一份原浆, 也能在酿造桶里批量出同一款'
+    source: '据 BarrelWine.cs:53,307-310;BrewingBarrel.cs:444-448'
+  - type: 'sell'
+    text: '基础价 180, 落在远凡组合那一档(同价还有翠玉清珠、紫露金风); 卖酒按基础价值累计证书进度, 泥泥上门收购烟酒时的预算更高'
+    source: '据 BarrelWine.cs:47-55,450-451;CertificateCustomerSale.cs:9-12;Localization/zh.csv:655'
+  - type: 'process'
+    text: '陈化不用另配: 进流年酒柜后每个有效夜晚加陈化天数, 每天价值 +3, 冰镇效果也一并挂上; 原版自然陈化另算'
+    source: '据 LiunianWineAge.cs:29-43;Localization/zh.csv:411'
+  - type: 'limit'
+    text: '青提是远来档果实, 小麦是凡间档, 所以这条配方收在手册的远凡交汇一章; 同价的翠玉清珠是青提配黄瓜, 不是小麦'
+    source: '据 BrewingManualRecipes.cs:219-237;BarrelWine.cs:311-314'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '青提种子 45、小麦种子 20, 两种果实各有一颗就能凑一瓶; 青提配黄瓜、黄葡萄、苦艾、茉莉、柠檬、星尘莓各有别的酒（据 BarrelWine.cs:307-321,343-346,383-386;Localization/zh.csv:653）'
+  - source: '酿造桶批量'
+    detail: '青提原浆与小麦原浆各一份进原料区, 空瓶与酵母按瓶数备齐; 两份原浆的剩余用量取较小值就是这批瓶数, 上限 4 瓶（据 BrewingBarrel.cs:310-320;FruitPulp.cs:9）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_seed'
+  - 'be_wheat_fruit'
+  - 'be_wheat_seed'
+  - 'be_cuiyu_qingzhu_wine'
+  - 'be_zilu_jinfeng_wine'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章, 是该章 16 条里的第 7 条。(据 BarrelWine.cs:53,442;BrewingManualRecipes.cs:227)'
+---

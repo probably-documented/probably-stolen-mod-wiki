@@ -1,0 +1,30 @@
+---
+item_id: 'be_xingluo_maitian_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗星尘莓配一把小麦塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是星落麦田; 星尘莓是遗光档、小麦是凡间档, 配方仍收在遗光残页'
+    source: '据 BarrelWine.cs:371-374;BrewingManualRecipes.cs:258'
+  - type: 'process'
+    text: '陈化交给流年酒柜: 每个有效夜晚按 1 加 整数部分(质量÷125) 加陈化天数, 每加 1 天价值 +3, 同时附上冰镇; 空柜或没电的夜晚不陈化'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 500, 与沉渊米酿、空谷苦艾、冷星入盏同为 500 一档; 卖给任何客人都按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:61-64,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '换掉小麦就不是这一瓶: 星尘莓配柠檬是冷星入盏(500)、配青提是星坠青藤(560)、配茉莉是梦见电子羊(560)、配虚空李是星尘挽歌(1200); 小麦单酿只是 115 的啤酒'
+    source: '据 BarrelWine.cs:26,375-390'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '星尘莓配小麦是遗光残页 13 条里的第 5 条, 前两条是两种遗光果各自单酿; 小麦还配水稻出故穗、配甘蔗出麦甘酿（据 BrewingManualRecipes.cs:252-267;BarrelWine.cs:255-258,279-282）'
+  - source: '酿造桶批量'
+    detail: '星尘莓与小麦各压一份原浆进原料区, 每瓶扣两份各 1 次用量和 750 毫升水; 两份原浆果分相加除以 4 四舍五入后加到每瓶上（据 BrewingBarrel.cs:310-320,444-449,485-490;FruitPulp.cs:9）'
+related:
+  - 'be_stardust_berry_fruit'
+  - 'be_wheat_fruit'
+  - 'be_stardust_berry_seed'
+  - 'be_wheat_seed'
+  - 'be_xingchen_wange_wine'
+  - 'be_lengxing_ruzhan_wine'
+notes: '价格 500, 成品占 1×4 格; 配方在《酿酒手册》的遗光残页一章, 是该章 13 条里的第 5 条。(据 BarrelWine.cs:63,442;BrewingManualRecipes.cs:252-267)'
+---

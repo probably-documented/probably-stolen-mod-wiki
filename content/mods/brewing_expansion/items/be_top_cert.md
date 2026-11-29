@@ -1,0 +1,31 @@
+---
+item_id: 'be_top_cert'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '持有即生效, 收在收纳容器里也算: 种子孵化器每晚能处理 24 颗种子(无证书 2, 初级 5, 中级 7, 高级 18); 四十七来店时的种子颗数基础值升到 16(初级 7, 中级 9, 高级 13)'
+    source: '据 BrewingCertificates.cs:10,12-38;SeedIncubator.cs:191;FormalVisitors.cs:337'
+  - type: 'process'
+    text: '孵化器产出的本模组果实与荧光莓固定为 2 分: 高级证那档 0%／30%／70% 的抽法在这里收成 100% 的 2 分'
+    source: '据 IncubatorFruitQuality.cs:6-16;SeedIncubator.cs:228-230'
+  - type: 'process'
+    text: '四十七的稀有度加成沿用高级证: 情思与遗光的抽取权重乘 1.6, 情思 4.8%～12.8%, 遗光 1.6%～8%, 远来固定 15%, 凡间占剩下的概率'
+    source: '据 FormalVisitors.cs:380-383,536-548'
+  - type: 'learn'
+    text: '首次领取后永久解除遗光档(虚空李、星尘莓)种子的固有不育, 水培收获能返 1 颗种子; 前 3 档分别看初级、中级、高级证'
+    source: '据 BrewingHydroponics.cs:159-171,316-339;NiniCertificates.cs:162-164'
+  - type: 'limit'
+    text: '四张证书只按最高的那张算, 不会叠加; 水培档位认的是领取记录, 证书卖掉或收进容器都不回退'
+    source: '据 BrewingCertificates.cs:12-28;BrewingHydroponics.cs:166-171'
+sources:
+  - source: '泥泥发放'
+    detail: '把成酒卖给任意 NPC 都按基础价值累计证书进度; 前三张领完后进度再攒够 15000 点, 买泥泥的名片并打电话预约收购, 她到店时把顶级证放到柜台; 柜台没空位就等下一次（据 NiniCertificates.cs:11,45-112;Localization/zh.csv:654）'
+related:
+  - 'be_high_cert'
+  - 'be_mid_cert'
+  - 'be_basic_cert'
+  - 'be_incubator'
+  - 'be_nini_card'
+  - 'be_brewing_hydroponic_guide'
+notes: '价格 1200, 占 3×2 格; 四张证书的领取门槛依次为 1500／3000／7000／15000 点, 领取时从累计进度里扣除; 最高一档只发一次。(据 BrewingCertificates.cs:8,44;NiniCertificates.cs:11)'
+---

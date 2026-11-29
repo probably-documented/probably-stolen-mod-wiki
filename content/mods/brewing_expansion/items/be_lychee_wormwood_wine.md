@@ -1,0 +1,30 @@
+---
+item_id: 'be_lychee_wormwood_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗荔枝配一株苦艾草, 两味一起进空酒瓶, 加酵母与 750 毫升水发酵, 出来就是箬叶幽香; 顺序不影响, 苦艾的苦压住荔枝的甜'
+    source: '据 BarrelWine.cs:287-290;FormalRecipeFermentation.cs:26-45'
+  - type: 'process'
+    text: '大批量: 荔枝原浆与苦艾原浆各一份进酿造桶原料区, 空瓶与酵母按瓶数备齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 上限 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 与同章的荔枝糯米冰酿、清荔流霞同价; 卖酒按基础价值累计证书进度, 陈化只加每夜 3 点价值'
+    source: '据 BarrelWine.cs:47-49,450-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '苦艾草单酿只出 115 的苦艾酒, 荔枝单酿是 220 的荔枝酒; 搭上表外的果实就按远来档错配落成异调(115), 喝不出这一味'
+    source: '据 BarrelWine.cs:27,33,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '荔枝配苦艾是远凡交汇 16 条里的第 2 条; 苦艾草还配柠檬出半盏酸苦、配黄瓜出三分钟电话墙、配青提出青提留春、配虚空李出空谷块（据 BrewingManualRecipes.cs:219-237,222;BarrelWine.cs:153-156,271-274,319-322,367-370）'
+  - source: '酿造桶批量'
+    detail: '苦艾与荔枝都能浓缩, 各 4 颗一份原浆、一份 4 次用量; 两种原浆的剩余用量取较小值就是这批能出的瓶数（据 BrewingFruits.cs:44,50;FruitPulp.cs:9;BrewingBarrel.cs:444-449）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_wormwood_fruit'
+  - 'be_lychee_wine'
+  - 'be_lychee_rice_wine'
+  - 'be_banzhan_suanku_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在《酿酒手册》的远凡交汇一章, 是该章 16 条里的第 2 条。(据 BarrelWine.cs:48,442;BrewingManualRecipes.cs:219-237)'
+---

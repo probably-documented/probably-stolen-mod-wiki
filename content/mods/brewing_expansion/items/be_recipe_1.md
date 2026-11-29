@@ -1,0 +1,30 @@
+---
+item_id: 'be_recipe_1'
+mod: 'brewing_expansion'
+usage:
+  - type: 'learn'
+    text: '买下时身上有《酿酒手册》, 纸会被自动收录并销毁, 手册目录里失败手札一章从灰条变成可翻阅; 先买纸、后拿到手册也会一并补录'
+    source: '据 BrewingManual.cs:68-89,155-173,240-250'
+  - type: 'limit'
+    text: '还没拿到手、也没收录时, 悬停在纸上只显示尚未解锁; 正文只在手册里看, 纸本身不提供翻阅'
+    source: '据 RecipeReadAccess.cs:17-26;Localization/zh.csv:457'
+  - type: 'limit'
+    text: '收录不影响酿酒: 四条错配规则(凡间材料→杂酿, 远来→异调, 情思→错付, 遗光→余烬)本来就按放进去的果实稀有度生效'
+    source: '据 BarrelWine.cs:395,410-419;BrewingManualRecipes.cs:346-355'
+  - type: 'limit'
+    text: '这一张只有一页: 列出四条错配结果并配四瓶成品图, 没有配方表格; 要查具体配方得翻别的章'
+    source: '据 BrewingManualRecipes.cs:84-88,339-357'
+sources:
+  - source: '四十七的配方纸'
+    detail: '她每次来店会随机上架一张自己还没有、手册里也没收录的配方纸, 单价 50; 八章里先从缺的那几章抽, 同为 50 一档（据 FormalVisitors.cs:478-492;RemainingItems.cs:99）'
+    probability: '有缺章时每天一张'
+related:
+  - 'be_recipe_2'
+  - 'be_recipe_7'
+  - 'be_recipe_8'
+  - 'be_brewing_manual'
+  - 'be_misc_wine'
+  - 'be_cuofu_wine'
+  - 'be_yujin_wine'
+notes: '价格 50, 占 2×2 格; 类型 DOCUMENT, 是手册第 1 章, 也是唯一没有配方表的一章。(据 RemainingItems.cs:99,275-278;BrewingManualRecipes.cs:180-182,339)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'be_green_grape_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗青提; 一晚能处理几颗由证书决定: 无证书 2 颗, 初级 5 颗, 中级 7 颗, 高级 18 颗, 顶级 24 颗; 一晚成功产出一次整台耗 12 kJ'
+    source: '据 BrewingSeeds.cs:41;IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230,248;BrewingCertificates.cs:10'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 2 档作物, 生长进度 24, 单轮基础产量 3, 每轮耗水 160、养分 150(范围 50)、矿物质 50; 收获按植株健康拆成正常果与迷你青提, 健康够高时还有机会出巨大青提'
+    source: '据 BrewingHydroponics.cs:57,64-70,124-128,316-333'
+  - type: 'limit'
+    text: '水培留种要先解除固有不育: 青提是第 2 档, 领到中级酿酒证书后收获才固定返 1 颗种子'
+    source: '据 BrewingHydroponics.cs:168,316-339;NiniCertificates.cs:162-164'
+  - type: 'sell'
+    text: '基础价 45, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:41,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时会摆出一批种子, 颗数按证书 4/7/9/13/16; 青提属远来档, 每个种子位固定 15% 落到远来, 再在荔枝、茉莉、青提里三选一（据 FormalVisitors.cs:335-347,378-390,536-548）'
+    probability: '每颗约 5%'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 青提是第 2 档, 领到中级证书解除不育后才生效（据 BrewingHydroponics.cs:168,316-339）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_fruit_huge'
+  - 'be_green_grape_fruit_small'
+  - 'be_green_grape_wine'
+  - 'be_incubator'
+  - 'be_mid_cert'
+notes: '种子价 45, 占 1×2 格; 与果实不同, 不能吃也不能酿酒。(据 BrewingSeeds.cs:41,58,60)'
+---

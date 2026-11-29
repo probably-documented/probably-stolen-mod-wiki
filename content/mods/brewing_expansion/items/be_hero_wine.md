@@ -1,0 +1,31 @@
+---
+item_id: 'be_hero_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗花椒配一份水稻, 顺序不分先后, 进空酒瓶加酵母和 750 毫升水发酵, 出来就是英雄'
+    source: '据 BarrelWine.cs:94,177-180'
+  - type: 'process'
+    text: '批量酿: 花椒原浆与水稻原浆各一份放进酿造桶, 空瓶与酵母按瓶数备齐, 每瓶扣两份原浆各 1 次用量与 750 毫升水'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与花椒酒、米酒这些单酿同价; 卖给任意客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:25,29,94,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '花椒单酿是花椒酒、水稻单酿是米酒, 花椒配辣椒出赤麻渡而不是这一瓶'
+    source: '据 BarrelWine.cs:225-228,219-222,259-262'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '花椒与水稻都是凡间档, 这条排在手册凡间双穗一章的末尾; 章内同档的还有小麦配水稻的故穗（据 BrewingManualRecipes.cs:195-211;BarrelWine.cs:255-258）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两份原浆各 1 次用量配一瓶, 瓶数取两份剩余用量的较小值, 一批最多 4 瓶（据 BrewingBarrel.cs:315-320;FruitPulp.cs:9）'
+related:
+  - 'be_sichuan_pepper_fruit'
+  - 'be_rice_fruit'
+  - 'be_sichuan_pepper_wine'
+  - 'be_rice_wine'
+  - 'be_gusui_wine'
+  - 'be_chimadu_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在手册凡间双穗一章, 是该章 14 条里的第 14 条。(据 BarrelWine.cs:94,442;BrewingManualRecipes.cs:210)'
+---

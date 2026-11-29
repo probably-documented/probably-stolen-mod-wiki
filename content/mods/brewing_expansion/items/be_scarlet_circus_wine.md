@@ -1,0 +1,30 @@
+---
+item_id: 'be_scarlet_circus_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗杨梅配一把花椒塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是猩红马戏团; 杨梅×2 本是绛珠凝露、花椒×2 本是花椒酒, 两味合酿才换这一瓶, 顺序不影响'
+    source: '据 BarrelWine.cs:185-188,225-226,243-244;zh.csv:653'
+  - type: 'process'
+    text: '大批量走酿造桶: 杨梅原浆与花椒原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 250, 比 115 的凡间单酿高一档; 流年酒柜陈化每 1 天价值 +3, 卖给客人按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:96,450-451;LiunianWineAge.cs:35-43;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质分看两颗果实的得分: 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%); 杨梅与花椒都是 2 分果, 再加用两颗的 1 分, 凑到 5 分, 要靠酵母与优质水各 1 分才满 7 分'
+    source: '据 BrewingFruits.cs:54,93-94;BrewingWineQuality.cs:118-145;zh.csv:644'
+sources:
+  - source: '空瓶发酵'
+    detail: '杨梅配花椒是情思手记一章里的最后一条; 同章还有桂花配柠檬、杨梅配甘蔗、杨梅配辣椒等九条跨档组合（据 BrewingManualRecipes.cs:239-251;BarrelWine.cs:181-192,345-362）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分 ÷4 四舍五入, 作为每瓶酒的果实加分（据 BrewingBarrel.cs:444-449,485-490）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_sichuan_pepper_fruit'
+  - 'be_bayberry_wine'
+  - 'be_sichuan_pepper_wine'
+  - 'be_zhuolei_xiandan_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 250, 成品占 1×4 格; 配方在《酿酒手册》的情思手记一章, 是该章 10 条里的第 10 条; 同为 250 的还有桂信迟酸、绛痕沉蔗、灼泪衔丹、念何事、在路上。(据 BarrelWine.cs:96,442;BrewingManualRecipes.cs:239-251)'
+---

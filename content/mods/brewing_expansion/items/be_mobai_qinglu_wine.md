@@ -1,0 +1,30 @@
+---
+item_id: 'be_mobai_qinglu_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一朵茉莉花配一根黄瓜, 加酵母和 750 毫升水入空酒瓶发酵, 就是茉白清露; 花香压得住瓜的青气, 两味先后不影响'
+    source: '据 BarrelWine.cs:78,335-338;Localization/zh.csv:653'
+  - type: 'process'
+    text: '批量时茉莉花与黄瓜各压一份原浆, 每份 4 颗果实; 每瓶扣两份各 1 次用量、1 个空瓶、1 份酵母和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-320,444-461;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 与茉香米酿、茉柠清晓、花蔗流年同为远凡交汇的 180 一档; 卖酒给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:50-55,78,450-451;CertificateCustomerSale.cs:10-12;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '茉莉花是远来档(种子 45、果实 60), 黄瓜是凡间档; 两份茉莉是 220 的夜香浮雪, 两份黄瓜是 115 的黄瓜酒, 都不是这一瓶'
+    source: '据 BrewingSeeds.cs:40;BrewingFruits.cs:50-51;BarrelWine.cs:34,41,335-338'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '茉莉花配黄瓜是远凡交汇 16 条里的第 13 条; 同一朵茉莉配水稻、柠檬、甘蔗、小麦、虚空李都各出另一款酒 (据 BrewingManualRecipes.cs:233;BarrelWine.cs:295-306,323-326,379-382)'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分除以 4 四舍五入, 作为每瓶酒的果实加分 (据 BrewingBarrel.cs:444-461,485-490)'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_cucumber_fruit'
+  - 'be_cucumber_seed'
+  - 'be_moli_qingti_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章, 是该章 16 条里的第 13 条. (据 BarrelWine.cs:78,442;BrewingManualRecipes.cs:233)'
+---

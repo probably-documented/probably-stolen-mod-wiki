@@ -1,0 +1,30 @@
+---
+item_id: 'be_green_grape_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗青提果实塞进空酒瓶, 再放一份酵母和 750 毫升水, 发酵出来就是霜凝青提, 两颗果子不分先后; 把青提压成原浆走酿造桶, 出的是同一款酒'
+    source: '据 BarrelWine.cs:35,239-240,442;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '成酒放进流年酒柜按夜陈化, 每陈化 1 天价值 +3; 它是本模组的配方酒, 陈化后仍按本模组的酒类结算'
+    source: '据 LiunianWineAge.cs:33,43'
+  - type: 'sell'
+    text: '基础价 220, 与荔枝酒、夜香浮雪同为 220 一档, 再往上是 380 的桂花酿与杨梅酒; 卖给任何客人(只要买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:33-37,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质只看投进去的两颗青提: 两颗 2 分果得 4 分, 用了两颗再加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%), 分数不够就按原价卖'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:10,106-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗青提是它唯一的主配方; 青提配小麦、黄瓜、黄葡萄、苦艾、柠檬、茉莉、星尘莓则各出另一款酒, 没列出的配对会落到兜底的异调, 别把混酿当成这一瓶（据 BarrelWine.cs:239-240,307-321,331-334,343-346,383-386,395,410-419）'
+  - source: 'xuxu酿造桶批量'
+    detail: '青提先压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 瓶数取两份原浆剩余用量的较小值, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_fruit_huge'
+  - 'be_green_grape_fruit_small'
+  - 'be_green_grape_seed'
+  - 'be_moli_qingti_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 220, 成品占 1×4 格; 配方收在《酿酒手册》的远来之酿一章, 是该章 4 条里的第 3 条。(据 BarrelWine.cs:35,442;BrewingManualRecipes.cs:216)'
+---

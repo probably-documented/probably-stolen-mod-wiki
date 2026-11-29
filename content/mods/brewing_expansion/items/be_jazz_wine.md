@@ -1,0 +1,30 @@
+---
+item_id: 'be_jazz_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗小麦配一颗黄葡萄塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是爵士; 小麦×2 本是啤酒、黄葡萄×2 本是白兰地酒, 两味合酿才换成这一瓶, 前后顺序不影响结果'
+    source: '据 BarrelWine.cs:157-160,229-230;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 小麦原浆与黄葡萄原浆各一份进原料区, 空瓶和酵母按瓶数补齐, 每瓶 750 毫升水; 一份原浆 4 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 是全书最低的一档, 九种凡间单酿和凡间双穗里多数酒都停在这个价; 想卖得更贵得靠陈化, 每晚 +3 或按质量多陈几天'
+    source: '据 BarrelWine.cs:24-32,89,450-451;LiunianWineAge.cs:33;zh.csv `be_liunian_ager_guide_body`'
+  - type: 'limit'
+    text: '凡间档果实配错就落到杂酿(基础价 80); 爵士这一组只在凡间双穗的 14 条里, 小麦另配水稻是故穗、配甘蔗是麦甘酿、配苦艾是旧布料, 黄葡萄另配水稻是稻珀双甘、配甘蔗是蜜金晚照'
+    source: '据 BarrelWine.cs:157-160,197-210,255-282,339-342,410-418'
+sources:
+  - source: '空瓶发酵'
+    detail: '两颗果实、一份酵母、750 毫升水进空酒瓶即可发酵; 小麦配黄葡萄判成爵士, 不看放入顺序（据 zh.csv `be_manual_flow_3`;FormalRecipeFermentation.cs:26-45;BarrelWine.cs:157-160）'
+  - source: '酿造桶批量'
+    detail: '两份原浆加空瓶、酵母和水能一次出 4 瓶; 每瓶扣两份原浆各 1 次用量, 配方由两味果实的种类决定（据 BrewingBarrel.cs:294-322,444-449;zh.csv `be_large_brewing_barrel_guide_body`）'
+related:
+  - 'be_wheat_fruit'
+  - 'be_yellow_grape_fruit'
+  - 'be_wheat_wine'
+  - 'be_yellow_grape_wine'
+  - 'be_old_fabric_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在《酿酒手册》的凡间双穗一章, 是该章 14 条里的第 11 条。(据 BarrelWine.cs:89,442;BrewingManualRecipes.cs:195-211)'
+---

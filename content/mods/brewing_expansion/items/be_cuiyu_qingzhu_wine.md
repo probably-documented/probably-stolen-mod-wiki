@@ -1,0 +1,31 @@
+---
+item_id: 'be_cuiyu_qingzhu_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗青提配一根黄瓜(顺序不分先后), 放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是翠玉清珠'
+    source: '据 BarrelWine.cs:54,311-314,439-442'
+  - type: 'process'
+    text: '批量酿: 青提原浆与黄瓜原浆各一份放进酿造桶, 空瓶区放原版空酒瓶、酵母区放酵母; 两份原浆各取 1 次用量配 750 毫升水出一瓶, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-319,444-448'
+  - type: 'sell'
+    text: '基础价 180, 比同为两颗果实的黄瓜酒贵 65; 放进流年陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:32,54,448-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '青提是第 2 档作物, 没有中级酿酒证书时种子只能靠四十七或盲盒, 水培也不返种; 黄瓜是第 1 档, 初级证书就够'
+    source: '据 BrewingHydroponics.cs:54,56,168,316-339;NiniCertificates.cs:162-164'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '两颗果实决定配方; 青提配黄瓜是这瓶的专属组合, 与青提配小麦(碧麦流金)、青提配黄葡萄(紫露金风)不同（据 BarrelWine.cs:307-318;Localization/zh.csv:653）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两种果实各自压成原浆, 在酿造桶里按原浆的果实 id 结算配方; 品质分按两份原浆总分均摊到每瓶（据 BrewingBarrel.cs:449,485-489;Localization/zh.csv:137）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_cucumber_fruit'
+  - 'be_green_grape_seed'
+  - 'be_cucumber_seed'
+  - 'be_bipo_liuguang_wine'
+  - 'be_qingti_weifeng_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 青提系与黄瓜系的交叉配方, 描述里的「夏天」指两种果实都属清凉口。(据 BarrelWine.cs:54,442;311-314)'
+---
