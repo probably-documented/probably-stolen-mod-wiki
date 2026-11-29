@@ -1,0 +1,32 @@
+---
+item_id: 'fce_fishing_kitchen'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '放到世界里打开它的内容窗口：食材／辅料区 12×5、调料区 6×4、厨具区 4×4、出餐区 4×3、电池 2×2、手册区 2×2、闲置厨具区 14×4；主材与辅料放输入区，瓶装调料放调料区，锅具放厨具区，电池放电池槽'
+    source: '据 Runtime.cs:1016-1095,1139-1153'
+  - type: 'craft'
+    text: '火力按钮按无火→小火→中火→大火循环，和厨具一起决定七种做法；点制作后除鱼生外固定抽 5 点可用能量，电池槽不够 5 点就整锅不提交，材料与电量都不消耗'
+    source: '据 Runtime.cs:948-970；CookingService.cs:60-68；CookingMethodRules.cs:7-45'
+  - type: 'limit'
+    text: '厨具区只能放一件，放两件以上做法判定失败并提示只保留一件；同时拥有多台料理台时，订单相关逻辑优先找保留未完成订单的那台'
+    source: '据 Runtime.cs:1003-1011；Runtime.cs:2159-2162'
+  - type: 'craft'
+    text: '出餐区只收带 FCE_CUISINE_OUTPUT 标签的料理；制作预览会记下同样的主材身份、做法与辅料组合上一次做出的成品，没做过就显示未制作过'
+    source: '据 Runtime.cs:1072；Runtime.cs:846-895'
+  - type: 'limit'
+    text: '输入区与调料区本次投入的材料整批消耗，不是从堆叠里取一条；锅具不会被吃掉，换做法时把旧锅取走即可'
+    source: '据 CookingService.cs:142-166；Runtime.cs:1003-1011'
+sources:
+  - source: '料理开业套装'
+    detail: '联系威利办理 1000 信用点的开业套装时随包发放 1 台；背包满时赠品保留待领.(据 CuisineUnlockService.cs:15-19,183-246；CuisineUnlockApi.cs:17)'
+  - source: '威利的渔具铺'
+    detail: '开通料理经营后上架，进货清单里是 1 台.(据 ps-fishing-gameplay/TackleShop/Runtime.cs:68-81,120-128)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_cookware_pan'
+  - 'fce_cookware_grill'
+  - 'fce_cuisine_manual'
+  - 'fce_dish_recipe_steam_plain'
+notes: '价格 500；品类 TOOL；占 3×3 格；带 station 附件；本体不消耗，食材与调料按制作消耗，锅具只占厨具区.(据 FishingCuisineExpansion.content.items.json:3-19；Runtime.cs:1498-1505)'
+---

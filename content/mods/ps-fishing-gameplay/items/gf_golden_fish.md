@@ -1,0 +1,30 @@
+---
+item_id: 'gf_golden_fish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：450 信用点/公斤；体重 300–1000 克，单条约 135–450 信用点，品质等级还会按 1/1.1/1.25/1.5/2.0 倍重估'
+    source: '据 Fishing.Fish.fish.json:402-438; TackleShop.Mod.Items.Fish/FishPrices.cs:168-192'
+  - type: 'process'
+    text: '剖鱼时各尺寸鱼肉归并成黄金鱼片；体重满 650 克还会额外取出 1 份黄金，300–1000 克的个体最多产出 1 份。整鱼可罐装，按默认油浸适性计分；风干保留 50% 重量，干重按 225 信用点/公斤；整鱼可磨成强化粉'
+    source: '据 Fishing.Fish.products.json:43-47; TackleShop.Mod.Items.Fish/FishExtraProducts.cs:15-33; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62; TackleShop/FishCanRecipeRules.cs:22-58; TackleShop/NativeFishDryingRuntime.cs:31-53; Fishing.Items.powder.json:8-40'
+  - type: 'story'
+    text: '威利电话的鱼王委托会在黄金鱼、蓝晶鱼、落芙鳞、尼奥伦中任选一条上交；钓鱼图鉴的「双鱼王」挑战要求黄金鱼与蓝晶鱼各捕获一条'
+    source: '据 TackleShop/StoryRuntime.cs:51,1390-1398,1696-1701; TackleShop/FishingProgressRuntime.cs:168-172'
+  - type: 'limit'
+    text: '鱼王：剧情第 4 阶段并解锁高级鱼饵后才进钓鱼池，未满足条件时随身池会把它直接过滤掉'
+    source: '据 TackleShop/StoryRuntime.cs:115-127; TackleShop/SimpleFishingRuntime.cs:397-420'
+sources:
+  - source: '远洋出海（鱼王）'
+    detail: '属稀有鱼集合，同时带鱼王标记；深海连钓的稀有倍率与深水鱼群 ×2 都作用于它，鱼王解锁后还会加入巨型影子鱼名单（据 TackleShop/TidalExpeditionRuntime.cs:4377-4383,8996-9003,9018-9025）'
+  - source: '随身钓鱼（简易钓鱼特性）'
+    detail: '只有碳纤维鱼竿与渔网的目标表里有它，基础权重 1，且只出现在单日（奇数日）池；需要鱼王解锁，否则整条被过滤（据 Fishing.Gameplay.metadata.json:468,643; TackleShop/SimpleFishingRuntime.cs:17-25,397-420）'
+  - source: '循环水养殖'
+    detail: '成体黄金鱼放进养殖设施后繁殖，受精卵孵成鱼苗再养大；该鱼种养殖体重上限 10000 克，老年 68 日（据 TackleShop/NativeFishFarmRuntime.cs:104-165; Fishing.Fish.profiles.json:710-748）'
+related:
+  - 'gf_golden_fish_fillet'
+  - 'gf_golden_fish_roe'
+  - 'gf_golden_fish_fry'
+  - 'gf_gold'
+notes: '价格按重量 450/公斤，体重 300–1000 克；鱼种定义占 4×2 格，数据里的占格取自鱼苗贴图 2×1；可入缸暂养、非机械鱼；养殖上限 10000 克；鱼王需剧情第 4 阶段与高级鱼饵（据 Fishing.Fish.fish.json:402-438; Fishing.Fish.sprites.json:1122-1126; TackleShop/NativeFishFarmCore.cs:26）'
+---

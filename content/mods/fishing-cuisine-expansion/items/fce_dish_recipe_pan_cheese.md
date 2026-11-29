@@ -1,0 +1,31 @@
+---
+item_id: 'fce_dish_recipe_pan_cheese'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅放进厨具区、火力调到中火、不加鱼油才判成煎制；主材是光鱼鱼肉，合成奶酪属于辅料，和鱼肉一起放食材区、整块消耗；手册的写法是鱼排煎熟后趁热盖上奶酪'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:236；IngredientReader.cs:32；ManualSession.cs:317'
+  - type: 'craft'
+    text: '目标分 90，光鱼片煎制适性 +5，标准份 95 分；轻食 93、大份 97、盛宴 98，份量只在这几分里挪动'
+    source: '据 CookingScoringRules.cs:614-625；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '26 道配方里唯一只用合成奶酪做辅料的一道，调料区可以全空；空着时调味固定少盐、不要辣，补盐或辣椒不会破坏配方，补其它辅料或调料才会失配成难吃的饭'
+    source: '据 CookingRecipeRules.cs:20-39；CookingIngredientRules.cs:19-27'
+  - type: 'order'
+    text: '非初始配方，第一次做出来才写进已解锁列表，之后订单池才可能点到；料理手册里已解锁的配方在确认首选主材前只显示问号，用对一次光鱼鱼肉才揭开'
+    source: '据 CookingService.cs:181-184；CuisineProgressStore.cs:43-61；ManualSession.cs:335-340'
+  - type: 'eat'
+    text: '成品可食，详情开头是电鳗片盖热奶酪的简介，接着列主材光鱼鱼肉、特性适合熟食和煎烤、做法煎制与少盐不要辣的调味'
+    source: '据 CookingService.cs:89,110-113；CookingScoringRules.cs:709-713'
+sources:
+  - source: '料理台'
+    detail: '煎锅中火煎光鱼鱼肉，配一块合成奶酪；奶酪整块消耗，不需要任何调料，也不耗调料次数.(据 Runtime.cs:236；CookingService.cs:142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 7 行：煎制奶酪煎鱼排、主材光鱼鱼肉、辅料合成奶酪；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:7；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_dish_recipe_stew_plain'
+  - 'fce_dish_recipe_stew_mold_pudding'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 4×3 格；带 dish 附件；描述写作电鳗片，数据里的主材是光鱼鱼肉（gf_electric_eel_fillet）.(据 FishingCuisineExpansion.content.items.json:587-602；Runtime.cs:418)'
+---

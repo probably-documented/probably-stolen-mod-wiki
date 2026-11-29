@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_stew_star'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅放厨具区、中火、调料区不放鱼油才判成煎制；主材是生肉，主材类别是肉而不是鱼；繁星果糊放食材区，老抽与料酒放调料区；手册的写法是生肉用料酒略腌、煎熟后裹上果糊与老抽调成的酱汁'
+    source: '据 CookingMethodRules.cs:29-40；Runtime.cs:235；ManualSession.cs:316'
+  - type: 'craft'
+    text: '非初始配方目标分 90，生肉煎制没有适性修正，标准份正好 90 分；轻食 88、大份 92、盛宴 93；换成别的肉按生肉配方固定扣 14 分'
+    source: '据 Runtime.cs:235,1455-1463；CookingScoringRules.cs:74-87；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁；端给点星空煎肉的食客时光有高分不够，菜名与做法都要对，盐度辣度份量再逐项核'
+    source: '据 CookingService.cs:181-184；CuisineProgressStore.cs:43-61；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '老抽与料酒占两个调料位，只能再补盐或辣椒其中一样，两样都补就到四种被拒；繁星果糊必须放食材区，放调料区不当作辅料'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39；IngredientReader.cs:30-32'
+  - type: 'eat'
+    text: '描述写果糊浇在煎好的鱼排上，配方主材实际是生肉，详情的主材栏会写肉料理、特性普通食材；它不吃鱼种适性，90 分很稳，收益要靠份量和投入食材的价值'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:637-643,741'
+sources:
+  - source: '料理台'
+    detail: '煎锅中火煎一份生肉，配繁星果糊、老抽与料酒；果糊整份消耗，两瓶调料各扣 1 次使用次数，热菜抽 5 点电.(据 Runtime.cs:235；CookingService.cs:60-68,142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 6 行：煎制星空煎肉、主材生肉、辅料繁星果糊老抽料酒；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:6；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_fishing_kitchen'
+  - 'fce_dark_soy'
+  - 'fce_cooking_wine'
+  - 'fce_dish_recipe_stew_dark'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件；物品模板 150 kcal，成品实际热量按投入材料累加；名字带星空但做法是煎制、主材是生肉.(据 FishingCuisineExpansion.content.items.json:299-317；Runtime.cs:235)'
+---

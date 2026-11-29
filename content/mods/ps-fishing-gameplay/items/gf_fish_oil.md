@@ -1,0 +1,30 @@
+---
+item_id: 'gf_fish_oil'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '封装罐头的油浸配方：整鱼加 1–2 份鱼油封成油浸鱼肉，品质门槛 3、成品价值 +25%、保留 100% 重量；任何鱼都能投，沙丁鱼额外加 1 品质与 10% 价值，剑鱼、紫鱼片、无支祁、拉恩的噩梦和铁氧体水母整鱼会被扣分'
+    source: '据 TackleShop.assets.fish_processing.json:897-980; TackleShop/FishCanRecipeRules.cs:20-40'
+  - type: 'craft'
+    text: '小鱼/大鱼罐头罐装时当油浸调料：和盐、辣椒一样参与评分，同罐调料最多两种且必须同一腌法；腌法判定里鳗鱼、电鳗、鲟鱼明确归油浸，没列出的鱼种也默认按油浸计适性加分'
+    source: '据 TackleShop/FishCanRecipeRules.cs:5-16; TackleShop/FishCanBatchCore.cs:46-60'
+  - type: 'craft'
+    text: '加工台合成南丁格尔软膏：原版酒精 rubbing_alcohol×1 加鱼油×3，即时产出；也能把鱼肉糜改造成持久鱼肉糜（鱼肉糜×1 + 鱼油×1）'
+    source: '据 Fishing.Items.station.json:526-542,896-914; Fishing.Gameplay.metadata.json:1839-1865'
+  - type: 'sell'
+    text: '威利上门收鱼时把鱼油算作鱼材料，并给这件货挂 -15 的折扣特性，成交价按折扣后的价值结算'
+    source: '据 TackleShop/WillyFishBuyerRuntime.cs:27-31,265-275'
+sources:
+  - source: '威利渔具铺初始库存'
+    detail: '渔具铺第一次开张就摆 10 瓶鱼油，和盐、辣椒一起作为基础调料（据 TackleShop/Runtime.cs:44-60）'
+    probability: '首批 10 件'
+  - source: '威利终端消耗用品'
+    detail: '渔业终端的威利商店把它放在消耗用品分类；鱼油在免限购名单里，可以反复买，价格按物品价值 8 结算（据 TackleShop/WillyTerminalShopRuntime.cs:11; TackleShop/TerminalPurchaseQuota.cs:25-41; TackleShop/TerminalProductCatalog.cs:43-59）'
+related:
+  - 'gf_salted_fish'
+  - 'gf_spicy_pickled_fish'
+  - 'gf_oil_packed_fish'
+  - 'gf_fish_mince_bait'
+  - 'gf_durable_fish_mince_bait'
+notes: '价格 8，占 1×2 格，类型 HOUSEHOLD_GOOD，不能吃也不回复口渴；油浸配方对铁氧体水母整鱼扣 2 品质、价值 -30%，换成水母片则无惩罚（据 Fishing.Items.seasoning.json:66-82; TackleShop.assets.fish_processing.json:969-980）'
+---

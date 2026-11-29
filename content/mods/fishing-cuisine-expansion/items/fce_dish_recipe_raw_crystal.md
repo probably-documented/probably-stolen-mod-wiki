@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_raw_crystal'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '厨具区留空、火力无火出鱼生；主材蓝晶鱼鱼肉，调料只放酱油，鱼生同样不耗电池；手册提示鱼片要保持低温、配少许酱油'
+    source: '据 CookingMethodRules.cs:7-14；Runtime.cs:249；CookingService.cs:60-68；ManualSession.cs:330'
+  - type: 'craft'
+    text: '目标分 90，蓝晶鱼片鱼生适性 +12，合计 102 被压到上限 100；轻食、盛宴都是 100，主材对就满分'
+    source: '据 CookingScoringRules.cs:523-533；CookingOutcomeCore.cs:10-22'
+  - type: 'limit'
+    text: '酱油占掉一个调料位，还剩两个，只有盐和两类辣椒能往里补；不放盐辣时是少盐、不要辣，换成别的调料或辅料就失配'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39'
+  - type: 'order'
+    text: '非初始配方，第一次做出才解锁；评分恒满，订单的最低评分要求基本不扣星，但菜名或做法错了照扣两星'
+    source: '据 OrderService.cs:64-72；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写蓝晶鱼片透着冷冽光泽、少许酱油提鲜，特性低温结晶适合鱼生；这条鱼碳烤和油炸各倒扣 15 分'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:687-690,530-531'
+sources:
+  - source: '料理台'
+    detail: '无厨具无火出鱼生，蓝晶鱼鱼肉配酱油，酱油扣 1 次使用次数，不动电池.(据 Runtime.cs:249；CookingService.cs:147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 20 行：鱼生晶透鱼生、主材蓝晶鱼鱼肉、辅料酱油.(据 厨师菜谱.txt:20)'
+related:
+  - 'fce_dish_recipe_raw_plain'
+  - 'fce_dish_recipe_raw_berry'
+  - 'fce_dish_recipe_raw_dream_sail'
+  - 'fce_light_soy'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件；鱼生 +12 是蓝晶鱼最高的一档，白灼与清蒸只有 +3.(据 FishingCuisineExpansion.content.items.json:332-347；CookingScoringRules.cs:523-533)'
+---

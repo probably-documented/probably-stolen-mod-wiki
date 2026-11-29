@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_fry_oilpacked'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅放进厨具区、火候调到大火、调料区至少放一份鱼油才出油炸；主材必须是油浸成品鱼罐头（大小均可）或旧油浸鱼肉，加工鱼肉配方只认这一种身份，换盐腌或辣味罐头不成立'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:246；CookingRecipeRules.cs:20'
+  - type: 'craft'
+    text: '鱼油与白醋都是必需辅料，其中鱼油同时满足油炸的用油条件，一瓶顶两用；目标分 90，油浸鱼肉油炸适性 +3，标准份 93 分'
+    source: '据 Runtime.cs:246；CookingScoringRules.cs:630-631；CookingOutcomeCore.cs:10-21'
+  - type: 'order'
+    text: '非初始配方，做过一次才算解锁，订单池随后才可能点它；端菜时菜名与做法两项都要对上，错一项各扣两星，其余按盐辣、份量和食材价值扣'
+    source: '据 OrderService.cs:66-72,435；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '鱼油和白醋已经占掉两个调料位，还剩一个可以补盐或辣椒；再补别的瓶装调料会让配方失效'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:24-33'
+  - type: 'eat'
+    text: '成品可食，简介写的是油浸罐头回锅炸脆的口感；实际热量按所用鱼肉和调料的千卡累加，不是模板里的 150'
+    source: '据 CookingService.cs:84,102；CookingIngredientRules.cs:42-51'
+sources:
+  - source: '料理台'
+    detail: '煎锅大火油炸油浸鱼肉，配鱼油和白醋；罐头或鱼肉整份消耗，两样辅料按整件或按次扣.(据 Runtime.cs:246；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里主材写的是油浸成品鱼罐头（大小均可）或旧油浸鱼肉，辅料鱼油、白醋，没有别的可选.(据 厨师菜谱.txt:17；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_vinegar'
+  - 'fce_dish_recipe_fry_plain'
+  - 'fce_dish_recipe_grill_salted'
+  - 'fce_dish_recipe_grill_spicy'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件，罐头大小不影响配方，只影响份量与食材价值.(据 FishingCuisineExpansion.content.items.json:468-484；CookingOutcomeCore.cs:9-22)'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'gf_horned_swordfish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：12 信用点/公斤；体重 4–15 公斤，单条 48–180 信用点，品质等级再按 1/1.1/1.25/1.5/2.0 倍重估'
+    source: '据 Fishing.Fish.fish.json:320-339; TackleShop/FishingQualityRuntime.cs:31; TackleShop.Mod.Items.Fish/FishPrices.cs:168-192'
+  - type: 'process'
+    text: '切片时各尺寸鱼肉都归并成同一件紫色鱼片，剑鱼片与剑鱼鱼杂的食用热量按原值 ×2 结算；体重满 9500 克还会额外切出 1 个剑鱼吻突，4–9.5 公斤不出'
+    source: '据 Fishing.Fish.products.json:7,37-42; TackleShop.Mod.Items.Fish/FishCuts.cs:39-70; TackleShop/NativeFishMaterialRuntime.cs:135-190; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62'
+  - type: 'process'
+    text: '整鱼可进辣味罐装；风干架按 70% 重量保留、15 信用点/公斤计价；也能投进鱼杂粉碎机（配电池）产出强化粉'
+    source: '据 TackleShop/FishCanRecipeRules.cs:47-49; Fishing.Items.can-species.json:354; TackleShop/NativeFishDryingRuntime.cs:31-53; Fishing.Items.powder.json:34'
+  - type: 'story'
+    text: '威利修旧渔网的委托要 1 个剑鱼吻突，交付后剧情推进到第 3 阶段，他随后会上新货'
+    source: '据 TackleShop/StoryRuntime.cs:41,200-208,1636-1657'
+sources:
+  - source: '极光海域远洋钓鱼（稀有鱼、巨大阴影鱼点）'
+    detail: '独角剑鱼归在稀有鱼集合，深水鱼群把稀有鱼权重再 ×2，连钓第 5 条时池里只留稀有鱼；钓到巨大阴影鱼点时鱼池只抽独角剑鱼、光鱼、赤尾鱼（鱼王解锁后再补金鱼与蓝晶鱼）。鱼肉糜鱼饵对它有 +8 吸引力，强效版 +24（据 TackleShop/TidalExpeditionRuntime.cs:4377-4383,9005-9023,12628-12640,12660-12690; TackleShop/FishingBaitRuntime.cs:248）'
+    probability: '稀有鱼随连钓倍率 1.0→3.0，深水鱼群再 ×2（据 TackleShop/TidalExpeditionRuntime.cs:4392,12670-12686）'
+  - source: '简易钓鱼（随身鱼竿拾荒）'
+    detail: '独角剑鱼同时进单日与双日鱼池，任何一天都可能上；双钩钓鱼竿权重 6（池和 348），碳纤维钓鱼竿与渔网权重 12（池和 332），每轮上鱼率固定 50%（据 TackleShop/SimpleFishingRuntime.cs:17-19,384-389; Fishing.Gameplay.metadata.json:274-277,446-449,621-624）'
+  - source: '循环水养殖'
+    detail: '受精卵孵成鱼苗后可养到成体；该鱼种养殖配置的上限是 10000 克，成体阶段门槛 4000 克（据 TackleShop/NativeFishFarmCore.cs:23; Fishing.Fish.profiles.json:592-640）'
+related:
+  - 'gf_horned_swordfish_fry'
+  - 'gf_horned_swordfish_roe'
+  - 'gf_purple_fillet'
+  - 'gf_swordfish_rostrum'
+  - 'gf_powder_tide'
+notes: '价格按重量 12/公斤，体重 4–15 公斤；鱼种定义占 12×2 格，数据里的占格取自鱼苗贴图 6×1；可入缸暂养、非机械鱼；养殖上限 10000 克（据 Fishing.Fish.fish.json:320-339; Fishing.Fish.sprites.json:343-347; TackleShop/NativeFishFarmCore.cs:23）'
+---

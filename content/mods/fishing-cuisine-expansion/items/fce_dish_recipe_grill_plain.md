@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_grill_plain'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架中火或大火，沙丁鱼配酱油和料酒；沙丁鱼属于允许同种多尾合做的主材，一次串几尾都行，整批一起下锅烤'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:240；CookingSelectionRules.cs:15-27；Runtime.cs:544-551'
+  - type: 'craft'
+    text: '初始配方，目标分 80，沙丁鱼碳烤适性 +5，标准份 85 分；多串几尾把整批重量推过 500 克就升大份再 +2，过 1500 克升盛宴 +3'
+    source: '据 CookingScoringRules.cs:430-441；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '三个初始配方之一，开局就在订单池里；串得多食材价值跟着涨，订单报酬按食材价值×(1＋评分/100)×食客倍率×星级倍率算，场面越大越划算'
+    source: '据 OrderService.cs:66-72,439-446；OrderRules.cs:42-45'
+  - type: 'limit'
+    text: '不放盐和辣椒时是少盐、不要辣；酱油和料酒各占一个调料位，还剩一个位子可以补盐，补别的调料会破坏配方'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:24-33'
+  - type: 'eat'
+    text: '成品可食，详情把多尾沙丁鱼写成主材×尾数，特性一栏标的是油脂丰富、适合烤炸'
+    source: '据 CookingService.cs:85,89-90,110；CookingScoringRules.cs:719-722'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤沙丁鱼，配酱油和料酒；沙丁鱼整批消耗，两瓶调料各扣 1 次使用次数.(据 Runtime.cs:240；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里是碳烤把把鱼、主材沙丁鱼、辅料酱油与料酒，没有别的变化.(据 厨师菜谱.txt:11；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_light_soy'
+  - 'fce_cooking_wine'
+  - 'fce_dish_recipe_grill_hot'
+  - 'fce_dish_recipe_grill_sugar'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件，多尾同种沙丁鱼按一份菜结算，尾数只放大份量和食材价值.(据 FishingCuisineExpansion.content.items.json:536-552；CookingService.cs:85-90)'
+---

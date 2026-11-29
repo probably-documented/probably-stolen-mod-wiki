@@ -1,0 +1,33 @@
+---
+item_id: 'fce_dish_recipe_stew_dark'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅小火炖煮，主材是独角剑鱼整鱼；老抽、料酒、糖三瓶都要，正好占满三个调料位，调料区再放任何第四种都会超上限；手册的写法是老抽上色、料酒去腥、少许糖提味'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:233；CookingSelectionRules.cs:17-22；ManualSession.cs:314'
+  - type: 'craft'
+    text: '非初始配方目标分 90；独角剑鱼炖煮适性 +3，标准份 93 分，轻食 91、大份 95、盛宴 96'
+    source: '据 Runtime.cs:233,1455-1463；CookingScoringRules.cs:489-499；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '非初始配方，第一次做出来才写进已解锁列表，之后才可能被订单点到；用独角剑鱼做一次才确认首选主材，认定前手册里首选主材显示问号'
+    source: '据 CookingService.cs:181-184；CuisineProgressStore.cs:43-77；ManualSession.cs:337-340'
+  - type: 'limit'
+    text: '老抽、料酒、糖已经占满调料位，盐和辣椒都加不进去；调味固定少盐、不要辣，遇到要正常盐或多盐的订单只能扣星且无法补救；老抽本身也不计入盐度'
+    source: '据 CookingIngredientRules.cs:19-27；CookingSelectionRules.cs:17-22；OrderRules.cs:89-135'
+  - type: 'eat'
+    text: '详情开头写深色浓汁裹住独角剑鱼、咸香里藏一点微甜，主材独角剑鱼肉厚、适合炖烤；它在碳烤上 +7、煎制 +6，炖煮 +3 只是中游，胜在配方和调料刚好压住怪味'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:489-499,717'
+sources:
+  - source: '料理台'
+    detail: '煮锅小火炖一条独角剑鱼，配老抽、料酒、糖；三瓶各扣 1 次使用次数，热菜抽 5 点电.(据 Runtime.cs:233；CookingService.cs:60-68,147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 4 行：炖煮仰望星空煲、主材独角剑鱼、调料老抽料酒糖；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:4；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_fishing_kitchen'
+  - 'fce_dish_recipe_stew_plain'
+  - 'fce_dark_soy'
+  - 'fce_cooking_wine'
+  - 'fce_sugar'
+notes: '价格 1（模板价）；无品类；占 3×3 格；带 dish 附件；物品模板 150 kcal，成品实际热量按投入材料累加；命中配方后 unitValue = 食材价值×0.7×(1＋评分/100)，四舍五入且至少 1.(据 FishingCuisineExpansion.content.items.json:486-504；CookingOutcomeCore.cs:22)'
+---

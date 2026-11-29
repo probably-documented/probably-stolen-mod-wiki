@@ -1,0 +1,31 @@
+---
+item_id: 'fce_dish_recipe_grill_salted'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架中火或大火即可，主材放盐腌成品鱼罐头（大小均可）或旧腌制鱼肉；配方没有必需辅料，只放主材就能成立'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:243'
+  - type: 'craft'
+    text: '目标分 90，盐渍鱼碳烤适性 +4，标准份 94 分；加工鱼肉配方只认盐腌这一种身份，换成辣味或油浸罐头会落到别的配方或难吃的饭'
+    source: '据 CookingScoringRules.cs:626-627；CookingRecipeRules.cs:20；CookingOutcomeCore.cs:10-21'
+  - type: 'limit'
+    text: '鱼肉本身腌过，但调味档位只看另外放进去的盐：不放盐依旧显示少盐，要正常盐或多盐得另加盐，加了也不影响本配方成立'
+    source: '据 CookingIngredientRules.cs:19-22,67-80；CookingRecipeRules.cs:24-33'
+  - type: 'order'
+    text: '非初始配方，第一次做出来才解锁；交付时菜名与做法都要对上，少放调料反而在这里不吃亏，盐度按订单另行比较'
+    source: '据 OrderService.cs:66-72,435；CuisineProgressStore.cs:43-59'
+  - type: 'eat'
+    text: '是食物，简介写的是盐腌鱼肉上炭火、边缘焦脆；物品数据里的 150 千卡只是模板值，实际热量按鱼肉累加'
+    source: '据 CookingService.cs:84,102；CookingOutcomeCore.cs:22'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤整份盐腌鱼罐头或腌制鱼肉，不需要辅料；主材整份消耗，点制作即出这道菜.(据 Runtime.cs:243；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里主材写成盐腌成品鱼罐头（大小均可）或旧腌制鱼肉，辅料栏是破折号.(据 厨师菜谱.txt:14；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_dish_recipe_grill_spicy'
+  - 'fce_dish_recipe_fry_oilpacked'
+  - 'fce_dish_recipe_grill_plain'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件，罐头大小只改变份量与食材价值，不影响配方.(据 FishingCuisineExpansion.content.items.json:434-450；CookingOutcomeCore.cs:9-22)'
+---

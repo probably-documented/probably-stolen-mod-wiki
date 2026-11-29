@@ -1,0 +1,30 @@
+---
+item_id: 'gf_goldfish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：100 信用点/公斤；体重 150–450 克，单条约 15–45 信用点，品质等级还会按 1/1.1/1.25/1.5/2.0 倍重估'
+    source: '据 Fishing.Fish.fish.json:801-841; TackleShop.Mod.Items.Fish/FishPrices.cs:168-192'
+  - type: 'process'
+    text: '整鱼可进罐装配方；鱼种不在盐渍与辣味名单里，按默认油浸适性计分。风干架晒后保留 80% 重量，干重按 110 信用点/公斤计价；整鱼也能投进鱼杂粉碎机（配电池），次日产出镇静粉'
+    source: '据 TackleShop/FishCanRecipeRules.cs:22-58; TackleShop/NativeFishDryingRuntime.cs:31-53; Fishing.Items.powder.json:8-40; TackleShop.Mod.Items.Fish/FishCuts.cs:39-70'
+  - type: 'story'
+    text: '钓鱼图鉴「全部普通鱼」挑战的条件之一：集齐所有普通鱼（黄金鱼、蓝晶鱼、捕食鱼与机械鱼不计）后，所有鱼饵最大耐久永久 +5'
+    source: '据 TackleShop/FishingProgressRuntime.cs:124-141'
+  - type: 'process'
+    text: '剖鱼时各尺寸鱼肉都归并成同一件流金鱼片，分别按 tiny/small/normal/large 记热量；金鱼没有额外副产品'
+    source: '据 TackleShop.Mod.Items.Fish/FishCuts.cs:39-70,96-146; Fishing.Fish.fish.json:801-841'
+sources:
+  - source: '林冠海域出海（低压鱼群）'
+    detail: '林冠情报（威利处 2000 信用点）解锁后可在行星选择页前往林冠；鱼群节点压力低于 50 时，区域 1/2/4 与外围区域的金鱼权重分别是 25/10/30/30，与同区其它鱼按权重抽取（据 TackleShop/TidalExpeditionRuntime.cs:4415,13090-13133; TackleShop/WillyServiceCatalog.cs:14-15）'
+  - source: '随身钓鱼（简易钓鱼特性）'
+    detail: '金鱼属林冠额外鱼，只在林冠解锁后补进随身拾荒池，且只出现在单日（奇数日）池；简易竿、双钩竿、碳纤维竿与渔网的目标表里基础权重都是 10，最终权重按稀有度系数 20 与同池其它额外鱼重分配（据 TackleShop/SimpleFishingRuntime.cs:17-25,397-449; Fishing.Gameplay.metadata.json:168,340,520,695）'
+  - source: '循环水养殖'
+    detail: '成体金鱼放进养殖设施后繁殖，受精卵孵成鱼苗再养大；该鱼种养殖体重上限 18000 克，老年 36 日（据 TackleShop/NativeFishFarmRuntime.cs:104-165; Fishing.Fish.profiles.json:1123-1161）'
+related:
+  - 'gf_goldfish_fillet'
+  - 'gf_goldfish_roe'
+  - 'gf_goldfish_fry'
+  - 'gf_powder_nightmare'
+notes: '价格按重量 100/公斤，体重 150–450 克；鱼种定义占 2×2 格，数据里的占格取自鱼苗贴图 1×1；可入缸暂养、非机械鱼；养殖上限 18000 克（据 Fishing.Fish.fish.json:801-841; Fishing.Fish.sprites.json:336-340; TackleShop/NativeFishFarmCore.cs:32）'
+---

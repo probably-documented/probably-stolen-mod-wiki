@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_stew_plain'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅放进厨具区、小火慢炖，调料区只放料酒、不放鱼油；主材是光鱼整鱼，这条配方没有辅料，料酒是唯一必需调料；手册的写法是清汤里加料酒去腥，慢炖到鱼肉软嫩'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:232；ManualSession.cs:313'
+  - type: 'craft'
+    text: '初始配方目标分 80，光鱼炖煮适性 +5，标准份 85 分；轻食 83、大份 87、盛宴 88；光鱼只能单条下锅，不能像小黄鱼那样多条合做'
+    source: '据 Runtime.cs:232,1455-1463；CookingScoringRules.cs:465-475；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '六个初始配方之一，没解锁也始终留在订单池；端给点清炖鱼汤的食客时菜名要对上，盐度、辣度、份量、食材价值与最低评分再逐项扣星'
+    source: '据 OrderService.cs:66-72；CuisineProgressStore.cs:43-49；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '默认少盐、不要辣；料酒之外补普通盐和辣椒还能凑满三种调料，但补酱油、白醋、糖、鱼油里的任意一种都会让配方失配，直接变成难吃的饭'
+    source: '据 CookingRecipeRules.cs:20-39；CookingSelectionRules.cs:17-22；CookingIngredientRules.cs:19-27'
+  - type: 'eat'
+    text: '详情开头写鱼肉久炖不散、汤色不浑，主材光鱼，特性适合熟食和煎烤，做法炖煮；它在清蒸上只有 -5、鱼生 -10，炖煮是最稳的一档'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:465-475,713'
+sources:
+  - source: '料理台'
+    detail: '煮锅小火慢炖一条光鱼，只配料酒；料酒扣 1 次使用次数，热菜抽 5 点电.(据 Runtime.cs:232；CookingService.cs:60-68,147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 3 行：炖煮清炖鱼汤、主材光鱼、调料料酒；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:3；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_fishing_kitchen'
+  - 'fce_dish_recipe_stew_dark'
+  - 'fce_dish_recipe_boil_clear'
+  - 'fce_cooking_wine'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件；物品模板 150 kcal，成品实际热量按投入材料累加；命中配方后 unitValue = 食材价值×0.7×(1＋评分/100)，四舍五入且至少 1.(据 FishingCuisineExpansion.content.items.json:384-402；CookingOutcomeCore.cs:22)'
+---

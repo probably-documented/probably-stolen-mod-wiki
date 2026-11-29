@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_raw_berry'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '鱼生不用厨具也不用火：厨具区留空、火力设成无火；主材黄金鱼鱼肉，荧光莓放食材区当辅料，调料区可以全空；手册的写法是金色鱼片和荧光莓拼盘'
+    source: '据 CookingMethodRules.cs:7-14；Runtime.cs:248；Runtime.cs:1002；ManualSession.cs:329'
+  - type: 'craft'
+    text: '目标分 90，黄金鱼片鱼生适性 +8，标准份 98；轻食 96、大份与盛宴 100；同一条鱼的清蒸适性 +7，鱼生只高 1 分'
+    source: '据 CookingScoringRules.cs:513-522；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '配方只认荧光莓一样辅料，它不占调料位；多放酱油、白醋之类的调料会失配成难吃的饭，不放盐辣时是少盐、不要辣'
+    source: '据 CookingRecipeRules.cs:20-39；CookingIngredientRules.cs:19-27'
+  - type: 'order'
+    text: '非初始配方，做过一次才进订单池；鱼生不消耗电池、出餐快，但订单仍按菜名、做法、盐辣、份量、食材价值评星'
+    source: '据 CookingService.cs:60-68；OrderService.cs:64-72；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写金色鱼片与荧光莓同盘、卖相抢眼，主材黄金鱼鱼肉，特性珍贵细嫩、宜清蒸或鱼生'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:691-694'
+sources:
+  - source: '料理台'
+    detail: '厨具区留空、火力无火直接出鱼生，黄金鱼鱼肉配荧光莓，两样都整份消耗，不动电池.(据 Runtime.cs:248；CookingMethodRules.cs:7-14；CookingService.cs:60-68)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 19 行：鱼生莓光鱼生、主材黄金鱼鱼肉、辅料荧光莓.(据 厨师菜谱.txt:19)'
+related:
+  - 'fce_dish_recipe_raw_crystal'
+  - 'fce_dish_recipe_raw_plain'
+  - 'fce_dish_recipe_raw_dream_sail'
+  - 'fce_dish_recipe_steam_berry'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件；四条鱼生配方里只有它用荧光莓，评分靠黄金鱼片的 +8 适性.(据 FishingCuisineExpansion.content.items.json:366-381；Runtime.cs:248)'
+---
