@@ -2827,7 +2827,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/probably_snow_king/handnote.png",
       "categories": [],
       "tags": [],
       "description": "来自蓝星的深空冰城在招商（试着打电话给王德尔咨询吧）",
@@ -2839,7 +2839,7 @@
       "provenance": {
         "name": "declared:ProbablySnowKing/RecruitNote.cs:99",
         "price": "declared:ProbablySnowKing/RecruitNote.cs:106",
-        "icon": "vanilla-sprite:handnote",
+        "icon": "declared:ProbablySnowKing/RecruitNote.cs:undefined (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
         "description": "declared:ProbablySnowKing/RecruitNote.cs:100",
         "flavor": "declared:ProbablySnowKing/RecruitNote.cs:102",
         "usage": "待补充",
@@ -3021,7 +3021,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/probably_snow_king/handnote.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -3033,7 +3033,7 @@
       "provenance": {
         "name": "declared:ProbablySnowKing/DeliveryOrderDirectoryPatch.cs:14 + ProbablySnowKing/DeliveryOrder.cs:142-146,537",
         "price": "declared:ProbablySnowKing/DeliveryOrder.cs:66,518",
-        "icon": "vanilla-sprite:handnote",
+        "icon": "declared:ProbablySnowKing/DeliveryOrder.cs:440 (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -3048,7 +3048,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/probably_snow_king/handnote.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -3060,7 +3060,7 @@
       "provenance": {
         "name": "declared:ProbablySnowKing/DeliveryOrderDirectoryPatch.cs:15 + ProbablySnowKing/DeliveryOrder.cs:142-146,537",
         "price": "declared:ProbablySnowKing/DeliveryOrder.cs:66,518",
-        "icon": "vanilla-sprite:handnote",
+        "icon": "declared:ProbablySnowKing/DeliveryOrder.cs:440 (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
         "usage": "待补充",
         "sources": "待补充"
       }

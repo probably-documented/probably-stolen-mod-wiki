@@ -51,7 +51,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/bottle5.png",
       "categories": [
         "SUBSTANCE",
         "ALCOHOL",
@@ -67,7 +67,7 @@
       "provenance": {
         "name": "declared:zh.csv:42 (blended_wine_name) + 原版 item_wine_bloomberry_name (荧光莓果酿) + BlendedWine.cs:246 (默认标为勾兑; 设置里打开「默认标为纯酿」时显示原版酒名)",
         "price": "declared:BlendedWine.cs:244",
-        "icon": "vanilla-sprite:Items/items_winemaking/bottle5",
+        "icon": "declared:BlendedWine.cs:259 (默认标签为勾兑, 品质 5 档 → 原版 bottle5)",
         "description": "declared:zh.csv:43 (blended_wine_desc) + BlendedWine.cs:247 (默认标为勾兑时用 blended_wine_desc)",
         "categories": "declared:BlendedWine.cs:252,253,256",
         "usage": "待补充",
@@ -395,7 +395,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/water_tablet_container.png",
       "categories": [
         "HOUSEHOLD_GOOD"
       ],
@@ -409,7 +409,7 @@
       "provenance": {
         "name": "declared:zh.csv:448 (chlorine_tablets_name) + ChlorineTablets.cs:54",
         "price": "declared:ChlorineTablets.cs:56",
-        "icon": "vanilla-sprite:Items/items_amenities/water_tablet_container",
+        "icon": "declared:ChlorineTablets.cs:53 (原版净水片盒)",
         "description": "declared:zh.csv:449 (chlorine_tablets_desc) + ChlorineTablets.cs:55",
         "categories": "declared:ChlorineTablets.cs:57",
         "usage": "待补充",
@@ -1398,7 +1398,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/book2.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1412,7 +1412,7 @@
       "provenance": {
         "name": "declared:zh.csv:81 (guide_book_name) + GuideBook.cs:2271",
         "price": "declared:GuideBook.cs:2279",
-        "icon": "vanilla-sprite:Items/items_misc/book2",
+        "icon": "declared:GuideBook.cs:2273 (原版 book2)",
         "description": "declared:zh.csv:82 (guide_book_desc) + GuideBook.cs:2272",
         "categories": "declared:GuideBook.cs:2275",
         "usage": "待补充",
@@ -1429,7 +1429,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1443,7 +1443,7 @@
       "provenance": {
         "name": "declared:zh.csv:5 (formula_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1459,7 +1459,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1473,7 +1473,7 @@
       "provenance": {
         "name": "declared:zh.csv:18 (ore_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1489,7 +1489,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1503,7 +1503,7 @@
       "provenance": {
         "name": "declared:zh.csv:50 (making_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1519,7 +1519,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1533,7 +1533,7 @@
       "provenance": {
         "name": "declared:zh.csv:57 (selling_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1549,7 +1549,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1563,7 +1563,7 @@
       "provenance": {
         "name": "declared:zh.csv:109 (nc_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1579,7 +1579,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1593,7 +1593,7 @@
       "provenance": {
         "name": "declared:zh.csv:144 (beer_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1609,7 +1609,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1623,7 +1623,7 @@
       "provenance": {
         "name": "declared:zh.csv:153 (beer_table_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1639,7 +1639,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1653,7 +1653,7 @@
       "provenance": {
         "name": "declared:zh.csv:190 (crackine_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1669,7 +1669,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1683,7 +1683,7 @@
       "provenance": {
         "name": "declared:zh.csv:270 (lantern_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1699,7 +1699,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1713,7 +1713,7 @@
       "provenance": {
         "name": "declared:zh.csv:260 (electrolysis_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1729,7 +1729,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1743,7 +1743,7 @@
       "provenance": {
         "name": "declared:zh.csv:427 (antibiotic_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1759,7 +1759,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/vanilla_chem_ext/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1773,7 +1773,7 @@
       "provenance": {
         "name": "declared:zh.csv:482 (explosives_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
         "usage": "待补充",
         "sources": "待补充"

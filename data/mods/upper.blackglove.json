@@ -264,7 +264,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/upper.blackglove/cassette5.png",
       "categories": [
         "ART",
         "LUXURY_ITEM"
@@ -279,7 +279,7 @@
       "provenance": {
         "name": "declared:UpperBlackGlove/Lover.cs:50 (MusicCassette 的 name 参数) + 本体 MiscItemDirectory.cs:1334 (item_cassette_prefix \"音乐磁带 - \")",
         "price": "declared:本体 MiscItemDirectory.cs:1341-1343 (MusicCassette state 0: unitValue = 150L; UpperBlackGlove/Lover.cs:50 传 state 0)",
-        "icon": "vanilla-sprite:Items/items_amenities/cassette5",
+        "icon": "declared:UpperBlackGlove/Lover.cs:50 (\"cassette5\", 本体图集 Items/items_amenities)",
         "categories": "declared:本体 MiscItemDirectory.cs:1338,1344 (SetGameItemType ART; state 0 再加 LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -516,7 +516,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/upper.blackglove/deed.png",
       "categories": [],
       "tags": [],
       "description": "一张伪造的房契。真房契跟着房东一起埋了，这一张足够让所有人相信这家店是你的。",
@@ -528,7 +528,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:1232 (bg_item_deed_name via UpperBlackGlove/DeedHandover.cs:37)",
         "price": "declared:UpperBlackGlove/DeedHandover.cs:39 (unitValue = 0L)",
-        "icon": "vanilla-sprite:Items/items_misc/deed",
+        "icon": "declared:UpperBlackGlove/DeedHandover.cs:44 (SetSpriteAndShape(\"Items/items_misc\", \"deed\"), 本体图集; Textures/Items/forged_deed.png 没有被任何注册引用)",
         "description": "declared:Localization/zh.csv:1233 (bg_item_deed_desc via UpperBlackGlove/DeedHandover.cs:38)",
         "usage": "待补充",
         "sources": "待补充"

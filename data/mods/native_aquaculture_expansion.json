@@ -723,7 +723,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/native_aquaculture_expansion/book4.png",
       "categories": [],
       "tags": [],
       "description": "介绍捕鱼、循环水养殖、海贝处理及腌制方法的实用手册。",
@@ -735,7 +735,7 @@
       "provenance": {
         "name": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:181 (AqText.T 源文, zh.csv:1)",
         "price": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:183 (PaperItemData.value = 25L)",
-        "icon": "vanilla-sprite:items_misc/book4",
+        "icon": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:182 (PaperItemData.sprite = \"items_misc/book4\", 沿用原版图集)",
         "description": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:185 (AqText.Description, zh.csv:2)",
         "usage": "待补充",
         "sources": "待补充"

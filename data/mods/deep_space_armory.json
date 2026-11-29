@@ -3716,7 +3716,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/deep_space_armory/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3730,7 +3730,7 @@
       "provenance": {
         "name": "declared:Gunworks/AgentStory.cs:169",
         "price": "declared:Gunworks/AgentStory.cs:171",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:Gunworks/AgentStory.cs:168",
         "description": "declared:Gunworks/AgentStory.cs:170",
         "categories": "declared:Gunworks/AgentStory.cs:174",
         "usage": "待补充",
@@ -3747,7 +3747,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/deep_space_armory/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3761,7 +3761,7 @@
       "provenance": {
         "name": "declared:Gunworks/MetrologyCard.cs:19",
         "price": "declared:Gunworks/MetrologyCard.cs:22",
-        "icon": "vanilla-sprite:Items/items_misc/handnote",
+        "icon": "declared:Gunworks/MetrologyCard.cs:18",
         "description": "declared:Gunworks/MetrologyCard.cs:20",
         "flavor": "declared:Gunworks/MetrologyCard.cs:21",
         "categories": "declared:Gunworks/MetrologyCard.cs:25",
@@ -3779,7 +3779,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/deep_space_armory/simple_backpack.png",
       "categories": [],
       "tags": [],
       "description": "治安部制式勤务背包，扣具上还留着编号。中级违禁品。",
@@ -3791,7 +3791,7 @@
       "provenance": {
         "name": "declared:Gunworks/SecLoot.cs:27",
         "price": "declared:Gunworks/SecLoot.cs:25",
-        "icon": "vanilla-sprite:Items/items_backpack2/simple_backpack",
+        "icon": "declared:Gunworks/SecLoot.cs:20",
         "description": "declared:Gunworks/SecLoot.cs:28",
         "flavor": "declared:Gunworks/SecLoot.cs:29",
         "usage": "待补充",

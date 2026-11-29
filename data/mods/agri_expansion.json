@@ -2731,7 +2731,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -2745,7 +2745,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:17 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -2795,7 +2795,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -2809,7 +2809,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:18 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -2859,7 +2859,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -2873,7 +2873,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:19 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -2923,7 +2923,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -2937,7 +2937,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:20 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -2987,7 +2987,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3001,7 +3001,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:21 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3051,7 +3051,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3065,7 +3065,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:22 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3115,7 +3115,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3129,7 +3129,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:23 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3179,7 +3179,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3193,7 +3193,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:24 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3243,7 +3243,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3257,7 +3257,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:25 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3307,7 +3307,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3321,7 +3321,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:26 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3371,7 +3371,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3385,7 +3385,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:27 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3435,7 +3435,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3449,7 +3449,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:28 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3499,7 +3499,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3513,7 +3513,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:29 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3563,7 +3563,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3577,7 +3577,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:30 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3627,7 +3627,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3641,7 +3641,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:31 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3691,7 +3691,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3705,7 +3705,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:32 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3755,7 +3755,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3769,7 +3769,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:33 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3819,7 +3819,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3833,7 +3833,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:34 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3883,7 +3883,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3897,7 +3897,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:35 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -3947,7 +3947,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -3961,7 +3961,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:36 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4011,7 +4011,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4025,7 +4025,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:37 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4075,7 +4075,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4089,7 +4089,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:38 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4139,7 +4139,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4153,7 +4153,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:39 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4203,7 +4203,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4217,7 +4217,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriCookingRules.cs:40 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4267,7 +4267,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4281,7 +4281,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:16 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4331,7 +4331,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4345,7 +4345,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:17 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4395,7 +4395,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4409,7 +4409,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:18 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4459,7 +4459,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4473,7 +4473,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:19 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4523,7 +4523,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4537,7 +4537,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:20 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4587,7 +4587,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4601,7 +4601,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:21 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4651,7 +4651,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4665,7 +4665,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:22 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4715,7 +4715,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4729,7 +4729,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:23 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4779,7 +4779,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4793,7 +4793,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:24 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4843,7 +4843,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4857,7 +4857,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:25 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4907,7 +4907,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4921,7 +4921,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:26 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -4971,7 +4971,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -4985,7 +4985,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:27 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5036,7 +5036,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5050,7 +5050,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:32 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5101,7 +5101,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5115,7 +5115,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriLivestockCooking.cs:33 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5166,7 +5166,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5180,7 +5180,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:14 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5231,7 +5231,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5245,7 +5245,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:15 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5296,7 +5296,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5310,7 +5310,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:16 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5361,7 +5361,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5375,7 +5375,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:17 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5426,7 +5426,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5440,7 +5440,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:18 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5493,7 +5493,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5507,7 +5507,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:19 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5558,7 +5558,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5572,7 +5572,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:20 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -5623,7 +5623,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -5637,7 +5637,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriCookingItems.cs:151",
         "price": "declared:AgriExpansion/AgriDrinkRules.cs:21 + CookingRecipe.cs:21-47 (按配料数)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriCookingItems.cs:144 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriCookingItems.cs:152",
         "categories": "declared:AgriExpansion/AgriCookingItems.cs:146",
         "usage": "待补充",
@@ -9801,7 +9801,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -9815,7 +9815,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriFarmMachine.cs:42",
         "price": "declared:AgriExpansion/AgriFarmMachine.cs:47 (0)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriFarmMachine.cs:42 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriFarmMachine.cs:46,56-58 (Manual())",
         "categories": "declared:AgriExpansion/AgriFarmMachine.cs:43",
         "usage": "待补充",
@@ -9864,7 +9864,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -9878,7 +9878,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriFoodMachine.cs:182",
         "price": "declared:AgriExpansion/AgriFoodMachine.cs:187 (0)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriFoodMachine.cs:182 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriFoodMachine.cs:186,164 (ManualText)",
         "categories": "declared:AgriExpansion/AgriFoodMachine.cs:183",
         "usage": "待补充",
@@ -9924,7 +9924,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -9938,7 +9938,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriFiberMachine.cs:222",
         "price": "declared:AgriExpansion/AgriFiberMachine.cs:227 (0)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriFiberMachine.cs:222 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriFiberMachine.cs:226,204 (ManualText)",
         "categories": "declared:AgriExpansion/AgriFiberMachine.cs:223",
         "usage": "待补充",
@@ -9987,7 +9987,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/agri_expansion/postit.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -10001,7 +10001,7 @@
       "provenance": {
         "name": "declared:AgriExpansion/AgriDelivery.cs:93",
         "price": "declared:AgriExpansion/AgriDelivery.cs:97 (0)",
-        "icon": "vanilla-sprite:Items/items_tool/postit",
+        "icon": "declared:AgriExpansion/AgriDelivery.cs:93 (Items/items_tool 的 postit)",
         "description": "declared:AgriExpansion/AgriDelivery.cs:107",
         "categories": "declared:AgriExpansion/AgriDelivery.cs:94",
         "usage": "待补充",

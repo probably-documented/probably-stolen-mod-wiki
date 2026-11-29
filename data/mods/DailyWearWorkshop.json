@@ -1652,7 +1652,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/DailyWearWorkshop/tutorial_page.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1666,7 +1666,7 @@
       "provenance": {
         "name": "declared:DailyWearKitchen/Catalog.cs:76",
         "price": "declared:DailyWearKitchen/Catalog.cs:76",
-        "icon": "vanilla-sprite:tutorial_page",
+        "icon": "declared:DailyWearKitchen/Catalog.cs:220",
         "description": "declared:DailyWearKitchen/Catalog.cs:76",
         "flavor": "declared:DailyWearKitchen/Catalog.cs:76",
         "categories": "declared:DailyWearKitchen/Catalog.cs:76",
@@ -1685,7 +1685,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/DailyWearWorkshop/tutorial_page.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -1699,7 +1699,7 @@
       "provenance": {
         "name": "declared:DailyWearKitchen/Catalog.cs:77",
         "price": "declared:DailyWearKitchen/Catalog.cs:77",
-        "icon": "vanilla-sprite:tutorial_page",
+        "icon": "declared:DailyWearKitchen/Catalog.cs:220",
         "description": "declared:DailyWearKitchen/Catalog.cs:77",
         "flavor": "declared:DailyWearKitchen/Catalog.cs:77",
         "categories": "declared:DailyWearKitchen/Catalog.cs:77",

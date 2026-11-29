@@ -21,7 +21,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/ps-fishing-gameplay/ras_empty.png",
       "categories": [],
       "tags": [],
       "description": "选择一项训练后，鱼每晚自动训练，设备外观随项目变化。可随时停止训练。",
@@ -33,7 +33,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:2370 (item.gf_fish_training_tank.name) + Fishing.Items.special-devices.json:5 (ChineseName 同值)",
         "price": "declared:Fishing.Items.special-devices.json:8 (Value -> unitValue)",
-        "icon": "vanilla-sprite:Items/items_aquaculture/ras_empty",
+        "icon": "declared:Fishing.Items.special-devices.json:12 (SetSprite(\"Items/items_aquaculture\", \"ras_empty\"), 沿用原版图集)",
         "description": "declared:Localization/zh.csv:2371 (item.gf_fish_training_tank.short)",
         "flavor": "declared:Localization/zh.csv:2369 (item.gf_fish_training_tank.flavor)",
         "usage": "待补充",
@@ -113,7 +113,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/ps-fishing-gameplay/ras_tank.png",
       "categories": [],
       "tags": [],
       "description": "容量60升的独立养殖储水箱，创建时为空。可手动装入养殖系统的水箱槽；水量不会增加滤芯的处理能力。",
@@ -125,7 +125,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:2382 (item.gf_fishery_water_tank.name) + Fishing.Items.special-devices.json:61 (ChineseName 同值)",
         "price": "declared:Fishing.Items.special-devices.json:64 (Value -> unitValue)",
-        "icon": "vanilla-sprite:Items/items_aquaculture/ras_tank",
+        "icon": "declared:Fishing.Items.special-devices.json:76 (SetSprite(\"Items/items_aquaculture\", \"ras_tank\"), 沿用原版图集)",
         "description": "declared:Localization/zh.csv:2383 (item.gf_fishery_water_tank.short)",
         "flavor": "declared:Localization/zh.csv:2381 (item.gf_fishery_water_tank.flavor)",
         "usage": "待补充",

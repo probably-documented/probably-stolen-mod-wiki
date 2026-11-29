@@ -1247,7 +1247,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1259,7 +1259,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:6)",
         "price": "declared:GunsmithExpansion/Printing.cs:42",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1302,7 +1302,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1314,7 +1314,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:9)",
         "price": "declared:GunsmithExpansion/Printing.cs:51",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1357,7 +1357,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1369,7 +1369,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:15)",
         "price": "declared:GunsmithExpansion/Printing.cs:60",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1412,7 +1412,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1424,7 +1424,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:18)",
         "price": "declared:GunsmithExpansion/Printing.cs:69",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1467,7 +1467,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1479,7 +1479,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:287)",
         "price": "declared:GunsmithExpansion/Printing.cs:78",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1522,7 +1522,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1534,7 +1534,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:176 (chip_frame_name 模板 + Localization/zh.csv:290)",
         "price": "declared:GunsmithExpansion/Printing.cs:87",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:216",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1549,7 +1549,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1561,7 +1561,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:177 (chip_gun_name 模板 + Localization/zh.csv:3)",
         "price": "declared:GunsmithExpansion/Printing.cs:104",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:238",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1576,7 +1576,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1588,7 +1588,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:177 (chip_gun_name 模板 + Localization/zh.csv:12)",
         "price": "declared:GunsmithExpansion/Printing.cs:112",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:238",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1603,7 +1603,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1615,7 +1615,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:177 (chip_gun_name 模板 + Localization/zh.csv:265)",
         "price": "declared:GunsmithExpansion/Printing.cs:120",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:238",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1630,7 +1630,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1642,7 +1642,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:177 (chip_gun_name 模板 + Localization/zh.csv:461)",
         "price": "declared:GunsmithExpansion/Printing.cs:128",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip_pistol",
+        "icon": "declared:GunsmithExpansion/Printing.cs:238",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1769,7 +1769,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1781,7 +1781,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:49)",
         "price": "declared:GunsmithExpansion/Production.cs:46",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip2",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1796,7 +1796,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1808,7 +1808,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:39)",
         "price": "declared:GunsmithExpansion/Production.cs:54",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip2",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1823,7 +1823,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1835,7 +1835,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:35)",
         "price": "declared:GunsmithExpansion/Production.cs:62",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip2",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1850,7 +1850,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1862,7 +1862,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:45)",
         "price": "declared:GunsmithExpansion/Production.cs:70",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip4",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1877,7 +1877,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1889,7 +1889,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:43)",
         "price": "declared:GunsmithExpansion/Production.cs:79",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip2",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1904,7 +1904,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1916,7 +1916,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:53)",
         "price": "declared:GunsmithExpansion/Production.cs:91",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip4",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1931,7 +1931,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -1943,7 +1943,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:200 (attachment_chip_name 模板 + Localization/zh.csv:37)",
         "price": "declared:GunsmithExpansion/Production.cs:100",
-        "icon": "vanilla-sprite:Items/items_tool/printer_chip4",
+        "icon": "declared:GunsmithExpansion/Production.cs:129",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1989,7 +1989,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/module_black_4.png",
       "categories": [
         "MODULE"
       ],
@@ -2003,7 +2003,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:205",
         "price": "declared:GunsmithExpansion/Production.cs:123",
-        "icon": "vanilla-sprite:Items/items_module/module_black_4",
+        "icon": "declared:GunsmithExpansion/Production.cs:149",
         "description": "declared:Localization/zh.csv:206",
         "categories": "declared:GunsmithExpansion/Production.cs:154 (ModuleHelper.InitModuleItem)",
         "usage": "待补充",
@@ -2113,7 +2113,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/slip.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -2127,7 +2127,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:445",
         "price": "declared:GunsmithExpansion/Commission.cs:373",
-        "icon": "vanilla-sprite:Items/items_misc/slip",
+        "icon": "declared:GunsmithExpansion/Commission.cs:369",
         "description": "declared:Localization/zh.csv:446",
         "categories": "declared:GunsmithExpansion/Commission.cs:372",
         "usage": "待补充",
@@ -2205,7 +2205,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/gunsmith_expansion/toolbox_old.png",
       "categories": [],
       "tags": [],
       "description": "只能装3D打印材料：废金属、耗材、金属锭、枪械零件。",
@@ -2217,7 +2217,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:473",
         "price": "declared:GunsmithExpansion/MaterialBin.cs:51",
-        "icon": "vanilla-sprite:Items/items_tool2/toolbox_old",
+        "icon": "declared:GunsmithExpansion/MaterialBin.cs:46",
         "description": "declared:Localization/zh.csv:474",
         "flavor": "declared:Localization/zh.csv:475",
         "usage": "待补充",

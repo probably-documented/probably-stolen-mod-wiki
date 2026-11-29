@@ -943,7 +943,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette8b.png",
       "categories": [
         "ART"
       ],
@@ -957,7 +957,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,42",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette8b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,42",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -973,7 +973,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette9b.png",
       "categories": [
         "ART"
       ],
@@ -987,7 +987,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,43",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette9b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,43",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -1003,7 +1003,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette10b.png",
       "categories": [
         "ART"
       ],
@@ -1017,7 +1017,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,44",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette10b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,44",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -1033,7 +1033,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette11b.png",
       "categories": [
         "ART"
       ],
@@ -1047,7 +1047,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,45",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette11b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,45",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -1063,7 +1063,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette12b.png",
       "categories": [
         "ART"
       ],
@@ -1077,7 +1077,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,46",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette12b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,46",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -1093,7 +1093,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/red_light_district/cassette13b.png",
       "categories": [
         "ART"
       ],
@@ -1107,7 +1107,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentCassette.cs:237,47",
         "price": "declared:RedLightDistrict/TalentCassette.cs:241",
-        "icon": "vanilla-sprite:cassette13b",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,47",
         "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
         "usage": "待补充",
         "sources": "待补充"
@@ -1439,7 +1439,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1451,7 +1451,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:162",
         "price": "declared:RedLightDistrict/TalentIntel.cs:162",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:162",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1468,7 +1468,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1480,7 +1480,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:167",
         "price": "declared:RedLightDistrict/TalentIntel.cs:167",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:167",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1497,7 +1497,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1509,7 +1509,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:172",
         "price": "declared:RedLightDistrict/TalentIntel.cs:172",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:172",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1526,7 +1526,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1538,7 +1538,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:177",
         "price": "declared:RedLightDistrict/TalentIntel.cs:177",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:177",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1555,7 +1555,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1567,7 +1567,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:182",
         "price": "declared:RedLightDistrict/TalentIntel.cs:182",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:182",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1584,7 +1584,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1596,7 +1596,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:187",
         "price": "declared:RedLightDistrict/TalentIntel.cs:187",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:187",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1613,7 +1613,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报(未知)。在红灯区灯牌双击后可踩点使用。",
@@ -1625,7 +1625,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:192",
         "price": "declared:RedLightDistrict/TalentIntel.cs:192",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:192",
         "description": "declared:RedLightDistrict/TalentIntel.cs:192",
         "usage": "待补充",
         "sources": "待补充",
@@ -1642,7 +1642,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/red_light_district/tutorial_page.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报(已调查)。在红灯区灯牌后可出手使用。",
@@ -1654,7 +1654,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:197",
         "price": "declared:RedLightDistrict/TalentIntel.cs:197",
-        "icon": "vanilla-sprite:tutorial_page",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:197",
         "description": "declared:RedLightDistrict/TalentIntel.cs:197",
         "usage": "待补充",
         "sources": "待补充",
@@ -1671,7 +1671,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1683,7 +1683,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:202",
         "price": "declared:RedLightDistrict/TalentIntel.cs:202",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:202",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1700,7 +1700,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1712,7 +1712,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:207",
         "price": "declared:RedLightDistrict/TalentIntel.cs:207",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:207",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1729,7 +1729,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1741,7 +1741,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:212",
         "price": "declared:RedLightDistrict/TalentIntel.cs:212",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:212",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1758,7 +1758,7 @@
         1,
         1
       ],
-      "icon": null,
+      "icon": "items/red_light_district/slip.png",
       "categories": [],
       "tags": [],
       "description": "红灯区人才情报。可在红灯区灯牌处使用。",
@@ -1770,7 +1770,7 @@
       "provenance": {
         "name": "declared:RedLightDistrict/TalentIntel.cs:217",
         "price": "declared:RedLightDistrict/TalentIntel.cs:217",
-        "icon": "vanilla-sprite:slip",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:217",
         "description": "declared:RedLightDistrict/TalentIntel.cs:131",
         "usage": "待补充",
         "sources": "待补充",

@@ -153,7 +153,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/fishing-cuisine-expansion/handnote.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -167,7 +167,7 @@
       "provenance": {
         "name": "declared:FishingCuisineExpansion.content.items.json:76 (ChineseName, Localization/zh.csv:405)",
         "price": "declared:FishingCuisineExpansion.content.items.json:80 (Value -> unitValue)",
-        "icon": "vanilla-sprite:handnote",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1479, 沿用原版图集 vanilla:handnote)",
         "description": "declared:FishingCuisineExpansion.content.items.json:78 (Description, Localization/zh.csv:664)",
         "flavor": "declared:FishingCuisineExpansion.content.items.json:79 (Flavor, Localization/zh.csv:665)",
         "categories": "declared:FishingCuisineExpansion.content.items.json:84 (Types 逐项 SetGameItemType)",
@@ -186,7 +186,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/fishing-cuisine-expansion/tutorial_page.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -200,7 +200,7 @@
       "provenance": {
         "name": "declared:FishingCuisineExpansion.content.items.json:94 (ChineseName, Localization/zh.csv:84)",
         "price": "declared:FishingCuisineExpansion.content.items.json:98 (Value -> unitValue)",
-        "icon": "vanilla-sprite:tutorial_page",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489, 沿用原版图集 vanilla:tutorial_page)",
         "description": "declared:FishingCuisineExpansion.content.items.json:96 (Description, Localization/zh.csv:214)",
         "flavor": "declared:FishingCuisineExpansion.content.items.json:97 (Flavor, Localization/zh.csv:425)",
         "categories": "declared:FishingCuisineExpansion.content.items.json:102 (Types 逐项 SetGameItemType)",
@@ -219,7 +219,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/fishing-cuisine-expansion/tutorial_page.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -233,7 +233,7 @@
       "provenance": {
         "name": "declared:FishingCuisineExpansion.content.items.json:112 (ChineseName, Localization/zh.csv:83)",
         "price": "declared:FishingCuisineExpansion.content.items.json:116 (Value -> unitValue)",
-        "icon": "vanilla-sprite:tutorial_page",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489, 沿用原版图集 vanilla:tutorial_page)",
         "description": "declared:FishingCuisineExpansion.content.items.json:114 (Description, Localization/zh.csv:303)",
         "flavor": "declared:FishingCuisineExpansion.content.items.json:115 (Flavor, Localization/zh.csv:367)",
         "categories": "declared:FishingCuisineExpansion.content.items.json:120 (Types 逐项 SetGameItemType)",
