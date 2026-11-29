@@ -1,0 +1,2306 @@
+{
+  "id": "xiaowo_night_auction",
+  "name": "小窝竞拍之王 / Night Auction",
+  "version": "2.1.11",
+  "author": "遗忘的小窝",
+  "prerequisites": [],
+  "description": "正式版原生夜间集装箱竞拍：四类货物、三位竞拍对手、藏品收集与电话预约采购员。无需 MelonLoader。 / Native night auctions, collectibles and specialist bookings.",
+  "itemCount": 70,
+  "items": [
+    {
+      "id": "xiaowo_auction_hemostatic_foam",
+      "aliases": [],
+      "name": "军规止血泡沫",
+      "mod": "xiaowo_night_auction",
+      "price": 1200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_hemostatic_foam.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "双击使用，按原版止血绷带的条件稳定伤势，使用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:544",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:194",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:543",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:194 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_blood_filter",
+      "aliases": [],
+      "name": "便携血液净化芯",
+      "mod": "xiaowo_night_auction",
+      "price": 2400,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_blood_filter.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "一次性便携血液净化装置的核心滤芯。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:502",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:195",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:501",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:195 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_organ_case",
+      "aliases": [],
+      "name": "冷链器官保存匣",
+      "mod": "xiaowo_night_auction",
+      "price": 4200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_organ_case.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "仍保持低温的医用器官运输保存匣。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:566",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:196",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:565",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:196 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_neural_repair",
+      "aliases": [],
+      "name": "应急神经修复剂",
+      "mod": "xiaowo_night_auction",
+      "price": 5800,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_neural_repair.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "双击使用，按原版Synaprest药剂随机解除一种成瘾；没有成瘾时不可使用，成功使用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:562",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:197",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:561",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:197 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_nano_suture",
+      "aliases": [],
+      "name": "战地纳米缝合组",
+      "mod": "xiaowo_night_auction",
+      "price": 8000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_nano_suture.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "封存在军用无菌盒中的纳米缝合组件。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:560",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:198",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:559",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:198 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_regen_core",
+      "aliases": [],
+      "name": "黑诊所再生核心",
+      "mod": "xiaowo_night_auction",
+      "price": 28000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_regen_core.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "没有登记编号的组织再生核心，来源不明。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:590",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:199",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:589",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:199 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_organ_matrix",
+      "aliases": [],
+      "name": "未登记器官打印矩阵",
+      "mod": "xiaowo_night_auction",
+      "price": 62000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_organ_matrix.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "保存着完整器官重构参数的临床打印矩阵。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:568",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:200",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:567",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:200 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_pocket_watch",
+      "aliases": [],
+      "name": "手工机械怀表",
+      "mod": "xiaowo_night_auction",
+      "price": 1500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_pocket_watch.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "由老工匠手工装配的机械怀表。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:580",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:201",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:579",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:201 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_zero_g_perfume",
+      "aliases": [],
+      "name": "零重力香水",
+      "mod": "xiaowo_night_auction",
+      "price": 2800,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_zero_g_perfume.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "只在轨道站销售的限量香水。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:620",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:202",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:619",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:202 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_crystal_wine_set",
+      "aliases": [],
+      "name": "典藏晶瓷酒具",
+      "mod": "xiaowo_night_auction",
+      "price": 4300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_crystal_wine_set.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "保存完整的旧时代晶瓷酒具。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:526",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:203",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:525",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:203 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_micro_engraving",
+      "aliases": [],
+      "name": "旧世名家微雕",
+      "mod": "xiaowo_night_auction",
+      "price": 6000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_micro_engraving.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "带有旧世名家落款的微型雕刻。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:556",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:204",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:555",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:204 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_century_vintage",
+      "aliases": [],
+      "name": "封存世纪陈酿",
+      "mod": "xiaowo_night_auction",
+      "price": 10000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_century_vintage.png",
+      "categories": [
+        "LUXURY_ITEM",
+        "ALCOHOL"
+      ],
+      "tags": [],
+      "description": "旧时代酒窖留下的完整封装，瓶签仍然清晰。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:509",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:205",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:508",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:205 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_orbital_watch",
+      "aliases": [],
+      "name": "轨道工坊天文表",
+      "mod": "xiaowo_night_auction",
+      "price": 32000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_orbital_watch.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "由轨道工坊限量制造的机械天文表。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:564",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:206",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:563",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:206 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_black_diamond",
+      "aliases": [],
+      "name": "无主权黑钻",
+      "mod": "xiaowo_night_auction",
+      "price": 68000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_black_diamond.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "没有国家印记与流通记录的巨型黑钻。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:500",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:207",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:499",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:207 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_forged_pass",
+      "aliases": [],
+      "name": "伪造通行芯片",
+      "mod": "xiaowo_night_auction",
+      "price": 1300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_forged_pass.png",
+      "categories": [
+        "ACCESS_CARD"
+      ],
+      "tags": [],
+      "description": "可开启原版钥匙卡锁箱。剩余次数：{0}/10。价值按剩余次数比例降低，次数耗尽后销毁。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:536",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:208",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:535",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:208 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_silent_bolt",
+      "aliases": [],
+      "name": "静默枪机组件",
+      "mod": "xiaowo_night_auction",
+      "price": 2700,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_silent_bolt.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "经过非法消音改造的武器枪机组件。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:602",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:209",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:601",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:209 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_cipher_ledger",
+      "aliases": [],
+      "name": "加密违禁账本",
+      "mod": "xiaowo_night_auction",
+      "price": 4500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_cipher_ledger.png",
+      "categories": [],
+      "tags": [],
+      "description": "记录地下交易渠道的加密账本。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:512",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:210",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:511",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:210 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_black_decoder",
+      "aliases": [],
+      "name": "黑市破解器",
+      "mod": "xiaowo_night_auction",
+      "price": 5900,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_black_decoder.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "可绕过多种旧式电子封锁的非法破解器。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:498",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:211",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:497",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:211 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_ghost_identity",
+      "aliases": [],
+      "name": "幽灵身份主板",
+      "mod": "xiaowo_night_auction",
+      "price": 9000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_ghost_identity.png",
+      "categories": [],
+      "tags": [],
+      "description": "一次性道具。在店铺内双击确认使用：清空当前调查进度，涉嫌犯罪金额减少50%。不能撤销已启动的执法处置，无效果时不消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:538",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:212",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:537",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:212 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_coilgun",
+      "aliases": [],
+      "name": "静默线圈枪原型",
+      "mod": "xiaowo_night_auction",
+      "price": 30000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_coilgun.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "没有量产记录的低噪声线圈武器原型。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:518",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:213",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:517",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:213 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_master_key",
+      "aliases": [],
+      "name": "军用权限母钥",
+      "mod": "xiaowo_night_auction",
+      "price": 65000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_master_key.png",
+      "categories": [],
+      "tags": [],
+      "description": "能够伪造多级军用通行凭证的核心密钥。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:554",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:214",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:553",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:214 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_bearing_set",
+      "aliases": [],
+      "name": "高密度轴承组",
+      "mod": "xiaowo_night_auction",
+      "price": 1100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_bearing_set.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "拖到受损模组或模组提取器上维修，沿用原版电子零件的条件、成功率和消耗。不用于其他设备升级。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:492",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:215",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:491",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:215 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_calibrator",
+      "aliases": [],
+      "name": "工业校准仪",
+      "mod": "xiaowo_night_auction",
+      "price": 2500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_calibrator.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "拖到已卡住的自有模组上，解除卡住状态。剩余次数：{0}/3。每次成功消耗1次，价值按剩余次数降低，耗尽后销毁。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:507",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:216",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:506",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:216 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_supercoil",
+      "aliases": [],
+      "name": "超导线圈",
+      "mod": "xiaowo_night_auction",
+      "price": 4100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_supercoil.png",
+      "categories": [
+        "MATERIAL",
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "封装完好的工业级超导线圈。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:616",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:217",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:615",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:217 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_control_core",
+      "aliases": [],
+      "name": "原型控制核心",
+      "mod": "xiaowo_night_auction",
+      "price": 5700,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_control_core.png",
+      "categories": [
+        "MODULE",
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "尚未量产的自动化设备控制核心。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:522",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:218",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:521",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:218 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_fabricator_core",
+      "aliases": [],
+      "name": "自校准制造核心",
+      "mod": "xiaowo_night_auction",
+      "price": 8500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_fabricator_core.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "可安装在原版兼容的模组槽中：品质加成15%。保留原版安装限制、磨损和拆卸规则。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:532",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:219",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:531",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:219 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_microreactor",
+      "aliases": [],
+      "name": "自修复微型反应堆",
+      "mod": "xiaowo_night_auction",
+      "price": 29000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_microreactor.png",
+      "categories": [
+        "MODULE",
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "具备有限自修复能力的密封式微型反应堆。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:558",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:220",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:557",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:220 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_zero_point",
+      "aliases": [],
+      "name": "零点稳定模块",
+      "mod": "xiaowo_night_auction",
+      "price": 64000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_zero_point.png",
+      "categories": [
+        "MODULE",
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "用于稳定极端能源实验的高精度工程模块。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:622",
+        "price": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:221",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:621",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionExclusiveCatalog.cs:221 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionExclusiveSpec.cs:21,23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_sterile_gauze",
+      "aliases": [],
+      "name": "无菌纱布包",
+      "mod": "xiaowo_night_auction",
+      "price": 120,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_sterile_gauze.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "双击使用，按原版普通绷带的条件处理伤势，使用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:612",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:8",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:611",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:8 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:8"
+      }
+    },
+    {
+      "id": "xiaowo_auction_burn_gel",
+      "aliases": [],
+      "name": "冷敷凝胶管",
+      "mod": "xiaowo_night_auction",
+      "price": 260,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_burn_gel.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "用于临床冷敷的密封凝胶管。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:505",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:9",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:504",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:9 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:9"
+      }
+    },
+    {
+      "id": "xiaowo_auction_field_dressing",
+      "aliases": [],
+      "name": "战地止血敷料",
+      "mod": "xiaowo_night_auction",
+      "price": 480,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_field_dressing.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "双击使用，按原版止血绷带的条件和效果处理伤势，使用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:534",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:10",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:533",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:10 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:10"
+      }
+    },
+    {
+      "id": "xiaowo_auction_rescue_salts",
+      "aliases": [],
+      "name": "急救醒神盐",
+      "mod": "xiaowo_night_auction",
+      "price": 750,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_rescue_salts.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "沿用原版嗅盐的恢复意识效果与使用条件；仅在原版允许的场合使用，使用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:592",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:11",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:591",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:11 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:11"
+      }
+    },
+    {
+      "id": "xiaowo_auction_diagnostic_probe",
+      "aliases": [],
+      "name": "便携诊断探针",
+      "mod": "xiaowo_night_auction",
+      "price": 1800,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_diagnostic_probe.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "用于精细检查的医疗探针，探头和接口保存完好。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:528",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:12",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:527",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:12 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:12"
+      }
+    },
+    {
+      "id": "xiaowo_auction_sterile_instruments",
+      "aliases": [],
+      "name": "无菌手术器械匣",
+      "mod": "xiaowo_night_auction",
+      "price": 2600,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_sterile_instruments.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "完整封签的长型手术器械匣。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:614",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:13",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:613",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:13 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:13"
+      }
+    },
+    {
+      "id": "xiaowo_auction_plasma_cooler",
+      "aliases": [],
+      "name": "血浆冷藏箱",
+      "mod": "xiaowo_night_auction",
+      "price": 3900,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_plasma_cooler.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "保存血浆样本的医用冷藏设备，密封层未受损。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:576",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:14",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:575",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:14 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:14"
+      }
+    },
+    {
+      "id": "xiaowo_auction_patient_monitor",
+      "aliases": [],
+      "name": "多参数监护仪",
+      "mod": "xiaowo_night_auction",
+      "price": 6200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_patient_monitor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "旧医院留下的多参数监护设备，收藏与转售价值较高。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:572",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:15",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:571",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:15 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:15"
+      }
+    },
+    {
+      "id": "xiaowo_auction_surgical_arm",
+      "aliases": [],
+      "name": "微创手术机械臂",
+      "mod": "xiaowo_night_auction",
+      "price": 16000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_surgical_arm.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "用于精密微创手术的封装机械臂。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:618",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:16",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:617",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:16 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:16"
+      }
+    },
+    {
+      "id": "xiaowo_auction_bioprint_console",
+      "aliases": [],
+      "name": "临床生物打印终端",
+      "mod": "xiaowo_night_auction",
+      "price": 52000,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_bioprint_console.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "带有授权临床数据的稀有生物打印终端。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:496",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:17",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:495",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:17 (NativeTypes(Medical, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:17"
+      }
+    },
+    {
+      "id": "xiaowo_auction_enamel_brooch",
+      "aliases": [],
+      "name": "珐琅纪念胸针",
+      "mod": "xiaowo_night_auction",
+      "price": 180,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_enamel_brooch.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "带有旧殖民地徽记的小型珐琅胸针。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:530",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:18",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:529",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:18 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:18"
+      }
+    },
+    {
+      "id": "xiaowo_auction_silver_lighter",
+      "aliases": [],
+      "name": "银壳收藏打火机",
+      "mod": "xiaowo_night_auction",
+      "price": 360,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_silver_lighter.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "银壳上刻有工坊编号的收藏打火机。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:606",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:19",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:605",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:19 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:19"
+      }
+    },
+    {
+      "id": "xiaowo_auction_silk_scarf",
+      "aliases": [],
+      "name": "轨道丝绸方巾",
+      "mod": "xiaowo_night_auction",
+      "price": 720,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_silk_scarf.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "轻薄的轨道织坊丝绸方巾。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:604",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:20",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:603",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:20 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:20"
+      }
+    },
+    {
+      "id": "xiaowo_auction_amber_reserve",
+      "aliases": [],
+      "name": "琥珀珍藏啤酒",
+      "mod": "xiaowo_night_auction",
+      "price": 980,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_amber_reserve.png",
+      "categories": [
+        "LUXURY_ITEM",
+        "ALCOHOL"
+      ],
+      "tags": [],
+      "description": "双击饮用，沿用原版红啤酒的效果与使用条件，饮用后消耗。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:490",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:21",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:489",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:21 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:21"
+      }
+    },
+    {
+      "id": "xiaowo_auction_pearl_necklace",
+      "aliases": [],
+      "name": "月港珍珠项链",
+      "mod": "xiaowo_night_auction",
+      "price": 1900,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_pearl_necklace.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "由月港珠匠配对打磨的珍珠项链。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:574",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:22",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:573",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:22 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:22"
+      }
+    },
+    {
+      "id": "xiaowo_auction_gilt_music_box",
+      "aliases": [],
+      "name": "鎏金机械音乐盒",
+      "mod": "xiaowo_night_auction",
+      "price": 3400,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_gilt_music_box.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "放入橱窗时额外增加5点店铺吸引力，取出即失效。同款不叠加，三款合计最多15点；固定加成在特性倍率后计算。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:540",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:23",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:539",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:23 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:23"
+      }
+    },
+    {
+      "id": "xiaowo_auction_colony_painting",
+      "aliases": [],
+      "name": "殖民时代风景画",
+      "mod": "xiaowo_night_auction",
+      "price": 5800,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_colony_painting.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "放入橱窗时额外增加3点店铺吸引力，取出即失效。同款不叠加，三款合计最多15点；固定加成在特性倍率后计算。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:520",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:24",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:519",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:24 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:24"
+      }
+    },
+    {
+      "id": "xiaowo_auction_herald_signet",
+      "aliases": [],
+      "name": "纹章蓝宝石印戒",
+      "mod": "xiaowo_night_auction",
+      "price": 12000,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_herald_signet.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "嵌有蓝宝石的贵族纹章印戒。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:546",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:25",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:545",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:25 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:25"
+      }
+    },
+    {
+      "id": "xiaowo_auction_platinum_trophy",
+      "aliases": [],
+      "name": "星际赛事白金奖杯",
+      "mod": "xiaowo_night_auction",
+      "price": 24000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_platinum_trophy.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "放入橱窗时额外增加8点店铺吸引力，取出即失效。同款不叠加，三款合计最多15点；固定加成在特性倍率后计算。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:578",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:26",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:577",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:26 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:26"
+      }
+    },
+    {
+      "id": "xiaowo_auction_imperial_diadem",
+      "aliases": [],
+      "name": "旧帝国星辉冠冕",
+      "mod": "xiaowo_night_auction",
+      "price": 56000,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_imperial_diadem.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "镶嵌多颗宝石的旧帝国礼仪冠冕。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:550",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:27",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:549",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:27 (NativeTypes(Luxury, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:27"
+      }
+    },
+    {
+      "id": "xiaowo_auction_spoof_entry_strip",
+      "aliases": [],
+      "name": "伪造门禁编码条",
+      "mod": "xiaowo_night_auction",
+      "price": 220,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_spoof_entry_strip.png",
+      "categories": [],
+      "tags": [],
+      "description": "已失效的伪造门禁编码条，地下收购商仍愿意回收。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:610",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:28",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:609",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:28 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:28"
+      }
+    },
+    {
+      "id": "xiaowo_auction_cloned_service_card",
+      "aliases": [],
+      "name": "克隆服务钥匙卡",
+      "mod": "xiaowo_night_auction",
+      "price": 650,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_cloned_service_card.png",
+      "categories": [
+        "ACCESS_CARD"
+      ],
+      "tags": [],
+      "description": "沿用原版服务钥匙卡的锁箱规则，对需要服务权限的锁箱使用后消耗一张。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:516",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:29",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:515",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:29 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:29"
+      }
+    },
+    {
+      "id": "xiaowo_auction_sealed_illegal_ammo",
+      "aliases": [],
+      "name": "封签违禁弹药样本",
+      "mod": "xiaowo_night_auction",
+      "price": 1050,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_sealed_illegal_ammo.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "查封编号被抹去的弹药样本，作为违禁货物转售。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:596",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:30",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:595",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:30 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:30"
+      }
+    },
+    {
+      "id": "xiaowo_auction_signal_jammer",
+      "aliases": [],
+      "name": "便携信号屏蔽器",
+      "mod": "xiaowo_night_auction",
+      "price": 2100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_signal_jammer.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "来源不明的信号屏蔽设备，属于受管制货物。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:600",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:31",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:599",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:31 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:31"
+      }
+    },
+    {
+      "id": "xiaowo_auction_clone_electrode",
+      "aliases": [],
+      "name": "非法克隆电极组",
+      "mod": "xiaowo_night_auction",
+      "price": 3300,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_clone_electrode.png",
+      "categories": [],
+      "tags": [],
+      "description": "地下实验室流出的精密电极组件。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:514",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:32",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:513",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:32 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:32"
+      }
+    },
+    {
+      "id": "xiaowo_auction_outlaw_suppressor",
+      "aliases": [],
+      "name": "无登记消音组件",
+      "mod": "xiaowo_night_auction",
+      "price": 4800,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_outlaw_suppressor.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "没有制造编号的受管制枪械组件。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:570",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:33",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:569",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:33 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:33"
+      }
+    },
+    {
+      "id": "xiaowo_auction_smuggling_route_drive",
+      "aliases": [],
+      "name": "走私航线数据盘",
+      "mod": "xiaowo_night_auction",
+      "price": 6800,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_smuggling_route_drive.png",
+      "categories": [],
+      "tags": [],
+      "description": "存有私运航线记录的加密数据盘。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:608",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:34",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:607",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:34 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:34"
+      }
+    },
+    {
+      "id": "xiaowo_auction_record_scrambler",
+      "aliases": [],
+      "name": "查封记录扰码器",
+      "mod": "xiaowo_night_auction",
+      "price": 14000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_record_scrambler.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "地下渠道交易的受管制记录设备，收藏价值取决于完整封装。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:588",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:35",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:587",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:35 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:35"
+      }
+    },
+    {
+      "id": "xiaowo_auction_biometric_spoofer",
+      "aliases": [],
+      "name": "生物签名伪造终端",
+      "mod": "xiaowo_night_auction",
+      "price": 27000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_biometric_spoofer.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "被禁止流通的生物识别研究终端。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:494",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:36",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:493",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:36 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:36"
+      }
+    },
+    {
+      "id": "xiaowo_auction_root_access_lattice",
+      "aliases": [],
+      "name": "黑市根权限矩阵",
+      "mod": "xiaowo_night_auction",
+      "price": 54000,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_root_access_lattice.png",
+      "categories": [],
+      "tags": [],
+      "description": "完整封装的军事权限研究矩阵，黑市藏家争相收购。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:594",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:37",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:593",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:37 (NativeTypes(Contraband, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:37"
+      }
+    },
+    {
+      "id": "xiaowo_auction_ceramic_fuse",
+      "aliases": [],
+      "name": "陶瓷保险芯",
+      "mod": "xiaowo_night_auction",
+      "price": 80,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_ceramic_fuse.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "拖到受损模组或模组提取器上维修，沿用原版电子零件的条件、成功率和消耗。不用于其他设备升级。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:510",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:38",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:XIAOWONightAuction/AuctionItemLinkRules.cs:115",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:38 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:38"
+      }
+    },
+    {
+      "id": "xiaowo_auction_braided_cable",
+      "aliases": [],
+      "name": "屏蔽编织线束",
+      "mod": "xiaowo_night_auction",
+      "price": 190,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_braided_cable.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "拖到受损模组或模组提取器上维修，沿用原版电子零件的条件、成功率和消耗。不用于其他设备升级。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:503",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:39",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:XIAOWONightAuction/AuctionItemLinkRules.cs:115",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:39 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:39"
+      }
+    },
+    {
+      "id": "xiaowo_auction_coolant_cartridge",
+      "aliases": [],
+      "name": "密封冷却液筒",
+      "mod": "xiaowo_night_auction",
+      "price": 420,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_coolant_cartridge.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "仍保持密封的工业冷却液筒。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:524",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:40",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:523",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:40 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:40"
+      }
+    },
+    {
+      "id": "xiaowo_auction_hydraulic_coupling",
+      "aliases": [],
+      "name": "高压液压接头",
+      "mod": "xiaowo_night_auction",
+      "price": 800,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_hydraulic_coupling.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "适用于高压管线的金属液压接头。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:548",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:41",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:547",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:41 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:41"
+      }
+    },
+    {
+      "id": "xiaowo_auction_precision_gears",
+      "aliases": [],
+      "name": "精密减速齿轮组",
+      "mod": "xiaowo_night_auction",
+      "price": 1600,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_precision_gears.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "成套出售的精密减速齿轮。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:582",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:42",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:581",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:42 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:42"
+      }
+    },
+    {
+      "id": "xiaowo_auction_induction_sensor",
+      "aliases": [],
+      "name": "工业感应探头",
+      "mod": "xiaowo_night_auction",
+      "price": 2800,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_induction_sensor.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "用于自动化设备的高精度感应探头。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:552",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:43",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:551",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:43 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:43"
+      }
+    },
+    {
+      "id": "xiaowo_auction_sealed_servo_motor",
+      "aliases": [],
+      "name": "密封伺服电机",
+      "mod": "xiaowo_night_auction",
+      "price": 4600,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_sealed_servo_motor.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "保留出厂封签的高扭矩伺服电机。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:598",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:44",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:597",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:44 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:44"
+      }
+    },
+    {
+      "id": "xiaowo_auction_precision_lathe_head",
+      "aliases": [],
+      "name": "精密加工主轴头",
+      "mod": "xiaowo_night_auction",
+      "price": 11000,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_precision_lathe_head.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "旧式精密机床的完整主轴总成。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:584",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:45",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:583",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:45 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:45"
+      }
+    },
+    {
+      "id": "xiaowo_auction_quantum_controller",
+      "aliases": [],
+      "name": "量子同步控制板",
+      "mod": "xiaowo_night_auction",
+      "price": 23000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_quantum_controller.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "可安装在原版兼容的模组槽中：效率加成10%。保留原版安装限制、磨损和拆卸规则。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:586",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:46",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:585",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:46 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:46"
+      }
+    },
+    {
+      "id": "xiaowo_auction_grav_flywheel",
+      "aliases": [],
+      "name": "重力稳定飞轮",
+      "mod": "xiaowo_night_auction",
+      "price": 55000,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_grav_flywheel.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "用于极端工况的高价值稳定装置。",
+      "flavor": "只在夜间集装箱拍卖中流通的稀有货物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:542",
+        "price": "declared:XIAOWONightAuction/AuctionNewItems.cs:47",
+        "icon": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:203",
+        "description": "declared:Localization/zh.csv:541",
+        "flavor": "declared:XIAOWONightAuction/AuctionExclusiveFactory.cs:273",
+        "categories": "declared:XIAOWONightAuction/AuctionNewItems.cs:47 (NativeTypes(Engineering, tags))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionNewItems.cs:47"
+      }
+    },
+    {
+      "id": "xiaowo_auction_container",
+      "aliases": [],
+      "name": "工程集装箱",
+      "mod": "xiaowo_night_auction",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/xiaowo_night_auction/xiaowo_auction_container_engineering.png",
+      "categories": [],
+      "tags": [],
+      "description": "拍卖场购得的密封集装箱。可连续填充提取区，无法向内存放物品。",
+      "flavor": "箱门只认拍卖行内部封签。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:7 (AuctionCatalog.CategoryName(Engineering), XIAOWONightAuction/AuctionCatalog.cs:43-52)",
+        "price": "declared:XIAOWONightAuction/AuctionContainer.cs:118 (SetValue(100L))",
+        "icon": "declared:XIAOWONightAuction/AuctionContainer.cs:233 -> XIAOWONightAuction/AuctionCatalog.cs:74-82 (SpriteName(Engineering))",
+        "description": "declared:Localization/zh.csv:10 (XIAOWONightAuction/AuctionContainer.cs:115)",
+        "flavor": "declared:Localization/zh.csv:13 (XIAOWONightAuction/AuctionContainer.cs:116)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionContainer.cs:121 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "xiaowo_auction_phone_card",
+      "aliases": [],
+      "name": "夜间拍卖行名片",
+      "mod": "xiaowo_night_auction",
+      "price": null,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/xiaowo_night_auction/auction_card_closed.png",
+      "categories": [],
+      "tags": [],
+      "description": "电话：4367。四类收货商仅接受电话预约，次日到店。通常第3天可再预约；预约核心伙伴时缩短为第2天。赠送对应类别的礼物可提升合作关系。",
+      "flavor": "有货要出，拨这个号码。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:XIAOWONightAuction/AuctionPhone.cs:143",
+        "icon": "declared:XIAOWONightAuction/AuctionPhone.cs:132",
+        "description": "declared:XIAOWONightAuction/AuctionPhone.cs:145",
+        "flavor": "declared:XIAOWONightAuction/AuctionPhone.cs:147",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:XIAOWONightAuction/AuctionPhone.cs:133"
+      }
+    }
+  ]
+}

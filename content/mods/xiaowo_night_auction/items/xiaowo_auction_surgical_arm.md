@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_surgical_arm'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍医疗采购员:本件靠 MEDICAL 进收购清单,16000 的货值配上赠礼档 0/3/6/10% 的加成;单件就吃掉未建立合作时 10 万预算的 16%,适合一次卖一件把预算用掉大半'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼送给医疗采购员时按 16000 计入累计额:一件就过 10000 的合作伙伴线(+6%,预算 15 万),两件(32000)到 25000 的核心伙伴档(+10%,预算 20 万)'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-270;AuctionMerchantRules.cs:7-51,62-69'
+  - type: 'order'
+    text: '接医疗类采购委托时能算进度:不限货号的 3 到 5 件单子只要求单价不低于 100¢,16000 的本件卖一件就抵 1 件;指定 1 件一级货的单子只在 tier 1 里点名,本件是 tier 2,不会被点到'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-47,52-60'
+  - type: 'limit'
+    text: '不能拿它做手术:原生模板是 junk,没有治疗、手术或装备回调,双击无反应;医疗栏里真正能处理伤势的只有挂了原版绷带模板的无菌纱布包、军规止血泡沫与战地止血敷料'
+    source: '据 AuctionNewItems.cs:17;AuctionExclusiveSpec.cs:27;AuctionItemLinkRules.cs:22-45,109-116'
+  - type: 'story'
+    text: '持有即记入藏品收集册的医疗栏;该栏 17 件,集齐领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '医疗箱的候选货物(tier 2),新手场的 tier 上限是 1 抽不到它;在中级场与高级场,16000 都越过了 6000 / 10000 的两条阈值、又没到 20000 / 40000,所以两场同是第 4 档(权重 5),属于中高价医疗货(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_regen_core'
+  - 'xiaowo_auction_organ_matrix'
+  - 'xiaowo_auction_bioprint_console'
+  - 'xiaowo_auction_patient_monitor'
+  - 'xiaowo_auction_container'
+notes: '价格 16000,占 2×3 格(竖放);类型 MEDICAL,tier 2;原生模板 junk,不可堆叠、单位 1(据 AuctionNewItems.cs:17;AuctionExclusiveSpec.cs:21-27;AuctionExclusiveFactory.cs:147-148);比黑诊所再生核心(28000)便宜 12000,比多参数监护仪(6200)贵 9800。'
+---

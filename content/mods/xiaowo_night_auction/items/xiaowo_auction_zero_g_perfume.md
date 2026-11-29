@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_zero_g_perfume'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍藏品经纪:本件带 LUXURY_ITEM,收购 id 清单里也有它;2800 的货值配上赠礼档 0/3/6/10% 的加成,单件不到未建立合作时 10 万预算的 3%'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼送出时按 2800 计入奢侈品累计额:单件差 200 到 3000 的熟客线,两件(5600)过线,四件(11200)进 10000 的合作伙伴档,九件(25200)才到核心伙伴档'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-270;AuctionMerchantRules.cs:7-51,62-69'
+  - type: 'order'
+    text: '接奢侈品采购委托时一件算 1 件进度;指定 1 件一级货的单子会在奢侈类 12 件一级货里随机点名,本件是候选之一,被点到时卖 1 件给藏品经纪即可(返点上限 2500)'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-40,52-60'
+  - type: 'limit'
+    text: '不能喷也不加魅力:原生模板是 junk,没有使用、涂香或装备回调,双击无反应;固定展示加成只给风景画、音乐盒、白金奖杯三件,本件放橱窗也不加店铺吸引力'
+    source: '据 AuctionExclusiveCatalog.cs:202,248-262;AuctionItemLinkRules.cs:74-97;AuctionExclusiveSpec.cs:27'
+  - type: 'story'
+    text: '持有即记入藏品收集册的奢侈品栏;该栏 17 件,集齐领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '奢侈品箱的候选货物(tier 1),三档会场都能进池;2800 在新手场(阈值 50/250/1000/6000)是第 4 档(权重 5),中级场(阈值 150/1000/6000/20000)第 3 档(20),高级场因为没到 3000 的线,是最好出的第 2 档(60)(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_pearl_necklace'
+  - 'xiaowo_auction_crystal_wine_set'
+  - 'xiaowo_auction_silk_scarf'
+  - 'xiaowo_auction_pocket_watch'
+  - 'xiaowo_auction_container'
+notes: '价格 2800,占 2×2 格;类型 LUXURY_ITEM,tier 1;原生模板 junk,不可堆叠、单位 1(据 AuctionExclusiveCatalog.cs:202;AuctionExclusiveSpec.cs:21-27;AuctionExclusiveFactory.cs:147-148);比月港珍珠项链(1900)贵 900,比典藏晶瓷酒具(4300)便宜 1500。'
+---

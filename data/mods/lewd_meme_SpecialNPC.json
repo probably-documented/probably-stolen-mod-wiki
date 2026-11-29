@@ -1,0 +1,12 @@
+{
+  "id": "lewd_meme_SpecialNPC",
+  "name": "淫色深空:特殊NPC故事拓展",
+  "version": "0.1.1",
+  "author": "[XDNX]",
+  "prerequisites": [
+    "lewd_meme"
+  ],
+  "description": "讓各種特殊npc成為可以使用的苗床，各個npc都設計了專屬的特殊劇情、獨特夜報、獨特道具使用文本，新手製作多多包涵。目前完成:导师、乔·王尔德",
+  "itemCount": 0,
+  "items": []
+}

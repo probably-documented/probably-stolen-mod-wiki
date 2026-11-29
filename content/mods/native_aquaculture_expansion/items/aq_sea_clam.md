@@ -1,0 +1,31 @@
+---
+item_id: 'aq_sea_clam'
+mod: 'native_aquaculture_expansion'
+usage:
+  - type: 'use'
+    text: '拿一把带 BLADE_ITEM_TAG 的刃具对属于自己的完整海贝使用即可开壳, 每次消耗 1 只: 掷 0-6999 出空海贝壳、7000-9499 出普通珍珠、9500-9999 出大珍珠'
+    source: '据 ShellOpening.cs:19-26、ShellOpening.cs:84-95、PearlLottery.cs:7-10'
+  - type: 'use'
+    text: '放进养殖缸的水舱当生态材料, 每缸 +4 点活力; 同缸同种只算一份, 腐烂的海贝不计入'
+    source: '据 TankEcology.cs:53-57、TankEcology.cs:218-225'
+  - type: 'sell'
+    text: '不想赌珍珠就按基础价 15 直接卖掉; 它不会繁殖, 也不会自己产珠'
+    source: '据 ExtensionItemDirectory.cs:160-162、AquacultureHandbook.cs:221'
+  - type: 'limit'
+    text: '开壳前要给产物留出空间, 空间不足时海贝原样保留、不消耗; 完全腐烂的海贝不能开壳'
+    source: '据 ShellOpening.cs:19-26、ShellOpening.cs:28-42'
+sources:
+  - source: '浅水钓点'
+    detail: '抛竿掷 0-99, 落在 65-79 时拿到完整海贝; 需要钓竿与有空位的活鱼箱随身. (据 FishingLoot.cs:29-36、FishingRules.cs:6-22)'
+    probability: '15%'
+  - source: '水产供货商'
+    detail: '生态批次(第 4、10、16……天那次来访)的货单里有完整海贝, 同批还有循环水养殖系统、珊瑚、海藻和滤水器. (据 AquacultureSupplier.cs:9-20、AquacultureSupplier.cs:34-37)'
+related:
+  - 'aq_pearl'
+  - 'aq_large_pearl'
+  - 'aq_empty_shell'
+  - 'aq_seaweed'
+  - 'aq_coral'
+  - 'aq_pressure_chamber'
+notes: '基础价 15, 占地 2×1; 同时带打捞物与生态材料两个标签; 开启新鲜度后初始 13, 带回当夜按箱型再扣 2(普通活鱼箱)或 1(保压箱), 之后每晚 -3; 旧存档里没带新版掷点标记的海贝沿用 85%/14%/1%. (据 ExtensionItemDirectory.cs:44-57、ItemFootprints.cs:36-40、DailyTransport.cs:59-70、Freshness.cs:22、PearlLottery.cs:12-15)'
+---

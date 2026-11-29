@@ -1,0 +1,175 @@
+{
+  "id": "upperdistrict",
+  "name": "上层区拾荒其实是偷窃",
+  "version": "2.01.84",
+  "author": "我是卡奴m卡拉比丘的杯子",
+  "prerequisites": [
+    "xiaowo_night_auction",
+    "brewing_expansion",
+    "tobacco_expansion"
+  ],
+  "description": "工业区首次5000元永久解锁四厂，免费互通、共享警戒，产出原版物品。上层区、治安部、酒窖、金库入场扣20%声望，离场按警戒占比补扣剩余80%。含果园打工、黑市委托、搬家公司、彩票店、五种工具与七种随机新闻事件。酒窖与果园联动酿酒拓展，金库联动午夜拍卖行。公开接口运行，无额外权限。烟店开放，17种原生香烟按价值递减概率生成。我的QQ群：816524799。",
+  "itemCount": 5,
+  "items": [
+    {
+      "id": "upperdistrict.gloves",
+      "aliases": [],
+      "name": "小偷手套",
+      "mod": "upperdistrict",
+      "price": 3000,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/upperdistrict/crowbar_gloves.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "带入外出背包时提高15点警戒上限，每次偷窃减少1点警戒增长。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperDistrict.Locale.zh.csv:47 (Text(\"item_gloves\"))",
+        "price": "declared:UpperDistrict.Native/ModEntry.cs:5559 (Tool 的 price 参数, SetValue :5571)",
+        "icon": "declared:UpperDistrict.Assets.csv:16 (sprite 键 \"gloves\" -> crowbar_gloves.png)",
+        "description": "declared:UpperDistrict.Locale.zh.csv:48 (Text(\"item_gloves_description\"))",
+        "categories": "declared:UpperDistrict.Native/ModEntry.cs:5572 (SetGameItemType(\"TOOL\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UpperDistrict.Native/ModEntry.cs:5559 (width 参数, SetDataFill :5568)"
+      }
+    },
+    {
+      "id": "upperdistrict.crowbar",
+      "aliases": [],
+      "name": "撬棍",
+      "mod": "upperdistrict",
+      "price": 5000,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/upperdistrict/crowbar_tool.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "带入外出背包时每次多偷1件物品，同时额外增加1点警戒。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperDistrict.Locale.zh.csv:49 (Text(\"item_crowbar\"))",
+        "price": "declared:UpperDistrict.Native/ModEntry.cs:5560 (Tool 的 price 参数, SetValue :5571)",
+        "icon": "declared:UpperDistrict.Assets.csv:17 (sprite 键 \"crowbar\" -> crowbar_tool.png)",
+        "description": "declared:UpperDistrict.Locale.zh.csv:50 (Text(\"item_crowbar_description\"))",
+        "categories": "declared:UpperDistrict.Native/ModEntry.cs:5572 (SetGameItemType(\"TOOL\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UpperDistrict.Native/ModEntry.cs:5560 (width 参数, SetDataFill :5568)"
+      }
+    },
+    {
+      "id": "upperdistrict.hacker",
+      "aliases": [],
+      "name": "黑客掌机",
+      "mod": "upperdistrict",
+      "price": 12000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upperdistrict/hacker_handheld.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "安装电池后，每打开一个物资箱消耗20电量，掌机可重复使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperDistrict.Locale.zh.csv:37 (Text(\"item_hacker\"))",
+        "price": "declared:UpperDistrict.Native/ModEntry.cs:562 (Device 的 price 参数, SetValue :553)",
+        "icon": "declared:UpperDistrict.Assets.csv:19 (sprite 键 \"hacker\" -> hacker_handheld.png)",
+        "description": "declared:UpperDistrict.Locale.zh.csv:38 (Text(\"item_hacker_description\"))",
+        "categories": "declared:UpperDistrict.Native/ModEntry.cs:554 (SetGameItemType(\"TOOL\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UpperDistrict.Native/ModEntry.cs:562 (width 参数, SetDataFill :549)"
+      }
+    },
+    {
+      "id": "upperdistrict.sealer",
+      "aliases": [],
+      "name": "封装机",
+      "mod": "upperdistrict",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upperdistrict/crate_sealer.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "将已打开的物资箱重新封装；保留封装时的内容，不重新生成物品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperDistrict.Locale.zh.csv:39 (Text(\"item_sealer\"))",
+        "price": "declared:UpperDistrict.Native/ModEntry.cs:631 (Device 的 price 参数, SetValue :553)",
+        "icon": "declared:UpperDistrict.Assets.csv:20 (sprite 键 \"sealer\" -> crate_sealer.png)",
+        "description": "declared:UpperDistrict.Locale.zh.csv:40 (Text(\"item_sealer_description\"))",
+        "categories": "declared:UpperDistrict.Native/ModEntry.cs:554 (SetGameItemType(\"TOOL\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UpperDistrict.Native/ModEntry.cs:631 (width 参数, SetDataFill :549)"
+      }
+    },
+    {
+      "id": "upperdistrict.truck",
+      "aliases": [],
+      "name": "搬家卡车",
+      "mod": "upperdistrict",
+      "price": 8000,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/upperdistrict/crowbar_truck.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "4×4格的搬货工具，内含20×8货舱，可装入背包和容器，也可选作外出背包。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperDistrict.Locale.zh.csv:84 (Text(\"item_truck\"))",
+        "price": "declared:UpperDistrict.Native/ModEntry.cs:715 (Device 的 price 参数, SetValue :553)",
+        "icon": "declared:UpperDistrict.Assets.csv:21 (sprite 键 \"truck\" -> crowbar_truck.png)",
+        "description": "declared:UpperDistrict.Locale.zh.csv:85 (Text(\"item_truck_description\"))",
+        "categories": "declared:UpperDistrict.Native/ModEntry.cs:554 (SetGameItemType(\"TOOL\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UpperDistrict.Native/ModEntry.cs:715 (width 参数, SetDataFill :549)"
+      }
+    }
+  ]
+}

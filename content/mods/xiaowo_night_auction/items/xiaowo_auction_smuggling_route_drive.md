@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_smuggling_route_drive'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍黑市掮客:本件只有 CONTRABAND_ITEM_TAG 标签,掮客的收购标签与收购 id 清单都认它;6800 的货值配上赠礼档 0/3/6/10% 的加成,单件就吃掉未建立合作时 10 万预算的 6.8%'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼交给掮客时按 6800 计入违禁品累计额:一件就过 3000 的熟客线(+3%),两件(13600)进合作伙伴档(+6%),四件(27200)直接到 25000 的核心伙伴档(+10%)'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-270;AuctionMerchantRules.cs:7-51,62-69'
+  - type: 'order'
+    text: '接违禁品类采购委托时一件算 1 件进度;指定 1 件一级货的单子会在违禁类 12 件一级货里随机点名,本件是候选之一,被点到时卖 1 件给掮客即可(返点上限 2500)'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-40,52-60'
+  - type: 'limit'
+    text: '只是加密数据盘:itemTypes 为空,没有 ACCESS_CARD、WEAPON 或 MODULE 类型,双击不能解密、不能解锁、也不能装槽;它不参与任何导航或情报界面'
+    source: '据 AuctionExclusiveCatalog.cs:248-289;AuctionNewItems.cs:35;AuctionExclusiveSpec.cs:27'
+  - type: 'story'
+    text: '持有即记入藏品收集册的违禁品栏;该栏 17 件,集齐领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '违禁品箱的候选货物(tier 1),三档会场都能进池;6800 在新手场(阈值 50/250/1000/6000)越过最高线,落到权重 1 的第 5 档,中级场是第 4 档(权重 5),高级场(阈值 500/3000/10000/40000)才是第 3 档(20),所以主要从高级场开出(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_cipher_ledger'
+  - 'xiaowo_auction_black_decoder'
+  - 'xiaowo_auction_record_scrambler'
+  - 'xiaowo_auction_spoof_entry_strip'
+  - 'xiaowo_auction_container'
+notes: '价格 6800,占 2×2 格;itemTypes 为空,只带 CONTRABAND_ITEM_TAG 标签,tier 1 因此记 CONTRABAND_LEVEL_MID(据 AuctionNewItems.cs:35;AuctionExclusiveFactory.cs:19-30,197-203);原生模板 junk,不可堆叠、单位 1(据 AuctionExclusiveFactory.cs:147-148);比加密违禁账本(4500)贵 2300。'
+---

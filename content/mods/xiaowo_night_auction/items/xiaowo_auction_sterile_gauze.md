@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_sterile_gauze'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'use'
+    text: '双击使用,按原版普通绷带的条件与效果处理伤势,使用后消耗一件;源码把它的原生模板从 junk 换成 bandage_item,并照抄原版绷带的物品特性、使用和目标回调,能不能用、对谁用都由原生规则判定,没有额外加成'
+    source: '据 AuctionItemLinkRules.cs:22-27,109;AuctionItemLinks.cs:79-123;AuctionNewItems.cs:9'
+  - type: 'sell'
+    text: '卖给夜拍医疗采购员:医疗分类的收购标签与 id 清单都收本件,120 的货值配上 0/3/6/10% 的关系加成;单价是全医疗栏最低,主要用来清空医疗箱里的零散货'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'order'
+    text: '接医疗类采购委托时一件算 1 件进度:指定 1 件一级货的单子会在医疗类 13 件一级货里点名本件;不限货号的 3 到 5 件委托也收它,因为 120 的单价高于 100¢ 的下限'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-47,52-60'
+  - type: 'trade'
+    text: '当赠礼送出时只按 120 计入医疗累计额,二十五件才凑到 3000 的熟客线;纱布留着自用止血比送礼划算得多'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-236;AuctionMerchantRules.cs:7-30,62-69'
+  - type: 'story'
+    text: '持有即记入藏品收集册的医疗栏,集齐该分类领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '医疗箱的候选货物(tier 1),三档会场都能出;120 在新手场(阈值 50/250)是第 2 档(权重 60),中级场与高级场都没到各自的第一条阈值(150 / 500),落在权重 14 的第 1 档,属于各场都常见的基础医疗货(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_field_dressing'
+  - 'xiaowo_auction_hemostatic_foam'
+  - 'xiaowo_auction_burn_gel'
+  - 'xiaowo_auction_sterile_instruments'
+  - 'xiaowo_auction_container'
+notes: '价格 120,占 1×1 格;类型 MEDICAL,tier 1;原生模板是原版绷带 bandage_item,使用后消耗(据 AuctionItemLinkRules.cs:26-27,109;AuctionNewItems.cs:9);不可堆叠、单位 1(据 AuctionExclusiveFactory.cs:147-148);医疗栏最便宜的一件,全表也只比陶瓷保险芯(80)贵。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_quantum_controller'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'use'
+    text: '拖进原版兼容的模组槽安装,提供 10% 效率加成:安装时把 BONUS_PERCENTAGE_EFFICIENCY_INT 写成 10,性能与品质两项都归 0,槽位限制、磨损与拆卸沿用原版效率模组 system_module_efficiancy'
+    source: '据 AuctionItemLinkRules.cs:12,18,40-41,119;AuctionItemLinks.cs:139-191'
+  - type: 'drag-target'
+    text: '受损后可以拖电子零件修:陶瓷保险芯、屏蔽编织线束、高密度轴承组都能作用于带 MODULE_TAG 的它,条件、成功率与消耗走原版电子零件;卡住不动时改用工业校准仪解卡'
+    source: '据 AuctionItemLinks.cs:309-343;AuctionItemLinkRules.cs:47-58,112-117'
+  - type: 'sell'
+    text: '卖给夜拍工程承包商:同时带 MODULE 与 MODULE_TAG,两条都在工程商的收购标签里;23000 的货值一次占掉未建立合作时 10 万预算的两成多'
+    source: '据 AuctionMerchants.cs:112-118,127-138,196-205;AuctionMerchantRules.cs:42-51'
+  - type: 'trade'
+    text: '当赠礼交给工程承包商时按 23000 计入累计额:一件到合作伙伴(+6%),两件 46000 直达核心伙伴(+10% 收购,到访预算 200000);送之前得先把它从模块槽拆下来'
+    source: '据 AuctionMerchantRelations.cs:155-175,197-236;AuctionMerchantRules.cs:7-51'
+  - type: 'story'
+    text: '持有即记入藏品收集册的工程栏,集齐该分类领 2000¢,全册 5000¢;装上设备槽不影响记录'
+    source: '据 AuctionCollection.cs:26-36,83-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '工程箱的 tier 2 货物,新手场抽不到;23000 越过中级场的 20000 分档线,在中级场落进权重 1 的最稀档,到高级场(分档线 10000/40000)才是权重 5 的档,所以主要出在高级场(据 AuctionLootRules.cs:13-26,44-47;AuctionCatalog.cs:240-280)'
+related:
+  - 'xiaowo_auction_fabricator_core'
+  - 'xiaowo_auction_control_core'
+  - 'xiaowo_auction_precision_lathe_head'
+  - 'xiaowo_auction_calibrator'
+  - 'xiaowo_auction_container'
+notes: '价格 23000,占 2×2 格;类型 MODULE,tier 2;原生模板是原版效率模组,与自校准制造核心并列为全套仅有的两件可安装模块(据 AuctionItemLinkRules.cs:10-18,60-67;AuctionNewItems.cs:47);不可堆叠、单位数量 1(据 AuctionExclusiveFactory.cs:147-148)。'
+---

@@ -8,6 +8,7 @@ mods:
   - lewd_meme_brothel
   - lewd_meme_legacy_content
   - dui_mian_lan_qiu_ji_tearl
+  - lewd_meme_SpecialNPC
 cards: true
 ---
 

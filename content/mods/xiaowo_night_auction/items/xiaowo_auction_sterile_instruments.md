@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_sterile_instruments'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍医疗采购员:本件带 MEDICAL,医疗商人按分类收下,2600 的货值配上赠礼档 0/3/6/10% 的加成;单件不到未建立合作时 10 万预算的 3%,适合当医疗货里的中档填充件'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼送出时按 2600 计入医疗累计额:还差 400 才到 3000 的熟客线,单件送不出第一档;再配一件战地止血敷料(480)才到 3080,或者干脆送两件本件(5200)进熟客档(+3%)'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-236;AuctionMerchantRules.cs:7-30,62-69'
+  - type: 'order'
+    text: '接医疗类采购委托时一件算 1 件进度;第 3、6、9…周出现的「指定 1 件一级物品」单会在医疗类 13 件一级货里随机点名,本件是候选之一,被点到时卖 1 件给医疗采购员即可(返点上限 2500)'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-40,52-60'
+  - type: 'limit'
+    text: '不是能用的手术器械:原生模板是 junk,没有开箱、手术或治疗回调,双击无反应;本 mod 只给无菌纱布包、军规止血泡沫、战地止血敷料挂了原版绷带模板'
+    source: '据 AuctionNewItems.cs:14;AuctionExclusiveSpec.cs:27;AuctionItemLinkRules.cs:22-45,109-116'
+  - type: 'story'
+    text: '持有即记入藏品收集册的医疗栏;该栏 17 件,集齐领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '医疗箱的候选货物(tier 1),三档会场都能进池;2600 在新手场(阈值 50/250/1000/6000)是第 4 档(权重 5),中级场第 3 档(20),高级场(阈值 500/3000/10000/40000)因为没到 3000,反而是最好出的第 2 档(60)(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_nano_suture'
+  - 'xiaowo_auction_diagnostic_probe'
+  - 'xiaowo_auction_plasma_cooler'
+  - 'xiaowo_auction_blood_filter'
+  - 'xiaowo_auction_container'
+notes: '价格 2600,占 1×3 格(竖放);类型 MEDICAL,tier 1;原生模板 junk,不可堆叠、单位 1(据 AuctionNewItems.cs:14;AuctionExclusiveSpec.cs:27;AuctionExclusiveFactory.cs:147-148);比便携血液净化芯(2400)贵 200,比血浆冷藏箱(3900)便宜 1300。'
+---
