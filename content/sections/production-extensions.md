@@ -7,6 +7,8 @@ mods:
   - shepherd.deepspacelove
   - local.betterexperience
   - native_aquaculture_expansion
+  - chip_slot_expansion
+  - visual_probe_20261031_three
 cards: true
 ---
 
