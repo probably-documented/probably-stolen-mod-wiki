@@ -41,3 +41,11 @@ test('decideRelease: the cooldown counts as over exactly three days after the la
   assert.deepEqual(decideRelease({ latest, headSha: 'def', now: T0 }),
     { release: true, reason: 'changes since offline-2026-11-23, and the cooldown is over' });
 });
+
+test('decideRelease: force skips the cooldown and the "nothing changed" check', () => {
+  const latest = { tagName: 'offline-2026-11-28', sha: 'abc', publishedAt: new Date(T0 - 2 * 60 * 60 * 1000) };
+  assert.deepEqual(decideRelease({ latest, headSha: 'def', now: T0, force: true }),
+    { release: true, reason: 'manual force: offline-2026-11-28 and the cooldown are bypassed' });
+  assert.deepEqual(decideRelease({ latest, headSha: 'abc', now: T0, force: true }),
+    { release: true, reason: 'manual force: offline-2026-11-28 and the cooldown are bypassed (the same commit is rebuilt)' });
+});

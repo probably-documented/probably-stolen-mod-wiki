@@ -29,6 +29,14 @@ test('release workflow: it runs on every push to main, every third day, and by h
   assert.match(text, /^\s+workflow_dispatch:/m);
 });
 
+test('release workflow: manual dispatch can force a release past the cooldown', () => {
+  const text = workflow();
+  assert.match(text, /workflow_dispatch:\r?\n\s+inputs:\r?\n\s+force:/m);
+  assert.match(text, /force:[\s\S]*?type:\s*boolean/);
+  assert.match(text, /force:[\s\S]*?default:\s*false/);
+  assert.match(step('Decide whether to release'), /inputs\.force && '--force' \|\| ''/);
+});
+
 test('release workflow: only contents is writeable — the release and its tag are all it creates', () => {
   const block = /^permissions:\r?\n((?:[ \t]+[^\r\n]+\r?\n)+)/m.exec(workflow());
   assert.ok(block, 'a permissions block is there');
