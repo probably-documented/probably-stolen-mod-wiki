@@ -1,0 +1,72 @@
+{
+  "id": "watertower",
+  "name": "Water Tower",
+  "version": "1.0.3",
+  "author": "Hungo1998520",
+  "prerequisites": [],
+  "description": "可购买的水塔机器，600L 蓄水，16×18 工作区；支持涡轮加速器系列（基础/高级/超科技）、20L 大水箱、电流转换器等正式版新增物品；产水算法在模组配置中切换（IMBA=0 共享空气，IMBA=1 线性）/ Buyable water tower machine with a 600L tank and a 16×18 work area; supports the new official items (turbo boosters, 20L water tank, current converter); choose shared-air or linear production in the mod config (IMBA=0/1).",
+  "itemCount": 2,
+  "items": [
+    {
+      "id": "watertower",
+      "aliases": [],
+      "name": "水塔",
+      "mod": "watertower",
+      "price": null,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/watertower/WaterTower.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "蓄水箱：0 L / 0 L",
+      "flavor": "水塔，用于蓄水，您不再需要每日从集水器中重复取水。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:WaterTower/WaterTowerWindow.cs:149 (item.SetName) + WaterTower/WaterTowerConfig.cs:207 (tower.name) + Localization/zh.csv:9",
+        "price": "declared:WaterTower/WaterTowerWindow.cs:152-WaterTower/WaterTowerWindow.cs:153 (SetValue = JacksonBaseValueForTarget(1000), 按 Difficulty.Rules.inventorMarkup 折算; 默认加成下才是 1000, 运行时难度数据读不到所以记 null)",
+        "icon": "declared:WaterTower/ModSprite.cs:11 (逻辑名 WaterTower.assets.WaterTower.png) + WaterTower/ModSprite.cs:399 (运行时读嵌入流, 缩放到 48x64 注入 Items/watertower_mod/water_tower)",
+        "description": "declared:WaterTower/WaterTowerWindow.cs:150 (shortDescription = TowerStatusText(0, 0, 0), 建塔那一刻的水量 0) + WaterTower/WaterTowerConfig.cs:265 (tower.status) + Localization/zh.csv:10 (游戏里随水量刷新)",
+        "flavor": "declared:WaterTower/WaterTowerWindow.cs:151 (item.flavorText = TowerFlavorText) + WaterTower/WaterTowerConfig.cs:211 (tower.flavor) + Localization/zh.csv:11",
+        "categories": "declared:WaterTower/WaterTowerWindow.cs:123",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:WaterTower/WaterTowerWindow.cs:1622 (ApplyFootprint 的 GridShapeBuilder(3, 4)) + WaterTower/WaterTowerConfig.cs:17 (FootprintWidth/Height; 由 WaterTower/WaterTowerWindow.cs:121 的 ApplyFootprint 调用)"
+      }
+    },
+    {
+      "id": "watertower_tank",
+      "aliases": [],
+      "name": "水塔蓄水箱（600L）",
+      "mod": "watertower",
+      "price": null,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:WaterTower/WaterTowerItemFactory.cs:118 (val.name = TankDisplayName) + WaterTower/WaterTowerConfig.cs:209 (tank.name) + Localization/zh.csv:12",
+        "price": "declared:WaterTower/WaterTowerItemFactory.cs:110 (BuildWaterTankItem 没有 SetValue; 物品价值保持运行时默认, 声明记 null)",
+        "icon": "vanilla-sprite:Items/water_container4/xl",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:WaterTower/WaterTowerItemFactory.cs:117 (SetSpriteAndShape(\"Items/water_container4\", \"xl\"): 占格按原版图集矩形切, 矩形不在安装目录里, 记 null)"
+      }
+    }
+  ]
+}

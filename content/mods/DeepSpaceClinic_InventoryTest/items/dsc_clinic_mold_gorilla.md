@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_gorilla'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚放进义体加工炉的原胚槽，放入口投金属锭×2、枪械零件×1；助焊剂可留空，装电池点锻造，出货口要 2×2，原胚保留。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-93'
+  - type: 'use'
+    text: '成品大猩猩手臂必须走截肢重建：部位选肩关节／整臂（左、右或双臂），库存里要有真实纯度 ≥90% 的麻醉品，切开阶段用手术电锯沿肩部划线锯开，装填阶段把义体贴合切面。'
+    source: '据 ArmReplacementRules.cs:10-31、TestMod.cs:12488-12504、18430-18440、SurgerySession.cs:496-501'
+  - type: 'use'
+    text: '贴合后进入电压接线：三组线源各自乘不同倍率，要接到三个端口上让总和等于目标值；接线时乱按方向键会碰掉已接好的线，接完自动装填。'
+    source: '据 SurgerySession.cs:134-190、584-620、VoltageConnection.cs:40-225'
+  - type: 'limit'
+    text: '成色越高手越紧：简单 60 秒、困难 50 秒、专家 40 秒；产物只有军用级算违禁品，精良档的大猩猩手臂还算合法医疗用品。'
+    source: '据 SurgerySession.cs:479-495、ClinicPricing.cs:47-54、BasicForge.cs:227-246'
+  - type: 'order'
+    text: '医疗声望到 40 才解锁，1000 C；和螳螂刀同档，收徒前不摆上货架，售出后会补货。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:71、74-79、TestMod.cs:17194-17205、17242-17289'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所的原胚货架，医疗声望 40 起售，1000 C，属「义体原胚」档；买走约半秒补齐。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:49-51、TestMod.cs:17202-17205、17242-17289)'
+related:
+  - 'dsc_test_implant_gorilla'
+  - 'dsc_clinic_manual_gorilla'
+  - 'dsc_clinic_mold_mantis'
+  - 'dsc_clinic_implant_forge_v2'
+  - 'dsc_clinic_flux_military'
+notes: '1000 C、占 2×2；截肢重建的 90% 麻醉按「真实纯度」判定，低纯度药即使标称高也不够；原胚可反复使用（据 ArmReplacementRules.cs:10-31、TestMod.cs:6662-6666、18434-18437）。'
+---

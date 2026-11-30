@@ -1,0 +1,2483 @@
+{
+  "id": "DeepSpaceClinic_InventoryTest",
+  "name": "Deep Space Clinic 2077 | 深空诊所2077",
+  "version": "0.1.0-ui.227",
+  "author": "Local development",
+  "prerequisites": [],
+  "description": "ui.227：脊柱接线支持提前三格输入，碰撞保留已完成的电路板；义眼校准首次发射开始计时，时限90秒。检测仪槽可退回误放物品，停用时清理诊所快捷拨号，读档恢复手册双击。",
+  "itemCount": 78,
+  "items": [
+    {
+      "id": "dsc_clinic_scanner_station",
+      "aliases": [],
+      "name": "诊所扫描仪安装槽",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "诊所界面测试物品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:14042",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:19619 (ConfigureMedicalGoods 跳过, TestMod.cs:8777)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:19617",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_physician_license",
+      "aliases": [],
+      "name": "执业医师资格证",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_physician_license.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "可能，也许，大概是偷得的证书，据维克托所述原主考了77年的执业医师今年终于过了，可惜太高兴了把自己笑死了，放在展示柜可以开启店铺的医疗服务，患者来时点击录音机旁的手套，放入扫描仪即可开始你的传奇医“牲”路",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:8840",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:8844",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:8840",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8845",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8841",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_bench_v1",
+      "aliases": [],
+      "name": "诊所测试台",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_test_bench_icon.png",
+      "categories": [
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "诊所界面测试物品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:19647",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:19619 (ConfigureMedicalGoods 跳过, TestMod.cs:8777)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:19647",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:19617",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:19655",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_preparation_state_v1",
+      "aliases": [],
+      "name": "诊疗备料状态",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "诊所界面测试物品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:10863",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:19619 (ConfigureMedicalGoods 跳过, TestMod.cs:8777)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:19617",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_immunosuppressant",
+      "aliases": [],
+      "name": "免疫抑制剂",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 5000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:9076",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:9089 (ViktorShopCatalog.cs:80 的价格经 TestMod.cs:8802 写入)",
+        "icon": "vanilla-sprite:pink_injector",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_implant_forge",
+      "aliases": [],
+      "name": "义体加工炉",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6677",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:6685",
+        "icon": "vanilla-sprite:Items/items_tool2/furnace",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_implant_forge_v2",
+      "aliases": [],
+      "name": "义体加工炉",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL",
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6700",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:6703",
+        "icon": "vanilla-sprite:Items/items_tool2/furnace",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :7500",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_skin",
+      "aliases": [],
+      "name": "皮下护甲原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:57 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_hands",
+      "aliases": [],
+      "name": "弹道协处理器原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:57 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_tendons",
+      "aliases": [],
+      "name": "强化肌腱原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:57 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_eyes",
+      "aliases": [],
+      "name": "基础歧路司义眼原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:53 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_gorilla",
+      "aliases": [],
+      "name": "大猩猩手臂原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 1000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:51 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_mantis",
+      "aliases": [],
+      "name": "螳螂刀原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 1000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:51 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_neural",
+      "aliases": [],
+      "name": "突触加速器原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:48 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_kerenzikov",
+      "aliases": [],
+      "name": "克伦齐科夫原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:48 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_sandevistan",
+      "aliases": [],
+      "name": "斯安威斯坦原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可重复使用的义体加工原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6662",
+        "price": "declared:Clinic.InventoryTest/BasicForge.cs:48 (CreateMold 经 TestMod.cs:6664 写入)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6663",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_instrument_case",
+      "aliases": [],
+      "name": "医疗箱",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 90,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_medical_case_v2.png",
+      "categories": [
+        "MEDICAL",
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5832",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:8802 (ViktorShopCatalog.cs:59)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5832",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :5840",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_forge_book",
+      "aliases": [],
+      "name": "义体锻造配方手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_torso.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "维克托随第一枚原胚附赠的配方册",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6912",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:6917",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:6912",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6913",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_material_box",
+      "aliases": [],
+      "name": "义体材料盲盒",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_access_case.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "拆开看看，或许正好能派上用场",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:6955",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:6956",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:6955",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:6957",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_flux_blackmarket",
+      "aliases": [],
+      "name": "黑市级助焊剂",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "80% 精良，20% 标准 · 每次消耗1个",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:82",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:7178 (ViktorShopCatalog.cs 同 id 行)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:7179",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_flux_military",
+      "aliases": [],
+      "name": "军用级助焊剂",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 4000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "80% 军用级，20% 精良 · 每次消耗1个",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:83",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:7178 (ViktorShopCatalog.cs 同 id 行)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:7179",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_flux_alien",
+      "aliases": [],
+      "name": "外星科技助焊剂",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 50000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可无限使用 · 固定军用级 · 义体金刚必需品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:84",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:7178 (ViktorShopCatalog.cs 同 id 行)",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:7179",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_hidden_cabinet",
+      "aliases": [],
+      "name": "暗柜",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 800,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL",
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "窄窄一道柜门，藏得下不少东西。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:7808",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:7824",
+        "icon": "vanilla-sprite:Items/items_ship/smuggler_bay",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:7825",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :7821",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:7811"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_brain",
+      "aliases": [],
+      "name": "加密芯片原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "装有未知神经接口的加密原胚",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:2263",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:2264",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:2265",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_chip_decoder",
+      "aliases": [],
+      "name": "芯片破解器",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 500,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL",
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:2274",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:2277",
+        "icon": "vanilla-sprite:Items/items_tool/desequencer",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :2356",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_chip_coprocessor",
+      "aliases": [],
+      "name": "神经协处理接口",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2050,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_brain_chip_coprocessor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "枕颈脑机接口 · 神经协处理接口",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/BrainInterfaceCourse.cs:9",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:2632 (DSC_FORGE_COST 2000) + Clinic.InventoryTest/ClinicPricing.cs:58 (+50)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:2242",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:2634",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:2243",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_chip_military",
+      "aliases": [],
+      "name": "军用脑机接口",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2050,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_brain_chip_military.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "枕颈脑机接口 · 军用脑机接口",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/BrainInterfaceCourse.cs:9",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:2632 (DSC_FORGE_COST 2000) + Clinic.InventoryTest/ClinicPricing.cs:58 (+50)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:2242",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:2634",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:2243, :2638",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_chip_relic",
+      "aliases": [],
+      "name": "Relic原型芯片",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2050,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_brain_chip_relic.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "枕颈脑机接口 · Relic原型芯片",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/BrainInterfaceCourse.cs:9",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:2632 (DSC_FORGE_COST 2000) + Clinic.InventoryTest/ClinicPricing.cs:58 (+50)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:2242",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:2634",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:2243, :2638",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_wound",
+      "aliases": [],
+      "name": "清创缝合手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_torso.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_practice",
+      "aliases": [],
+      "name": "行医档案",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_torso.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "诊所界面测试物品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5853",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:19617",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:5855",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_torso",
+      "aliases": [],
+      "name": "胸腹通用术式手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_torso.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_titan",
+      "aliases": [],
+      "name": "义体金刚手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 10000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_torso.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5862",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_mold_titan",
+      "aliases": [],
+      "name": "义体金刚原胚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 5000,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:16484",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:16485",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:16484"
+      }
+    },
+    {
+      "id": "dsc_test_implant_skin",
+      "aliases": [],
+      "name": "皮下护甲",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/subdermal-armor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:846",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:846",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_eyes",
+      "aliases": [],
+      "name": "基础歧路司义眼",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/kiroshi-optics.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:847",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:847",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_hands",
+      "aliases": [],
+      "name": "弹道协处理器",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/ballistic-coprocessor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:848",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:848",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_neural",
+      "aliases": [],
+      "name": "突触加速器",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/synaptic-accelerator.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:849",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:849",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_kerenzikov",
+      "aliases": [],
+      "name": "克伦齐科夫",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/kerenzikov.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:850",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_sandevistan",
+      "aliases": [],
+      "name": "斯安威斯坦",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/sandevistan-apogee.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:851",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:851",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_gorilla",
+      "aliases": [],
+      "name": "大猩猩手臂",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/gorilla-arms.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:852",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:852",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_mantis",
+      "aliases": [],
+      "name": "螳螂刀",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/mantis-blades.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:853",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:853",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_tendons",
+      "aliases": [],
+      "name": "强化肌腱",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/reinforced-tendons.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:854",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:854",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_test_implant_brain",
+      "aliases": [],
+      "name": "基础个人连接接口",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 2050,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_brain_chip_basic.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:855",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:8470-8472 (材料价 2000) + Clinic.InventoryTest/TestMod.cs:8451 / Clinic.InventoryTest/ClinicPricing.cs:58 (+50)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:855",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8449",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:8410"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_skin",
+      "aliases": [],
+      "name": "皮下护甲手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_skin.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:846)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_eyes",
+      "aliases": [],
+      "name": "基础歧路司义眼手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_eyes.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:847)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_hands",
+      "aliases": [],
+      "name": "弹道协处理器手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_hands.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:848)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_neural",
+      "aliases": [],
+      "name": "突触加速器手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_neural.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:849)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_kerenzikov",
+      "aliases": [],
+      "name": "克伦齐科夫手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_kerenzikov.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:850)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_sandevistan",
+      "aliases": [],
+      "name": "斯安威斯坦手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_sandevistan.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:851)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_gorilla",
+      "aliases": [],
+      "name": "大猩猩手臂手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_gorilla.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:852)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_mantis",
+      "aliases": [],
+      "name": "螳螂刀手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_mantis.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:853)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_tendons",
+      "aliases": [],
+      "name": "强化肌腱手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_tendons.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:854)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_clinic_manual_brain",
+      "aliases": [],
+      "name": "基础个人连接接口手术手册",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_manual_neural.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "深空诊所医疗用品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:5850 (标题来自 Implants 行的 Clinic.InventoryTest/TestMod.cs:855)",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:5864",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:5850",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_scan",
+      "aliases": [],
+      "name": "检测仪",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_scan.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "可无限次使用，不消耗耐久。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:860",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:38 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:5799 (ConfigureMedicalScanner 末尾再次调用 EnsureWear)",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_saw",
+      "aliases": [],
+      "name": "手术电锯",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 220,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_saw.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "圆刃手术电锯。拿稳后沿肩部连接处切割，用于机械臂置换。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:861",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:39 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16915",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_basic",
+      "aliases": [],
+      "name": "柳叶刀",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_basic.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "小巧的柳叶刀，用于切开术区。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:862",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:40 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16916",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_sterile",
+      "aliases": [],
+      "name": "器械消毒盒",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_sterile.png",
+      "categories": [
+        "MEDICAL",
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "右键打开，安装灭菌芯，放入污染器械后点击消毒。清理污染，不恢复耐久。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:863",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:41 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16917",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :8269",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_sterilepack",
+      "aliases": [],
+      "name": "洞巾",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_sterilepack.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "绿色开孔洞巾。术区擦过碘伏后铺上，露出需要操作的部位。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:864",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:42 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16918",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_disinfectant",
+      "aliases": [],
+      "name": "碘伏",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_disinfectant.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "棕色碘伏。可多次点击或按住拖动补涂；拿起洞巾后进入铺巾。覆盖不足仍有风险。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:865",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:43 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16919",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_sterilcore",
+      "aliases": [],
+      "name": "灭菌芯",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 25,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_sterilcore.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "装进器械消毒盒使用。每消毒一批器械消耗1次，可使用30次。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:866",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:44 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16920",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_fixing",
+      "aliases": [],
+      "name": "固定钉",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 110,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_fixing.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "用于固定植入物的小钉。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:867",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:45 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16921",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_closure",
+      "aliases": [],
+      "name": "针线组合",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 40,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_closure.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "选择针线组合，在切口周围不同位置轻点左键，逐针缝合；也支持按住左键横跨切口拖动。同台多部位手术只扣1点耐久。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:868",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:46 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:8795",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_dressing",
+      "aliases": [],
+      "name": "纱布",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 8,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_dressing.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "白色纱布。完成缝合后覆盖伤口。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:869",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:47 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16923",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_eye_microblade",
+      "aliases": [],
+      "name": "眼科刀",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 160,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_eye_microblade.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "短柄弯头眼科刀，细小的刀尖用于眼部切开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:870",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:48 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16924",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_neural_probe",
+      "aliases": [],
+      "name": "神经探针",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_neural_probe.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "细头探针，用于分离神经连接、显露接口。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:871",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:49 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16925",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_deep_retractor",
+      "aliases": [],
+      "name": "拉钩",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 150,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_deep_retractor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "用拉钩撑开术区，露出需要处理的部位。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:872",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:50 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16926",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_tendon_clamp",
+      "aliases": [],
+      "name": "肌腱钳",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 140,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_tendon_clamp.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "夹持肌腱和连接部位，方便逐根接合。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:873",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:51 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16927",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_micro_forceps",
+      "aliases": [],
+      "name": "镊子",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_micro_forceps.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "普通金属镊子。清创时取出异物，也用于精细取放。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:874",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:52 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16928",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_optical_align",
+      "aliases": [],
+      "name": "光学校准仪",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 240,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_optical_align.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "检查义眼的校准光路。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:875",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:53 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16929",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_neural_link",
+      "aliases": [],
+      "name": "神经接线笔",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 240,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_neural_link.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "将义体接入神经线路，完成信号连接。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:876",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:54 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16930",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_deep_anchor",
+      "aliases": [],
+      "name": "固定夹",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 160,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_deep_anchor.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "夹紧并固定深部植入物。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:877",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:55 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16931",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_tension_gauge",
+      "aliases": [],
+      "name": "张力计",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 200,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_tension_gauge.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "每接好一根肌腱，用张力计校正一次，再连接下一根。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:878",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:56 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16932",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_interface_crimper",
+      "aliases": [],
+      "name": "接线钳",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 160,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_interface_crimper.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "夹紧义体的连接端口，完成接口压接。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TestMod.cs:879",
+        "price": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:57 (经 TestMod.cs:8802 写入)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16902",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16933",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19631"
+      }
+    },
+    {
+      "id": "dsc_test_supply_universal",
+      "aliases": [],
+      "name": "万能手术器械",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": 5000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_supply_universal.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "放入准备区，可代替手术器械及碘伏、洞巾、纱布。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/ViktorShopCatalog.cs:58",
+        "price": "declared:Clinic.InventoryTest/TestMod.cs:8802 (ViktorShopCatalog.cs:58)",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:19590",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:19591",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:19590"
+      }
+    },
+    {
+      "id": "dsc_clinic_titan_full",
+      "aliases": [],
+      "name": "义体金刚",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_titan_full.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "完整机械化系统 · 3×3",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TitanAssembly.cs:20",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16615",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16623",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :16622",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:16615"
+      }
+    },
+    {
+      "id": "dsc_clinic_titan_arms",
+      "aliases": [],
+      "name": "义体金刚·机械臂组件",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_titan_arms.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "分部安装组件 · 3×3",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TitanAssembly.cs:19",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16615",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16623",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :16622",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:16615"
+      }
+    },
+    {
+      "id": "dsc_clinic_titan_legs",
+      "aliases": [],
+      "name": "义体金刚·机械腿组件",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_titan_legs.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "分部安装组件 · 3×3",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TitanAssembly.cs:18",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16615",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16623",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :16622",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:16615"
+      }
+    },
+    {
+      "id": "dsc_clinic_titan_spine",
+      "aliases": [],
+      "name": "义体金刚·脊髓核心",
+      "mod": "DeepSpaceClinic_InventoryTest",
+      "price": null,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_titan_spine.png",
+      "categories": [
+        "MEDICAL",
+        "CONTRABAND"
+      ],
+      "tags": [],
+      "description": "分部安装组件 · 3×3",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Clinic.InventoryTest/TitanAssembly.cs:17",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:16615",
+        "description": "declared:Clinic.InventoryTest/TestMod.cs:16623",
+        "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :16622",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Clinic.InventoryTest/TestMod.cs:16615"
+      }
+    }
+  ]
+}

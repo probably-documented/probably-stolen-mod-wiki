@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_sandevistan'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚进原胚槽，放入口投金属锭×3、稀有电子元件×1；助焊剂槽可选，装电池点锻造，出货口要 2×2，原胚留在机器里。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-111'
+  - type: 'use'
+    text: '成品斯安威斯坦走脊柱植入：背部开口、无菌、接义体，再用神经蛇把信号引到出口；专家成色下要连过 3 块板，撞板会让信号中断、本板重来，麻醉不足时干扰撞板还要额外记 2 点。'
+    source: '据 SpineSurgery.cs:5-22、SurgerySession.cs:460-464、509-512、NeuralSnake.cs:211-240、383-410'
+  - type: 'limit'
+    text: '总时限按成色给 100／120／160 秒，脊柱段每步 0.44／0.40／0.32 秒；器械固定为神经探针和神经接线笔，换其它工具不能接线。'
+    source: '据 SurgerySession.cs:485-528、InstrumentProfiles.cs:19-22'
+  - type: 'process'
+    text: '外星科技助焊剂能把它固定做成军用级（纯度 100、专家难度）且助焊剂不消耗；黑市级多数出「精良」，这一档已经算违禁品，少量掉回「标准」才不违禁。'
+    source: '据 BasicForge.cs:126-186、209-220、227-246、TestMod.cs:6832-6835'
+  - type: 'order'
+    text: '和克伦齐科夫、突触加速器同为 2000 C 的神经档，医疗声望 60 起售；材料却要多一块金属锭，收徒前货架上只有证书和基础耗材。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:70、74-79、TestMod.cs:15398-15410、17194-17205'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所原胚货架，2000 C，医疗声望 60 解锁，属「义体原胚」档；售出即补货。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:47-48、TestMod.cs:17202-17205、17242-17289)'
+related:
+  - 'dsc_test_implant_sandevistan'
+  - 'dsc_clinic_manual_sandevistan'
+  - 'dsc_clinic_mold_kerenzikov'
+  - 'dsc_clinic_flux_alien'
+  - 'dsc_clinic_implant_forge_v2'
+notes: '2000 C、占 2×2；材料比克伦齐科夫多一块金属锭，成品在精良及以上成色算违禁品；原胚不消耗（据 BasicForge.cs:107-111、227-246、TestMod.cs:6662-6666）。'
+---

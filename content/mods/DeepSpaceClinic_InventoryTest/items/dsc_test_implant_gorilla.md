@@ -1,0 +1,33 @@
+---
+item_id: 'dsc_test_implant_gorilla'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '整臂截肢重建：术区选「肩关节／整臂」，用手术电锯沿切割线把 32 段全部锯到 0.03 深度，露出肩窝后把大猩猩手臂拖到接口，再选固定钉点击肩关节固定。'
+    source: '据 TestMod.cs:18399-18434、14832-14925、ShoulderReplacement.cs:9-80'
+  - type: 'use'
+    text: '固定前还要过接线：选源、选端口，让三路信号源乘各自倍率后的总和等于目标值；连错或被打断要重来。'
+    source: '据 SurgerySession.cs:496-501、VoltageConnection.cs:108-180'
+  - type: 'limit'
+    text: '开台必须有真实纯度 ≥90% 的麻醉品；截肢术式不要求针线，器械为碘伏、洞巾、手术电锯、固定钉、纱布；标准品质下难度 1、限时 50 秒。'
+    source: '据 ArmReplacementRules.cs:7-38、TestMod.cs:11841-11844、SurgerySession.cs:489-501'
+  - type: 'craft'
+    text: '用大猩猩手臂原胚（维克托 1000 C）+ 2 金属锭 + 1 枪械零件锻造；助焊剂决定品级，外星科技固定 4 级且保留。'
+    source: '据 BasicForge.cs:43-117、139-220、TestMod.cs:6737-6800'
+  - type: 'story'
+    text: '和螳螂刀同属 RequiresAmputation 的两种义体，术后记录的部位是 arm；截肢带来的麻醉门槛比普通植入高。'
+    source: '据 ArmReplacementRules.cs:9-25'
+sources:
+  - source: '义体加工炉'
+    detail: '原胚在维克托处出售，1000 C，医疗声望 ≥40 才上架；成品义体不直接在货架卖，必须自己加工。(据 ViktorShopCatalog.cs:71、17194-17200、MedicalLedger.cs:91-111)'
+  - source: '测试领取（放入义体样品）'
+    detail: '非实习生的「深空诊所 · 游戏内测试」窗口有「放入义体样品」，把 10 件成品义体各发一件到原库存，包括本件；只影响测试存档。(据 TestMod.cs:19905-19926、20097-20102)'
+related:
+  - 'dsc_clinic_mold_gorilla'
+  - 'dsc_clinic_manual_gorilla'
+  - 'dsc_test_implant_mantis'
+  - 'dsc_test_supply_saw'
+  - 'dsc_clinic_titan_arms'
+  - 'dsc_test_implant_eyes'
+notes: '占 2×2；原胚 1000 C，需医疗声望 ≥40；成品价值按材料价 +50 回填；4 级及以上算违禁品（大猩猩手臂 3 级不算）（据 ViktorShopCatalog.cs:71、ClinicPricing.cs:56-59、BasicForge.cs:227-247）。'
+---

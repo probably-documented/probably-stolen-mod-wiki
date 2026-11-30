@@ -1,0 +1,33 @@
+---
+item_id: 'ce_silverring_holo_phone'
+mod: 'CyberElectronics'
+usage:
+  - type: 'process'
+    text: '属于 11 款可上台机型；它是非全身屏机型，换壳要用普通手机外壳，不能用全身屏外壳。先吸盘取壳，再拆电池、主板、充电小板、排线、屏幕总成、芯片、摄像头、外壳八类件。'
+    source: '据 CyberElectronics.decompiled.cs:72304-72330、72294-72323、69029-69043；CyberElectronics/Catalog.cs:78-108'
+  - type: 'sell'
+    text: '回收报价取当前价值 500、50×数量、部件估值减故障扣款三者最高；二手与锁定各扣 50、贴膜或屏幕破损合计扣 30、报废扣 100，最低按 50 结算，四项全中约剩 270。'
+    source: '据 CyberElectronics.decompiled.cs:61542-61635、21795-21840；FeatureRules.cs:7-79'
+  - type: 'process'
+    text: '外壳完好度高于 90 时二手标记自动消失，报价里的 50 点扣款也随之恢复；解锁恢复 50、修膜或换屏恢复 30、修掉报废恢复 100，所以高价值旧机先修再卖更划算。'
+    source: '据 CyberElectronics.decompiled.cs:25920-25937、61542-61635；FeatureRules.cs:7-79'
+  - type: 'showcase'
+    text: '出厂等级 20，把整机摆进展示柜会触发高阶机型展示：上层零件工具商的抽取权重按 3 计、其他上层客户按 2 计；价值 500 也会把每日买家换成电子产品买家或回收商。'
+    source: '据 CyberElectronics.decompiled.cs:89366-89410、89290-89310、80526-80536'
+sources:
+  - source: '下层翻新商'
+    detail: '手机九成是二手、三成是报废，性能取两次 35 到 85 中较低的一次；它按机型收全部 11 款手机，500 的银环也在货单里。(据 CyberElectronics.decompiled.cs:89197-89265、7903-7909)'
+    probability: '每 2 到 5 天一次'
+  - source: '上层零件工具商'
+    detail: '手机只有一成二手、不生成报废机，性能取两次 35 到 85 的较高值；同样收全部 11 款机型，银环在两条供货线里都能出。(据 CyberElectronics.decompiled.cs:89197-89265、7903-7909)'
+    probability: '每 2 到 5 天一次'
+  - source: '小偷'
+    detail: '原版小偷供货后 45% 概率追加 1 到 2 件电子产品；拾荒客的非赃物手机上限是 300，500 的银环在拾荒客这条线进不来，只能走小偷的赃物追加。(据 CyberElectronics.decompiled.cs:28850-28895、7897-7913)'
+    probability: '45%'
+related:
+  - 'ce_nightline_encrypted_phone'
+  - 'ce_foldlight_dual_phone'
+  - 'ce_phone_mainboard_brand'
+  - 'ce_suction_cup'
+notes: '价值 500，占 2×3，稀有度 legendary；出厂部件等级 20、品牌主板加成 +20%，两项都是 11 款里的最高值，但外壳仍走普通款。希娅的个人手机借这一款的外形与 2×3 体积，价值 150、稀有度按断巷 M1 记。(据 CyberElectronics.Content.catalog.json:67-79；CyberElectronics.decompiled.cs:63680-63697、69773-69795；CyberElectronics/Catalog.cs:78-108、146-160)'
+---

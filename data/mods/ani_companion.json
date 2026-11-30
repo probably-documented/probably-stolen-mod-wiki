@@ -1,0 +1,346 @@
+{
+  "id": "ani_companion",
+  "name": "Ani The Way Back",
+  "version": "0.8.2.2",
+  "author": "有栖诗铃丶 & Deepseek",
+  "prerequisites": [],
+  "description": "",
+  "itemCount": 11,
+  "items": [
+    {
+      "id": "ani_bear_sticker",
+      "aliases": [],
+      "name": "小熊贴纸",
+      "mod": "ani_companion",
+      "price": 8,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/ani_companion/ani_bear_sticker.png",
+      "categories": [],
+      "tags": [],
+      "description": "她从旧夹克上撕下来的，不正常的厚度，似乎可以使用",
+      "flavor": "她从旧夹克的肩头把它撕下来，随手按在柜台上。\n边角磨白了，背面还粘着一点夹克的线头。\n这东西跟着她跑了三个星系，她一直没舍得扔。\n原来 AI 也会舍不得。\n她管这个叫『参数偏移』。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniItems.cs:45",
+        "price": "declared:AniCompanion/AniItems.cs:47",
+        "icon": "declared:AniCompanion/AniItems.cs:49",
+        "description": "declared:AniCompanion/AniItems.cs:147",
+        "flavor": "declared:AniCompanion/AniItems.cs:149 + AniCompanion/AniItems.cs:148 (longDescription)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/ani_bear_sticker.png 16x16px / 16 (SetSpriteAndShapeFromMod 按贴图定形, 默认格子 16px)"
+      }
+    },
+    {
+      "id": "ani_mech_heart",
+      "aliases": [],
+      "name": "机械心脏",
+      "mod": "ani_companion",
+      "price": 520,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/ani_companion/ani_mech_heart.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "停止跳动的核心，还留着一点温",
+      "flavor": "外壳上留着她自己的拆装痕迹，螺丝都拧花了。\n它到最后也没想明白，为什么动手的是最亲近的那个人。\n可它还是被留在了这里，跳了一下，然后停住。\n一个不懂背叛、却依然愿意去爱的核心。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniItems.cs:67",
+        "price": "declared:AniCompanion/AniItems.cs:71",
+        "icon": "declared:AniCompanion/AniItems.cs:74",
+        "description": "declared:AniCompanion/AniItems.cs:68",
+        "flavor": "declared:AniCompanion/AniItems.cs:70 + AniCompanion/AniItems.cs:69 (longDescription)",
+        "categories": "declared:AniCompanion/AniItems.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/ani_mech_heart.png 32x32px / 16 (SetSpriteAndShapeFromMod 按贴图定形, 默认格子 16px)"
+      }
+    },
+    {
+      "id": "ani_miner",
+      "aliases": [],
+      "name": "矿机",
+      "mod": "ani_companion",
+      "price": 1000,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/ani_companion/ani_miner_48.png",
+      "categories": [],
+      "tags": [],
+      "description": "能装 4 张卡，但是只能出狗狗币，没人知道原因。",
+      "flavor": "她说这东西真的能挖出来「有实体」的「虚拟币」。\n还说她的诞生和这东西有相似之处。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:183",
+        "price": "declared:AniCompanion/AniMiner.cs:187",
+        "icon": "declared:AniCompanion/AniMiner.cs:181",
+        "description": "declared:AniCompanion/AniMiner.cs:184",
+        "flavor": "declared:AniCompanion/AniMiner.cs:186 + AniCompanion/AniMiner.cs:185 (longDescription)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:182 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_gpu_scrap",
+      "aliases": [],
+      "name": "废料卡",
+      "mod": "ani_companion",
+      "price": 250,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/ani_companion/ani_gpu_t1_80x48.png",
+      "categories": [],
+      "tags": [],
+      "description": "能亮就是好卡。",
+      "flavor": "算力 5，功耗惩罚 无。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:327",
+        "price": "declared:AniCompanion/AniMiner.cs:327",
+        "icon": "declared:AniCompanion/AniMiner.cs:327",
+        "description": "declared:AniCompanion/AniMiner.cs:327",
+        "flavor": "declared:AniCompanion/AniMiner.cs:308 + AniCompanion/AniMiner.cs:307 (longDescription 由 hash/penalty 拼出)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:321 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_gpu_industrial",
+      "aliases": [],
+      "name": "工业卡",
+      "mod": "ani_companion",
+      "price": 2400,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/ani_companion/ani_gpu_t2_80x48.png",
+      "categories": [],
+      "tags": [],
+      "description": "终生质保，挖矿拒保。",
+      "flavor": "算力 16，功耗惩罚 -10%。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:332",
+        "price": "declared:AniCompanion/AniMiner.cs:332",
+        "icon": "declared:AniCompanion/AniMiner.cs:332",
+        "description": "declared:AniCompanion/AniMiner.cs:332",
+        "flavor": "declared:AniCompanion/AniMiner.cs:308 + AniCompanion/AniMiner.cs:307 (longDescription 由 hash/penalty 拼出)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:321 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_gpu_flagship",
+      "aliases": [],
+      "name": "旗舰卡",
+      "mod": "ani_companion",
+      "price": 6000,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/ani_companion/ani_gpu_t3_80x48.png",
+      "categories": [],
+      "tags": [],
+      "description": "它会发光，你的电表也会。",
+      "flavor": "算力 40，功耗惩罚 -20%。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:337",
+        "price": "declared:AniCompanion/AniMiner.cs:337",
+        "icon": "declared:AniCompanion/AniMiner.cs:337",
+        "description": "declared:AniCompanion/AniMiner.cs:337",
+        "flavor": "declared:AniCompanion/AniMiner.cs:308 + AniCompanion/AniMiner.cs:307 (longDescription 由 hash/penalty 拼出)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:321 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_printer_chip_gpu",
+      "aliases": [],
+      "name": "显卡打印芯片",
+      "mod": "ani_companion",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/ani_companion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": "装进 3D 打印机，用电子零件和耗材搓一张废料卡。",
+      "flavor": "电子零件加上 3D 打印耗材就能制造显卡？可惜性能低的只能玩三维弹球。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:343",
+        "price": "declared:AniCompanion/AniMiner.cs:347",
+        "icon": "declared:AniCompanion/AniMiner.cs:342 (原版图集, 沿用 Items/items_tool/printer_chip2)",
+        "description": "declared:AniCompanion/AniMiner.cs:344",
+        "flavor": "declared:AniCompanion/AniMiner.cs:346 + AniCompanion/AniMiner.cs:345 (longDescription)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ani_printer_chip_gpu2",
+      "aliases": [],
+      "name": "工业卡打印芯片",
+      "mod": "ani_companion",
+      "price": 1000,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/ani_companion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": "装进 3D 打印机，用电子零件和枪械零件造一张工业卡。",
+      "flavor": "中端主力显卡，市面上流通最多的版本，制造方法已由「黄伟达科技」开源。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:359",
+        "price": "declared:AniCompanion/AniMiner.cs:363",
+        "icon": "declared:AniCompanion/AniMiner.cs:358 (原版图集, 沿用 Items/items_tool/printer_chip2)",
+        "description": "declared:AniCompanion/AniMiner.cs:360",
+        "flavor": "declared:AniCompanion/AniMiner.cs:362 + AniCompanion/AniMiner.cs:361 (longDescription)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "ani_printer_roll_industrial",
+      "aliases": [],
+      "name": "工业卡",
+      "mod": "ani_companion",
+      "price": 2400,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/ani_companion/ani_gpu_t2_80x48.png",
+      "categories": [],
+      "tags": [],
+      "description": "终生质保，挖矿拒保。",
+      "flavor": "算力 16，功耗惩罚 -10%。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:332",
+        "price": "declared:AniCompanion/AniMiner.cs:332",
+        "icon": "declared:AniCompanion/AniMiner.cs:332",
+        "description": "declared:AniCompanion/AniMiner.cs:332",
+        "flavor": "declared:AniCompanion/AniMiner.cs:308 + AniCompanion/AniMiner.cs:307 (longDescription 由 hash/penalty 拼出)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:321 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_dogecoin",
+      "aliases": [],
+      "name": "狗狗币",
+      "mod": "ani_companion",
+      "price": 38,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/ani_companion/ani_dogecoin_16.png",
+      "categories": [
+        "VIRTUAL_CURRENCY"
+      ],
+      "tags": [],
+      "description": "隐隐约约能看到一只柴犬。非常泛用的无背书货币。",
+      "flavor": "传闻称「埃克斯航空工业」的创始人发明了它，澄清一下，这纯属谣言。\n（五毛一条，括号内删除）",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AniCompanion/AniMiner.cs:380",
+        "price": "declared:AniCompanion/AniMiner.cs:384",
+        "icon": "declared:AniCompanion/AniMiner.cs:379",
+        "description": "declared:AniCompanion/AniMiner.cs:381",
+        "flavor": "declared:AniCompanion/AniMiner.cs:383 + AniCompanion/AniMiner.cs:382 (longDescription)",
+        "categories": "declared:AniCompanion/AniMiner.cs:386",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AniCompanion/AniMiner.cs:387 (ForceRect, 宽在前)"
+      }
+    },
+    {
+      "id": "ani_pod_transcript",
+      "aliases": [],
+      "name": "独白抄本 / Voice Transcript",
+      "mod": "ani_companion",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/ani_companion/manual1.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Books/ani_pod_transcript.json (item.name via PaperBookRegistry.cs:694)",
+        "price": "declared:Books/ani_pod_transcript.json (item.value; PaperBookRegistry.cs:705 写进 unitValue)",
+        "icon": "declared:PaperItemData.cs:20-21 的 sprite 默认值 items_misc/manual1 (JSON 没有 sprite 段) + PaperBookRegistry.cs:725-735 ApplyItemSprite 补 Items/ 前缀",
+        "description": "declared:PaperItemData.cs:16 的 description 默认值 \"\" (JSON 没有 description 段) + PaperBookRegistry.cs:695",
+        "categories": "declared:PaperBookRegistry.cs:698 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

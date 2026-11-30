@@ -1,0 +1,206 @@
+{
+  "id": "loyce_lou_romance",
+  "name": "卢：可能是结婚？|lou：Probably Wedding",
+  "version": "1.1.6",
+  "author": "loyce",
+  "prerequisites": [],
+  "description": "原版卢主线成功后解锁的独立恋爱—结婚支线。可完全拒绝，不影响原版剧情与经营。游戏中按 Ctrl+Shift+L 打开面板，可查看进度、继续剧情、补领纪念物。",
+  "itemCount": 6,
+  "items": [
+    {
+      "id": "lou_romance_orders_copy",
+      "aliases": [],
+      "name": "旧军令抄件",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "卢交给你保管的一份旧军令抄件。内容来自伊卡洛斯号行动命令。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "剧情物品：完成卢线第 2 段（lou_romance_02_orders）后由叙事行 lr_r02_narr_paper 发放，落在柜台；已持有原版旧军令的存档不再另发。用途是阅读，长描述由原版旧军令的描述与风味拼接。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:507 (lr_item_lou_romance_orders_copy_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "icon": "vanilla-sprite:Items/items_misc/aug_id_guide",
+        "description": "declared:Localization/zh.csv:508 (lr_item_lou_romance_orders_copy_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:73 (SetGameItemType(\"DOCUMENT\"))",
+        "notes": "declared:LouRomance/RomanceItems.cs:173-176,391 (QueueEarned 的 lou_romance_02_orders 分支与 AtLine 映射) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:446 (已有原版 lou_old_orders 时不发) + LouRomance/RomanceItems.cs:454-466 (落在柜台) + LouRomance/RomanceItems.cs:74 (longDescription 拼原版 item_lou_old_orders_desc/_flavor)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "lou_romance_flowers",
+      "aliases": [],
+      "name": "卢送的花束",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/loyce_lou_romance/flower.png",
+      "categories": [
+        "loyce_lou_romance_memento"
+      ],
+      "tags": [],
+      "description": "卢第一次认真挑选的礼物，花束扎得很用力，看起来包装者并不熟练。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "剧情物品：完成卢线第 7A 段（lou_romance_07a_flowers）后由叙事行 lr_r07a_narr_flowers 发放。属于纪念品，可在面板（Ctrl+Shift+L）补领。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:509 (lr_item_lou_romance_flowers_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "icon": "declared:LouRomance/RomanceItems.cs:524,528 (CreateSprite 选 flower.png, 逻辑名 LouRomance.Gifts.flower.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "description": "declared:Localization/zh.csv:510 (lr_item_lou_romance_flowers_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
+        "notes": "declared:LouRomance/RomanceItems.cs:177-180,392 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable 含该 id) + manifest.xml:7 (面板快捷键)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:LouRomance/RomanceItems.cs:486 (CellSize(\"lou_romance_flowers\") = 3x4) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+      }
+    },
+    {
+      "id": "lou_romance_rings",
+      "aliases": [],
+      "name": "卢的对戒",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/loyce_lou_romance/ring.png",
+      "categories": [
+        "loyce_lou_romance_memento"
+      ],
+      "tags": [],
+      "description": "一对相配的婚戒。在这个时代，鲜少有人使用戒指定情，这是一份昂贵的仪式感。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "剧情物品：卢线第 8 段求婚被接受或婚礼确认后（lou_romance_08_proposal:accept / weddingCommitted）由叙事行 lr_r08_narr_hug 发放；旧版两枚单戒的待发奖励会合并成这一对。属于纪念品，可在面板（Ctrl+Shift+L）补领。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:513 (lr_item_lou_romance_rings_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "icon": "declared:LouRomance/RomanceItems.cs:521,528 (CreateSprite 选 ring.png, 逻辑名 LouRomance.Gifts.ring.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "description": "declared:Localization/zh.csv:514 (lr_item_lou_romance_rings_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
+        "notes": "declared:LouRomance/RomanceItems.cs:181-184,393 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:216-231 (旧版单戒待发奖励合并) + LouRomance/RomanceItems.cs:33 (Reissuable) + manifest.xml:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+      }
+    },
+    {
+      "id": "lou_romance_home_key",
+      "aliases": [],
+      "name": "卢的钥匙卡",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/loyce_lou_romance/lou_keycard.png",
+      "categories": [
+        "loyce_lou_romance_memento"
+      ],
+      "tags": [],
+      "description": "通往卢住处的钥匙卡。她说，以后你想来随时欢迎。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "剧情物品：婚礼确认后（weddingCommitted）由叙事行 lr_r09_narr_key 发放。属于纪念品，可在面板（Ctrl+Shift+L）补领；带在身上才能进入卢的住处。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:511 (lr_item_lou_romance_home_key_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "icon": "declared:LouRomance/RomanceItems.cs:518,528 (CreateSprite 的 default 选 lou_keycard.png, 逻辑名 LouRomance.Gifts.lou_keycard.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "description": "declared:Localization/zh.csv:512 (lr_item_lou_romance_home_key_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
+        "notes": "declared:LouRomance/RomanceItems.cs:185-188,394 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable) + LouRomance/RomanceHome.cs:207-213,230 (婚礼确认且携带该钥匙卡才能探访) + manifest.xml:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+      }
+    },
+    {
+      "id": "lou_romance_ring_player",
+      "aliases": [],
+      "name": "你的婚戒",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "loyce_lou_romance_memento"
+      ],
+      "tags": [],
+      "description": "卢为你准备的婚戒。她希望从今往后，关系不再停留于利益层面。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "旧版遗留：早期版本单独发放的玩家婚戒，现在仍注册以兼容旧存档；待发奖励会合并成卢的对戒，不再单独发放。属于纪念品。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:515 (lr_item_lou_romance_ring_player_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "description": "declared:Localization/zh.csv:516 (lr_item_lou_romance_ring_player_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
+        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:216-231 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:623-671 (贴图在运行时生成, 没有文件)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+      }
+    },
+    {
+      "id": "lou_romance_ring_lou",
+      "aliases": [],
+      "name": "卢的婚戒",
+      "mod": "loyce_lou_romance",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "loyce_lou_romance_memento"
+      ],
+      "tags": [],
+      "description": "与另一枚相配的婚戒，为卢而准备。暂由你保管，等待柜台上的小小婚礼。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "旧版遗留：早期版本单独发放的、为卢准备的婚戒，现在仍注册以兼容旧存档；待发奖励会合并成卢的对戒，不再单独发放。属于纪念品。",
+      "provenance": {
+        "name": "declared:Localization/zh.csv:517 (lr_item_lou_romance_ring_lou_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
+        "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
+        "description": "declared:Localization/zh.csv:518 (lr_item_lou_romance_ring_lou_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
+        "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
+        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:216-231 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:623-671 (贴图在运行时生成, 没有文件)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+      }
+    }
+  ]
+}

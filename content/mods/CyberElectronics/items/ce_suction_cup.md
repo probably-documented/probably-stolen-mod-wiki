@@ -1,0 +1,30 @@
+---
+item_id: 'ce_suction_cup'
+mod: 'CyberElectronics'
+usage:
+  - type: 'use'
+    text: '把吸盘拖到工作台上的手机，取下外壳；外壳连着屏幕，所以屏幕和外壳会一起落到台面，取壳之后才读得到内部八类部件。'
+    source: '据 CyberElectronics.decompiled.cs:66799-66830、72294-72323'
+  - type: 'process'
+    text: '换壳或换屏都从取壳开始：修好或换上的外壳再拖回外壳槽装回，屏幕跟着外壳走，内部件装齐且屏幕装进外壳后整机才算完整。'
+    source: '据 CyberElectronics.decompiled.cs:72294-72323、72586-72630'
+  - type: 'drag-target'
+    text: '挂到工具挂板第 1 格保存和取用，这一格按 82×135 排布；它是六件维修工具里最便宜的一件，价值固定 20。'
+    source: '据 CyberElectronics.decompiled.cs:93181-93196；CyberElectronics/Items.cs:362-399'
+  - type: 'limit'
+    text: '只开外壳、不拆内部件：电池与排线要撬片，充电小板与摄像头要螺丝刀，芯片要焊枪；没取壳就拖别的工具，只会提示先用吸盘。'
+    source: '据 CyberElectronics.decompiled.cs:69029-69043、66800-66825'
+sources:
+  - source: '手机商店'
+    detail: '在手机的「商店」工具分类出售：每周从六件维修工具里随机抽 1 到 2 件上架，每件只有 1 个库存；下单后次日上门付款，加急当天到、总价×1.2。(据 CyberElectronics.decompiled.cs:80012-80039、79702-79726、78204-78222)'
+    probability: '每周 1 到 2 件工具中'
+  - source: '手机维修用品商人'
+    detail: '每周 day%7=5 到访一次，固定货单第一位就是吸盘 1 件；同批还带撬片、螺丝刀、清洁刷、检测仪、焊枪、各 5 份强化剂与保险剂、T1 芯片和完整玻璃。(据 CyberElectronics.decompiled.cs:90598-90605、80227-80240、91100-91155)'
+    probability: '每 7 天一次'
+related:
+  - 'ce_soldering_iron'
+  - 'ce_opening_pick'
+  - 'ce_multimeter'
+  - 'ce_repair_kit_t1'
+notes: '价值 20，占 2×2，稀有度 common；六件工具里最便宜，价值不像手机那样随部件状态波动，价格固定为 20；工具挂板第 1 格。(据 CyberElectronics.Content.catalog.json:298-309；CyberElectronics/Items.cs:362-399；CyberElectronics.decompiled.cs:93181-93196)'
+---

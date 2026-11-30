@@ -1,0 +1,31 @@
+---
+item_id: 'dsc_clinic_physician_license'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '把证书挂进店里的展示橱窗（必须是展示柜本身，收在库存或背包里不算数）；挂上之后诊所的接诊、手套、扫描和手术入口才会解锁。'
+    source: '据 TestMod.cs:993-1003、14259、14349、19788-19791'
+  - type: 'process'
+    text: '把证书挂上展示窗后，清创患者的到访记录被启用，基础间隔两天、不占普通顾客名额；第一次挂出要等满两天才来第一位。'
+    source: '据 TestMod.cs:8895-8910、3636、WoundVisitSchedule.cs:12-28、11718'
+  - type: 'story'
+    text: '患者上门后点右墙的绿手套，把检测仪拖进扫描架，选「扫描访客」；看完报告再点「进入手术室备料」，器械和义体都在备料区准备。'
+    source: '据 TestMod.cs:11719-11720、14339-14364'
+  - type: 'order'
+    text: '维克托的货架卖 100 C，归「医疗器械」档；收徒之前也能买到，但架上只有这一张，售出后不进入补货队列。'
+    source: '据 ViktorShopCatalog.cs:19、60、TestMod.cs:15398-15410、17420-17426'
+  - type: 'limit'
+    text: '证书本身不能转卖（带 NOT_FOR_RESALE）、物主价值 0，生存模式也不会给它加价；见习医师开局或业务引入时会自动补发一张，只发一次。'
+    source: '据 TestMod.cs:8840-8849、8851-8881、16250-16279、3283、8605'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所「医疗器械」档，100 C；未收徒也能上架，售出后不进入补货队列。(据 ViktorShopCatalog.cs:19、60、TestMod.cs:15398-15410、17420-17426)'
+  - source: '见习医师开局／业务引入'
+    detail: '选见习医师职业开局，或第一次完成业务引入时，若还没有证书就免费发一张；库存放不下会挂在待发状态，腾出位置再给。(据 TestMod.cs:8588-8593、8597-8611、3283、8867-8880)'
+related:
+  - 'dsc_clinic_scanner_station'
+  - 'dsc_clinic_immunosuppressant'
+  - 'dsc_clinic_mold_skin'
+  - 'dsc_clinic_implant_forge_v2'
+notes: '0 C（物主价值 0）、占 2×2、品类 DOCUMENT；只在展示窗生效，固定价格不可转卖；额外清创患者的基础间隔是两天（据 TestMod.cs:8840-8849、993-1003、WoundVisitSchedule.cs:16）。'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'dsc_clinic_titan_full'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '整套义体金刚的基准件。四台手术都要求它仍留在准备区，且机械臂、机械腿、脊髓核心三件在同一托盘；移走任一件会在结算时中止。'
+    source: '据 TestMod.cs:16694-16701、16778-16806'
+  - type: 'use'
+    text: '总成不切开，只作为整套改造的登记件：第一次开台记下它的 uniqueId，之后三台都要对同一件；第四台结束时它与三个部件一起被消耗，患者支付 30000。'
+    source: '据 TestMod.cs:16711-16715、16806-16856'
+  - type: 'story'
+    text: '做完后亚当的神经与植入负荷各 +25；普通患者的神经负荷和植入负荷直接顶到 100，已装义体全部并发症 +3，按赛博精神病处理。'
+    source: '据 TestMod.cs:16816-16840'
+  - type: 'limit'
+    text: '亚当之外的患者开台要求真实纯度 ≥90% 的麻醉品；亚当本人已由荒坂镇静，不用麻醉。'
+    source: '据 TestMod.cs:16703-16731'
+  - type: 'craft'
+    text: '在义体加工炉用义体金刚原胚 + 12 金属锭、4 稀有矿石、3 稀有电子元件、1 超科技电子元件 + 外星科技助焊剂一次锻出全套四件；出货口必须放得下四个 3×3，原胚与外星助焊剂保留。'
+    source: '据 TestMod.cs:16490-16565、AdamFinale.cs:19-25'
+sources:
+  - source: '义体加工炉（荒坂配方）'
+    detail: '荒坂提案出现后货架上架义体金刚原胚（5000 C）和义体金刚手册（10000 C），锻造还要听完维克托的话进到 Ready 阶段；锻造必须放外星科技助焊剂，材料与电量扣掉，原胚和助焊剂不消耗。(据 TestMod.cs:16490-16565、17194-17200、ViktorShopCatalog.cs:85、89、AdamFinale.cs:43-60)'
+related:
+  - 'dsc_clinic_titan_arms'
+  - 'dsc_clinic_titan_legs'
+  - 'dsc_clinic_titan_spine'
+  - 'dsc_clinic_mold_titan'
+  - 'dsc_clinic_manual_titan'
+  - 'dsc_clinic_flux_alien'
+notes: '占 3×3、不可堆叠、品质固定 5（未知规格级）、违禁品；价值按材料总值的 50% 回填。普通患者要公司结局后、神经承受余量 ≥60 且你持有义体金刚原胚，才有 25% 概率提出整套改造（据 TestMod.cs:16613-16630、16555-16570、3713-3716、ClinicPricing.cs:61-74）。'
+---

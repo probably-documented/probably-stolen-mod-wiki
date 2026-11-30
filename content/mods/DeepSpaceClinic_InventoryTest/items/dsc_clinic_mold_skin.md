@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_skin'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '打开义体加工炉的机器窗口，把原胚放进「原胚（保留）」槽；往放入口添废金属×2、杂物×1，助焊剂槽可以留空，装上电池点锻造，耗电 8 kJ，成品进 2×2 出货口，原胚留在槽里。'
+    source: '据 TestMod.cs:6737-6801、6802-6812、6866、7484-7529、BasicForge.cs:69-77'
+  - type: 'use'
+    text: '产出皮下护甲后，在手术室选手臂部位做植入：护甲走「部件拼装」，把义体块推进目标格并避开立柱，网格从 6×6 起、成色越高越大（7×7、8×8），整台手术限时 35 秒；器械用柳叶刀和固定钉。'
+    source: '据 TestMod.cs:12508-12531、18440、SurgerySession.cs:460-494、InstrumentProfiles.cs:5-37'
+  - type: 'process'
+    text: '助焊剂留空就是「路边捡的」，纯度 40、手术按简单算；普通助焊剂多数出「勉强能用」（纯度 60，仍是简单），高级助焊剂多数出「标准」（80，困难），黑市与军用级再往上各一档。'
+    source: '据 BasicForge.cs:126-186、188-207、262-273、ClinicPricing.cs:47-54'
+  - type: 'limit'
+    text: '原胚不消耗、也不能直接植入；产物只有军用级成色会被标成违禁品，精良档的皮下护甲还不算。'
+    source: '据 TestMod.cs:6665、6832-6835、BasicForge.cs:227-246'
+  - type: 'order'
+    text: '没有医疗声望门槛，收徒后即可买；答应维克托的收徒邀请、夜间到诊所后原胚才会上架，300 C。'
+    source: '据 MedicalLedger.cs:78-106、ViktorShopCatalog.cs:19、65、74-79、TestMod.cs:15398-15410、17194-17205'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '收徒后开放的原胚货架，300 C，归「义体原胚」档；买走约半秒补回，等同不限量，第一枚任意原胚还会附赠配方册。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:54-58、TestMod.cs:17242-17289、17427-17430)'
+related:
+  - 'dsc_test_implant_skin'
+  - 'dsc_clinic_manual_skin'
+  - 'dsc_clinic_implant_forge_v2'
+  - 'dsc_clinic_mold_hands'
+  - 'dsc_clinic_flux_blackmarket'
+notes: '300 C、占 2×2、物主价值按标价写入；耗电 8 kJ，出货口被占或材料不齐时整次锻造取消且不扣材料（据 BasicForge.cs:43-59、TestMod.cs:6662-6666、6796-6813、6857-6866）。'
+---

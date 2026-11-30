@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_hands'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚放进义体加工炉的原胚槽，放入口添导线×2、普通电子元件×1，助焊剂槽可选，装上电池点锻造：8 kJ、出货口要 2×2 空位，原胚不消耗。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、7484-7529、BasicForge.cs:69-81'
+  - type: 'use'
+    text: '成品弹道协处理器装在手上：术中要做弹道校准，用方向键把准星压在目标环里累计 0.65 秒，连续取样 3 次才算完成；简单难度目标固定在中心，困难和专家难度目标会摆动，专家还会每 2.6 秒把准星弹开一次。'
+    source: '据 TestMod.cs:12508-12531、SurgerySession.cs:475-478、BallisticCalibration.cs:15-17、87-134'
+  - type: 'limit'
+    text: '校准总时长随成色收紧：简单 45 秒、困难 30 秒、专家 18 秒；器械要镊子和接线钳，不需要截肢，也不能用普通手臂手术的器械替代。'
+    source: '据 SurgerySession.cs:479-494、InstrumentProfiles.cs:31-34、ClinicPricing.cs:47-54'
+  - type: 'process'
+    text: '黑市级助焊剂多数出「精良」（纯度 95，手术按困难走），军用级多数出「军用级」（99，按专家走），每次消耗 1 个；这枚原胚的产物只有军用级会算违禁品，精良不算。'
+    source: '据 BasicForge.cs:126-137、163-165、227-246、ClinicPricing.cs:47-54'
+  - type: 'order'
+    text: '入门档原胚，医疗声望 0 就能买，300 C；收徒之前维克托的货架只摆基础耗材、医疗箱和证书，原胚要等收徒后才有。'
+    source: '据 MedicalLedger.cs:91-111、TestMod.cs:15398-15410、ViktorShopCatalog.cs:67、74-79'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所的「义体原胚」档，300 C 一枚；售出即补货，没有每日限购。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:54-58、TestMod.cs:17242-17289)'
+related:
+  - 'dsc_test_implant_hands'
+  - 'dsc_clinic_manual_hands'
+  - 'dsc_clinic_implant_forge_v2'
+  - 'dsc_clinic_mold_tendons'
+  - 'dsc_clinic_material_box'
+notes: '300 C、占 2×2；成品 dsc_test_implant_hands 不可堆叠，成色写入手术难度与报价（据 TestMod.cs:6662-6666、6814-6826、BasicForge.cs:43-59）。'
+---

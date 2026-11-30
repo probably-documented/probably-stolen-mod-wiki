@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_titan'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '3×3 的原胚放进义体加工炉原胚槽，放入口投金属锭×12、稀有矿石×4、稀有电子元件×3、超科技电子元件×1，助焊剂槽必须放外星科技助焊剂，再点锻造；一次产出总成、机械臂、机械腿、脊髓核心四件 3×3。'
+    source: '据 TestMod.cs:16490-16570、AdamFinale.cs:23-29、BasicForge.cs:222-225'
+  - type: 'limit'
+    text: '必须听完荒坂提案又和维克托谈过（阶段到 Ready）才开炉；缺料、缺外星助焊剂或出货口放不下四件 3×3 时整次取消且不扣材料，原胚和外星助焊剂都保留。'
+    source: '据 TestMod.cs:16490-16511、16567-16610、16486'
+  - type: 'use'
+    text: '四件要按左臂、右臂、腿部、脊髓的顺序装；术前把同一套总成与三个部件一起放进准备区，非亚当患者还要求真实纯度 ≥90% 的麻醉品，四台手术固定专家难度。'
+    source: '据 TestMod.cs:16690-16731、16733-16751、TitanAssembly.cs:9-23、16613-16628'
+  - type: 'story'
+    text: '企业结局里安排下层病人时，只要库存里有义体金刚原胚，神经负荷 ≥60 的病人有 25% 概率被改成义体金刚改造请求，等于多一条高阶客源。'
+    source: '据 TestMod.cs:3708-3716'
+  - type: 'order'
+    text: '维克托货架 5000 C，但荒坂线没解锁（阶段未到 Warning）就不摆；解锁后仍要医疗声望 60，属「义体原胚」档。'
+    source: '据 AdamFinale.cs:43、MedicalLedger.cs:91-111、ViktorShopCatalog.cs:85、TestMod.cs:17194-17205'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '荒坂线推进到提案阶段后，维克托的「义体原胚」档才出现，5000 C；售出会补货，但开炉还要等剧情到 Ready。(据 ViktorShopCatalog.cs:19、85、TestMod.cs:17194-17205、17242-17289、16494)'
+related:
+  - 'dsc_clinic_titan_full'
+  - 'dsc_clinic_manual_titan'
+  - 'dsc_clinic_flux_alien'
+  - 'dsc_clinic_implant_forge_v2'
+  - 'dsc_clinic_physician_license'
+notes: '5000 C、占 3×3；产物不可堆叠、成色固定为未知规格级（5）且全部带违禁标记，售价与手术难度都不走普通原胚那一套（据 TestMod.cs:16481-16488、16613-16628、BasicForge.cs:227-246）。'
+---

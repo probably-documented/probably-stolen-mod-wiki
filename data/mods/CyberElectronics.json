@@ -1,0 +1,1518 @@
+{
+  "id": "CyberElectronics",
+  "name": "深空爱回收：电子产品",
+  "version": "1.4.607",
+  "author": "Custom Mod",
+  "prerequisites": [],
+  "description": "文件读写用于模组配置、壁纸和数据保存；游戏授予的文件权限不限目录。包含持久物品或扩建状态；停用前请先备份当前存档。安装器不迁移或修改存档。\n交流与反馈 QQ 群：1128227188",
+  "itemCount": 46,
+  "items": [
+    {
+      "id": "ce_duanxiang_m1_phone",
+      "aliases": [],
+      "name": "断巷 M1 手机",
+      "mod": "CyberElectronics",
+      "price": 150,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_duanxiang_m1_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n拼装翻新机，背壳略有色差。",
+      "flavor": "开机先催话费。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_duanxiang_m1_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_gray_shell_rugged_phone",
+      "aliases": [],
+      "name": "灰壳三防手机",
+      "mod": "CyberElectronics",
+      "price": 220,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_gray_shell_rugged_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n带橡胶护套的旧工业手机。",
+      "flavor": "比前任主人抗摔。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_gray_shell_rugged_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_foldlight_dual_phone",
+      "aliases": [],
+      "name": "折光双折叠手机",
+      "mod": "CyberElectronics",
+      "price": 350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_foldlight_dual_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n双折叠旧机，屏幕留有折痕。",
+      "flavor": "折起手机，摊开账单。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_foldlight_dual_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_inkpage_phone",
+      "aliases": [],
+      "name": "墨页电子纸手机",
+      "mod": "CyberElectronics",
+      "price": 250,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_inkpage_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n省电的电子纸旧手机。",
+      "flavor": "停电了，消息还在。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_inkpage_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_nightline_encrypted_phone",
+      "aliases": [],
+      "name": "夜线加密手机",
+      "mod": "CyberElectronics",
+      "price": 420,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_nightline_encrypted_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n带独立静音键的加密旧机。",
+      "flavor": "密码随前任一起失联。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_nightline_encrypted_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_silverring_holo_phone",
+      "aliases": [],
+      "name": "银环全息手机",
+      "mod": "CyberElectronics",
+      "price": 500,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_silverring_holo_phone.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n镜组微花的全息旗舰旧机。",
+      "flavor": "旗舰也有落价的一天。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_silverring_holo_phone.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_apple_16_pro",
+      "aliases": [],
+      "name": "苹果 16 Pro",
+      "mod": "CyberElectronics",
+      "price": 300,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_apple_16_pro.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n银色边框的旧旗舰，玻璃面板仍留着一抹光亮。",
+      "flavor": "换过主人，也换过几次保护壳。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_apple_16_pro.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_samsung_s25_ultra",
+      "aliases": [],
+      "name": "三星 S25 Ultra",
+      "mod": "CyberElectronics",
+      "price": 340,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_samsung_s25_ultra.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n深灰色大屏旧机，简洁边框包着一块宽阔玻璃。",
+      "flavor": "屏幕很大，欠账消息也很清楚。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_samsung_s25_ultra.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_xiaomi_15_ultra",
+      "aliases": [],
+      "name": "小米 15 Ultra",
+      "mod": "CyberElectronics",
+      "price": 380,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_xiaomi_15_ultra.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n钛灰色影像旗舰旧机，边框上的细小擦痕藏着旅途。",
+      "flavor": "相册里的风景比原主人的账本好看。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_xiaomi_15_ultra.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_huawei_mate_70_pro",
+      "aliases": [],
+      "name": "华为 Mate 70 Pro",
+      "mod": "CyberElectronics",
+      "price": 440,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_huawei_mate_70_pro.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n深色金属框的旧旗舰，侧面的红色按键十分醒目。",
+      "flavor": "通讯录很长，常联系的人却不多。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_huawei_mate_70_pro.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_redmagic_10_pro",
+      "aliases": [],
+      "name": "红魔 10 Pro",
+      "mod": "CyberElectronics",
+      "price": 480,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_redmagic_10_pro.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n黑灰机身镶着红色线条，硬朗边框保留着游戏设备的锋芒。",
+      "flavor": "对局会结束，战绩会留下。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_redmagic_10_pro.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_basic_optical_mouse",
+      "aliases": [],
+      "name": "灰壳光电鼠标",
+      "mod": "CyberElectronics",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_basic_optical_mouse.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n旧式光电鼠标，滚轮略有磨损，定位仍然稳定。",
+      "flavor": "这回滚轮终于不咳嗽了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_basic_optical_mouse.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_membrane_keyboard",
+      "aliases": [],
+      "name": "厚膜旧键盘",
+      "mod": "CyberElectronics",
+      "price": 160,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_membrane_keyboard.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n厚膜键盘有几枚键帽磨亮了，基础输入依然可靠。",
+      "flavor": "空格键的声音比它的报价更响。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_membrane_keyboard.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_refurbished_lcd_monitor",
+      "aliases": [],
+      "name": "翻修液晶显示器",
+      "mod": "CyberElectronics",
+      "price": 280,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_refurbished_lcd_monitor.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n厚边框旧液晶屏，色彩稍暗，长时间使用仍然稳定。\n放入展示柜：吸引力 +10。同类只取最高加成，可与音箱叠加；取出或售出后撤销。",
+      "flavor": "亮度调高一点，岁月就看不出来了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_refurbished_lcd_monitor.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_pair_salvage_speakers",
+      "aliases": [],
+      "name": "旧音箱",
+      "mod": "CyberElectronics",
+      "price": 150,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_pair_salvage_speakers.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 视听设备\n单只旧音箱，低音略闷，日常播放仍然够用。\n放入展示柜：吸引力 +5。同类只取最高加成，可与显示器叠加；取出或售出后撤销。",
+      "flavor": "箱体上留着一道旧划痕。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_pair_salvage_speakers.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:300 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"media\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_repaired_headphones",
+      "aliases": [],
+      "name": "补缝头戴耳机",
+      "mod": "CyberElectronics",
+      "price": 190,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_repaired_headphones.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 视听设备\n耳罩缝补过，隔音一般，左右声道都能正常工作。",
+      "flavor": "针脚不齐，音乐倒是没跑调。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_repaired_headphones.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:300 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"media\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_falcon_wireless_mouse",
+      "aliases": [],
+      "name": "游隼低延迟无线鼠标",
+      "mod": "CyberElectronics",
+      "price": 380,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_falcon_wireless_mouse.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n低延迟无线连接，侧键可映射，传感器能在暗面稳定追踪。",
+      "flavor": "桌面再乱，也能一滑到底。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_falcon_wireless_mouse.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_low_latency_wireless_keyboard",
+      "aliases": [],
+      "name": "回声低轴无线键盘",
+      "mod": "CyberElectronics",
+      "price": 520,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_low_latency_wireless_keyboard.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n低轴机械键配备无线链路，内置宏键屏可保存常用操作。",
+      "flavor": "敲下去的每个字，都像提前排练过。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_low_latency_wireless_keyboard.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_spectral_display",
+      "aliases": [],
+      "name": "光幕高刷显示器",
+      "mod": "CyberElectronics",
+      "price": 580,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_spectral_display.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 电脑\n窄边框高刷新显示器，内置低光环境校正模块。\n放入展示柜：吸引力 +20。同类只取最高加成，可与音箱叠加；取出或售出后撤销。",
+      "flavor": "连暗处的灰尘都显得清清楚楚。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_spectral_display.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:298 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"computer\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_phase_speaker",
+      "aliases": [],
+      "name": "相位共振音箱",
+      "mod": "CyberElectronics",
+      "price": 340,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_phase_speaker.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 视听设备\n单只定向共振音箱，可将清晰声场集中到小范围内。\n放入展示柜：吸引力 +10。同类只取最高加成，可与显示器叠加；取出或售出后撤销。",
+      "flavor": "音量不大，隔墙的人却听得一清二楚。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_phase_speaker.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:300 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"media\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_silence_headphones",
+      "aliases": [],
+      "name": "静场降噪耳机",
+      "mod": "CyberElectronics",
+      "price": 480,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_silence_headphones.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 视听设备\n主动降噪与环境警示频段并行，安静时也不会错过警报。",
+      "flavor": "城市仍在轰鸣，你的耳边已清净许多。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_silence_headphones.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:300 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"media\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_3d_printer",
+      "aliases": [],
+      "name": "组件打印机",
+      "mod": "CyberElectronics",
+      "price": 500,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/CyberElectronics/ce_3d_printer.png",
+      "categories": [],
+      "tags": [],
+      "description": "使用电池打印水瓶，可用电子零件升级。",
+      "flavor": "把电变成一瓶水。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键); ElectronicsPrinter.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:131 只有委托), 字段取自同一份 ItemSpec",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键); ElectronicsPrinter.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:131 只有委托), 字段取自同一份 ItemSpec",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_3d_printer.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件) + ElectronicsItemImagePatch.cs:31-33 (printer 的 spritePath 经 ElectronicsPrinter.SpriteId 映射成 id)",
+        "description": "declared:CyberElectronics.Content.catalog.json (description 键); ElectronicsPrinter.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:131 只有委托), 没能确认它是否拼 longDescription",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键); ElectronicsPrinter.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:131 只有委托), 字段取自同一份 ItemSpec"
+      }
+    },
+    {
+      "id": "ce_suction_cup",
+      "aliases": [],
+      "name": "吸盘",
+      "mod": "CyberElectronics",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_suction_cup.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_suction_cup.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_opening_pick",
+      "aliases": [],
+      "name": "撬片",
+      "mod": "CyberElectronics",
+      "price": 15,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_opening_pick.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_opening_pick.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_cleaning_brush",
+      "aliases": [],
+      "name": "清洁刷",
+      "mod": "CyberElectronics",
+      "price": 25,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/CyberElectronics/ce_cleaning_brush.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_cleaning_brush.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_heat_gun",
+      "aliases": [],
+      "name": "热风机",
+      "mod": "CyberElectronics",
+      "price": 50,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_heat_gun.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_heat_gun.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_multimeter",
+      "aliases": [],
+      "name": "检测仪",
+      "mod": "CyberElectronics",
+      "price": 50,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_multimeter.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_multimeter.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_soldering_iron",
+      "aliases": [],
+      "name": "焊枪",
+      "mod": "CyberElectronics",
+      "price": 50,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_soldering_iron.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "工具 · 维修与安全设备\n可从仓库拖入工作间工具挂板保存和取用。",
+      "flavor": "修理时总有它的位置。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_soldering_iron.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:263 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:228 (\"tools\" => \"TOOL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_phone_repair_certificate",
+      "aliases": [],
+      "name": "初级维修资质证书",
+      "mod": "CyberElectronics",
+      "price": 400,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_phone_repair_certificate.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "兹证明:\n[姓名/Name]同志在机械与设备维修领域深耕多年，技术精湛，表现卓越。经全国设备维修技术专家委员会及相关权威机构严格考核与综合评审，特授予其:\n『初级维修工」荣誉称号\n特发此证，以资鼓励。\n签发单位:全国设备维修技术联合会\n签发日期:二O二六年",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_phone_repair_certificate.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics.Content.catalog.json (description 键) + CyberElectronics/Items.cs:342 (RefreshRepairCertificate 把 longDescription 清空, 正文取 shortDescription = itemSpec.description)",
+        "flavor": "declared:CyberElectronics/Items.cs:343 (RefreshRepairCertificate 把 flavorText 清空)",
+        "categories": "declared:CyberElectronics/Catalog.cs:229 (\"certificate\" => \"DOCUMENT\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_phone_repair_advanced_certificate",
+      "aliases": [],
+      "name": "高级维修资质证书",
+      "mod": "CyberElectronics",
+      "price": 600,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_phone_repair_advanced_certificate.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "兹证明:\n[姓名/Name]同志在机械与设备维修领域深耕多年，技术精湛，表现卓越。经全国设备维修技术专家委员会及相关权威机构严格考核与综合评审，特授予其:\n『高级维修工」荣誉称号\n特发此证，以资鼓励。\n签发单位:全国设备维修技术联合会\n签发日期:二O二六年",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_phone_repair_advanced_certificate.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics.Content.catalog.json (description 键) + CyberElectronics/Items.cs:342 (RefreshRepairCertificate 把 longDescription 清空, 正文取 shortDescription = itemSpec.description)",
+        "flavor": "declared:CyberElectronics/Items.cs:343 (RefreshRepairCertificate 把 flavorText 清空)",
+        "categories": "declared:CyberElectronics/Catalog.cs:229 (\"certificate\" => \"DOCUMENT\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_component_upgrade_station",
+      "aliases": [],
+      "name": "组件强化台",
+      "mod": "CyberElectronics",
+      "price": 650,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/CyberElectronics/ce_component_upgrade_station.png",
+      "categories": [],
+      "tags": [],
+      "description": "用精密压合与脉冲焊接释放组件的潜力，可以优化组件的性能。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键); EnhancementStation.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:133 只有委托), 字段取自同一份 ItemSpec",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键); EnhancementStation.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:133 只有委托), 字段取自同一份 ItemSpec",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_component_upgrade_station.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics.Content.catalog.json (description 键); EnhancementStation.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:133 只有委托), 没能确认它是否拼 longDescription",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键); EnhancementStation.Create 由未反编译的 CyberElectronics.dll 绑定 (CyberElectronics/Items.cs:133 只有委托), 字段取自同一份 ItemSpec"
+      }
+    },
+    {
+      "id": "ce_enhancement_reagent",
+      "aliases": [],
+      "name": "强化剂",
+      "mod": "CyberElectronics",
+      "price": 10,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_enhancement_reagent.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 维修与安全设备\n用于组件强化的蓝色活性溶液，有助于稳定压合与焊接。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_enhancement_reagent.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:206 (TypeFor 在查 group 前把 \"ce_enhancement_reagent\" 钉成 MATERIAL) + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_insurance_reagent",
+      "aliases": [],
+      "name": "保险剂",
+      "mod": "CyberElectronics",
+      "price": 10,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_insurance_reagent.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 维修与安全设备\n用于组件强化的金色保护溶液，保护组件已有的强化成果。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.catalog.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.catalog.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_insurance_reagent.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:301 (GroupName) + CyberElectronics.Content.catalog.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.catalog.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:206 (TypeFor 在查 group 前把 \"ce_insurance_reagent\" 钉成 MATERIAL) + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.catalog.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_repair_kit_t1",
+      "aliases": [],
+      "name": "稀有维修套组",
+      "mod": "CyberElectronics",
+      "price": 24,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_repair_kit_t1.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 组件\n配备精细工具与替换耗材的维修套组。用于维修稀有品质各类组件的通用材料。每份提供100点维修容量，按实际修复扣点，余量可继续使用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_repair_kit_t1.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:302 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:225 (\"component\" => \"MATERIAL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_repair_kit_t2",
+      "aliases": [],
+      "name": "精良维修套组",
+      "mod": "CyberElectronics",
+      "price": 44,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_repair_kit_t2.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 组件\n经过严格筛选的专业耗材，适合处理精密结构中的损伤。用于维修精良品质各类组件的通用材料。每份提供100点维修容量，按实际修复扣点，余量可继续使用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_repair_kit_t2.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:302 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:225 (\"component\" => \"MATERIAL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_repair_kit_t3",
+      "aliases": [],
+      "name": "尖端维修套组",
+      "mod": "CyberElectronics",
+      "price": 64,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_repair_kit_t3.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 组件\n汇集高规格工具与优质耗材，为复杂组件提供可靠修复。用于维修尖端品质各类组件的通用材料。每份提供100点维修容量，按实际修复扣点，余量可继续使用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_repair_kit_t3.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:302 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:225 (\"component\" => \"MATERIAL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_repair_kit_t4",
+      "aliases": [],
+      "name": "绝密维修套组",
+      "mod": "CyberElectronics",
+      "price": 84,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/CyberElectronics/ce_repair_kit_t4.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "材料 · 组件\n封装着专用工具与特殊耗材，连使用说明都标着保密等级。用于维修绝密品质各类组件的通用材料。每份提供100点维修容量，按实际修复扣点，余量可继续使用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_repair_kit_t4.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:260 (TypeName),:302 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:225 (\"component\" => \"MATERIAL\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_phone_mainboard",
+      "aliases": [],
+      "name": "通用手机主板",
+      "mod": "CyberElectronics",
+      "price": 20,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n承载并连接手机内部组件的通用电路板。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics/Items.cs:490 (GetSprite 的 ce_phone_mainboard 分支返回 RepairArt 运行时画的电路图, 没有贴图文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_phone_mainboard_brand",
+      "aliases": [],
+      "name": "品牌手机主板",
+      "mod": "CyberElectronics",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 手机\n线路与供电设计更精密、运算表现更出色的手机主板。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.components.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.components.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics/Items.cs:486 (GetSprite 的 ce_phone_mainboard_brand 分支返回 RepairArt 运行时画的电路图, 没有贴图文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:297 (GroupName) + CyberElectronics.Content.components.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.components.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"phone\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.components.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_printer_module_t1",
+      "aliases": [],
+      "name": "稀有维修套组打印芯片",
+      "mod": "CyberElectronics",
+      "price": 120,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/CyberElectronics/ce_printer_module_t1.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "模组 · 模组\n装入3D打印机的芯片插槽，可打印稀有维修套组。每次消耗1个3D打印耗材；芯片可取回，不会被消耗。学会双倍打印后，每份耗材产出2份套组。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.printer-modules.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.printer-modules.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_printer_module_t1.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:261 (TypeName),:303 (GroupName) + CyberElectronics.Content.printer-modules.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.printer-modules.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:226 (\"module\" => \"MODULE\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.printer-modules.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_printer_module_t2",
+      "aliases": [],
+      "name": "精良维修套组打印芯片",
+      "mod": "CyberElectronics",
+      "price": 240,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/CyberElectronics/ce_printer_module_t2.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "模组 · 模组\n装入3D打印机的芯片插槽，可打印精良维修套组。每次消耗1个3D打印耗材；芯片可取回，不会被消耗。学会双倍打印后，每份耗材产出2份套组。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.printer-modules.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.printer-modules.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_printer_module_t2.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:261 (TypeName),:303 (GroupName) + CyberElectronics.Content.printer-modules.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.printer-modules.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:226 (\"module\" => \"MODULE\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.printer-modules.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_printer_module_t3",
+      "aliases": [],
+      "name": "尖端维修套组打印芯片",
+      "mod": "CyberElectronics",
+      "price": 480,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/CyberElectronics/ce_printer_module_t3.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "模组 · 模组\n装入3D打印机的芯片插槽，可打印尖端维修套组。每次消耗1个3D打印耗材；芯片可取回，不会被消耗。学会双倍打印后，每份耗材产出2份套组。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.printer-modules.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.printer-modules.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_printer_module_t3.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:261 (TypeName),:303 (GroupName) + CyberElectronics.Content.printer-modules.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.printer-modules.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:226 (\"module\" => \"MODULE\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.printer-modules.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_printer_module_t4",
+      "aliases": [],
+      "name": "绝密维修套组打印芯片",
+      "mod": "CyberElectronics",
+      "price": 960,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/CyberElectronics/ce_printer_module_t4.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "模组 · 模组\n装入3D打印机的芯片插槽，可打印绝密维修套组。每次消耗1个3D打印耗材；芯片可取回，不会被消耗。学会双倍打印后，每份耗材产出2份套组。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.printer-modules.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.printer-modules.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_printer_module_t4.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Items.cs:314 (ApplyClassification 按同格式重写) + CyberElectronics/Catalog.cs:261 (TypeName),:303 (GroupName) + CyberElectronics.Content.printer-modules.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.printer-modules.json (没有 flavor 键; ItemSpec.flavor 默认 \"\" 见 ItemSpec.cs:15)",
+        "categories": "declared:CyberElectronics/Catalog.cs:226 (\"module\" => \"MODULE\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.printer-modules.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_outfit_sia_struggle_iii",
+      "aliases": [],
+      "name": "斗争血脉/III",
+      "mod": "CyberElectronics",
+      "price": 1000,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/CyberElectronics/ce_outfit_sia_struggle_iii.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 希娅服装\n斗争血脉系列/熔锻铸匠，希娅在改装试验型手机时的装束。",
+      "flavor": "希娅来访且好感大于50时，可赠送并永久解锁换装。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.sia-outfits.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.sia-outfits.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_outfit_sia_struggle_iii.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:305 (GroupName) + CyberElectronics.Content.sia-outfits.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.sia-outfits.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"outfit\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.sia-outfits.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_outfit_sia_dream_castle",
+      "aliases": [],
+      "name": "缠梦古堡",
+      "mod": "CyberElectronics",
+      "price": 1000,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/CyberElectronics/ce_outfit_sia_dream_castle.png",
+      "categories": [
+        "ce_electronics"
+      ],
+      "tags": [],
+      "description": "电子产品 · 希娅服装\n多媒体密室“缠梦古堡”游客专用服饰/庭院寻梦尖兵。",
+      "flavor": "希娅来访且好感大于50时，可赠送并永久解锁换装。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics.Content.sia-outfits.json (name 键) + CyberElectronics/CatalogItemFactory.cs:11 (val.SetName(spec.name))",
+        "price": "declared:CyberElectronics.Content.sia-outfits.json (value 键) + CyberElectronics/CatalogItemFactory.cs:15-16 (SetValue((long)spec.value), unitBaseValue)",
+        "icon": "declared:CyberElectronics.Assets.Items.ce_outfit_sia_dream_castle.png (csproj 的 EmbeddedResource; CyberElectronics/CatalogItemFactory.cs:23 的 spritePath = id + \"_sprite\", ElectronicsFileSpritePatch.cs:12-21 去掉后缀后由 Items.GetSprite 打开这个文件)",
+        "description": "declared:CyberElectronics/CatalogItemFactory.cs:13 (longDescription = TypeName + \" · \" + GroupName + \"\\n\" + description) + CyberElectronics/Catalog.cs:265 (TypeName),:305 (GroupName) + CyberElectronics.Content.sia-outfits.json (description 键)",
+        "flavor": "declared:CyberElectronics.Content.sia-outfits.json (flavor 键)",
+        "categories": "declared:CyberElectronics/Catalog.cs:230 (TypeFor 没有 \"outfit\" 分支, 默认 _ => \"ce_electronics\") + CyberElectronics/Items.cs:310 (ApplyClassification 的 SetGameItemType(text))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics.Content.sia-outfits.json (width 键) + CyberElectronics/CatalogItemFactory.cs:17 (BuildCatalogShape 按宽 x 高)"
+      }
+    },
+    {
+      "id": "ce_georgio_voyage_crate",
+      "aliases": [],
+      "name": "物资箱",
+      "mod": "CyberElectronics",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:CyberElectronics/GeorgioCargoItems.cs:19 (val.SetName(\"物资箱\"))",
+        "price": "declared:CyberElectronics/GeorgioCargoItems.cs:20 (val.SetValue(0L))",
+        "icon": "vanilla-sprite:Items/items_container/eng_box",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:CyberElectronics/GeorgioCargoItems.cs:23 (GridShapeBuilder(1, 1).SetDataFill(1))"
+      }
+    }
+  ]
+}

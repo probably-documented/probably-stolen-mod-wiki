@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_test_implant_eyes'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '开台术区必须选眼部；用眼科刀沿眼球轮廓切开 48 段中的至少 44 段，把旧眼球拖出（位移平方 ≥0.1），再把义眼拖回眼窝，位移平方 ≤0.0225（界面约 48 像素）才算就位。'
+    source: '据 TestMod.cs:18388-18392、EyeReplacement.cs:13-84、6583-6598'
+  - type: 'use'
+    text: '就位后还有光学校准：转动 5–7 面镜片把激光引到每个标靶上，每枚照射满 0.45 秒才烧穿；打到 (6,8)、(10,7)、(1,2) 三个关键点会中断本轮，可重转镜片再来。'
+    source: '据 TestMod.cs:13372-13374、LaserReflection.cs:74-140、220-335'
+  - type: 'limit'
+    text: '器械按眼部术式配：碘伏、洞巾、眼科刀、光学校准仪、针线、纱布、镊子，不要柳叶刀；标准品质下难度 1、限时 90 秒。'
+    source: '据 TestMod.cs:11826-11846、InstrumentProfiles.cs:5-14、SurgerySession.cs:489-494'
+  - type: 'craft'
+    text: '用歧路司义眼原胚（维克托 500 C）+ 2 普通电子元件 + 1 废金属锻造；助焊剂决定品级，无助焊剂只出 0 级（路边捡的），外星科技固定 4 级且不消耗。'
+    source: '据 BasicForge.cs:43-117、139-220、TestMod.cs:6737-6800'
+sources:
+  - source: '义体加工炉'
+    detail: '原胚在维克托处出售，500 C，医疗声望 ≥40 才上架；成品义体不直接在货架卖，必须自己加工。(据 ViktorShopCatalog.cs:66、17194-17200、MedicalLedger.cs:91-111)'
+  - source: '测试领取（放入义体样品）'
+    detail: '非实习生的「深空诊所 · 游戏内测试」窗口有「放入义体样品」，把 10 件成品义体各发一件到原库存，包括本件；只影响测试存档。(据 TestMod.cs:19905-19926、20097-20102)'
+related:
+  - 'dsc_clinic_mold_eyes'
+  - 'dsc_clinic_manual_eyes'
+  - 'dsc_test_supply_optical_align'
+  - 'dsc_test_supply_eye_microblade'
+  - 'dsc_test_implant_brain'
+  - 'dsc_test_implant_gorilla'
+notes: '占 2×2；原胚 500 C，需医疗声望 ≥40；成品价值按材料价 +50 回填，随材料单价变化；4 级及以上算违禁品（义眼 3 级不算）（据 ViktorShopCatalog.cs:66、ClinicPricing.cs:56-59、BasicForge.cs:227-247）。'
+---

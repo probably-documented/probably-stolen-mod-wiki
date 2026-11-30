@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_neural'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚放进加工炉原胚槽，放入口投金属锭×2、报废模组×1；助焊剂槽可选，装电池点锻造，出货口留 2×2，原胚锻造后仍在。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-102'
+  - type: 'use'
+    text: '成品突触加速器只能装在背部／脊柱：先做脊柱切口并维持无菌，再接入义体，最后走「神经蛇」——回车启动信号后只用方向键改向，把信号沿发光通路送进出口；撞到板边信号就断、本板要重来，麻醉不足时的干扰撞板还会记 2 点并让义体脱离。'
+    source: '据 SpineSurgery.cs:5-22、SurgerySession.cs:460-464、510-512、624-638、NeuralSnake.cs:211-240、383-410'
+  - type: 'limit'
+    text: '板数等于难度加一（简单 1、困难 2、专家 3），脊柱段每步 0.44／0.40／0.32 秒，整台手术限时 100／120／160 秒；器械要神经探针和神经接线笔。'
+    source: '据 SurgerySession.cs:489-494、510-528、InstrumentProfiles.cs:19-22、NeuralSnake.cs:211-224'
+  - type: 'process'
+    text: '黑市级助焊剂多数出「精良」（纯度 95），这一档起就是违禁品；军用级与外星级的成品更不用说，普通义体没这条红线。'
+    source: '据 BasicForge.cs:126-137、175-186、227-246、TestMod.cs:6832-6835'
+  - type: 'order'
+    text: '医疗声望 60 才解锁，2000 C，属「义体原胚」档；和克伦齐科夫、斯安威斯坦同档，出货后维克托会补下一枚。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:68、74-79、TestMod.cs:17202-17205、17242-17289'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所原胚货架，2000 C，医疗声望 60 解锁，属「义体原胚」档；售出即补货。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:47-48、TestMod.cs:17202-17205、17242-17289)'
+related:
+  - 'dsc_test_implant_neural'
+  - 'dsc_clinic_manual_neural'
+  - 'dsc_clinic_mold_kerenzikov'
+  - 'dsc_clinic_mold_sandevistan'
+  - 'dsc_clinic_flux_blackmarket'
+notes: '2000 C、占 2×2；脊柱手术要求背部部位与脊柱切口，装填失败要重新接义体；原胚可反复使用（据 TestMod.cs:6662-6666、18390-18440、SpineSurgery.cs:5-22）。'
+---
