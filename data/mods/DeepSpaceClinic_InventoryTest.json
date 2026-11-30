@@ -137,7 +137,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_immunosuppressant.png",
       "categories": [
         "MEDICAL"
       ],
@@ -151,7 +151,7 @@
       "provenance": {
         "name": "declared:Clinic.InventoryTest/TestMod.cs:9076",
         "price": "declared:Clinic.InventoryTest/TestMod.cs:9089 (ViktorShopCatalog.cs:80 的价格经 TestMod.cs:8802 写入)",
-        "icon": "vanilla-sprite:pink_injector",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:9077-9078 (复制原版 pink_injector 物品的贴图)",
         "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
         "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
         "usage": "待补充",
@@ -169,7 +169,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_implant_forge.png",
       "categories": [
         "MEDICAL"
       ],
@@ -183,7 +183,7 @@
       "provenance": {
         "name": "declared:Clinic.InventoryTest/TestMod.cs:6677",
         "price": "declared:Clinic.InventoryTest/TestMod.cs:6685",
-        "icon": "vanilla-sprite:Items/items_tool2/furnace",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:6678",
         "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
         "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782",
         "usage": "待补充",
@@ -201,7 +201,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_implant_forge_v2.png",
       "categories": [
         "MEDICAL",
         "MACHINE"
@@ -216,7 +216,7 @@
       "provenance": {
         "name": "declared:Clinic.InventoryTest/TestMod.cs:6700",
         "price": "declared:Clinic.InventoryTest/TestMod.cs:6703",
-        "icon": "vanilla-sprite:Items/items_tool2/furnace",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:6701",
         "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
         "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :7500",
         "usage": "待补充",
@@ -234,7 +234,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_skin.png",
       "categories": [
         "MEDICAL"
       ],
@@ -265,7 +265,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_hands.png",
       "categories": [
         "MEDICAL"
       ],
@@ -296,7 +296,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_tendons.png",
       "categories": [
         "MEDICAL"
       ],
@@ -327,7 +327,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_eyes.png",
       "categories": [
         "MEDICAL"
       ],
@@ -358,7 +358,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_gorilla.png",
       "categories": [
         "MEDICAL"
       ],
@@ -389,7 +389,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_mantis.png",
       "categories": [
         "MEDICAL"
       ],
@@ -420,7 +420,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_neural.png",
       "categories": [
         "MEDICAL"
       ],
@@ -451,7 +451,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_kerenzikov.png",
       "categories": [
         "MEDICAL"
       ],
@@ -482,7 +482,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_sandevistan.png",
       "categories": [
         "MEDICAL"
       ],
@@ -610,7 +610,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_flux_blackmarket.png",
       "categories": [
         "MEDICAL"
       ],
@@ -641,7 +641,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_flux_military.png",
       "categories": [
         "MEDICAL"
       ],
@@ -672,7 +672,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_flux_alien.png",
       "categories": [
         "MEDICAL"
       ],
@@ -703,7 +703,7 @@
         1,
         4
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_hidden_cabinet.png",
       "categories": [
         "MEDICAL",
         "STORAGE"
@@ -718,7 +718,7 @@
       "provenance": {
         "name": "declared:Clinic.InventoryTest/TestMod.cs:7808",
         "price": "declared:Clinic.InventoryTest/TestMod.cs:7824",
-        "icon": "vanilla-sprite:Items/items_ship/smuggler_bay",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:7810",
         "description": "declared:Clinic.InventoryTest/TestMod.cs:7825",
         "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :7821",
         "usage": "待补充",
@@ -736,7 +736,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_brain.png",
       "categories": [
         "MEDICAL"
       ],
@@ -767,7 +767,7 @@
         2,
         2
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_chip_decoder.png",
       "categories": [
         "MEDICAL",
         "MACHINE"
@@ -782,7 +782,7 @@
       "provenance": {
         "name": "declared:Clinic.InventoryTest/TestMod.cs:2274",
         "price": "declared:Clinic.InventoryTest/TestMod.cs:2277",
-        "icon": "vanilla-sprite:Items/items_tool/desequencer",
+        "icon": "declared:Clinic.InventoryTest/TestMod.cs:2275",
         "description": "declared:Clinic.InventoryTest/TestMod.cs:8816",
         "categories": "declared:Clinic.InventoryTest/TestMod.cs:8782, :2356",
         "usage": "待补充",
@@ -1026,7 +1026,7 @@
         3,
         3
       ],
-      "icon": null,
+      "icon": "items/DeepSpaceClinic_InventoryTest/dsc_clinic_mold_titan.png",
       "categories": [
         "MEDICAL"
       ],
