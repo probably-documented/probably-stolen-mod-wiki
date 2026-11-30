@@ -15,12 +15,14 @@ description: 用于把一个已安装的 Probably Stolen 社区 mod 接进提取
 | P0 Intake | 主 agent + 人 | 本页 | ledger 里的范围, 差分口径, 成人向与否, 目标分区 | 人确认范围 |
 | P1 Extract | 子代理分析, 主 agent 验收 | `mod-onboarding` | 声明, `MOD_TABLE` 行, 对账测试, 临时导出报告 | 本仓库测试全绿; 临时导出无 `unavailable`, 无未声明注册 |
 | P2 数据落库 | 主 agent | 本页 | 在线仓库的 `data/` 与占位贴图 | 导出成功 |
+| P2b Icon | 主 agent, 可分子代理调查 | `references/icons.md` | 补图与 `no-icon.txt` | `workflow.js icons --strict` 无未处理; 构建通过 |
 | P3 素材审查 | 人 | `asset-review` | 审查表与落库贴图 | `review check` 无未审; `review slots` 一致 |
 | P4 Entries | 子代理按批写, 主 agent 验收 | `wiki-entries` | 分区 (如需), Mod 页, 机制页, 物品词条 | 批级检查通过; 构建通过; `entries-report` 不低于线; 结构检查通过 |
 | P5 Verify | 主 agent | 本页 | 验收摘要 | `workflow.js verify` 全绿 |
 | P6 Publish | 主 agent + 人 | 本页 | fork 分支与 PR | 人确认后才 push |
 
-依赖: P1 -> P2 -> {P3, P4} -> P5 -> P6. P3 与 P4 都以 P2 的占位数据为前提, 可以并行.
+依赖: P1 -> P2 -> P2b -> {P3, P4} -> P5 -> P6. P2b 与 P4 都只依赖 P2 的导出数据, 可以并行;
+P3 要等 P2b 的补图落库 (补图本身也要过素材审查).
 
 P5 不做改动前后的两份构建对比. 只有改动共享提取或构建代码时, 才由人决定是否额外
 对比一次; 新增一个 mod 时现有页面本来就不会变.
@@ -71,6 +73,7 @@ P5 不做改动前后的两份构建对比. 只有改动共享提取或构建代
 
 - 批级: 每批物品词条回来跑 `workflow.js verify --batch <文件>`; 只查该批, 不跑构建.
   机制页不走物品批检, 由 P5 的 contract 和 `entries-report` 兜.
+- 图标检查: P2b 每个 mod 一次 `workflow.js icons --strict`; 改过补图就重导一次, 让数据里的 icon 跟着改写.
 - 构建快检: 每 2-3 批或每批合并后跑一次; 只保留 FAIL 行.
 - 全检: P1 和 P5 各一次. P1 跑本仓库测试; P5 跑 `workflow.js verify`.
 - 最后一批刚跑过构建且之后没有改动时, P5 可以跳过构建.
@@ -96,6 +99,10 @@ P5 不做改动前后的两份构建对比. 只有改动共享提取或构建代
 - 证据: 批次 3/5 通过; 构建快检 ok
 - 返工: 批次 2 的 related 引用了折叠 id, 已退回该批
 
+## P2b Icons
+- 状态: done
+- 证据: 无图 5 件; 补图 3, 登记无图 2 (`no-icon.txt`); icons --strict 通过
+
 ## P6 Publish
 - 状态: pending
 - 证据: 等用户确认 push
@@ -110,6 +117,7 @@ node tools/workflow.js status --mod <id> [--repo <在线仓库根>]
 node tools/workflow.js scaffold extract --mod <id>
 node tools/workflow.js scaffold entries --repo <在线仓库根> --mod <id> [--batch-size 10]
 node tools/workflow.js batches --repo <在线仓库根> --mod <id> [--size 10]
+node tools/workflow.js icons --repo <在线仓库根> --mod <id> [--strict]
 node tools/workflow.js verify --repo <在线仓库根> --mod <id> [--batch <文件>] [--skip-test] [--skip-build]
 ```
 
