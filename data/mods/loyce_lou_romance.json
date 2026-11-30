@@ -17,7 +17,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/loyce_lou_romance/lou_romance_orders_copy.png",
       "categories": [
         "DOCUMENT"
       ],
@@ -31,7 +31,7 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:507 (lr_item_lou_romance_orders_copy_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
-        "icon": "vanilla-sprite:Items/items_misc/aug_id_guide",
+        "icon": "declared:LouRomance/RomanceItems.cs:72 (SetSpriteAndShape(\"Items/items_misc\", \"aug_id_guide\"), 本体图集)",
         "description": "declared:Localization/zh.csv:508 (lr_item_lou_romance_orders_copy_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:73 (SetGameItemType(\"DOCUMENT\"))",
         "notes": "declared:LouRomance/RomanceItems.cs:173-176,391 (QueueEarned 的 lou_romance_02_orders 分支与 AtLine 映射) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:446 (已有原版 lou_old_orders 时不发) + LouRomance/RomanceItems.cs:454-466 (落在柜台) + LouRomance/RomanceItems.cs:74 (longDescription 拼原版 item_lou_old_orders_desc/_flavor)",

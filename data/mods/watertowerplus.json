@@ -49,7 +49,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/watertowerplus/watertower_plus_tank.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -61,7 +61,7 @@
       "provenance": {
         "name": "declared:WaterTowerPlus/WaterTowerPlusConfig.cs:198 (Localization/zh.csv:12)",
         "price": "declared:WaterTowerPlus/WaterTowerItemFactory.cs:181 (InitLiquidContainerItem 第 3 个实参)",
-        "icon": "vanilla-sprite:Items/water_container4/xl",
+        "icon": "declared:WaterTowerPlus/WaterTowerItemFactory.cs:182",
         "usage": "待补充",
         "sources": "待补充"
       }

@@ -50,7 +50,7 @@
         null,
         null
       ],
-      "icon": null,
+      "icon": "items/watertower/watertower_tank.png",
       "categories": [],
       "tags": [],
       "description": null,
@@ -62,7 +62,7 @@
       "provenance": {
         "name": "declared:WaterTower/WaterTowerItemFactory.cs:118 (val.name = TankDisplayName) + WaterTower/WaterTowerConfig.cs:209 (tank.name) + Localization/zh.csv:12",
         "price": "declared:WaterTower/WaterTowerItemFactory.cs:110 (BuildWaterTankItem 没有 SetValue; 物品价值保持运行时默认, 声明记 null)",
-        "icon": "vanilla-sprite:Items/water_container4/xl",
+        "icon": "declared:WaterTower/WaterTowerItemFactory.cs:117 (原版图集 Items/water_container4 的 xl sprite)",
         "usage": "待补充",
         "sources": "待补充",
         "shape": "declared:WaterTower/WaterTowerItemFactory.cs:117 (SetSpriteAndShape(\"Items/water_container4\", \"xl\"): 占格按原版图集矩形切, 矩形不在安装目录里, 记 null)"
