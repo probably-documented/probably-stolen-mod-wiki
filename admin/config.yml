@@ -235,10 +235,10 @@ collections:
     slug:
       template: '{{slug}}'
       editable: true
-      hint: '这一项就是 Mod 的目录名,也就是 Mod ID。建议直接用 manifest.xml 里的 ID,例如 lewd_meme_remake;留空则由标题自动生成。目录下有了词条之后不要再改它:在「别名」面板里改了,只有 Mod 页和图片会移走,词条会留在旧目录里。'
+      hint: '这一项就是安装攻略的目录名。建议用小写英文加短横线;也可以用中文和中文括号;不能有空格和斜杠。留空则由标题自动生成。'
       pattern:
-        - '^[A-Za-z0-9._\-\u4e00-\u9fff]+$'
-        - '只能用英文、数字、短横线、下划线、点和中文,不能有空格、斜杠和其它符号。'
+        - '^[A-Za-z0-9._\-\u4e00-\u9fff\uff08\uff09]+$'
+        - '只能用英文、数字、短横线、下划线、点、中文和中文括号,不能有空格和斜杠。'
     media_folder: images
     public_folder: images
     fields:

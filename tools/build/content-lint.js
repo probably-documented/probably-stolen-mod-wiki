@@ -30,6 +30,7 @@ const { resolveItemId } = require('./item-ids.js');
 
 /** 文件名允许的字符,和 CMS 的 pattern 一致。 */
 const NAME_RE = /^[A-Za-z0-9._\-\u4e00-\u9fff]+$/;
+const INSTALLATION_GUIDE_NAME_RE = /^[A-Za-z0-9._\-\u4e00-\u9fff\uff08\uff09]+$/;
 
 /** redirects.yaml 是纯 YAML,这里只认顶层那一行 `mod:`。 */
 const REDIRECTS_MOD_RE = /^mod:[ \t]*(.*?)[ \t]*$/m;
@@ -219,6 +220,14 @@ async function lintContent({ layout, data, handwrittenItems = false, readFile = 
       fix: '给文件换一个名字,建议用小写英文加短横线。在 CMS 里点「设置文件名」可以改。',
     });
   };
+  const checkInstallationGuideName = (file, name) => {
+    if (INSTALLATION_GUIDE_NAME_RE.test(name) && !name.startsWith('.')) return;
+    add(file, {
+      code: 'G',
+      problem: `安装攻略目录名「${name}」不合规:只能用英文、数字、短横线、下划线、点、中文和中文括号,不能以点开头`,
+      fix: '给安装攻略文件夹换一个名字;在 CMS 里点「设置文件名」可以改。',
+    });
+  };
   const pagesNamed = [
     ...layout.sections.map((page) => [page.file, page.slug]),
     ...layout.site.map((page) => [page.file, page.slug]),
@@ -228,6 +237,9 @@ async function lintContent({ layout, data, handwrittenItems = false, readFile = 
     ]),
   ];
   for (const [file, name] of pagesNamed) checkName(file, name);
+  for (const page of layout.installationGuides ?? []) {
+    for (const name of page.slug.split('/')) checkInstallationGuideName(page.file, name);
+  }
 
   const mechanicFilesBySlug = new Map();
   for (const mod of layout.mods) {
@@ -358,4 +370,4 @@ function formatContentIssues(issues) {
   ].join('\n');
 }
 
-module.exports = { lintContent, formatContentIssues, uploadedIconName, ISSUE_ORDER, NAME_RE };
+module.exports = { lintContent, formatContentIssues, uploadedIconName, ISSUE_ORDER, NAME_RE, INSTALLATION_GUIDE_NAME_RE };

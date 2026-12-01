@@ -46,8 +46,9 @@ const byFileThenLine = (a, b) => (a.file < b.file ? -1 : a.file > b.file ? 1 : a
 /**
  * Every table row, among the pages a contributor edits, that has more cells
  * than its header: the home page, the section pages, each mod's own page, its
- * mechanic pages and item entries, and the site pages — everything the layout
- * lists (tools/build/content-layout.js). An empty layout has nothing to check.
+ * mechanic pages and item entries, site pages, and installation guides —
+ * everything the layout lists (tools/build/content-layout.js). An empty
+ * layout has nothing to check.
  * @param {object|null} layout readContentLayout 的结果
  * @param {string|null} contentDir 只用来算出相对路径(报告里显示用)
  * @returns {Promise<Array<{ file: string, line: number, headerCells: number, rowCells: number }>>}
@@ -65,6 +66,7 @@ async function findWideTableRows(layout, contentDir) {
       ...mod.items.map((entry) => entry.file),
     ]),
     ...(layout?.site ?? []).map((page) => page.file),
+    ...(layout?.installationGuides ?? []).map((page) => page.file),
   ];
   for (const file of pages) {
     const text = await fs.readFile(file, 'utf8');

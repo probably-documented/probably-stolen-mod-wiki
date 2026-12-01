@@ -27,7 +27,7 @@ async function touch(root, rel) {
 
 const p = (root) => (rel) => path.join(root, rel);
 
-const EMPTY = { home: null, sections: [], site: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
+const EMPTY = { home: null, sections: [], site: [], installationGuides: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
 
 test('readContentLayout: no content directory → an empty layout', async () => {
   assert.deepEqual(await readContentLayout(null), EMPTY);
@@ -45,6 +45,10 @@ test('readContentLayout: the whole shape, sorted, every path joined under the co
     'home.md',
     'sections/lewd-meme-series.md',
     'site/about.md',
+    'installation_guide/Main_page/index.md',
+    'installation_guide/Main_page/images/guide.png',
+    'installation_guide/测试（记得改名）/_index.md',
+    'installation_guide/group/child/_index.md',
     'mods/zeta/_index.md',
     'mods/alpha/_index.md', 'mods/alpha/redirects.yaml',
     'mods/alpha/items/b.jpg', // not a page: only .md counts
@@ -60,6 +64,11 @@ test('readContentLayout: the whole shape, sorted, every path joined under the co
     home: at('home.md'),
     sections: [{ slug: 'lewd-meme-series', file: at('sections/lewd-meme-series.md') }],
     site: [{ slug: 'about', file: at('site/about.md') }],
+    installationGuides: [
+      { slug: 'Main_page', dir: at('installation_guide/Main_page'), file: at('installation_guide/Main_page/index.md') },
+      { slug: 'group/child', dir: at('installation_guide/group/child'), file: at('installation_guide/group/child/_index.md') },
+      { slug: '测试（记得改名）', dir: at('installation_guide/测试（记得改名）'), file: at('installation_guide/测试（记得改名）/_index.md') },
+    ],
     mods: [
       {
         id: 'alpha', dir: at('mods/alpha'), indexFile: at('mods/alpha/_index.md'), redirectsFile: at('mods/alpha/redirects.yaml'),
@@ -79,6 +88,7 @@ test('readContentLayout: the whole shape, sorted, every path joined under the co
       { imagesDir: at('mods/alpha/images'), dests: ['images', 'mods/images'] },
       { imagesDir: at('sections/images'), dests: ['sections/images'] },
       { imagesDir: at('site/images'), dests: ['site/images'] },
+      { imagesDir: at('installation_guide/Main_page/images'), dests: ['installation_guide/Main_page/images'] },
     ],
   });
 });

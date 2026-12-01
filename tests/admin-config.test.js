@@ -74,7 +74,7 @@ const path = require('node:path');
 
 const { buildSkeleton } = require('../tools/build/skeleton-build.js');
 const { TEMPLATE_CATEGORIES } = require('../tools/build/cms-assets.js');
-const { NAME_RE } = require('../tools/build/content-lint.js');
+const { NAME_RE, INSTALLATION_GUIDE_NAME_RE } = require('../tools/build/content-lint.js');
 const { readContentLayout } = require('../tools/build/content-layout.js');
 const { splitFrontmatter } = require('../tools/extract/frontmatter.js');
 const { FIXTURE_DATA } = require('../data/fixture-model.js');
@@ -572,7 +572,8 @@ test('an editable alias accepts exactly what the build accepts as a file name', 
     assert.equal(unquote(value(alias, 'template')), '{{slug}}', `${name}`);
     assert.equal(unquote(value(alias, 'editable')), 'true', `${name}`);
     const [pattern, message] = listOf(alias, 'pattern');
-    assert.equal(unquote(pattern[0]), NAME_RE.source, `${name}: the CMS and the content lint (NAME_RE) must agree on what a file name may be`);
+    const expectedPattern = name === '模组安装攻略' ? INSTALLATION_GUIDE_NAME_RE.source : NAME_RE.source;
+    assert.equal(unquote(pattern[0]), expectedPattern, `${name}: the CMS and the content lint must agree on the editable alias`);
     assert.ok(hasChinese(unquote(message[0])), `${name}: the refusal is said in Chinese`);
   }
   assert.deepEqual(

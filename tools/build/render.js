@@ -235,6 +235,17 @@ async function renderHomePage(data, model, content, nav) {
     : '安装攻略';
   const pinnedBody = typeof homeFm.pinned_section_body === 'string' ? homeFm.pinned_section_body : '';
   const pinnedHtml = mdToHtml(pinnedBody, model.lookup, (it) => itemCard(it, '')).html;
+  const installationGuideLinks = [];
+  for (const page of content?.installationGuides ?? []) {
+    const guideRaw = page.file == null ? null : await readOptional(page.file);
+    const { fm } = splitFrontmatter(guideRaw ?? '');
+    const title = typeof fm.title === 'string' && fm.title.trim() !== '' ? fm.title.trim() : page.slug.split('/').at(-1);
+    const href = `installation_guide/${page.slug.split('/').map(encodeURIComponent).join('/')}/index.html`;
+    installationGuideLinks.push(`<li><a href="${esc(href)}">${esc(title)}</a></li>`);
+  }
+  const pinnedWithGuides = installationGuideLinks.length === 0
+    ? pinnedHtml
+    : `${pinnedHtml}\n<ul>${installationGuideLinks.join('')}</ul>`;
 
   const entries = [
     ['离线包下载', RELEASES_URL],
@@ -243,7 +254,7 @@ async function renderHomePage(data, model, content, nav) {
   ].map(([label, href]) => `<a href="${esc(href)}">${esc(label)}</a>`).join('');
 
   const body = `${homeSearchRow(sections)}
-${homePinnedBlock(pinnedTitle, pinnedHtml)}
+${homePinnedBlock(pinnedTitle, pinnedWithGuides)}
 ${blocks.join('\n')}
 <div class="home-foot">
 ${intro === '' ? '' : `<h2 class="sec">关于本站</h2>
@@ -481,6 +492,28 @@ async function renderSitePage(data, model, page, about) {
     title,
     relRoot,
     activeNav: ownNav ? ownNav.key : null,
+    breadcrumb: [
+      { text: '首页', href: `${relRoot}index.html` },
+      { text: title },
+    ],
+    bodyHtml: `<h1 class="page-title">${esc(title)}</h1>
+${html}`,
+    aboutNav: model.aboutNav,
+  });
+}
+
+async function renderInstallationGuidePage(data, model, page) {
+  const depth = page.slug.split('/').length + 1;
+  const relRoot = '../'.repeat(depth);
+  const raw = page.file == null ? null : await readOptional(page.file);
+  const { fm, body } = splitFrontmatter(raw ?? '');
+  const title = typeof fm.title === 'string' && fm.title.trim() !== '' ? fm.title.trim() : page.slug.split('/').at(-1);
+  const { html } = mdToHtml(body, model.lookup, (it) => itemCard(it, relRoot));
+
+  return layout({
+    title,
+    relRoot,
+    activeNav: null,
     breadcrumb: [
       { text: '首页', href: `${relRoot}index.html` },
       { text: title },
@@ -868,6 +901,10 @@ async function renderSite(data, options = {}) {
   // One page per site page — 关于本站 among them.
   for (const page of layout?.site ?? []) {
     out.set(`site/${page.slug}.html`, await renderSitePage(data, model, page, about));
+  }
+
+  for (const page of layout?.installationGuides ?? []) {
+    out.set(`installation_guide/${page.slug}/index.html`, await renderInstallationGuidePage(data, model, page));
   }
 
   // Every item entry of every mod, by the item it names. A file name that

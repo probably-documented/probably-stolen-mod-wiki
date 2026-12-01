@@ -11,9 +11,9 @@ const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
 
-const { lintContent, formatContentIssues, ISSUE_ORDER, NAME_RE } = require('../tools/build/content-lint.js');
+const { lintContent, formatContentIssues, ISSUE_ORDER, NAME_RE, INSTALLATION_GUIDE_NAME_RE } = require('../tools/build/content-lint.js');
 
-const EMPTY = { home: null, sections: [], site: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
+const EMPTY = { home: null, sections: [], site: [], installationGuides: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
 const layoutOf = (extra) => ({ ...EMPTY, ...extra });
 const mod = (id, extra = {}) => ({
   id, dir: `c/mods/${id}`, indexFile: `c/mods/${id}/_index.md`, redirectsFile: null,
@@ -37,6 +37,8 @@ test('ISSUE_ORDER is the eighteen checks, A to R, and NAME_RE is what the CMS ac
   assert.deepEqual([...ISSUE_ORDER].sort(), [...'ABCDEFGHIJKLMNOPQR'].sort());
   for (const ok of ['barrel-system', 'a.b', 'A_B', '中文.别名', 'a..b', 'gear.maidDress', '_index']) assert.match(ok, NAME_RE, ok);
   for (const bad of ['a b', 'a/b', 'a~b', 'a#b', 'a\\b']) assert.doesNotMatch(bad, NAME_RE, bad);
+  assert.match('测试（记得改名）', INSTALLATION_GUIDE_NAME_RE);
+  assert.doesNotMatch('bad name', INSTALLATION_GUIDE_NAME_RE);
 });
 
 test('a clean layout has no issues, whatever the checks look at', async () => {
@@ -119,6 +121,13 @@ test('G — file names: a space, a slash, a leading dot (the slash one is no exp
   assert.deepEqual(issues.slice(0, 3).map((i) => i.file), ['c/mods/alpha/items/x/y.md', 'c/mods/alpha/items/x/y.md', 'c/mods/alpha/items/x/y.md'],
     'all three findings of the item entry come together, before the next file');
   assert.match(issues[0].problem, /只能用英文、数字、短横线、下划线、点和中文/);
+});
+
+test('G — installation-guide folder names allow full-width Chinese parentheses', async () => {
+  const layout = layoutOf({
+    installationGuides: [{ slug: '测试（记得改名）', file: 'c/installation_guide/测试（记得改名）/_index.md' }],
+  });
+  assert.deepEqual(await lintContent({ layout, data: { items: [] }, readFile: filesOf({}) }), []);
 });
 
 test('H — two mods with a mechanic page of the same name: both files are listed', async () => {

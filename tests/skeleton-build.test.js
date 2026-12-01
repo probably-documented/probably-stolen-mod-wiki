@@ -565,6 +565,23 @@ test('B1/B2 — 机制页正文里一个指向不存在页面的链接 → 构�
   await assert.rejects(fs.access(path.join(distDir, 'mechanics', 'no-such-page.html')), '…and the missing target really is missing');
 });
 
+test('installation-guide links that dangle report the editable guide source file', async (t) => {
+  const distDir = await tmpDir(t, 'guide-links-fail');
+  const contentDir = await tmpDir(t, 'guide-links-content');
+  await fs.cp(REPO_CONTENT, contentDir, { recursive: true });
+  const guideFile = path.join(contentDir, 'installation_guide', 'Main_page', 'index.md');
+  await fs.mkdir(path.dirname(guideFile), { recursive: true });
+  await fs.writeFile(guideFile, '---\ntitle: 安装说明\n---\n\n[不存在的页面](no-such-page.html)\n');
+
+  const { err, exitCode } = await capturingExitCode(() => build({ distDir, contentDir, warn: noop }));
+
+  assert.ok(err instanceof Error, `expected the dangling guide link to fail the build, got ${err}`);
+  assert.equal(exitCode, 1);
+  assert.ok(err.message.includes(
+    `installation_guide/Main_page/index.html → installation_guide/Main_page/no-such-page.html(编辑 ${toPosix(guideFile)})`,
+  ), 'the diagnostic points to the source Markdown file');
+});
+
 test('B2 — 每个悬空引用一行;同一次构建里的所有断链一次报完', async (t) => {
   const distDir = await tmpDir(t, 'links-many');
   const contentDir = await tmpDir(t, 'links-many-content');

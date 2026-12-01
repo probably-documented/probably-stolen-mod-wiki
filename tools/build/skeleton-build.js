@@ -279,6 +279,7 @@ async function copyAssets(assetsDir, distDir) {
  *   mechanics/<slug>.html    ← the mechanic page of that slug, mods/<modId>/mechanics/<slug>.md
  *   item/<id>.html           ← the item entry that names that item, mods/<modId>/items/<物品ID>.md
  *   site/<slug>.html         ← site/<slug>.md
+ *   installation_guide/<slug>/index.html ← installation_guide/<slug>/_index.md
  * @param {string} distFile posix path relative to dist
  * @param {object} layout readContentLayout 的结果
  * @param {Array<{id: string}>} items the loaded items (their ids)
@@ -296,6 +297,8 @@ function editableSourceOf(distFile, layout, items) {
   if (galleries !== null) return shown(pageOf(layout?.sections ?? [], galleries[1]));
   const site = /^site\/([^/]+)\.html$/.exec(file);
   if (site !== null) return shown(pageOf(layout?.site ?? [], site[1]));
+  const installationGuide = /^installation_guide\/(.+)\/index\.html$/.exec(file);
+  if (installationGuide !== null) return shown(pageOf(layout?.installationGuides ?? [], installationGuide[1]));
   const modPage = /^mods\/([^/]+)\.html$/.exec(file);
   if (modPage !== null) {
     const index = (layout?.mods ?? []).find((mod) => mod.id === modPage[1])?.indexFile ?? null;
