@@ -1,10 +1,17 @@
 ---
-title: 'Go Fishing! 水产养殖扩展'
+title: Go Fishing! 水产养殖扩展
+summary: ''
+author: ''
+version: ''
+prerequisites: []
 ---
 
-*适用版本：Go Fishing! 水产养殖扩展（native_aquaculture_expansion）v0.1.10*
+_适用版本：Go Fishing! 水产养殖扩展（native_aquaculture_expansion）v0.1.10_
 
 给原版水产养殖加一条完整生产链：夜间捕鱼、鱼缸生态与高压养殖、海贝珍珠、高级鱼子酱精制和肉类腌制。先在王尔德处以基础费用 600 购买拓展，之后按 14 页图文手册逐步展开。没有前置 mod。
+
+有群U反馈, 安装 _native_aquaculture_expansion_ 后卸载, 会导致已有的 原版/其他渔业扩展相关mod 的鱼类养殖相关物品损坏
+建议使用新存档游玩 / 备份存档后安装
 
 ## 简介
 
