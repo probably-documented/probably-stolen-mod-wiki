@@ -3,7 +3,7 @@ title: Discord重要论坛
 summary: ''
 ---
 
-### 三、Discord内重要的论坛（建议去看）
+### Discord内重要的论坛（建议去看）
 
 | 内容 | 说明 |
 | --- | --- |
