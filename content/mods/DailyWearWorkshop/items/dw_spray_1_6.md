@@ -1,0 +1,37 @@
+---
+item_id: 'dw_spray_1_6'
+mod: DailyWearWorkshop
+title: ''
+usage:
+  - type: 'form'
+    text: '把[[dw_sock_6]]肉色连裤丝袜装进[[dw_shoe_1]]红底高跟鞋,再把 processed_milk(碳酸代乳)拖进代乳槽:匹配度 2.5 的组合会变成喷雾而不是普通酸奶。代乳只能倒一次,倒进去以后槽位锁死'
+    source: '据 DailyWear/Items.cs:527、741-753 与 DailyWear/Catalog.cs:57-82'
+  - type: 'activate'
+    text: '对喷雾点使用(激活):当前顾客的售出 +35%、购入 -35%,柜台价格上会显示"贤者模式";一次扣 1 次,共 5 次'
+    source: '据 DailyWear/Items.cs:673-720、722-739 与 DailyWear/Catalog.cs:203-207'
+  - type: 'condition'
+    text: '只有顾客到场、交易还没结束、这位顾客也还没被香水影响时才点得动;原版香水与喷雾不叠加,同一位顾客吃过一次就失效'
+    source: '据 DailyWear/Items.cs:641-671 与 DailyWear/Plugin.cs:433-456'
+  - type: 'value'
+    text: '单价随剩余次数递减:总价值除以 5 就是每次的份量;5 次用尽时整件(鞋、袜、代乳)一起消失,不能再倒代乳续次数'
+    source: '据 DailyWear/Items.cs:887-891、907-908、959-993'
+  - type: 'craft'
+    text: '算"任意鞋袜"(46 件之一):与任意卷纸对拖可出碳酸代乳(卷纸消耗、本品保留);[[dwk_icefire]] 加本品可做出[[dwk_firstsnow]](只消耗冰火两仪眼,另外结算一次重伤)'
+    source: '据 DailyWearKitchen/Crafting.cs:200-206、259-262 与 NewRecipes.cs:22-50、73-133'
+sources:
+  - source: '组装'
+    detail: '由红底高跟鞋与肉色连裤丝袜组装、再倒入碳酸代乳得到;喷雾本身不在任何货单里,商人和丝袜大盗只卖鞋与袜'
+  - source: '丝袜大盗供货'
+    detail: '每周六、周日来访(或喝 Latte 叫来)时摆出鞋袜;它只上架 12 个基础 id,组合件与喷雾都要自己组装'
+    probability: '每次到访从 12 个基础 id 里有放回抽 10 件(据 DailyWearKitchen/Visitors.cs:236-241、517-546 与 使用说明.txt:22)'
+  - source: '日用品商人'
+    detail: '废品商日用品供货商、事件拾荒者、扒手的日用品供货商到访时可能上架鞋与袜,组合件本身不在货单里'
+    probability: '默认每个名额 12%,两个名额独立判定(据 DailyWear/Plugin.cs:112 与 MerchantSupply.cs:199-221)'
+related:
+  - 'dw_shoe_1'
+  - 'dw_sock_6'
+  - 'dw_pair_1_6'
+  - 'dw_spray_1_3'
+  - 'dwk_firstsnow'
+notes: '匹配度 2.5,带奢侈品分类,数据价 460。5 次用尽后连鞋带袜一起消失;把整件摆上柜台成交时配件会被剥离并销毁(据 DailyWear/Items.cs:374-438、959-993)。'
+---

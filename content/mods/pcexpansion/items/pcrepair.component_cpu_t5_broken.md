@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_cpu_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能装机，也不能当采购单的完好件交货：整机检测先查坏件，配置里有一件破损就停在内部坏件；采购单明确要求完好状态。'
+    source: '据 MachineAssessment.cs:20-30、zh.csv:669'
+  - type: 'limit'
+    text: '没有拆解路径：拆成部件只认六类配件整件，CPU 不在六类里；也没有子件可修，把维修材料拖到它身上会被拦下。'
+    source: '据 ComponentRecipes.cs:167-201、ComponentRepair.cs:154-170、PartProcessing.cs:35-42、zh.csv:1739'
+  - type: 'process'
+    text: '送回收：按 260 C 的 50% 预算折材料，只出整份、余值不返还；只要还能换出任意一种材料，报废就会被拒，轮不到零产物那条路。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:42-55、PartProcessing.cs:57-63、PartProcessingAdapter.cs:276-291'
+  - type: 'sell'
+    text: '直接卖 260 C（完好价 20%）；它修不回来，别按 1300 C 的完好件报价，也别拿它凑 T5 的完好件订单。'
+    source: '据 ComponentCatalog.cs:141-149、HardwareEconomyPrices.cs:61-76'
+sources:
+  - source: '芯片封装失败的次品'
+    detail: '芯片封装机封 T5 CPU 的基础良率是 80%，未中的那批按破损件产出，价值取完好价五分之一与材料、加工费合计 75% 中较低者（据 ProductionRuntime.cs:1323-1324、Recycling.cs:57-60、ProductionCatalog.cs:299-303）。'
+    probability: '基础良率 80%，约 20% 出破损'
+  - source: 'T5 破损机箱开箱'
+    detail: 'T5 物资箱的 CPU 槽可能直接掉出破损 T5 CPU；同槽也可能什么都不出，单靠开箱凑一件往往要拆多只箱子（据 CaseContents.cs:5-9、CaseUnboxing.cs:81-97、CrateLootPlanner.cs:314-329）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+related:
+  - 'pcrepair.component_cpu_t5'
+  - 'pcrepair.component_motherboard_t5_broken'
+  - 'pcrepair.component_motherboard_t5'
+  - 'pcrepair.batch_service_tool'
+  - 'pcrepair.unlidded_cpu_t5'
+notes: '价值 260 C、占 2×2；按完好价 1300 C 的 20% 计；CPU 没有子件也不能材料维修，处理方式只剩回收（报废要等回收不出料）（据 ComponentCatalog.cs:141-149、ItemSnapshotFacts.cs:355-372、PartProcessing.cs:35-42、zh.csv:1737）。'
+---

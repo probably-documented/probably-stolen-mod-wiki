@@ -1,0 +1,32 @@
+---
+item_id: 'SnowKing_coffee_drink_tiramisu_latte_hot_small'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'drag-target'
+    text: '把珍珠、芋圆、啵啵、烧仙草、红豆里的任意一种拖到小杯上加料：每种 +2¢、耗小料 1 次（大桶是 +8¢、4 次）；每杯至多 3 种小料，同种只能加一次'
+    source: '据 Topping.cs:35-43、465-475、590-605；据 README「五、新增的器具与原料」'
+  - type: 'drag-target'
+    text: '把罐装糖拖到小杯上加糖：每次 +10¢、甜度提升一档，每次耗糖 1 次（大桶是 4 次），到全糖后不能再加'
+    source: '据 CannedSugar.cs:17-23、301-366；据 README「五、新增的器具与原料」'
+  - type: 'sell'
+    text: '属于热饮，可满足瑞雪订单「只能是热饮」的需求；本款不是红茶基底，也满足冰城订单「不能用红茶基底饮品」。每杯须同时满足订单全部需求，结算按零售价乘 1.35～1.45'
+    source: '据 DeliveryOrder.cs:56-64、210-227、303-311；据 README「八、饮品订单」'
+  - type: 'showcase'
+    text: '摆进店铺展示柜会计入本 mod 饮品总值：当天多来一位奶茶 / 咖啡爱好者（二选一，50%），总值超过 100¢ 时来的是预算更厚的上层区顾客'
+    source: '据 IceCityFan.cs:38、66-130；据 README「七、展示柜爱好者」'
+  - type: 'eat'
+    text: 'FOOD + BREVAGE 物品，可直接食用或饮用，小杯热量标签为 150'
+    source: '据 FruitIntoWaterDrink.cs:1985-1993、2032'
+sources:
+  - source: '大桶拆分'
+    detail: '只能由同款热饮大桶拆出：一桶拆 4 个小杯，每杯价值 = 大桶 ÷ 4，四杯合计不亏钱；柜台放不下时整次回滚（据 FruitIntoWaterDrink.cs:2627-2760；据 README「三、操作速查」）'
+  - source: '配方'
+    detail: '配方与大桶相同（咖啡豆 + 碳酸代乳 + 香草冰淇淋 + 猫咪巧克力棒），热饮身份随拆杯一起复制下来（据 FruitIntoWaterDrink.cs:864、2782-2812）'
+related:
+  - 'SnowKing_coffee_drink_tiramisu_latte_hot'
+  - 'SnowKing_coffee_drink_tiramisu_latte_cold_small'
+  - 'SnowKing_canned_sugar'
+  - 'SnowKing_topping_pearl'
+notes: '小杯由同款热饮大桶拆出，饮品机只出大桶，手工萃取也不出热饮，所以小杯没有独立的调配路径。拆杯会连同小料、加糖、品质一起复制，且拆出的小杯不能再拆（据 FruitIntoWaterDrink.cs:2640-2660、2670-2740）。数据里没有固定标价：售价随大桶价格与加料、加糖变化（据 FruitIntoWaterDrink.cs:2501-2548）。'
+---

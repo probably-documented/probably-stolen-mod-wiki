@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_ammo_10_reload'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '装进 10 毫米口径的枪：哨兵10、远瞻、Malorian、极光、斗牛犬、炸鸡、守卫10 都吃这一型。'
+    source: '据 Ammo.cs:20、Ammo.cs:35-38；Guns.cs:111、Guns.cs:114-118、Guns.cs:120'
+  - type: 'craft'
+    text: '在打印机里装 10 毫米复装机芯片（gsx_press_10），每轮吃 2 块废金属、花 30 点进度出 4 发；打印机必须带金属打印模组（Metal Printing Module）才会跑。'
+    source: '据 Workshop.cs:752、Workshop.cs:757-776'
+  - type: 'sell'
+    text: '装进弹药盒后盒子会带上 10 毫米口径标签，收 10 毫米弹的顾客可以整盒买走。'
+    source: '据 AmmoCase.cs:182、AmmoCase.cs:208-220'
+sources:
+  - source: '维克丝军械库'
+    detail: '库存等级 0 的货，标价 26（据 NightShop.cs:81、NightShop.cs:580-586）。'
+  - source: '电话 8390 订料'
+    detail: '叫快递员送材料，次日按军械库价上浮 20% 上架，整批买下打八五折（据 VexPhone.cs:302、VexPhone.cs:319-320、VexPhone.cs:332）。'
+  - source: '弹药箱'
+    detail: 'gsx_crate_ammo 每箱随机出 4 到 6 发，每一抽有 30% 是这件（据 Crates.cs:21、Crates.cs:307-315）。'
+    probability: '每次抽取 30%'
+  - source: '地下枪匠开局'
+    detail: '选这个开局时后柜台直接放 4 发，和 4 发 .22 复装弹一起给（据 Perks.cs:74-81）。'
+related:
+  - 'gsx_ammo_10_steel'
+  - 'gsx_ammo_22_reload'
+  - 'gsx_press_10'
+  - 'gsx_service_10'
+  - 'gsx_carbine'
+notes: '单价 20、占 1×1；AMMUNITION，违禁等级 1，口径 10、弹种 NORMAL_AMMO（据 Ammo.cs:20、Ammo.cs:31-42）。复装机产出与枪店卖的成品是同一件物品，没有品质差别。'
+---

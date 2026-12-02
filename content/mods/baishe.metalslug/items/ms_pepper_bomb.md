@@ -1,0 +1,33 @@
+---
+item_id: 'ms_pepper_bomb'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'craft'
+    text: '当酒曲用: 往装水 749 mL 以上的酒瓶里放 1 个辣椒弹, 它就是可重复使用的触媒, 效力 2, 把 4 天的发酵压到 2 天; 瓶里除了它没有别的酿料时酒会被标成假冒, 只有配了吐司或蘑菇才算正常酿造'
+    source: '据 MsPepperYeast.cs:16-97,101-120; MsBrewingRules.cs:53-89; MsBrewingService.cs:254-320,333-367'
+  - type: 'craft'
+    text: '基因药剂的固定配方之一: 空基因罐里放 1 个臭鸡蛋, 1 份烤鸡(必须是优质), 再放 1 个辣椒弹当唯一的触媒, 三样齐了才凑出 ms_item_061 基因药剂; 触媒多放一个反而会被判定失败'
+    source: '据 MsBrewingRules.cs:91-94 与 MsBrewingService.cs:268-313'
+  - type: 'limit'
+    text: '标签里带 FOOD、热量 120, 但喂鸟时被专门屏蔽: 和鸡蛋、臭鸡蛋一起被临时摘掉热量标签, 鸟窝不会把它当饲料吃掉'
+    source: '据 MsFoodNutritionRules.cs:11 与 MsChicken.cs:518-566'
+  - type: 'sell'
+    text: '小卖部按 food 类每天补货: 初始 2 件, 上限 4 件, 每天 +1, 单价 500; 菲奥周五固定货单也带 1 个'
+    source: '据 MsSupply.cs:28-47; MsFioWeekly.cs:12,14-25'
+sources:
+  - source: '小卖部货单'
+    detail: '掉落类 food 的物品全部登记进货单: 初始 2 件, 上限 4 件, 每天补 1 件, 单价取 500 (据 MsSupply.cs:28-47; MsItemCatalog.cs:45)'
+    probability: '每天 +1'
+  - source: '菲奥周五货单'
+    detail: '第 9 天起且已拿到相框, 周五固定货单里辣椒弹 1 个 (据 MsFioWeekly.cs:12,14-25,41-62)'
+    probability: '每单 1 个'
+  - source: '原版包装食品掉落表'
+    detail: '登记进 packedFoodTable, 权重 0.8 (据 MsSupply.cs:49-73,165-192,194-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_061'
+  - 'ms_item_073'
+  - 'ms_roast_chicken'
+  - 'ms_item_065'
+notes: '2×2 格, 价格 500; WEAPON|MILITARY|FOOD|HOUSEHOLD_GOOD|MS; 初始化时被设成无限酒曲并挂上 WINE_YEAST_TAG 与可重复使用标签, 同时先标成违禁酒曲, 发酵开始后再由原料多少决定是否洗掉 (据 MsItemCatalog.cs:45; MsPepperYeast.cs:101-120)。'
+---

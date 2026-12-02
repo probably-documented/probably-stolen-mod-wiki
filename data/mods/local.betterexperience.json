@@ -1,0 +1,41 @@
+{
+  "id": "local.betterexperience",
+  "name": "更好的体验",
+  "version": "0.6.5",
+  "author": "Alliemac",
+  "prerequisites": [],
+  "description": "游戏内店务辅助终端：鉴定、蓝图、快捷键、便捷优化、经营数据与库存收纳。顾客身份、需求高亮、柜台上货及买入收纳在终端逐项配置，买卖沿用游戏原生流程。",
+  "itemCount": 1,
+  "items": [
+    {
+      "id": "betterexperience_terminal",
+      "aliases": [],
+      "name": "店务辅助终端",
+      "mod": "local.betterexperience",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/local.betterexperience/terminal.png",
+      "categories": [],
+      "tags": [],
+      "description": "双击或右键打开工具箱。",
+      "flavor": "把时间留给真正值得鉴定的东西。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:BetterExperience.Game/TerminalItemAdapter.cs:34",
+        "price": "declared:BetterExperience.Game/TerminalItemAdapter.cs:38",
+        "icon": "declared:BetterExperience.Game/TerminalItemAdapter.cs:67 (Sprites[\"terminal\"] <- Textures/Items/terminal.png)",
+        "description": "declared:BetterExperience.Game/TerminalItemAdapter.cs:35",
+        "flavor": "declared:BetterExperience.Game/TerminalItemAdapter.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:BetterExperience.Game/TerminalItemAdapter.cs:40"
+      }
+    }
+  ]
+}

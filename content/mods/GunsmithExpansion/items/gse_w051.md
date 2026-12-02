@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w051'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三档枪在店里是高级违禁品：没有 III 级武器许可证时加价 +100%，有证时按 III 级管制品加价 +50%。成交后顾客可能接着问要不要 5.56 弹药，店里得备着中间威力步枪弹。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '特级佣兵点名属性的改枪单会要三级中间威力或全威力步枪，可靠性至少 66、后坐力控制至少 45，它 67 与 94 都过线；特警的三级单要合法且可靠性 66，也过线。治安部的中间威力步枪合同要可靠性 90、革命军合同要火力 125，都够不到。'
+    source: '据 Books/gse_manual_zh.json:665、Books/gse_manual_zh.json:611'
+  - type: 'mod'
+    text: '开导轨、枪管、弹匣三个标准槽和三个特殊槽；特殊槽可装目录里 1 至 12、20、22 至 27、30、32、34、58、61 至 63 号配件，其余标准槽按槽位类型装配。改枪单要求的主要属性可以靠这些配件往上抬。'
+    source: '据 Fittings.cs:759、Items.cs:68、Books/gse_catalog_zh.json 第 3 章'
+  - type: 'craft'
+    text: '可以测绘后打印：三级空白芯片配便携式 X 射线扫描仪测绘，打印工作量 80，占 33 格要用 4 个高纯度以上金属锭，要金属打印模组、计算机数控模组与一个质量模组，只装必要模组时 5 晚打完；机匣打出后拖一份枪械零件装成整枪，成色全新并带「本店自造」。'
+    source: '据 Production.cs:84-91、Books/gse_manual_zh.json:368、Books/gse_manual_zh.json:373'
+  - type: 'repair'
+    text: '可修复度 45%：枪械零件翻新时第一次成功率 45%，每失败一次再加 45%，维修证书 2、3、4 级另加 5、10、15 个百分点。带故障的枪可修螺丝、线路、锈蚀、零件磨损、焊点与枪管六类故障。'
+    source: '据 Catalog.cs:51、Books/gse_catalog_zh.json 第 2 章、Books/gse_manual_zh.json:235'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.2 起上架三档枪，要 III 级武器许可证；每天每种 1 把，基础价值 910 按难度乘 100% 至 145%，成色随好感度从良好到全新（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定中间威力步枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 790 信用点，轻松 687、困难 893、赤字连连 996（据 Books/gse_manual_zh.json:426、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: 'III 级许可证摆在展示柜里时，来卖枪的雇佣兵有 9.4% 是特级佣兵、9.4% 是特警，只带第 3 级的枪，每个型号等概率（据 Books/gse_manual_zh.json:129、Books/gse_manual_zh.json:711）。'
+    probability: '每个三档型号 2.4%'
+related:
+  - 'gse_w056'
+  - 'gse_w063'
+  - 'gse_w036'
+  - 'gse_ammo_556'
+notes: '六项属性依次为火力 76、风格 85、可靠性 67、后坐力控制 94、人机工效 26、精准度 74（据 ModOrders.cs:19、Catalog.cs:51）。用螺丝刀拆解按基础价值可得 7 个枪械零件（据 Repair.cs:112-139）。'
+---

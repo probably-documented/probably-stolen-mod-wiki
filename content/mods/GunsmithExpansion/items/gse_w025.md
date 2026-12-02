@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w025'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二级管制手枪口径卡宾。II 级武器许可证摆进展示柜后,雇佣兵按 40% 的基础概率来买;也可以作为二档卡宾的定制单交付'
+    source: '据 gse_manual_zh.json 第 2 章 p005、GunSellers.cs:33-44'
+  - type: 'process'
+    text: '开枪托、导轨、枪管、下挂与一个特殊槽,共 32 件配件;能换枪托、握把、红点、战术灯与消音器,但没有弹匣槽与枪口装置槽'
+    source: '据 Fittings.cs:687-690、Items.cs:124-175'
+  - type: 'sell'
+    text: '六项属性合计 363,没有特别突出的项;改枪单点风格、后坐力控制、人机工效或精准度都能靠现有配件推上去'
+    source: '据 Catalog.cs:29、ModOrders.cs:112-148、183-203'
+  - type: 'process'
+    text: '10 毫米口径用本体的 10 毫米手枪弹,复装机放 10 毫米复装模具可自己复装'
+    source: '据 Reloader.cs:81-86、Ammo.cs:37-89'
+sources:
+  - source: '林肯军火行'
+    detail: '二档常规货要好感 Lv.1 与 II 级武器许可证,到店每天备货 1 把,电话同价可订(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025)'
+  - source: '卖枪的人'
+    detail: '二档枪来自来卖枪的上层区公民与帮派成员;枪械霓虹灯牌招来的普通卖枪顾客只带一档(据 GunSellers.cs:33-63;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%,上层区卖家另有 25%'
+  - source: '退休枪匠的枪械箱'
+    detail: '选手枪口径卡宾类别,箱内枪的等级等于店里最高的武器许可证;成色为较差 10%、一般 50%、良好 35%、极佳 5%(据 gse_manual_zh.json 第 6 章 p022)'
+  - source: '测绘与 3D 打印'
+    detail: '二级枪可用二级空白芯片测绘(要便携式 X 射线扫描仪),打印要 3 个金属锭与金属打印、计算机数控两种模组(据 Production.cs:84-91、282-293;gse_manual_zh.json 第 5 章 p018-p019)'
+related:
+  - 'gse_w013'
+  - 'gse_w038'
+  - 'gse_w081'
+  - 'gse_w104'
+  - 'gse_a016'
+notes: '透明直弹匣是数据里的固定外观,弹匣槽本身没有开放;想换弹匣只能换型号(据 Catalog.cs:29、Fittings.cs:687-690)。'
+---

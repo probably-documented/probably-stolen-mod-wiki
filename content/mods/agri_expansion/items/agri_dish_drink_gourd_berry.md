@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_drink_gourd_berry'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入酒葫芦 1 份、荧光莓 1 份,选中已学会的「葫芦莓酿」制作,即时出餐、不耗电,归入料理机的「饮品」分类。酒葫芦任意规格都算数;没读过同名食谱便签就做不了'
+    source: '据 AgriDrinkRules.cs:19,24-39、AgriCookingProduction.cs:21-25,139-157、AgriCookingMachine.cs:137-169,204-221,357'
+  - type: 'water'
+    text: '每份另需 500 mL 普通水、优质水或纯水,同一批只能用同一水质,手动供水会保留容器;水质系数普通 1.0、优质 1.25、纯水 1.5。成品品质 = 两样食材规格系数的均值 × 水质系数,荧光莓成熟度会额外调整(按成熟度每级 10%,范围 −20% 到 +30%);双份概率按食材规格累计,多做一份就多耗 500 mL 水'
+    source: '据 AgriDrinkRules.cs:8,68-87、AgriDrinkWater.cs:18-56、AgriCookingRules.cs:67-75、AgriCookingProduction.cs:169-190'
+  - type: 'drink'
+    text: '按酒精饮品初始化(ConsumableHelper 酒精参数 1),并归入 ALCOHOL、SUBSTANCE 两类;玻璃杯盛装,含酒精。它是这一批饮品里唯一不走 500 mL 食用份量转换的,喝之前先看酒量。热量按酒葫芦与荧光莓累计后按份数均分'
+    source: '据 AgriCookingItems.cs:46-59,72-75、AgriCookingProduction.cs:197'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或凑齐阵营订单后整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架。未卖出的仍会变质'
+    source: '据 AgriDelivery.cs:107,218,322-347、AgriCommerceRules.cs:9-30'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;2 种配料各 1 份,成品没有固定售价,由食材标准价值合计加饮品额外 2 后×1.2,再加 60,最后乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '不是解锁赠送的起始食谱,只能从小偷处买到:普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 AgriCookingRules.cs:43,50-65、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_drink_gourd_berry'
+  - 'wine_gourd'
+  - 'wine_gourd_l'
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+notes: '数据里 price 为空,售价是动态的;占 2×3 格,不能堆叠。配料里的荧光莓在导出数据里没有独立条目,只能按配方名提到;酒葫芦只有 seed／标准／大三种规格。做法是取酒葫芦里带酒香的果汁与荧光莓汁兑水,装进有盖瓶留住微醺(据 AgriDrinkRules.cs:19,106-113)。食客留言出自收摊后的酒客,提醒别因为顺口忘了它是酒(据 AgriCookbookText.cs:52)。'
+---

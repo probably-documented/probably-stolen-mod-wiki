@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_106'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'sell'
+    text: '标价 500 直接卖给收车的小队: 马可 2400-3600 的预算能连着收几台, 塔马的 6000 更宽松, 且他的收购价修正为 +15'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'use'
+    text: '没有可用的载具功能: 五维与空间标签不生成, 也就没有把配件拖上去重算属性的入口'
+    source: '据 MsVehicleStats.cs:60-77, 102-124'
+  - type: 'showcase'
+    text: '摆一台就过 145 的展柜判定, 主导类型记为 VEHICLE; 之后按 60% 概率把当天来客换成载具池, 或换成带订单的客人'
+    source: '据 MsVisits.cs:512-543, 584-647'
+  - type: 'limit'
+    text: '不能当 T1/T2/T3 改装车交付: 三条订单门槛都要求档位与非零属性, 它两项都缺'
+    source: '据 MsVehicleOrders.cs:115-121, 200-207'
+sources:
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '开箱先掷运气档, 第 0 档的池子正是这 9 台无档位车, 箱内再等概率抽 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+  - source: '原版材料掉落表'
+    detail: 'material 类挂 materialTable; 由于查不到档位, 权重取默认的 0.35 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+related:
+  - 'ms_item_105'
+  - 'ms_item_107'
+  - 'ms_item_108'
+  - 'ms_item_092'
+notes: '价格 500, 占 4×3; 比 MG36-A 贵 50, 尺寸和 VEHICLE|MS 标签一模一样 (据 MsItemCatalog.cs:99-100)。'
+---

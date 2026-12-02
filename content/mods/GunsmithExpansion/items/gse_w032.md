@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w032'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'collect'
+    text: '收藏家「老式与古董」主题的目标型号,收藏价值 690;成交价按 690 对 280 的比例放大市场价后再多付 50%,要求成色极好、合法、风格超过门槛'
+    source: '据 Catalog.cs:244、Collection.cs:37-39、85-94、154-170'
+  - type: 'process'
+    text: '762 口径用全威力步枪弹,复装机放 762 复装模具可自己复装'
+    source: '据 Ammo.cs:57-61、Reloader.cs:98-106'
+  - type: 'limit'
+    text: 'Slots 为空,枪上没有配件窗口,一件配件都装不上;类别「老式与古董」也不在改枪单的用途表里,接不到改枪单'
+    source: '据 Items.cs:64-81、ModOrders.cs:25-75、183-203'
+  - type: 'process'
+    text: '维修证书等级 1 时,修枪顾客会带一档枪来;老式与古董不会出现线路故障,查与修都少一种表面故障'
+    source: '据 gse_manual_zh.json 第 3 章 p007、Faults.cs:19-27、42-49'
+  - type: 'process'
+    text: '价值 280,拆解出 2 个枪械零件;拿它去拆不如留给收藏家'
+    source: '据 Repair.cs:112-139'
+sources:
+  - source: '林肯军火行'
+    detail: '老式与古董不进常规货架,只在到店时额外抽 1 把;好感 Lv.0 至 Lv.4 的概率依次为 5%、8%、10%、12%、15%,电话不卖(据 LincolnGoods.cs:476-493;gse_manual_zh.json 第 6 章 p025)'
+    probability: '到店 5% 至 15%,随好感提高'
+  - source: '卖枪的人'
+    detail: '枪械霓虹灯牌招来的卖枪顾客只带一档枪,老式与古董在一档之内;下层区公民与雇佣兵按 100:90 出现(据 GunSellers.cs:33-44;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%'
+related:
+  - 'gse_w084'
+  - 'gse_w092'
+  - 'gse_w096'
+  - 'gse_w017'
+  - 'gse_ammo_762'
+notes: '没有 3D 打印机芯片,不能测绘也不能打印;退休枪匠的枪械箱也不会装老式与古董(据 Production.cs:84-91、gse_manual_zh.json 第 6 章 p022)。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_12'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 60, 1×2 的罐装茶饮; 品类 FOOD / BREVAGE / TREAT, Canned=false, 直接饮用'
+    source: '据 ItemCatalog.cs:1678-1686、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: Chill=true, 补丁接手后能进冰箱; AudioKind=2 走铝罐音效, 与同批的罐装茶饮一致'
+    source: '据 ItemCatalog.cs:1685-1689、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '顾玉京上门时可能带货: 饮冰室的 10 种常用饮里有它, 每趟 2-7 件、无酒精上限 4 件; 整摊买下走 8% 批发折扣, 28 元是常用饮里偏高的价位'
+    source: '据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcRuntime.cs:607'
+  - type: 'use'
+    text: '「缓释」「清醒更持久」只是文案: ItemDef 只有热量的整数字段, 没有时长、代谢或增益参数, 微胶囊咖啡因不会让效果持续更久'
+    source: '据 ItemDef.cs:5-41、ItemCatalog.cs:2051-2071'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '饮冰室抽取范围含 8 种酒、10 种常用饮与 27 种扩展饮(不含 drink_28), 这件在常用饮名单里, 权重 8 与多数茶饮持平; 到访件数按 2-7 件档位, 无酒精单趟最多 4 件(据 NpcStock.cs:18-26,43-75、NpcOptions.cs:25、NpcRuntime.cs:767-799)'
+    probability: '每趟饮冰室 2-7 件, 单件出现率待补充'
+  - source: '食物商贩换货'
+    detail: 'Weight 8 的低权重档, 与两款可乐、合成奶咖同权; 顾客带单件原版 FOOD/BREVAGE 报价时触发, 换不换由件数配平决定(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Perpetual Day Slow-Release Stimulant Tea」刷一件; 未退役才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_02'
+  - 'visual_probe_20261031_three.drink_04'
+  - 'visual_probe_20261031_three.drink_ext_15'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 28, 占 1×2 格(宽 1 × 高 2), 热量 60, 非罐头非肉类, 商贩池权重 8; Chill=true, IsDrink=true, AudioKind=2(铝罐). 名称与描述来自 zh.csv:157-158. 在五款茶饮里价位居中: 比超频柑橘浓冰茶贵 5 元, 比天穹原叶红茶便宜 20 元; 热量只高于基准合成茶饮(30)与脉冲强化提神茶(40)(据 ItemCatalog.cs:1670-1690、ItemDef.cs:43-53).'
+---

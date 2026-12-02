@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_kerenzikov'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚放进义体加工炉原胚槽，放入口投金属锭×2、稀有电子元件×1，装好电池点锻造，8 kJ，出货口要留 2×2；原胚不消耗。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-106'
+  - type: 'use'
+    text: '成品克伦齐科夫只能装背部／脊柱：切脊柱、铺无菌区、接入义体后进「神经蛇」校准；信号启动后方向键可在三步内提前改向，撞板边信号就断、本板重来，麻醉不足引发的干扰撞板才会扣 2 点并让义体脱离重接。'
+    source: '据 SpineSurgery.cs:5-22、SurgerySession.cs:460-464、510-512、618-638、NeuralSnake.cs:325-410'
+  - type: 'limit'
+    text: '成色决定校准强度：简单 1 块板、困难 2 块、专家 3 块，脊柱段每步 0.44／0.40／0.32 秒，总时限 100／120／160 秒；器械是神经探针与神经接线笔。'
+    source: '据 SurgerySession.cs:479-528、InstrumentProfiles.cs:19-22、NeuralSnake.cs:211-224'
+  - type: 'process'
+    text: '它是三种神经义体里最吃助焊剂的一类：黑市级出的「精良」已经越过违禁线，军用级与外星级的成品同样带违禁标记。'
+    source: '据 BasicForge.cs:126-186、227-246、TestMod.cs:6832-6835'
+  - type: 'order'
+    text: '医疗声望 60 解锁，2000 C；与突触加速器、斯安威斯坦同一档，收徒后才能在维克托货架看到。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:69、74-79、TestMod.cs:15398-15410、17202-17205'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所原胚货架，2000 C，医疗声望 60 解锁；买走即补回货架。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:47-48、TestMod.cs:17202-17205、17242-17289)'
+related:
+  - 'dsc_test_implant_kerenzikov'
+  - 'dsc_clinic_manual_kerenzikov'
+  - 'dsc_clinic_mold_neural'
+  - 'dsc_clinic_mold_sandevistan'
+  - 'dsc_clinic_flux_military'
+notes: '2000 C、占 2×2；材料里的稀有电子元件比突触加速器贵一档，成品走同一套脊柱手术；原胚可反复使用（据 BasicForge.cs:47-48、103-106、TestMod.cs:6662-6666）。'
+---

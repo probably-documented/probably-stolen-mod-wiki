@@ -1,0 +1,43 @@
+{
+  "id": "dream_dust_automation",
+  "name": "全自动制毒机-解放你的双手 / Fully Automatic Drug Lab - Free Your Hands",
+  "version": "0.3.62-beta",
+  "author": "星港工坊",
+  "prerequisites": [],
+  "description": "七种药物，一仓投料。选浓度和数量，自动规划加工。产量、消耗遵循原版；过夜完成加热反应。公开测试版。 / Seven drugs, one input bin. Choose grade and quantity; the machine plans and processes. Vanilla yield and costs; reactions finish overnight. Public beta.",
+  "itemCount": 1,
+  "items": [
+    {
+      "id": "dream_dust_automation.synthesizer",
+      "aliases": [],
+      "name": "全自动制毒机-解放你的双手",
+      "mod": "dream_dust_automation",
+      "price": 500,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/dream_dust_automation/synthesizer.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "放材料，选药物和浓度，计算后开工。\n产量、消耗遵循原版；过夜完成反应。\n双击设备装模块；自带电池和酒精收集罐。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:1 (name) + DreamDustAutomation/MachineController.cs:2250",
+        "price": "declared:DreamDustAutomation/MachineController.cs:2252,3841 (unitValue = 500L)",
+        "icon": "declared:DreamDustAutomation/MachineController.cs:2248 (SetSpriteAndShapeFromMod(..., \"synthesizer\"))",
+        "description": "declared:zh.csv:2 (description) + DreamDustAutomation/MachineController.cs:2251, DreamDustAutomation/MachineController.cs:1580 (T 把 \"\\n\" 换成换行)",
+        "categories": "declared:DreamDustAutomation/MachineController.cs:2253",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:DreamDustAutomation/MachineController.cs:2249 + Textures/Items/synthesizer.png 64x64 (16px 格 -> 4x4)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_steam_berry'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅放厨具区、火力中火、不加鱼油才判成清蒸；主材整条赤尾鱼，荧光莓是辅料，糖放调料区；要通电，电池槽至少 5 点；手册的写法是荧光莓蒸软加糖后浇到鱼上'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:239；CookingService.cs:60-67；ManualSession.cs:320'
+  - type: 'craft'
+    text: '目标分 95，赤尾鱼清蒸适性 0，标准份 95；轻食 93、大份 97、盛宴 98；整条赤尾鱼其实更适碳烤 +8、煎制 +7'
+    source: '据 CookingScoringRules.cs:534-544；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '荧光莓不占调料位，调料只有糖一个；空位能补盐或辣椒，但配方外的辅料会让它匹配失败，主材也不能换成赤尾鱼鱼肉'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39'
+  - type: 'order'
+    text: '非初始配方，第一次做出才解锁；菜名和做法错各扣两星，盐辣与份量再各扣一星，端上难吃的饭直接判一星'
+    source: '据 OrderService.cs:64-72；OrderRules.cs:89-128；CookingService.cs:70-74'
+  - type: 'eat'
+    text: '详情开头写莓果香随蒸汽渗进鱼肉，主材赤尾鱼，特性厚实适合煎烤；清蒸不加分，分数全靠 95 的目标分'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:695-698'
+sources:
+  - source: '料理台'
+    detail: '煮锅中火清蒸整条赤尾鱼，配荧光莓和糖；鱼与莓整份消耗，糖扣 1 次使用次数，通电制作.(据 Runtime.cs:239；CookingService.cs:60-67,142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 10 行：清蒸荧光莓蒸鱼、主材赤尾鱼、辅料荧光莓与糖.(据 厨师菜谱.txt:10)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_dish_recipe_steam_fallen_red'
+  - 'fce_dish_recipe_raw_berry'
+  - 'fce_dish_recipe_steam_plain'
+  - 'fce_sugar'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件；赤尾鱼整条清蒸适性为 0，比碳烤低 8 分.(据 FishingCuisineExpansion.content.items.json:519-534；CookingScoringRules.cs:534-544)'
+---

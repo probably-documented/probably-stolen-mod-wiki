@@ -1,0 +1,32 @@
+---
+item_id: 'gf_emperor_red_crab'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'process'
+    text: '按 boss 切片处理：片出 4 块生肉，四块合计 50% 体重，热量按体重等比切分；成品总价值按整鱼每公斤价乘 1.25 折算'
+    source: '据 TackleShop/NativeBossFilletRuntime.cs:257-276,327-340'
+  - type: 'craft'
+    text: '整蟹可以装罐；帝王赤甲蟹在罐头适性表里属辣路线，配辣椒或火爆辣椒能拿更高评分'
+    source: '据 TackleShop/FishCanRecipeRules.cs:22-58; TackleShop.Mod.Items.Canning/CanInputReader.cs:55-140'
+  - type: 'process'
+    text: '丢进鱼杂粉碎机（另接电池）隔夜产出强化粉，1 条蟹换配方里对应的一份强化粉'
+    source: '据 Fishing.Items.powder.json:5-50'
+  - type: 'sell'
+    text: '按重量计价：60 信用点/公斤；体重 25–50 公斤，单只约 1500–3000 信用点'
+    source: '据 Fishing.Fish.fish.json:305-317'
+  - type: 'limit'
+    text: '普通片鱼流程把它和鲨鱼一起排除在外，走的是 boss 切片；也不在养殖加价表里'
+    source: '据 TackleShop/NativeFishMaterialRuntime.cs:48-56; TackleShop.Mod.Items.Fish/FishHarvest.cs:38-44'
+sources:
+  - source: '潮汐远征·林冠行星的掠食者'
+    detail: '只在前往林冠的航程里当掠食者出现：地图上每 15 分钟追踪一步，遭遇后进入鱼叉搏斗；它攻击船体会造成 3 点损伤，攻击后休息 1 小时，停在港口里不受袭'
+    probability: '遭遇概率待补充；记录里它是林冠航线的固定掠食者（据 TackleShop/TidalExpeditionRuntime.cs:5545-5551,6795-6805,10374）'
+  - source: '鱼叉搏斗胜利后带回'
+    detail: '鱼叉初始耐久 3/3，未返航前不能用于搏鱼；捕获的蟹随鱼舱带回港口（据 TackleShop/TidalExpeditionRuntime.cs:7065,10374）'
+related:
+  - 'gf_emperor_red_crab_fry'
+  - 'gf_emperor_red_crab_roe'
+  - 'gf_fish_can_large'
+  - 'gf_powder_tide'
+notes: '价格按重量 60/公斤，体重 25–50 公斤；占 6×4 格；靠鱼叉捕获，搏斗中会弄坏鱼叉耐久（据 Fishing.Fish.fish.json:305-317; TackleShop/TidalExpeditionRuntime.cs:7065,10374）'
+---

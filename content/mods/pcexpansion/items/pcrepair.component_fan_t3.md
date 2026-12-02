@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_fan_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱风扇槽；T3 机箱开始有 2 个风扇位，可以两只同档并排，也可以一高一低混装，槽位本身不挑档。'
+    source: '据 MachineLayout.cs:178-198、zh.csv:318'
+  - type: 'use'
+    text: '散热容量 120；T3 整机 CPU 65 + 显卡 100，T3 散热器 80 单独只有 0.48，加一只 T3 风扇后 (80+120)/165 到 1.21，冷却不再拖分。'
+    source: '据 BenchmarkOperatingModel.cs:11-19、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'limit'
+    text: 'T3 把整机档压到 3；配 T1 或 T5 都在三档跨度内，全档能同机，但整机档位跟着变成 3，要求 T4/T5 的采购客单接不了。'
+    source: '据 MachineAssessment.cs:46-49、MachineAssessment.cs:88-91、BenchmarkVisitorClients.cs:149-153'
+  - type: 'process'
+    text: '拆成机体 + T3 转子；T3 转子生产要线缆 ×2、电子零件 ×2，完好价 163 C，整件 183 C = 20 + 163。'
+    source: '据 ProductionCatalog.cs:239、ComponentRecipes.cs:191-195、ComponentAssembly.cs:338-378'
+sources:
+  - source: '洛夕硬件预订'
+    detail: 'T3 风扇在每日 10 个配件名额里轮换，单个型号约三成机会上架；指名预订只对 T5 开放，T3 只能等目录刷新（据 ServerOrderCatalog.cs:17-18、ServerOrderCatalog.cs:52-66、ServerOrderCatalog.cs:95-112、ServerOrderAdapter.cs:147-154）。'
+  - source: '破损机箱（盲盒）拆卸'
+    detail: 'T3 物资箱的风扇槽按档位分布掉件，T3 件概率最高；同槽也可能空手，拆出的破损件不能直接装机（据 CaseContents.cs:5-9、CaseUnboxing.cs:81-97、CrateLootPlanner.cs:314-365）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '散件组装'
+    detail: '机体成型机做通用机体（3D打印耗材 ×1），部件加工机做 T3 转子（线缆 ×2、电子零件 ×2），再上配件工作台装配（据 ProductionCatalog.cs:111、ProductionCatalog.cs:239、zh.csv:1645）。'
+related:
+  - 'pcrepair.component_fan_t2'
+  - 'pcrepair.component_fan_t4'
+  - 'pcrepair.fan_body'
+  - 'pcrepair.fan_rotor_t3'
+  - 'pcrepair.computer_case_t3'
+notes: '价值 183 C、占 2×2；档位 T3、散热容量 120；破损件 37 C（按 36.6 C 四舍五入）；T3 不挂高端配件加价（据 ComponentCatalog.cs:95、HardwareEconomyPrices.cs:61-76、ComponentCatalog.cs:141-166）。'
+---

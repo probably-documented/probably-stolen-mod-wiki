@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_supercoil'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍工程承包商:itemTypes 同时写着 MATERIAL 与 MODULE,两者都在工程商人的收购标签里,收购 id 清单也单列了本件;4100 的货值配上赠礼档 0/3/6/10% 的加成'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼交给工程承包商时按 4100 计入累计额:一件就过 3000 的熟客线(+3%),三件(12300)进合作伙伴档(+6%),七件(28700)到 25000 的核心伙伴档(+10%)'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-270;AuctionMerchantRules.cs:7-51,62-69'
+  - type: 'order'
+    text: '接工程类采购委托时一件算 1 件进度;第 3、6、9…周出现的「指定 1 件一级物品」单会在工程类 12 件一级货里随机点名,本件是候选之一,被点到时卖 1 件给工程承包商即可(返点上限 2500)'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-40,52-60'
+  - type: 'limit'
+    text: '带 MODULE 类型却装不进模组槽:源码只把自校准制造核心(+15% 品质)和量子同步控制板(+10% 效率)登记为可安装模块,本件不在名单里,拿不到模块加成;它也不在三件可维修材料(陶瓷保险芯、屏蔽编织线束、高密度轴承组)里,不能拿去修模组'
+    source: '据 AuctionItemLinkRules.cs:47-67;AuctionItemLinks.cs:139-191;AuctionExclusiveCatalog.cs:217'
+  - type: 'story'
+    text: '持有即记入藏品收集册的工程栏,集齐该分类领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '工程箱的候选货物(tier 1),三档会场都能进池;4100 在新手场(阈值 50/250/1000/6000)是第 4 档(权重 5),中级场(阈值 150/1000/6000/20000)是第 3 档(20),高级场(阈值 500/3000/10000/40000)也是第 3 档(20),两场出现率相同(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_control_core'
+  - 'xiaowo_auction_bearing_set'
+  - 'xiaowo_auction_fabricator_core'
+  - 'xiaowo_auction_quantum_controller'
+  - 'xiaowo_auction_container'
+notes: '价格 4100,占 2×2 格;类型 MATERIAL 与 MODULE,tier 1;原生模板 junk,不可堆叠、单位 1(据 AuctionExclusiveCatalog.cs:217;AuctionExclusiveSpec.cs:21-27;AuctionExclusiveFactory.cs:147-148);比原型控制核心(5700)便宜 1600,是工程栏里带 MODULE 标签的最便宜一件。'
+---

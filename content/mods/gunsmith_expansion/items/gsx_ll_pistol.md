@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_ll_pistol'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '成品非致命手枪：10 毫米口径，基础六项为火力 7、风格 30、可靠性 55、后坐力控制 60、人机工效 60、精度 40，维修 80；开导轨、下挂、枪管与 3 个特殊槽，没有弹匣槽和枪托槽。'
+    source: '据 Guns.cs:120、Guns.cs:140-147'
+  - type: 'drag-target'
+    text: '把致命改装套件（gsx_conversion_kit）装进它的特殊槽，就把它变回真枪：套件给火力 +75%、可靠性 −10% 并追加固定值，枪本身获得 GSX_LETHAL_CONVERTED_TAG 与 1 级违禁；取下套件又恢复非致命。'
+    source: '据 LessLethal.cs:145-163、LessLethal.cs:189-207'
+  - type: 'story'
+    text: '第 2 天固定有位非致命枪卖家上门；一级服务订单的候选枪里也加了守卫10（权重 15），客人可能点名要这一型。'
+    source: '据 Progression.cs:500-519、Workshop.cs:328'
+  - type: 'process'
+    text: '用螺丝刀拆解：返 1 卷 3D 打印耗材和 1 块废金属；塑料打印路线则用 gsx_chip_ll_pistol（进度 50、3 卷耗材）直接出一整把，不需要框架。'
+    source: '据 Workshop.cs:87-93、Workshop.cs:211-240、Printing.cs:118-125'
+sources:
+  - source: '维克丝军械库'
+    detail: '0 级货，标价 175；源码写的是 SellUntil(…, 0, 2, 175)，但 maxTier 只在赋值处出现、上架判定只看 tier，所以它从 0 级起常驻。（据 NightShop.cs:58、NightShop.cs:187-196、NightShop.cs:585）'
+  - source: '第 2 天的非致命枪卖家'
+    detail: '这位剧本客户在当天固定上门，离店时按 25% 概率补一把一级货，一级名单是口袋手枪或守卫10。（据 Progression.cs:500-519、Workshop.cs:104-112、Workshop.cs:285-293）'
+    probability: '25%'
+  - source: '退休枪匠'
+    detail: '谈完后会往柜台放一枚守卫10 的打印芯片，不是成品枪。（据 Workshop.cs:295-316）'
+related:
+  - 'gsx_conversion_kit'
+  - 'gsx_chip_ll_pistol'
+  - 'gsx_riot_gun'
+  - 'gsx_ammo_10_reload'
+notes: '价格 100、占 4×3；WEAPON / FIREARM / MIDLINE，无违禁，新建时状态「良好」，厂商 blueshield（据 Guns.cs:120、Guns.cs:155-157、Guns.cs:83-85、Guns.cs:209）。非致命枪不占枪械许可证；装上改装套件后按 1 级违禁处理，套件本身在有 I 级枪证时会被移出违禁（据 LessLethal.cs:98-143、LessLethal.cs:189-207）。'
+---

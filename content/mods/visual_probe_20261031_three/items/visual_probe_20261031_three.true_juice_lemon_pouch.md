@@ -1,0 +1,33 @@
+---
+item_id: 'visual_probe_20261031_three.true_juice_lemon_pouch'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 450, 占 2×3 格, 品类 FOOD / BREVAGE / PROCESSED_FOOD / TREAT; 450 卡在非酒精饮品里仅次于 700 卡的金牌鲜奶奶昔, 与另外三款果汁并列第二'
+    source: '据 ItemCatalog.cs:980-991、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: Chill=true, 冰箱本来不收时由补丁改成可冷藏; 软袋包装没有独立音效, Canned=false 让它按 AudioKind=0 走纸盒音'
+    source: '据 ItemCatalog.cs:966-991、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '饮冰室上架: 10 种常用饮之一, 顾玉京每趟摆 2-7 件; 无酒精饮品在这份结果里最多占 4 件, 且同种不重复, 四款果汁会互相挤占这 4 个位置'
+    source: '据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25'
+  - type: 'mod'
+    text: '食物商贩换货: 权重 8, 与另外三款果汁、气泡水、多数可乐同权; 换货结果由 SpawnWeight 加权抽取, 退役物品权重会被折成 0 而它不受影响'
+    source: '据 ItemCatalog.cs:989、ItemDef.cs:43-53、NpcOrdinaryPool.cs:10-19、VendorSpawning.cs:401-480'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: 'YinDrinks 的 10 条里有这件; 抽取时先定 2-7 件的总量, 再逐件排除已选项, 非酒精饮品计数到 4 就停止再加, 所以四种果汁同趟不会重样. 摆放还受柜台格位限制(据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25)'
+    probability: '每趟 2-7 件, 无酒精单品出现率待补充'
+  - source: '食物商贩换货'
+    detail: '未退役且 SpawnWeight=8, 进普通换货池; 顾客报价的原版食物必须是单件且不属于 mod 自己的物品, 才会走替换(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时), 抽中本件的比例待补充'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / “Real” Juice Lemon Flavor」刷一件; 调试入口按 FallbackName 生成, 与中文名无关(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.true_juice_orange_pouch'
+  - 'visual_probe_20261031_three.true_juice_grape_pouch'
+  - 'visual_probe_20261031_three.true_juice_strawberry_pouch'
+  - 'visual_probe_20261031_three.11_leelou_lemon'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 18, 占 2×3 格(宽 2 × 高 3), 热量 450, 非罐头非肉类, 换货池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:91-92. 描述说「适合塞进工作服口袋」, 但 2×3 共 6 格, 比 1×2 的可乐罐大得多; 同为柠檬味的麦丽豆柠檬甜品卖 38 元只有 210 卡, 这袋 18 元就有 450 卡(据 ItemCatalog.cs:972-992、ItemCatalog.cs:537-548).'
+---

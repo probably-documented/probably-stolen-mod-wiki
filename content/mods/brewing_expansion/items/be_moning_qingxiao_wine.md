@@ -1,0 +1,30 @@
+---
+item_id: 'be_moning_qingxiao_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '茉莉花配柠檬, 一花一果加酵母与 750 毫升水在空酒瓶里发酵就是茉柠清晓; 柠檬的酸把花香托起来, 入瓶顺序不影响'
+    source: '据 BarrelWine.cs:51,299-302;Localization/zh.csv:653'
+  - type: 'craft'
+    text: '批量酿把两味各压一份原浆放进酿造桶, 空瓶与酵母各就位, 加水点开始; 每瓶扣两份各 1 次用量'
+    source: '据 BrewingBarrel.cs:310-320,444-449'
+  - type: 'process'
+    text: '成酒可进流年酒柜陈化, 每个有效夜晚给 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3 并带冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 180, 是远凡交汇 180 一档的一员; 卖给任何客人(买走数量大于 0)都累计证书进度, 泥泥的收购预算更高'
+    source: '据 BarrelWine.cs:47-55,51,450-451;CertificateCustomerSale.cs:10-12;Localization/zh.csv:654'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '茉莉花配柠檬是远凡交汇 16 条里的第 5 条; 同为茉莉花, 配青提是 220 的茉莉青提, 配黄瓜是 180 的茉白清露 (据 BrewingManualRecipes.cs:225;BarrelWine.cs:335-338,343-346)'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量、1 个空瓶、1 份酵母和 750 毫升水; 果实品质分之和除以 4 四舍五入加进每瓶 (据 BrewingBarrel.cs:310-320,444-461,485-490)'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_lemon_fruit'
+  - 'be_lemon_seed'
+  - 'be_moxiang_miniang_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在手册远凡交汇一章, 是该章 16 条里的第 5 条. (据 BarrelWine.cs:51,442;BrewingManualRecipes.cs:225)'
+---

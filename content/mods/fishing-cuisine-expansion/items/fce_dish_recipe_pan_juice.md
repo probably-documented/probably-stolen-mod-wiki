@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_pan_juice'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅中火煎赤尾鱼鱼肉；代糖果汁属于辅料，和鱼排一起放食材区，白醋和糖才放调料区；手册的做法是果汁、糖加一点白醋调成亮汁再裹上鱼排'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:237；IngredientReader.cs:32；ManualSession.cs:318'
+  - type: 'craft'
+    text: '目标分 90，赤尾鱼片煎制适性 +7，标准份 97；轻食 95、大份 99、盛宴 100，多凑份量能把这道菜送进满分'
+    source: '据 CookingScoringRules.cs:534-544；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '代糖果汁不占调料位，调料只用了白醋和糖两个，还剩一个；这个空位补盐或辣椒都行，补别的辅料或调料会让配方失配'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁进订单池；端菜时菜名和做法要对，盐辣、份量与食材价值再逐项扣星'
+    source: '据 OrderService.cs:64-72；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写亮晶晶的酸甜汁裹住鱼排、外层微脆，主材赤尾鱼鱼肉，特性厚实适合煎烤'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:695-698'
+sources:
+  - source: '料理台'
+    detail: '煎锅中火煎赤尾鱼鱼肉，配代糖果汁、白醋、糖；果汁整份消耗，白醋和糖各扣 1 次使用次数.(据 Runtime.cs:237；CookingService.cs:142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 8 行：煎制代糖亮汁鱼排、主材赤尾鱼鱼肉、辅料代糖果汁白醋糖.(据 厨师菜谱.txt:8)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_vinegar'
+  - 'fce_sugar'
+  - 'fce_dish_recipe_pan_cheese'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件；赤尾鱼片鱼生适性 -8，煎制 +7 才是它的高分做法.(据 FishingCuisineExpansion.content.items.json:570-585；CookingScoringRules.cs:534-544)'
+---

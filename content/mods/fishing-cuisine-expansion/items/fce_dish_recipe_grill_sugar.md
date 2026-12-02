@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_grill_sugar'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架中火或大火；主材要风干的火山鱼（原生整鱼挂上风干状态并且已死亡才算鱼干），辅料放糖和酱油两样'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:242；IngredientReader.cs:33-47'
+  - type: 'craft'
+    text: '目标分 90，鱼干走另一套适性表：火山鱼干碳烤 +5，标准份 95 分；鱼干份量同样按整鱼总重分轻食、标准、大份、盛宴四档'
+    source: '据 CookingScoringRules.cs:89-96,233-242；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '活火山鱼碳烤会走烈椒烤鱼那条线，只有风干后的整鱼才进鱼干配方；别的鱼种顶替不算首选，鱼干本身也做不了鱼生'
+    source: '据 CookingRecipeRules.cs:15-20；CookingIngredientRules.cs:53-60；IngredientReader.cs:54-58'
+  - type: 'order'
+    text: '非初始配方，第一次做出来才解锁进订单池；交付时按菜名与做法核对，评分按鱼干本身的分值计'
+    source: '据 OrderService.cs:66-72,435；CuisineProgressStore.cs:43-59'
+  - type: 'eat'
+    text: '是食物，简介写的是甜咸酱汁烤成琥珀色薄壳、越嚼越香；热量按鱼干和糖、酱油累加，模板 150 千卡只用于建物品'
+    source: '据 CookingService.cs:84,102-113；Runtime.cs:1506-1512'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤风干的火山鱼，配糖和酱油；鱼干整条消耗，两瓶调料各扣 1 次使用次数.(据 Runtime.cs:242；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里主材单列成火山鱼干，和烈椒烤鱼的火山鱼分开写，辅料是糖与酱油.(据 厨师菜谱.txt:13；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_sugar'
+  - 'fce_light_soy'
+  - 'fce_dish_recipe_grill_hot'
+  - 'fce_dish_recipe_grill_plain'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件，鱼干与同类鲜鱼用的是两张适性表，别照着鲜鱼的分值推.(据 FishingCuisineExpansion.content.items.json:264-280；CookingScoringRules.cs:89-96)'
+---

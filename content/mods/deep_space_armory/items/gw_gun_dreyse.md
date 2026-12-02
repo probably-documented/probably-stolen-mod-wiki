@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_dreyse'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '只能按奢侈品出手：整把卖给入侵者，他收 LUXURY_ITEM 与磁带，预算 350 + 天数×15；没有改装槽可拆，拆件卖不出去。'
+    source: '据 GunItems.cs:423-425、Suppliers.cs:786-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '摆进展示柜能把入侵者的到访概率从 6% 抬到 16%；展柜判定读的是标签，柜里放这一把就够，别的奢侈品不再叠加。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '收集品分支：不建改装窗口、没有弹匣槽与枪械配方；原版枪械订单的三档名单里也没有古董，持有它不满足任何枪械订单。违禁等级 0，不需要枪证。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、OrderTierCompatPatch.cs:11-20、EarlyGunsContent.cs:296-314'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每 9 天到店，从 14 件古董里随机挑 3 到 5 件按原价摆柜，德莱塞标价 240；同一天只来一次，卖完不补（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次随机 3 到 5 件，14 件池'
+  - source: '街头黄牛'
+    detail: '对话结束 35% 概率多摆一件古董，标价乘 1.6，这把要 384；剩下 15% 的档位换成黑市武器箱（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '黑市小箱池内 18 把可用枪，德莱塞权重 1.2、权重合计 88.3，约 1.4%；抽枪按幸运多抽几次取最贵，古董通常被高价现代枪挤掉（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.2/88.3，约 1.4%'
+related:
+  - 'gw_gun_hall_1819'
+  - 'gw_gun_colt_1851'
+  - 'gw_gun_colt_saa'
+  - 'gw_crate_black_small'
+notes: '价格 240、占 8×2；LOWTECH。定义六项数值威力 62、风格 48、可靠性 50、后坐 52、人机 46、精度 56、维修 46；收集品分支不调用枪械初始化，数值只留在定义里，实际按奢侈品估价（据 EarlyGunsContent.cs:296-314、GunItems.cs:399-431）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_pan_jade'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅中火煎整条无支祁，配料酒、酱油、糖；主材要整鱼，无支祁鱼肉算另一种主材，配同样的调料也成不了这道菜；手册提示先料酒去腥、再慢煎收汁'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:225；CookingService.cs:70-74；ManualSession.cs:306'
+  - type: 'craft'
+    text: '目标分 95，无支祁煎制适性 +20，合计 115 被压到上限 100；轻食也还有 113，评分恒为 100，份量只改售价和订单里的食材价值'
+    source: '据 CookingScoringRules.cs:342-352；CookingOutcomeCore.cs:10-22'
+  - type: 'limit'
+    text: '料酒、酱油、糖占满三个调料位，再加盐、辣椒或任何第四种调料都会超过上限，被料理台拒绝、食材不消耗；三样都在时调味固定少盐、不要辣'
+    source: '据 CookingSelectionRules.cs:17-22；CookingIngredientRules.cs:19-27；CookingService.cs:44-49'
+  - type: 'order'
+    text: '非初始配方，第一次做出才解锁；满分只保证过最低评分线，菜名、做法、盐辣、份量与食材价值仍逐项评星，错菜名照样扣两星'
+    source: '据 OrderService.cs:64-72,435-446；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写无支祁煎至表面焦香、像一条小龙在桌上嬉戏，特性是筋韧肉厚、宜煎制、风干后宜慢炖'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:663-666'
+sources:
+  - source: '料理台'
+    detail: '煎锅中火煎整条无支祁，配料酒、酱油、糖；三瓶调料各扣 1 次使用次数.(据 Runtime.cs:225；CookingService.cs:147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 21 行：煎制翠玉龙飨、主材无支祁、辅料料酒酱油糖.(据 厨师菜谱.txt:21)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_dish_recipe_pan_great_maw'
+  - 'fce_dish_recipe_pan_juice'
+  - 'fce_sugar'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 2×2 格；带 dish 附件；无支祁煎制 +20，与落红、梦帆、盛大蟹幕一样靠适性把分数顶到 100.(据 FishingCuisineExpansion.content.items.json:145-160；CookingScoringRules.cs:342-352)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_53'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量只有 250, 是本批十件里最低的; 占 2×3 六格, 每格摊到约 42 卡, 品类 FOOD / PROCESSED_FOOD / TREAT, 非罐头非肉类, 按描述是一袋可挤着吃的软冻'
+    source: '据 ItemCatalog.cs:1317-1328、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷链品: 定义写了 Chill = true, 冰箱 IsChillable 在原版已经判 false 时由补丁改回 true; 这批口粮里只有它和医疗流质营养餐标了冷藏, 其余八件都放不进冰箱'
+    source: '据 ItemCatalog.cs:1324、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '康陶摊位的成品之一: 在 NpcStock.Cheng 名单第 9 位, 康陶食品上门时先抽 1~2 种原料, 再从 25 种成品里按权重抽 4~6 种摆上柜台, 最后补到 4~8 件, 同一件最多 2 份'
+    source: '据 NpcStock.cs:11-16,82-128、NpcRuntime.cs:767-798'
+  - type: 'limit'
+    text: '性价比是本批最差的一件: 38 元只换 250 卡, 约 6.6 卡/元, 比同批第二差(营养膏夹心甜甜圈 7 卡/元)还低; 买它主要是买那一格冷藏位和口感'
+    source: '据 ItemCatalog.cs:1317-1318、ChillablePatch.cs:5-11'
+sources:
+  - source: '康陶摊位摆货'
+    detail: '摊位权重取 ChengWeight, 这件的键不是 new_51, 所以是 1.0 的标准权重(只有 new_51 被压到 0.25); 是否出现取决于当次抽到哪 4~6 种成品, 摆货失败时该件直接跳过(据 NpcStock.cs:98-128、NpcRuntime.cs:767-798)'
+  - source: '食物商贩换货'
+    detail: 'Weight 10 非酒, 换货池权重 10; 只对单件原版 FOOD / BREVAGE 报价生效, 换来的件数与报价件数一致(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Electrolyte Replenishment Gel」刷一件; 有退役标记的物品没有这个入口, 这件有(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.new_59'
+  - 'visual_probe_20261031_three.new_57'
+  - 'visual_probe_20261031_three.new_73'
+  - 'visual_probe_20261031_three.new_54'
+notes: '价格 38, 占 2×3 格(宽 2 × 高 3), 热量 250, 非罐头非肉类, 商贩池权重 10; Chill=true, IsDrink=false, AudioKind=0. 它是本批唯一同时具备「最低热量」和「最差每元热量」的一件, 靠 2 格宽的小包装和冷藏在摊位上占位; 名称与描述来自 zh.csv:123-124(据 ItemCatalog.cs:1309-1329、ItemDef.cs:43-53).'
+---

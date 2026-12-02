@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_fan_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '整把不能直接修：维修口只认有配方的子件和机箱、主板这类机体，破损风扇只能在拆解模式拆成风扇机体与 T5 转子，拆件预算按完好价 361 C 分摊，不按破损价 72 C。'
+    source: '据 PartProcessing.cs:9-64、ComponentItemDefinitions.cs:20-25、ComponentAssembly.cs:193-215'
+  - type: 'process'
+    text: '拆出的两件按 25%、50% 或 75% 判损，只有两件时 25% 与 50% 各坏一件、75% 两件都坏；修机体要 3D打印耗材 ×1、修转子要线缆 ×12，齐了可在配件工作台重装成完好整把。'
+    source: '据 ComponentAssembly.cs:216-336、PartProcessing.cs:90-106、ComponentAssembly.cs:338-378'
+  - type: 'sell'
+    text: '装机佬和上层区电脑收购商都不收破损整件，旧件回收也不收风扇整件（只收破损 CPU 整件与 T4 以上机箱、主板整件），想变现只能拆件、修复后按完好散件卖。'
+    source: '据 AssemblerCommerceRules.cs:77-88、UpperBuyerRules.cs:27-33、ItemSnapshotFacts.cs:355-372'
+  - type: 'limit'
+    text: '不能直接装机：整机检测先查内部坏件，直接判停，不再进缺件与档位判定；整机里只要有一件破损，高端与违禁收货资格也一并归零。'
+    source: '据 MachineAssessment.cs:27-34、MachineAssessment.cs:93-101'
+sources:
+  - source: '破损机箱（盲盒）'
+    detail: '风扇槽出货里 40% 权重为破损，T1–T5 的破损风扇都可能直接掉出；同格也可能空手（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-316）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '电脑配件小偷'
+    detail: '小偷的第二件起各有一半概率给破损件，T5 每件约占一成，这是不拆箱子拿破损 T5 风扇的主要路子（据 NpcSupplyRules.cs:8-30、NpcSupplyPlan.cs:64-95）。'
+    probability: '每单 T5 约占一成，破损仅限第二件起'
+related:
+  - 'pcrepair.component_fan_t5'
+  - 'pcrepair.fan_body_broken'
+  - 'pcrepair.fan_rotor_t5_broken'
+  - 'pcrepair.batch_service_tool'
+  - 'pcrepair.component_fan_t4_broken'
+notes: '价值 72 C（完好 361 C 的 20%）、占 2×2；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，挂 PCREPAIR_FAN、PCREPAIR_T5 与 PCREPAIR_BROKEN。拆件预算按完好价 361 C 而不是 72 C，所以拆出的子件完好值合计仍是 361 C，被判损的子件再按各自 20% 计价（据 ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215、HardwareEconomyPrices.cs:25-32）。'
+---

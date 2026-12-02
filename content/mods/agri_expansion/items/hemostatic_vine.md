@@ -1,0 +1,36 @@
+---
+item_id: 'hemostatic_vine'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'medical'
+    text: '带强效止血基因的止血藤可以代替普通绷带:在快捷槽激活,稳定伤口并减少一级伤势,用后消耗;伤口已经稳定时不能再用'
+    source: '据 AgriItems.cs:392-409;AgriTraits.cs:34-38;AgriCropHandbook.cs:39'
+  - type: 'fiber'
+    text: '纤维加工机:高级绷带为韧棉纤维×3加止血藤×2;复合敷料为韧棉纤维×5、止血藤×5、医疗用品(普通)×1,复合敷料可用五次,用后本次清醒内拾荒不会受伤'
+    source: '据 AgriFiberRules.cs:19-27,49-54;AgriFiberItems.cs:69-74,266-270;AgriCropHandbook.cs:39'
+  - type: 'perfume'
+    text: '在干燥机里做成止血藤粉末,或进润化机做成止血藤油膏、进萃取机做成止血藤精华;普通作物按10点计入,凑够100出一份'
+    source: '据 AgriPerfumeCatalog.cs:21-23;AgriPerfumeManualText.cs:40;AgriPerfumeItems.cs:256-269'
+  - type: 'tailor'
+    text: '做拾荒者制服时,装配步骤要止血藤×4'
+    source: '据 AgriTailoringRules.cs:10,136'
+sources:
+  - source: '种植收获(据 AgriPlants.cs:36-39,81-84)'
+    detail: '用止血藤种子在农场水培槽种出,收获时由游戏按植株健康度分出小、普通、大、巨大四种规格;强效止血基因会绑进茎段的医用效果'
+  - source: '种子来源(据 AgriItems.cs:117-126;AgriLootPatch.cs:17)'
+    detail: '解锁水培后,退休农夫会出售止血藤种子;水培掉落表也以权重10加入该种子'
+  - source: '基因加成(据 AgriTraits.cs:34-38)'
+    detail: '强效止血基因只有一级,效果是让止血藤可以直接当绷带使用'
+related:
+  - 'hemostatic_vine_s'
+  - 'hemostatic_vine_l'
+  - 'hemostatic_vine_xl'
+  - 'hemostatic_vine_seed'
+  - 'agri_bandage_advanced'
+  - 'agri_dressing_composite'
+  - 'agri_scent_hemostatic_vine_powder'
+  - 'agri_scent_hemostatic_vine_paste'
+  - 'agri_scent_hemostatic_vine_essence'
+notes: '本件为普通规格。同一作物的四种规格只有名称前缀、占格、价格与折算系数不同(据 AgriCropRules.cs:16-45);源码未给出各规格在收获中的具体概率。'
+---

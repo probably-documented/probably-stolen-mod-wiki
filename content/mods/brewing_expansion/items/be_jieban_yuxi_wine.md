@@ -1,0 +1,30 @@
+---
+item_id: 'be_jieban_yuxi_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两朵珍妮莫罗塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是洁瓣余息; 这是珍妮莫罗的单酿, 两朵不分先后, 也是远来之酿一章的最后一页'
+    source: '据 BarrelWine.cs:251-252;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'limit'
+    text: '只能空瓶发酵: 珍妮莫罗不可浓缩, 压不出原浆, 酿造桶的原料区也收不进这种果实, 想批量做这一瓶没有捷径'
+    source: '据 BrewingFruits.cs:58,72-83;BrewingBarrel.cs:136,310-320'
+  - type: 'sell'
+    text: '基础价 180, 是远来之酿一章里唯一不是 220 的一瓶, 另外三瓶荔枝酒、夜香浮雪、霜凝青提都是 220; 陈化每 1 天价值 +3'
+    source: '据 BarrelWine.cs:33-35,80,450-451;LiunianWineAge.cs:33'
+  - type: 'process'
+    text: '存起来等: 进流年酒柜后每个有效夜晚按 1 加整数部分(质量÷125) 加陈化天数并带冰镇, 不加模块基础耗电每晚 24 kJ, 空仓或没电则不陈化'
+    source: '据 zh.csv `be_liunian_ager_guide_body`;LiunianWineAge.cs:20-43'
+sources:
+  - source: '空瓶发酵'
+    detail: '两朵珍妮莫罗是它唯一的主配方, 远来之酿 4 条里的第 4 条; 珍妮莫罗配水稻是花嫁、配虚空李是左耳、配星尘莓是右耳（据 BrewingManualRecipes.cs:212-218;BarrelWine.cs:197-208）'
+  - source: '四十七的酿酒商店'
+    detail: '原料本身要买: 货架坐标 12,7, 基础价 60, 一天只补一朵; 酿一瓶要两朵, 等于两天（据 FormalShopLayout.cs:50;FormalShop.cs:255,283-320）'
+related:
+  - 'be_jeanne_moreau_fruit'
+  - 'be_hua_jia_wine'
+  - 'be_zuo_er_wine'
+  - 'be_you_er_wine'
+  - 'be_brewing_manual'
+  - 'be_recipe_4'
+notes: '价格 180, 成品占 1×4 格; 配方在《酿酒手册》的远来之酿一章, 是该章 4 条里的第 4 条; 原料不可浓缩, 无法用酿造桶批量。(据 BarrelWine.cs:80,442;BrewingFruits.cs:58)'
+---

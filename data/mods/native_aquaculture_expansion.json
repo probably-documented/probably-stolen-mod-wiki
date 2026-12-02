@@ -1,0 +1,745 @@
+{
+  "id": "native_aquaculture_expansion",
+  "name": "Go Fishing! 水产养殖扩展 / Aquaculture Expansion",
+  "version": "0.1.10",
+  "author": "Local Mod",
+  "prerequisites": [],
+  "description": "解锁水产养殖后，在王尔德处以基础费用 600 购买水产养殖拓展，开启夜间捕鱼、生态与高压养殖、海贝珍珠、高级鱼子酱精制和肉类腌制。保留普通鱼子酱的原有生产方法。附带 14 页中英文图文手册。 Unlock Aquaculture, then purchase Aquaculture Expansion from Wild for a base price of 600. Adds night fishing, tank ecology, pressure housing, pearls, premium caviar refining and meat curing. Preserves ordinary caviar production. Includes a 14-page Chinese/English manual.",
+  "itemCount": 24,
+  "items": [
+    {
+      "id": "aq_salt",
+      "aliases": [],
+      "name": "食用盐",
+      "mod": "native_aquaculture_expansion",
+      "price": 8,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_salt.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:9 (AqText.T 源文, zh.csv:11)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:9 (unitValue 的字面量 8L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37 (Bind key = id, Textures/Items/aq_salt.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_empty_can",
+      "aliases": [],
+      "name": "空罐头盒",
+      "mod": "native_aquaculture_expansion",
+      "price": 5,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_empty_can.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:10 (AqText.T 源文, zh.csv:65)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:10 (unitValue 的字面量 5L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37 (Bind key = id, Textures/Items/aq_empty_can.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_brining_station",
+      "aliases": [],
+      "name": "腌制台",
+      "mod": "native_aquaculture_expansion",
+      "price": 240,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_brining_station.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "腌制鱼尸、鱼肉片或鼠肉，或用鱼子酱、盐和空罐头盒精制高级鱼子酱。每批需要 2 天。放入金属锭并扩容，每次增加一个独立槽位，最多四个。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/BriningStation.cs:225 (AqText.T 源文, zh.csv:95)",
+        "price": "declared:NativeAquacultureExpansion/BriningStation.cs:226 (unitValue = 240L)",
+        "icon": "declared:NativeAquacultureExpansion/BriningStation.cs:229 (Bind key = id, Textures/Items/aq_brining_station.png)",
+        "description": "declared:NativeAquacultureExpansion/BriningStation.cs:251 (AqText.Description, zh.csv:207)",
+        "categories": "declared:NativeAquacultureExpansion/BriningStation.cs:227",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:29"
+      }
+    },
+    {
+      "id": "aq_quality_caviar",
+      "aliases": [],
+      "name": "高级鱼子酱",
+      "mod": "native_aquaculture_expansion",
+      "price": 480,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:77 (AqText.T 源文, zh.csv:192)",
+        "price": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:58 (品质 3 的分支 (SetCaviarQuality(val, 3)))",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "aq_salted_fish",
+      "aliases": [],
+      "name": "盐腌鱼肉",
+      "mod": "native_aquaculture_expansion",
+      "price": 80,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_salted_fish.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:17 (AqText.T 源文, zh.csv:70)",
+        "price": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:23 (unitValue = 80L)",
+        "icon": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:18 (Bind key = id, Textures/Items/aq_salted_fish.png)",
+        "categories": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:19-20",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_salted_rat",
+      "aliases": [],
+      "name": "盐腌鼠肉",
+      "mod": "native_aquaculture_expansion",
+      "price": 80,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_salted_rat.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:17 (AqText.T 源文, zh.csv:162)",
+        "price": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:23 (unitValue = 80L)",
+        "icon": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:18 (Bind key = id, Textures/Items/aq_salted_rat.png)",
+        "categories": "declared:NativeAquacultureExpansion/ProcessingProducts.cs:19-20",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_pressure_chamber",
+      "aliases": [],
+      "name": "高压深水养殖舱",
+      "mod": "native_aquaculture_expansion",
+      "price": 950,
+      "shape": [
+        5,
+        4
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_pressure_chamber.png",
+      "categories": [],
+      "tags": [],
+      "description": "为深水鱼提供高压环境的循环水养殖设备。需要水箱、电力、滤水器、饲料及冷却剂。基础耗电为 12；每晚在有活体且供电时消耗 1 剂冷却剂。浅水鱼不适合此环境。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/PressureChamber.cs:19 (AqText.T 源文, zh.csv:146)",
+        "price": "declared:NativeAquacultureExpansion/PressureChamber.cs:20 (unitValue = 950L)",
+        "icon": "declared:NativeAquacultureExpansion/PressureChamber.cs:38 (Bind key = id, Textures/Items/aq_pressure_chamber.png)",
+        "description": "declared:NativeAquacultureExpansion/PressureChamber.cs:45 (AqText.Description, zh.csv:148)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:33"
+      }
+    },
+    {
+      "id": "aq_coolant",
+      "aliases": [],
+      "name": "养殖舱冷却剂",
+      "mod": "native_aquaculture_expansion",
+      "price": 24,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_coolant.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入高压舱的冷却剂槽。可供 5 个有活体且通电的夜晚使用；空舱不消耗。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:80 (AqText.T 源文, zh.csv:102)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:80 (unitValue 的字面量 24L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,80 (Bind key = id, Textures/Items/aq_coolant.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:83 (AqText.Description, zh.csv:103)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_fish_medicine",
+      "aliases": [],
+      "name": "水产用鱼药",
+      "mod": "native_aquaculture_expansion",
+      "price": 35,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_fish_medicine.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "用于生病的活鱼，立即治疗感染，并保护接下来 2 天；不治愈外伤，也不恢复饥饿。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:89 (AqText.T 源文, zh.csv:12)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:89 (unitValue 的字面量 35L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:108 (BindMedicineArt, Textures/Items/aq_fish_medicine.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:93 (AqText.Description, zh.csv:104)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:44"
+      }
+    },
+    {
+      "id": "aq_fishing_rod",
+      "aliases": [],
+      "name": "便携钓竿",
+      "mod": "native_aquaculture_expansion",
+      "price": 80,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_fishing_rod.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "出海捕鱼须同时携带钓竿和活鱼箱，每次抛竿消耗 1 点耐久。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:114 (AqText.T 源文, zh.csv:19)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:114 (三元式的 false 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:115 (Bind key = text = id, Textures/Items/aq_fishing_rod.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:122 (AqText.Description, zh.csv:106)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:13"
+      }
+    },
+    {
+      "id": "aq_deep_rod",
+      "aliases": [],
+      "name": "重型深海钓竿",
+      "mod": "native_aquaculture_expansion",
+      "price": 320,
+      "shape": [
+        5,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_deep_rod.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "深海钓点需要此渔具与高级活鱼箱，每次抛竿消耗 3 点耐久。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:114 (AqText.T 源文, zh.csv:27)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:114 (三元式的 true 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:115 (Bind key = text = id, Textures/Items/aq_deep_rod.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:122 (AqText.Description, zh.csv:105)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:17"
+      }
+    },
+    {
+      "id": "aq_live_box",
+      "aliases": [],
+      "name": "活鱼运输箱",
+      "mod": "native_aquaculture_expansion",
+      "price": 95,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_live_box.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "用于运输活鱼，不能代替养殖缸。活鱼在箱内过夜会损失健康。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:144 (AqText.T 源文, zh.csv:20)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:144 (三元式的 false 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,144 (Bind key = id, Textures/Items/aq_live_box.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:154 (AqText.Description, zh.csv:109)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:21"
+      }
+    },
+    {
+      "id": "aq_pressure_live_box",
+      "aliases": [],
+      "name": "高级保压活鱼箱",
+      "mod": "native_aquaculture_expansion",
+      "price": 260,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_pressure_live_box.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "用于运输活鱼，不能代替养殖缸。活鱼在箱内过夜会损失健康。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:144 (AqText.T 源文, zh.csv:108)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:144 (三元式的 true 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,144 (Bind key = id, Textures/Items/aq_pressure_live_box.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:154 (AqText.Description, zh.csv:109)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:25"
+      }
+    },
+    {
+      "id": "aq_sea_clam",
+      "aliases": [],
+      "name": "完整海贝",
+      "mod": "native_aquaculture_expansion",
+      "price": 15,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_sea_clam.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "可直接出售，或用刀具开壳。珍珠只会在开壳时发现。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:160 (AqText.T 源文, zh.csv:21)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:160 (unitValue 的字面量 15L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,160 (Bind key = id, Textures/Items/aq_sea_clam.png)",
+        "description": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:162 (AqText.Description, zh.csv:110)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:38"
+      }
+    },
+    {
+      "id": "aq_empty_shell",
+      "aliases": [],
+      "name": "空海贝壳",
+      "mod": "native_aquaculture_expansion",
+      "price": 2,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_empty_shell.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:23 (AqText.T 源文, zh.csv:100)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:23 (unitValue 的字面量 2L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,23 (Bind key = id, Textures/Items/aq_empty_shell.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:38"
+      }
+    },
+    {
+      "id": "aq_pearl",
+      "aliases": [],
+      "name": "普通珍珠",
+      "mod": "native_aquaculture_expansion",
+      "price": 80,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_pearl.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:72 (AqText.T 源文, zh.csv:53)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:72 (三元式的 false 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,72 (Bind key = id, Textures/Items/aq_pearl.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:73-74",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:44"
+      }
+    },
+    {
+      "id": "aq_large_pearl",
+      "aliases": [],
+      "name": "大珍珠",
+      "mod": "native_aquaculture_expansion",
+      "price": 600,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_large_pearl.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:72 (AqText.T 源文, zh.csv:54)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:72 (三元式的 true 分支)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,72 (Bind key = id, Textures/Items/aq_large_pearl.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:73-74",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_coral",
+      "aliases": [],
+      "name": "珊瑚",
+      "mod": "native_aquaculture_expansion",
+      "price": 22,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_coral.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:26 (AqText.T 源文, zh.csv:39)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:26 (unitValue 的字面量 22L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,26 (Bind key = id, Textures/Items/aq_coral.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_seaweed",
+      "aliases": [],
+      "name": "海藻",
+      "mod": "native_aquaculture_expansion",
+      "price": 9,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_seaweed.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:27 (AqText.T 源文, zh.csv:40)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:27 (unitValue 的字面量 9L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,27 (Bind key = id, Textures/Items/aq_seaweed.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:48"
+      }
+    },
+    {
+      "id": "aq_marine_snail",
+      "aliases": [],
+      "name": "活海螺",
+      "mod": "native_aquaculture_expansion",
+      "price": 12,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_marine_snail.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:28 (AqText.T 源文, zh.csv:101)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:28 (unitValue 的字面量 12L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,28 (Bind key = id, Textures/Items/aq_marine_snail.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:44"
+      }
+    },
+    {
+      "id": "aq_vent_mineral",
+      "aliases": [],
+      "name": "热泉矿石",
+      "mod": "native_aquaculture_expansion",
+      "price": 65,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/native_aquaculture_expansion/aq_vent_mineral.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:29 (AqText.T 源文, zh.csv:29)",
+        "price": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:29 (unitValue 的字面量 65L)",
+        "icon": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:37,29 (Bind key = id, Textures/Items/aq_vent_mineral.png)",
+        "categories": "declared:NativeAquacultureExpansion/ExtensionItemDirectory.cs:40",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:NativeAquacultureExpansion/ItemFootprints.cs:52 (default)"
+      }
+    },
+    {
+      "id": "aq_pressure_sturgeon",
+      "aliases": [],
+      "name": "热泉鲟鱼",
+      "mod": "native_aquaculture_expansion",
+      "price": null,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": "栖息在深海的鱼类，需要高压养殖环境。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/DeepSpeciesRegistry.cs:5 (AqText.T 源文, zh.csv:97)",
+        "flavor": "declared:NativeAquacultureExpansion/DeepSpeciesRegistry.cs:15 (species.flavorText, zh.csv:99)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "aq_abyss_eel",
+      "aliases": [],
+      "name": "深渊鳗鱼",
+      "mod": "native_aquaculture_expansion",
+      "price": null,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": "栖息在深海的鱼类，需要高压养殖环境。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/DeepSpeciesRegistry.cs:7 (AqText.T 源文, zh.csv:98)",
+        "flavor": "declared:NativeAquacultureExpansion/DeepSpeciesRegistry.cs:15 (species.flavorText, zh.csv:99)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "aq_aquaculture_handbook",
+      "aliases": [],
+      "name": "水产养殖手册",
+      "mod": "native_aquaculture_expansion",
+      "price": 25,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/native_aquaculture_expansion/book4.png",
+      "categories": [],
+      "tags": [],
+      "description": "介绍捕鱼、循环水养殖、海贝处理及腌制方法的实用手册。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:181 (AqText.T 源文, zh.csv:1)",
+        "price": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:183 (PaperItemData.value = 25L)",
+        "icon": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:182 (PaperItemData.sprite = \"items_misc/book4\", 沿用原版图集)",
+        "description": "declared:NativeAquacultureExpansion/AquacultureHandbook.cs:185 (AqText.Description, zh.csv:2)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

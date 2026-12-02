@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_108'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'sell'
+    text: '卖给小队收车人: 马可预算 2400-3600, 650 一台占他两成上下; 塔马 6000 的额度更大, 还给 +15 收购价'
+    source: '据 MsTradePolicy.cs:14-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '和 HOG TRUCK 一样是 5×4 的大件, 单台 650 已够触发展柜的 VEHICLE 主导, 摆一台就能排进黑市收车人的日程'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:30-64, 156-186'
+  - type: 'limit'
+    text: '没有档位与五维, 改装订单要的 T1/T2/T3 条件一条都读不到, 交不了单'
+    source: '据 MsVehicleStats.cs:60-77, 102-124; MsVehicleOrders.cs:488-495'
+  - type: 'use'
+    text: '只能整台卖或收藏: 没有槽位, 也没法把武器拖进车里换属性'
+    source: '据 MsVehicleSlots.cs:8-35; MsVehicleStats.cs:102-124'
+sources:
+  - source: '相川姐妹商店'
+    detail: '夜间店铺的无档位车位每次只抽 1 台, S-LINE TRUCK 与另外 8 台同池; 店内价格还会随姐妹状态 ±15% (据 MsSistersShop.cs:79-90, 98, 152-160)'
+    probability: '9 台里抽 1 台'
+  - source: '原版材料掉落表'
+    detail: 'material 类统一挂 materialTable, 无档位载具拿 0.35 的默认权重 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+related:
+  - 'ms_item_104'
+  - 'ms_item_111'
+  - 'ms_item_103'
+  - 'ms_item_013'
+notes: '价格 650, 占 5×4; 与 HOG TRUCK 同尺寸, 标价低 50 (据 MsItemCatalog.cs:98, 102)。'
+---

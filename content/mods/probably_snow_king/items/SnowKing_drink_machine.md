@@ -1,0 +1,33 @@
+---
+item_id: 'SnowKing_drink_machine'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'process'
+    text: '面板分输入区 6×6、水容器 2×2、输出区 6×6 与电池槽；输入区只收食品 / 种子 / 酒精类，水容器只收带液体容器标签的容器。点一次【启动】结算一次：耗 5 电与 3000 ml 水，按配方一次产出 2 桶大桶饮品'
+    source: '据 DrinkMachine.cs:49-63、382-471、818-829；据 README:122-123'
+  - type: 'process'
+    text: '水和电都要备齐：水不够会提示实际毫升数，电池槽空或电量不足 5 电都启动不了；输出区放不下 2 杯时整次不开始、先腾位置'
+    source: '据 DrinkMachine.cs:893-929、944-971；据 README:122'
+  - type: 'process'
+    text: '【冷饮 / 热饮】开关只有咖啡类配方能切热饮，其它配方切到热饮会被拒绝；八款咖啡热饮手动萃取做不出来，必须用这台机器'
+    source: '据 DrinkMachine.cs:451、722-757、857-872；据 README:81、117、219'
+  - type: 'process'
+    text: '计价按水与食材现算：3000 ml 基础水 120¢ 再乘水质倍率（标准 ×1 / 优质 ×1.5 / 纯水 ×2），食材按原版价值计，盒装奶按 14¢、罐装咖啡豆 26¢、罐装红茶 60¢ 各算一份'
+    source: '据 DrinkMachine.cs:1227-1258、930-938；据 README:122'
+  - type: 'process'
+    text: '面板底部有【配方手册】按钮，点开与饮品配方手册是同一本，不用退出去找配方'
+    source: '据 DrinkMachine.cs:575-633；据 README:320-323'
+sources:
+  - source: '瑞雪咖啡分仓库'
+    detail: '瑞雪分仓库在玩家还没有饮品机时，每次到店会额外带一台；已经持有就不再上架（据 RuiXueCoffee.cs:39-47；据 README:155）'
+  - source: '定价'
+    detail: '机器本身标价 200¢，机器类型、3×3 格，值是 unitValue / unitBaseValue 直接写死的 200（据 DrinkMachine.cs:39-41、228-242；据数据）'
+related:
+  - 'SnowKing_coffee_drink_berry_americano_hot'
+  - 'SnowKing_coffee_drink_nudka_latte_hot'
+  - 'SnowKing_canned_coffee_bean'
+  - 'SnowKing_boxed_milk'
+  - 'SnowKing_canned_black_tea'
+notes: '据数据分类为机器。水容器里若还有过滤器，启动会被拦下并要求先取出（据 DrinkMachine.cs:880-892）。输入区放盒装奶 / 罐装咖啡豆 / 罐装红茶时，一份只扣 1 次使用次数，等效一份原版原料（据 DrinkMachine.cs:1084-1173）。饮品机也会拦沟渠水与铁锈水（据 DrinkMachine.cs:907-919）。'
+---

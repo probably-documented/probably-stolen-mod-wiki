@@ -1,0 +1,30 @@
+---
+item_id: 'gf_makeshift_fishing_rod'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'use'
+    text: '出海远征的基础单钩竿：一次成功只抓 1 条，基础上鱼率 60%，再叠加鱼饵、海域与连续上鱼修正；鱼池共 21 种，以黄鱼、沙丁鱼、鼠鱼等浅海鱼为主，到林冠星球出航时鱼池收窄成 9 种林冠鱼，鱼王不在普通鱼点出现'
+    source: '据 Fishing.Items.equipment.json:1-22; Fishing.Gameplay.metadata.json:71-195; TackleShop/FishingRulesRuntime.cs:26-36; TackleShop/TidalExpeditionRuntime.cs:12625-12690'
+  - type: 'use'
+    text: '出海可选六个钓点：平静浅滩成功率 +10%；湍急水道 -10% 但鱼更重；温泉排口不增不减，火山鱼与赤尾鱼增多且每次多耗 1 点鱼饵耐久；废弃管道 -10%，失败时可能捞到垃圾、材料或工具；玻璃洞穴不增不减，彩虹鱼与玻璃鱼增多但可能撞船；深水鱼群 -15%，稀有鱼更多'
+    source: '据 TackleShop/TidalExpeditionRuntime.cs:4385-4390'
+  - type: 'use'
+    text: '选了「简易钓鱼」特性时随身携带：拾荒每轮先按 50% 判定上鱼，成功从当日鱼池抽 1 条，失败则放行原版拾荒；同时带多把渔具时按 ScavengeExclusivePriority 取一把，简易竿优先级 0 最低'
+    source: '据 TackleShop/SimpleFishingRuntime.cs:449-455,500-540; Fishing.Gameplay.metadata.json:193-195'
+  - type: 'limit'
+    text: '竿身的 1×1 鱼饵槽只收带 FISHING_BAIT 标签的鱼饵；鱼饵在简易拾荒里只改写鱼种权重，不会把 50% 的上鱼率提高'
+    source: '据 TackleShop/SimpleFishingRuntime.cs:322-357,529-537'
+sources:
+  - source: '威利剧情开场赠送'
+    detail: '存档开局选了「简易钓鱼」特性（gf_simple_fishing）时，威利第一次到店就在剧情里把实体竿放进柜台；只发一次，放进仓库失败会等下次重试（据 TackleShop/StoryRuntime.cs:1174-1197）'
+  - source: '夜间渔具铺（威利）货架'
+    detail: '选了简易钓鱼特性时固定上架 1 件（同类封顶 2 件），价格 100 信用点；没选该特性时不进库存（据 TackleShop/SimpleFishingRuntime.cs:474-490; TackleShop/Runtime.cs:98-129）'
+  - source: '出海港口装备库'
+    detail: '没有剧情门槛，港口装备单 100 信用点，买下永久加入出海装备库，每次出航前选择携带（据 TackleShop/TidalExpeditionRuntime.cs:22197-22200; TackleShop/ExpeditionEquipmentRuntime.cs:835-855）'
+related:
+  - 'gf_double_hook_fishing_rod'
+  - 'gf_carbon_fiber_fishing_rod'
+  - 'gf_fishing_net'
+  - 'gf_sardine'
+notes: '价格 100，占 1×4 格，类型 TOOL；鱼饵槽 1×1；一次基础 1 条；竿本身不消耗耐久，只有鱼饵有耐久；鱼池条目 21 种、权重合计 320（据 Fishing.Items.equipment.json:1-22; Fishing.Gameplay.metadata.json:71-195; TackleShop/SimpleFishingRuntime.cs:322-357）'
+---

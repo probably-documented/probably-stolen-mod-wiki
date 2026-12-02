@@ -1,0 +1,31 @@
+---
+item_id: 'gsx_gilded_pistol'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '成品枪：10 毫米镀金左轮，基础六项为火力 40、风格 95、可靠性 50、后坐力控制 38、人机工效 52、精度 52，维修 60；开导轨、下挂、枪管和 3 个特殊槽，没有弹匣槽，枪管槽也拒收消音器。'
+    source: '据 GunsmithExpansion/Guns.cs:43、Guns.cs:53、Guns.cs:116、Guns.cs:135-209'
+  - type: 'process'
+    text: '用螺丝刀拆解固定返 3 个枪械零件加 1 块废金属，零件产出与打桩机并列第二，仅次于远瞻的 4 个。'
+    source: '据 GunsmithExpansion/Workshop.cs:61-68、GunsmithExpansion/Workshop.cs:218-240'
+  - type: 'limit'
+    text: '没有对应的打印芯片：六张金属框架芯片里没有它，四张塑料芯片里也没有，3D 打印机造不出这把枪，只能开箱或等维克丝搞到货。'
+    source: '据 GunsmithExpansion/Printing.cs:38-134'
+sources:
+  - source: '密封武器箱'
+    detail: '开箱先掷 2%，中了直接给一把极光，跳过枪池；没中才从 15 把枪里抽（据 Crates.cs:332-346）。'
+    probability: '每次开箱 2%'
+  - source: '收藏家箱子'
+    detail: 'Malorian 与 5% 的 Crucible 分支都没中后，再掷 15% 给极光；否则落进收藏家枪池，主枪固定全新（据 Crates.cs:420-439）。'
+    probability: 'Malorian 5% 时约 13.5%（95% × 95% × 15%），Malorian 概率每涨 1% 这个数随之下降'
+  - source: '维克丝军火铺（特殊进货）'
+    detail: '特殊进货事件开启且二级资格到位时，她会在板子最前面多挂 1 把，标价 1575（据 NightShop.cs:548-558、GunsmithExpansion/VexEvents.cs:38）。'
+    probability: '事件开启的夜晚 1 把'
+related:
+  - 'gsx_crate_weapon'
+  - 'gsx_crate_collector'
+  - 'gsx_crucible'
+  - 'gsx_hand_cannon'
+  - 'gsx_ammo_10_reload'
+notes: '价格 900、占 5×3；WEAPON / FIREARM / MIDLINE，违禁 2 级，新建时状态「良好」；左轮在 REVOLVERS 名单里，所以枪管槽禁消音器，厂商登记为 frontier（据 Guns.cs:53、Guns.cs:81-105、Guns.cs:116、Guns.cs:189-192、Guns.cs:209）。'
+---

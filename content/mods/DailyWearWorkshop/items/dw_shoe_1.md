@@ -1,0 +1,36 @@
+---
+item_id: 'dw_shoe_1'
+mod: DailyWearWorkshop
+title: ''
+usage:
+  - type: 'drag-target'
+    text: '把兼容的丝袜直接拖进鞋的袜子槽；这双鞋只收肉色短丝袜、肉色过膝、黑色过膝、肉色连裤、黑色连裤与黑色短丝袜六双，装入后不可取出'
+    source: '据 DailyWear/Items.cs:245-253、741-757；DailyWear/Catalog.cs:42-55'
+  - type: 'process'
+    text: '装好袜子后把 processed_milk（碳酸代乳）拖进代乳槽，整件按匹配度变成带 5 次效果的喷雾或普通酸奶；仅限首次组装，装上后不可取出'
+    source: '据 DailyWear/Items.cs:253、527、748-753'
+  - type: 'equip-bonus'
+    text: '肉色三双（肉短、肉过膝、肉连裤）匹配 2.5 档，组合价加 15%；黑色过膝、黑色连裤与黑色短丝袜匹配 2.0 档，加 10%'
+    source: '据 DailyWear/Catalog.cs:57-92'
+  - type: 'risk'
+    text: '装着袜子或代乳的鞋摆上柜台成交时，配件会被剥离并销毁，袜子与代乳一起消失'
+    source: '据 DailyWear/Items.cs:374-438'
+sources:
+  - source: '日用品商人供货'
+    detail: '废品商日用品供货商、事件拾荒者、扒手的日用品供货商到访时可能上架，与另外 11 个基础 id 一起随机'
+    probability: '默认每个名额 12%，两个名额独立判定（据 DailyWear/Plugin.cs:112；DailyWear/MerchantSupply.cs:199-214）'
+  - source: '垃圾堆拾荒'
+    detail: '翻垃圾堆时按鞋类判定掉落，命中后在三双鞋中随机一件，并带真正的原味标签'
+    probability: '默认 5%（据 DailyWear/Plugin.cs:107、542-577）'
+  - source: '丝袜大盗供货'
+    detail: '每周六、周日自动来访，或被 Latte 叫来；到访时从 12 个基础 id 中抽 10 件摆上柜台'
+    probability: '每次到访随机 10 件，可重复（据 DailyWearKitchen/Visitors.cs:239-240、496-583）'
+related:
+  - 'dw_shoe_0'
+  - 'dw_shoe_2'
+  - 'dw_sock_1'
+  - 'dw_sock_8'
+  - 'dw_pair_1_1'
+  - 'dw_pair_1_8'
+notes: '六种兼容搭配里，肉色三双是 2.5 的奢侈品档，黑色三双是 2.0 档（据 DailyWear/Catalog.cs:42-82）。垃圾堆拾荒得到的鞋带真正的原味标签，倒过碳酸代乳后标签会被洗掉（据 DailyWear/Plugin.cs:570-577；DailyWearKitchen/ScentLabels.cs:95-138）。'
+---

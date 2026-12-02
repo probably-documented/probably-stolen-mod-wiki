@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_104'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '只能整台进出: 5×4 的块头, 既没有槽位也没有五维, 用途就是当整车货或收藏'
+    source: '据 MsItemCatalog.cs:98; MsVehicleStats.cs:60-77, 102-124'
+  - type: 'sell'
+    text: '马可收 VEHICLE, 预算 2400-3600, 一台 700 吃掉他两到三成; 塔马预算是固定 6000, 收购价修正 +15'
+    source: '据 MsTradePolicy.cs:20-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '单台 700 就把展柜里的 VEHICLE 总值顶过 145, 会引出黑市收车人; 他的预算是 1200 加随机与天数×6, 买一台绰绰有余'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:30-64, 156-186'
+  - type: 'order'
+    text: '不能拿来交改装车订单: 订单先判档位再比四项属性, 它的档位查询直接失败'
+    source: '据 MsVehicleOrders.cs:183-198, 488-495'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'material 类挂 materialTable, 无档位的载具同样按 0.35 权重登记 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+  - source: '相川姐妹商店'
+    detail: '每次进店从无档位的 9 台车里抽 1 台, HOG TRUCK 在池内; 姐妹团聚或留美失踪时上架价再 -15% 或 +15% (据 MsSistersShop.cs:79-90, 98, 152-160)'
+    probability: '9 台里抽 1 台'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '箱子里抽 2 台, 第 0 档这一格只放这 9 台无五维的车, 抽中后箱内等概率 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+related:
+  - 'ms_item_108'
+  - 'ms_item_103'
+  - 'ms_item_111'
+  - 'ms_item_102'
+notes: '价格 700, 占 5×4, 是本组 9 台里最贵的一台; 没有 CONTRABAND 标签, 也不进违禁判定 (据 MsItemCatalog.cs:98; MsContraband.cs:5-11)。'
+---

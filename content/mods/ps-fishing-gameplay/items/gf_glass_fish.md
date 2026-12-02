@@ -1,0 +1,33 @@
+---
+item_id: 'gf_glass_fish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：480 信用点/公斤；体重 100–400 克，单条约 48–192 信用点，实际价格还随品质浮动'
+    source: '据 Fishing.Fish.fish.json:249-266'
+  - type: 'process'
+    text: '切鱼：四种尺寸的原版鱼块都归并成同一件玻璃鱼鱼片，体重每满 250 克额外取出 1 张透明膜（100–249 克没有，250–400 克最多 1 张）'
+    source: '据 TackleShop.Mod.Items.Fish/FishCuts.cs:39-71,96-146; Fishing.Fish.products.json:6,31-34; TackleShop.Mod.Items.Fish/FishExtraProducts.cs:13-33; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62'
+  - type: 'process'
+    text: '整鱼也能进罐装，按鱼种归到盐渍一档；上风干架则晒 1 天、只保留 10% 重量，成品按 2400 信用点/公斤计价'
+    source: '据 TackleShop/FishCanRecipeRules.cs:22-44; TackleShop/NativeFishDryingRuntime.cs:20-45; Fishing.Items.equipment.json:140-145'
+  - type: 'use'
+    text: '可入缸养殖：成体产卵，卵与同缸成熟雄鱼受精后孵成鱼苗，再长回玻璃鱼；该鱼种养殖体重上限 10000 克，活鱼还能放进冰柜暂停生理周期'
+    source: '据 Fishing.Fish.fish.json:249-266; TackleShop/NativeFishFarmCore.cs:22; TackleShop/NativeFishFarmRuntime.cs:104-160; TackleShop/FreezerFishStasisRuntime.cs:24-51'
+sources:
+  - source: '简易拾荒（双日池）'
+    detail: '只在双数日的鱼池里；鱼竿或渔网随身时按 50% 判定上鱼，基础权重 7（碳纤维鱼竿与渔网都是 7，池内权重合计 332）'
+    probability: '单次抽取约 7/332；鱼饵可加权重，鱼群新闻当天会把该鱼种权重乘 3 或除以 3（据 Fishing.Gameplay.metadata.json:456,631; TackleShop/SimpleFishingRuntime.cs:19,383-419; TackleShop/FishSchoolNewsRuntime.cs:82-93）'
+  - source: '出海远征（玻璃洞穴、深水鱼群）'
+    detail: '基础权重 7；玻璃洞穴里玻璃鱼与彩虹鱼的权重再乘 3，深水鱼群里所有稀有权重乘 2；两条鱼王要剧情第 4 阶段并解锁高级鱼饵才会进池'
+    probability: '玻璃洞穴约 3 倍基础权重，深水鱼群约 2 倍（据 TackleShop/TidalExpeditionRuntime.cs:4376-4383,12625-12690）'
+  - source: '循环水养殖繁殖'
+    detail: '成体玻璃鱼在养殖设施里产卵，受精卵孵化成鱼苗，再养大成玻璃鱼；鱼苗与成体都可暂养在缸里（据 TackleShop/NativeFishFarmRuntime.cs:104-160; TackleShop/NativeFishFarmCore.cs:22）'
+related:
+  - 'gf_glass_fish_fillet'
+  - 'gf_glass_fish_roe'
+  - 'gf_glass_fish_fry'
+  - 'gf_transparent_membrane'
+  - 'gf_glass_bait'
+notes: '数据价格为空，按 480 信用点/公斤与 100–400 克体重折算；成体占 2×1 格，鱼苗贴图 1×1；Mechanical=false、TankAllowed=true，原生模板 Tilapia（据 Fishing.Fish.fish.json:249-266; Fishing.Fish.sprites.json:65-69,329-331）'
+---

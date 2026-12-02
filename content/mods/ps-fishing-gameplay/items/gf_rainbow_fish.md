@@ -1,0 +1,32 @@
+---
+item_id: 'gf_rainbow_fish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：200 信用点/公斤；体重 300–900 克，单条约 60–180 信用点，实际价格还随品质浮动'
+    source: '据 Fishing.Fish.fish.json:360-401; TackleShop.Mod.Items.Fish/FishPrices.cs:104-113; TackleShop/FishingQualityRuntime.cs:31'
+  - type: 'process'
+    text: '用刀具处理时各尺寸鱼肉都归并为彩虹鱼 鱼肉；整鱼可进罐装配方，鱼种适性为盐渍；风干架晒 2 天保留 30% 重量、干重按 200 信用点/公斤；鱼杂粉碎机配电池可磨成净化粉（gf_powder_spectral）'
+    source: '据 TackleShop.Mod.Items.Fish/FishCuts.cs:30-71; TackleShop/FishCanRecipeRules.cs:37-44; TackleShop.assets.fish_processing.json:34-39; TackleShop/NativeFishDryingRuntime.cs:34; Fishing.Items.powder.json:40; TackleShop/FishPowderChemistryRuntime.cs:62'
+  - type: 'use'
+    text: '有斗鱼档案：敏捷型，基础四维体力 51、爆发 58、灵敏 67、韧性 48，天生斗鱼技能「换色折线」；能报名斗鱼大赛，也能进训练水养殖系统练这四项'
+    source: '据 TackleShop.Logic.Items.Fish/FishDuelProfiles.cs:21; Fishing.Fish.Actions.Species.gf_rainbow_fish.json:3; TackleShop/FishTournamentRuntime.cs:235-240; TackleShop.Mod.Aquaculture/FishTrainingTank.cs:269-305'
+  - type: 'process'
+    text: '放进循环水养殖设施可暂养并繁殖：成熟雌鱼产卵、雄鱼受精、孵出鱼苗再养大；该鱼种养殖体重上限 10000 克，600 克起算成体、900 克转老年'
+    source: '据 Fishing.Fish.fish.json:360-401; Fishing.Fish.profiles.json:651-700; TackleShop/NativeFishFarmCore.cs:24; TackleShop/NativeFishFarmRuntime.cs:104-165'
+sources:
+  - source: '极光海域远洋钓鱼（玻璃洞穴）'
+    detail: '彩虹鱼归在稀有鱼集合；玻璃洞穴鱼点把它的权重再 ×3，深水鱼群把稀有鱼权重 ×2，连钓第 5 条时池里只留稀有鱼；琉璃鱼饵对它有 +6 吸引力，强效版 +18（据 TackleShop/TidalExpeditionRuntime.cs:4377-4380,12643-12687; TackleShop/FishingBaitRuntime.cs:249）'
+    probability: '稀有鱼随连钓倍率 1.0→3.0，玻璃洞穴再 ×3、深水鱼群再 ×2（据 TackleShop/TidalExpeditionRuntime.cs:4393,12650-12687）'
+  - source: '随身鱼竿拾荒（简易钓鱼特性）'
+    detail: '彩虹鱼只在单数日（奇数日）池出现；双钩钓鱼竿基础权重 6（目标表权重合计 348），碳纤维钓鱼竿与渔网 7（合计 332），简易竿表里没有它；每轮上鱼率固定 50%，鱼群新闻会把当日鱼种的基础权重 ×3 或 ÷3（据 TackleShop/SimpleFishingRuntime.cs:17,397-405,455-470; Fishing.Gameplay.metadata.json:280-281,452-453,627-628; TackleShop/FishSchoolNewsRuntime.cs:25,82-93）'
+    probability: '单数日；基础权重 6–7，单池合计 348/332'
+  - source: '循环水养殖'
+    detail: '成长节点为 0/1/4/7/11/30 天、1/4/55/170/600/900 克；BreedChance=20，鱼卵不是医疗鱼卵（RoeIsMedical=false）（据 TackleShop/NativeFishFarmRuntime.cs:104-165; Fishing.Fish.profiles.json:651-700）'
+related:
+  - 'gf_rainbow_fish_fillet'
+  - 'gf_rainbow_fish_roe'
+  - 'gf_rainbow_fish_fry'
+  - 'gf_powder_spectral'
+notes: '价格按重量 200/公斤，体重 300–900 克；鱼种定义占 2×2 格，数据里的占格取自鱼苗贴图 1×1；可入缸暂养、非机械鱼；养殖上限 10000 克、BreedChance=20（据 Fishing.Fish.fish.json:360-401; Fishing.Fish.sprites.json:384-385; TackleShop/NativeFishFarmCore.cs:24）'
+---

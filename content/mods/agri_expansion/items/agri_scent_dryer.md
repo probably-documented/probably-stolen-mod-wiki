@@ -1,0 +1,33 @@
+---
+item_id: 'agri_scent_dryer'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'process'
+    text: '往原料区放可制粉的作物，点「启动」即时处理、不耗电；每株按小／标准／大／巨大分别累计 5／10／20／30 点进度，满 100 点产出 1 份粉末，余下进度留在机器里等下一份。原料区只收香料表里登记为「粉末A」的作物，如阔叶菜、厚荚豆、黄金穗、空气藻'
+    source: '（据 AgriPerfumeProcessor.cs:192,260,294-316；AgriPerfumeCatalog.cs:9-56；AgriPerfumeItems.cs:295-315）'
+  - type: 'control'
+    text: '这台只有普通工艺：界面上没有精加工、香气与方向按钮，也没有液体槽，只有「启动」和「清空设备」。清空要点两次，未处理的作物退回产出栏，残余进度作废，已产出的粉末留在产出栏'
+    source: '（据 AgriPerfumeProcessor.cs:164-178,260,401-431）'
+  - type: 'obtain'
+    text: '在升级树解锁「香水工艺」（花费 800，前置 RETIRED_FARMER）时，与润化机、萃取机、制作机和说明书一起发放；之后遗失可在博士处补购'
+    source: '（据 AgriPerfumeAccess.cs:27-39,54-77,80-92）'
+sources:
+  - source: '香水工艺赠送'
+    detail: '解锁服务时一次性发放干燥机、润化机、萃取机、香水制作机与说明书（据 AgriPerfumeAccess.cs:27-39,54-77）'
+    probability: '解锁即得，不重复发放'
+  - source: '博士补购'
+    detail: '解锁后若名下没有这台机器，博士货架会补上一台（据 AgriPerfumeAccess.cs:80-92）'
+    probability: '常驻补购'
+  - source: '售价与占地'
+    detail: '固定 350，占 3×3 格，属 MACHINE，不能当容器（据 AgriPerfumeMachines.cs:261-268）'
+    probability: '固定'
+related:
+  - 'agri_scent_softener'
+  - 'agri_scent_extractor'
+  - 'agri_scent_blender'
+  - 'agri_perfume_manual'
+  - 'agri_scent_broadleaf_powder'
+  - 'agri_scent_golden_ear_powder'
+notes: '粉末形态只走干燥机，且不能精加工；要改香气配比得把同一作物做成油膏（润化机）或精华（萃取机）。同一作物只有部分形态：阔叶菜只有粉末与精华，赤瓤果、脆节瓜没有粉末（据 AgriPerfumeCatalog.cs:9-56、AgriPerfumeProcessor.cs:40-49）。'
+---

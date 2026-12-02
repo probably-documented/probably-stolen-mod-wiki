@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_grainbird_rice'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入穗羽鸟肉 1 份、黄金穗 1 份,选中已学会的「穗羽焖饭」制作,即时出餐、不耗电;2 种配料属「普通菜品」分类。鸟肉四档规格(50/100/200/400 g)都算一份'
+    source: '据 AgriLivestockCooking.cs:16,36-54、AgriCookingProduction.cs:139-157、AgriCookingMachine.cs:137-169'
+  - type: 'cook'
+    text: '品质取两料规格系数均值(小 0.5、标准 1、大 2、巨大 3);双份概率按规格累计(小 −25、标准 0、大 +25、巨大 +50 个百分点,限 0—100%)。按配方做法:鸟肉切小块煎香,和脱粒的黄金穗一起焖,装盒时把肉放在上面'
+    source: '据 AgriLivestockCooking.cs:16、AgriCookingRules.cs:67-75、AgriCookingProduction.cs:169-180'
+  - type: 'eat'
+    text: '可直接食用。热量按投入食材累计,鸟肉按 165 千卡/100 g 折算(50/100/200/400 g 分别计);成品继承原料中最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriLivestockCooking.cs:131-136、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或整单交付阵营订单按总价值 1.5 倍结算、给 1—3 点阵营声望;带朊病毒标签的成品不能上架'
+    source: '据 AgriDelivery.cs:107,214-221,300-330'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;2 种配料各 1 份,售价由食材标准价值合计×1.2 加 30 再乘品质实时算出,不固定(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:189-196)'
+  - source: '小偷兜售食谱'
+    detail: '烹饪工艺解锁后,小偷被创建时按其对话结束有 30% 概率上架一张尚未学会的非初始食谱,这张在候选里随机抽出(据 AgriCookingThiefStockPatch.cs:10-13,31-39、AgriCookingAccess.cs:110-120)'
+    probability: '30% 上架一张,再在未学会的非初始食谱中随机'
+related:
+  - 'agri_recipe_grainbird_rice'
+  - 'agri_grainbird_meat_m'
+  - 'golden_ear'
+  - 'agri_grainbird_egg'
+  - 'agri_cooking_machine'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格且不堆叠,成品不能再当料理原料。原料里的穗羽鸟肉只收本 mod 的养殖产出,用别的肉不会触发这道菜。'
+---

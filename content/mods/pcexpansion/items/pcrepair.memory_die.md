@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.memory_die'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '芯片封装机的三大颗粒原料之一：显卡显存 4／8 GB 各吃 1／2 片，内存 4／8／16 GB 吃 1／2／4 片，固态 256／512／1024 GB 吃 1／2／3 片。'
+    source: '据 ProductionCatalog.cs:113-144、zh.csv:762-763'
+  - type: 'order'
+    text: '「群星」科技第 6 天起供货：每次只能订一种裸片或无盖 CPU，单次上限 40 片、单价 9 C，两次下单至少隔 4 天，两天后由送货员送到柜台付款。'
+    source: '据 ProductionCatalog.cs:25、ProductionSupplyRules.cs:143-150、zh.csv:752'
+  - type: 'process'
+    text: '到货时是封好的供货箱，要双击开箱才变成一片片存储裸片进工作间储存箱；不开箱的话只是箱子上的一行数量。'
+    source: '据 ProductionMaterialCrate.cs:89-200、ProductionSupplyRules.cs:536-570、zh.csv:747'
+  - type: 'limit'
+    text: '第 55 天起改整篮：两家公司每天各一单、每种货上限减半（存储裸片变 20 片），未结整篮最多 3 单。'
+    source: '据 ProductionSupplyRules.cs:61-66、ProductionSupplyRules.cs:83-171'
+sources:
+  - source: '「群星」科技芯片公司'
+    detail: '机房电脑里的网页下单，第 6 天开卖，单价 9 C，单次 1–40 片，整箱两天后送到柜台；两次下单至少隔 4 天，第 55 天后并进整篮（据 ProductionCatalog.cs:25、ProductionSupplyRules.cs:143-150、ProductionSupplyRules.cs:181-214）。'
+  - source: '供货箱'
+    detail: '裸片按品种单独封箱，箱内数量就是订购量；双击开箱后逐片进工作间储存箱，箱体消失（据 ProductionMaterialCrate.cs:89-200、zh.csv:747-750）。'
+related:
+  - 'pcrepair.gpu_memory_4gb'
+  - 'pcrepair.gpu_memory_8gb'
+  - 'pcrepair.ram_memory_4gb'
+  - 'pcrepair.ssd_flash_256gb'
+  - 'pcrepair.chip_packager'
+  - 'pcrepair.material_supply_crate'
+notes: '单价 9 C、占 1×1、同类可堆叠；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES；只是封装原料，不能直接插进显卡、内存条或固态里（据 ProductionCatalog.cs:25、ProductionSupplyItems.cs:200-241、ComponentItemDefinitions.cs:285-347）。'
+---

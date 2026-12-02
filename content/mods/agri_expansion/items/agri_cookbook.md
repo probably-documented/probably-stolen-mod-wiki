@@ -1,0 +1,32 @@
+---
+item_id: 'agri_cookbook'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'read'
+    text: '在物品栏激活即可翻看:目录每页最多 16 道菜,点菜名跳到对应页;每页列配料、做法和一条食客留言,页脚有「返回食谱目录」。合上再打开会回到上次看的那一页'
+    source: '据 AgriCookbook.cs:51-76,79-172'
+  - type: 'record'
+    text: '只收已经学会的菜与饮品:学一道、添一页;一道都没学会时本子空着,提示先读懂一张食谱。读食谱便签学会新菜后,这里会同步多出那一页'
+    source: '据 AgriCookbook.cs:28-31,106-115、AgriCookingItems.cs:177-196、README.txt:11'
+  - type: 'obtain'
+    text: '解锁「料理工艺」时随料理机、外卖终端、三张起始食谱一并发放;之后若遗失,博士处会补售一本,价格 40'
+    source: '据 AgriCookingAccess.cs:68,95-108、AgriCookbook.cs:39'
+  - type: 'sell'
+    text: '属于 DOCUMENT,带 IMPORTANT_TAG 与 MACHINE_MANUAL_TAG,当手册保存;没有消耗次数,丢掉只能靠博士补购'
+    source: '据 AgriCookbook.cs:38-42'
+sources:
+  - source: '解锁料理工艺赠送'
+    detail: '和料理机、外卖终端、起始食谱一起发放(据 AgriCookingAccess.cs:61-93)'
+  - source: '博士补购'
+    detail: '解锁后玩家名下没有这本时,博士货架上会出现一本(据 AgriCookingAccess.cs:95-108)'
+  - source: '售价'
+    detail: '固定 40,占 2×3 格(据 AgriCookbook.cs:37-39)'
+related:
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+  - 'agri_recipe_drink_red_tuber'
+  - 'agri_recipe_drink_gourd_berry'
+  - 'agri_recipe_drink_grain_latte'
+notes: '书封与插图在 2.0.12 一起更新过,书里只记录已经学会的食谱(据 README.txt:11)。配料表长度超出时会自动缩小字号(据 AgriCookbook.cs:161-170)。'
+---

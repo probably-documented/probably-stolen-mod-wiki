@@ -6,7 +6,8 @@
 # - push:冷却已过时,新提交立刻发出新的包。
 # - schedule:每 3 天检查一次。日子在月末会挨得近一些(28 号、31 号、下月 1 号),没关系:
 #   冷却是按上一个包的发布时间算的,多检查一次只会多一次「跳过」。
-# - workflow_dispatch:手动检查一次,规则相同,不能绕过冷却。
+# - workflow_dispatch:手动检查一次;勾选 force 时跳过 3 天冷却与「没变化」检查,
+#   直接为当前 main 打包(同一天已有同名 tag 时发布仍会失败,不会覆盖旧包)。
 name: Release offline
 
 on:
@@ -15,6 +16,12 @@ on:
   schedule:
     - cron: '17 3 */3 * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: '无视 3 天冷却, 现在就为当前 main 打包 (同一天已有同名 tag 时仍会失败)'
+        type: boolean
+        required: false
+        default: false
 
 # 创建 Release 和 tag 需要 contents 的写权限。部署工作流(Deploy)保持只读。
 permissions:
@@ -42,13 +49,13 @@ jobs:
       - name: Install bsdtar
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libarchive-tools
 
-      # 规则只有一个出处。结论写给后面的步骤。
+      # 规则只有一个出处。结论写给后面的步骤。手动触发勾选 force 时传 --force。
       - name: Decide whether to release
         id: decide
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: node tools/should-release.js --github-output "$GITHUB_OUTPUT"
+        run: node tools/should-release.js --github-output "$GITHUB_OUTPUT" ${{ inputs.force && '--force' || '' }}
 
       - name: Report the decision
         env:

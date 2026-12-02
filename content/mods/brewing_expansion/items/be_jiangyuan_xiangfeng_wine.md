@@ -1,0 +1,30 @@
+---
+item_id: 'be_jiangyuan_xiangfeng_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗荔枝配一根甘蔗塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是荔语微甜; 荔枝是远来档、甘蔗是凡间档, 两颗先后不影响配方'
+    source: '据 BarrelWine.cs:327-330;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 荔枝原浆与甘蔗原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 是远凡交汇一章的常见价位, 荔枝糯米冰酿、箬叶幽香、清荔流霞、美梦拼图都在这档; 陈化每 1 天价值 +3, 想抬高售价只能靠陈化'
+    source: '据 BarrelWine.cs:47-49,76,91,450-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '两颗果实里只要有一味不在这张表上, 就按远来档错配落成异调(基础价 115); 荔枝配柠檬是美梦拼图、配水稻是荔枝糯米冰酿、配苦艾是箬叶幽香, 都不叫这一瓶'
+    source: '据 BarrelWine.cs:283-294,327-330,410-418'
+sources:
+  - source: '空瓶发酵'
+    detail: '荔枝配甘蔗是远凡交汇 16 条里的第 14 条; 这一章只收远来果实配凡间果实, 两味都远来或都凡间就归到别的章（据 BrewingManualRecipes.cs:219-237;BarrelWine.cs:327-330）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分 ÷4 四舍五入, 作为每瓶酒的果实加分（据 BrewingBarrel.cs:444-449,485-490）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_sugarcane_fruit'
+  - 'be_lychee_wine'
+  - 'be_lychee_rice_wine'
+  - 'be_huazhe_liunian_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在《酿酒手册》的远凡交汇一章, 是该章 16 条里的第 14 条。(据 BarrelWine.cs:76,442;BrewingManualRecipes.cs:219-237)'
+---

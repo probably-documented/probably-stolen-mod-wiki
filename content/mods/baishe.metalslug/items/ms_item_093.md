@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_093'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '下蹲形态的车身占 5×4, 宽 5 格, 空间 4; 基础五维风格 55, 火力 70, 备装 40, 强化 60, 机动 50, 装武器与军备件能把火力再抬上去, 但机动只有 50, 多装几件扣机动的重件会掉到 45 上下'
+    source: '据 MsItemCatalog.cs:85; MsVehicleStats.cs:69,126-166; MsVehicleParts.cs:44-68'
+  - type: 'order'
+    text: '托勒密士兵的 T2 改装车订单: 火力 52-68, 备装 22-38, 强化 32-48, 机动 12-28, 付 700 信用点; 这台的 70/40/60/50 四条全部压在上限之上, 一件配件不装也能交, 交车时车要停在后柜'
+    source: '据 MsVehicleOrders.cs:118,200-207,293-309,497-528'
+  - type: 'sell'
+    text: '带 CONTRABAND, 托勒密(预算 6000)按违禁品收; 马可与塔马按 VEHICLE 收; 火星人 ALL_TYPE 什么都收, 但预算只有 2500'
+    source: '据 MsTradePolicy.cs:11-31,134-144,160-169'
+  - type: 'limit'
+    text: '阶位必须对上, T2 车身交不了 T3 的相川圆与塔马单, 也交不了 T1 的俘虏单; 违禁等级 3, 建物品时自动补违禁标签'
+    source: '据 MsVehicleOrders.cs:488-495; MsContraband.cs:7-11,162-166'
+sources:
+  - source: '原版材料掉落表'
+    detail: '0.06 权重进 materialTable, 比 T1 低一档 (据 MsSupply.cs:194-211)'
+  - source: '相川姐妹商店'
+    detail: '每次进店固定抽 2 台 T1 之后, 有 35% 概率再抽 1 台 T2, T2 池 4 台等概率; 姐妹状态影响最终标价 (据 MsSistersShop.cs:66-100,152-160)'
+    probability: '约 35% × 1/4, 每次进店约 9%'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '箱内每次抽选 20% 落在 T2, T2 池 4 台等概率 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27)'
+    probability: '每次抽选约 5% 命中本车'
+related:
+  - 'ms_item_094'
+  - 'ms_item_090'
+  - 'ms_item_084'
+  - 'ms_twin_machine_gun'
+notes: '价格 1500, 占 5×4; 类型 VEHICLE|CONTRABAND|MS; 阶位 T2, 空间 4; 与直立形态同价档但便宜 100, 备装低 10 点 (据 MsItemCatalog.cs:85; MsVehicleStats.cs:69)。'
+---

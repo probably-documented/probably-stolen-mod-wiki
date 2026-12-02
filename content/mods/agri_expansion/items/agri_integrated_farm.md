@@ -1,0 +1,35 @@
+---
+item_id: 'agri_integrated_farm'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'repair'
+    text: '先在共用物品栏放材料或空设备，再点对应提交按钮修复控制终端；终端按材料逐级修，允许分几次交。投入的设备会永久成为农场的一部分，交之前要把设备里的物品和模组取走'
+    source: '据 AgriFarmMachine.cs:56-58,85-123;AgriFarm.cs:4200-4205'
+  - type: 'tabs'
+    text: '主机有总览、终端、水资源、电力、仓储、种植、养殖七个页签，另有日志按钮；共用物品栏是 16×8 的投入口，成品从 10×6 的导出格取'
+    source: '据 AgriFarmMachine.cs:85-139;AgriFarmMachine.cs:56-58'
+  - type: 'water-power'
+    text: '水箱、集水器、净水器归入水资源，不同水质分开存，可设目标水质、待净化水质和优先供水水质；充能器每日 10 电、能量阵列 15 电，商用供电翻倍，捐电池永久扩容、最多加 10000'
+    source: '据 AgriFarmMachine.cs:56-58'
+  - type: 'grow'
+    text: '水培系统每投一台多一个种植区，能同时开几个由终端等级决定；种子库按格保存并可保护，Ⅱ级起支持按顺序种植、6 颗多余种子换 1 片水培营养片，Ⅲ级自动调培养液矿物质，Ⅳ级播种优选 30%，Ⅴ级才支持超科技作物'
+    source: '据 AgriFarmMachine.cs:56-58'
+  - type: 'animal'
+    text: '鼠笼与循环水养殖系统各自增加独立养殖区，原有扩建保留，合计最多 12 区、单区初始 96 格，养殖Ⅱ／Ⅳ级分别开放 192／384 格扩建；交一台自动屠宰机后各区才能设屠宰条件，拆区不返还设备、材料与区内物品'
+    source: '据 AgriFarmMachine.cs:56-58'
+  - type: 'pause'
+    text: '缺水、缺电、缺饲料时相关区域停机保护，不再生长或恶化；仓满暂停采收与屠宰，但仓里的食品照常变质'
+    source: '据 AgriFarmMachine.cs:56-58'
+sources:
+  - source: '向埃诺莉购买'
+    detail: '埃诺莉会以「家里还有一套停用的农场设备」为由上门，支付 10000 并把 8×10 的地方腾出来后才搬来主机；资金不够或放不下时她会先等着（据 AgriFarmAccess.cs:294-366）'
+  - source: '开局自带'
+    detail: '以「真正的水培农场主」开局时直接获得一台主机；店里一时放不下会推迟到下次进店再送（据 AgriFarmAccess.cs:208-227）'
+related:
+  - 'agri_integrated_farm_manual'
+  - 'agri_animal_filter_tank'
+  - 'agri_farm_handbook'
+  - 'agri_crop_handbook'
+notes: '价格 10000，默认占 8×10 格，可在设置里改成 4×5 的紧凑主机；埃诺莉每周收购农产品，累计供货三千后开启后续故事，合同面板在总览里（据 AgriFarmMachine.cs:107-115;AgriFarmFootprint.cs:13-39;AgriFarmMachine.cs:56-58）。'
+---

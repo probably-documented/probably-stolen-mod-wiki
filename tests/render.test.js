@@ -397,6 +397,25 @@ test('主页:底部是 home.md 的正文和三个入口;保留全站通知条;�
   }
 });
 
+test('安装攻略:主页置顶区链接到可独立访问的攻略页面', async (t) => {
+  const layout = await homeTree(t);
+  const guideDir = path.join(path.dirname(layout.home), 'installation_guide', '测试（记得改名）');
+  fs.mkdirSync(guideDir, { recursive: true });
+  const guideFile = path.join(guideDir, '_index.md');
+  fs.writeFileSync(guideFile, '---\ntitle: 安装说明\n---\n\n按步骤安装模组。\n');
+  layout.installationGuides = [{ slug: '测试（记得改名）', dir: guideDir, file: guideFile }];
+
+  const out = await renderSite(structuredClone(FIXTURE), { layout, nav: NAV });
+  const encodedSlug = encodeURIComponent('测试（记得改名）');
+  const href = `installation_guide/${encodedSlug}/index.html`;
+  const home = out.get('index.html');
+  const guide = out.get(`installation_guide/测试（记得改名）/index.html`);
+
+  assert.ok(home.includes(`href="${href}">安装说明</a>`), 'the pinned link uses the guide title and encoded route');
+  assert.ok(guide.includes('<h1 class="page-title">安装说明</h1>'));
+  assert.ok(guide.includes('按步骤安装模组。'));
+});
+
 test('主页:没有内容树、没有搜索数据时,搜索栏和三个入口仍在,没有分区块', async () => {
   const html = (await buildFixture({ layout: null })).get('index.html');
   assert.ok(html.includes('id="nav-q"'));

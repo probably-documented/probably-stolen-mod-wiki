@@ -1,0 +1,30 @@
+---
+item_id: 'magnet_flower_full'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'drag-target'
+    text: '把满溢的磁流花拖到大铁果上,直接换得一块金属锭,不用设备和电力;金属锭纯度按大铁果档(与金属矿石相当),花与铁果都被消耗,铁果要放在容器或背包里'
+    source: '据 AgriNextEffects.cs:207-292;AgriIronQuality.cs:5-21;AgriCropHandbook.cs:39-40'
+  - type: 'drag-target'
+    text: '拖到巨大铁果上同样换一块金属锭,纯度再高一档;普通与小铁果不能融合'
+    source: '据 AgriNextEffects.cs:207-214;AgriIronQuality.cs:5-14;AgriCropHandbook.cs:40'
+sources:
+  - source: '普通磁流花吸满重金属后转变(据 AgriNextEffects.cs:159-205;AgriMagnetIdentity.cs:45-66)'
+    detail: '把磁流花拖到液体容器上吸走重金属后,花会在原地改写成同规格的满溢态,名字、贴图与价格一起换掉;吸收量由磁体等级与规格决定'
+  - source: '上游种植(据 AgriNextCatalog.cs:99-117,355-364,300-309)'
+    detail: '磁流花用磁流花种子在水培装置种出,收获时按植株健康度分小、普通、大三档;普通株占 1×2 格、系数 1'
+  - source: '普通磁流花的返种(据 AgriSeedPropagation.cs:57-66;AgriSeedPropagationRules.cs:15)'
+    detail: '磁流花非多年生,每次收获固定返 1 颗种子;命中增殖时改返 2 颗'
+    probability: '9%'
+related:
+  - 'magnet_flower_full_s'
+  - 'magnet_flower_full_l'
+  - 'magnet_flower_s'
+  - 'magnet_flower'
+  - 'magnet_flower_l'
+  - 'iron_fruit_l'
+  - 'iron_fruit_xl'
+  - 'agri_crop_handbook'
+notes: '本件为普通规格,系数 1,单价 22(据 AgriNextCatalog.cs:296,300-309)。满溢态不能再净化液体,也不进香水线(据 AgriNextEffects.cs:150-157;AgriPerfumeItems.cs:262-267);满溢花只与同规格、同为满溢态的花堆叠(据 AgriMagnetIdentity.cs:29-43)。'
+---

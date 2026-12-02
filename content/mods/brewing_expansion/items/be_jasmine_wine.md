@@ -1,0 +1,30 @@
+---
+item_id: 'be_jasmine_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两朵茉莉花塞进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是夜香浮雪; 茉莉花是远来档果实, 两朵不分先后, 单酿也只此一款'
+    source: '据 BarrelWine.cs:237-238;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 茉莉花压成原浆后两份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9;BrewingFruits.cs:51'
+  - type: 'sell'
+    text: '基础价 220, 与荔枝酒、霜凝青提同处远来档的 220 一档; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度, 进流年酒柜陈化则每 1 天价值 +3'
+    source: '据 BarrelWine.cs:33-35,450-451;NiniCertificates.cs:15-34;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '茉莉花只认表里的那几味搭档, 水稻、柠檬、甘蔗、小麦、黄瓜、青提, 以及杨梅、虚空李、星尘莓; 换成别的果实就按远来档错配落成一瓶异调(基础价 115), 三颗果实以上同理'
+    source: '据 BarrelWine.cs:149-152,295-346,379-382,410-418'
+sources:
+  - source: '空瓶发酵'
+    detail: '两朵茉莉花是它唯一的主配方; 茉莉花配水稻、柠檬、甘蔗、小麦、黄瓜、青提各出另一款酒, 配杨梅是粉色信号、配虚空李是夜香沉寂、配星尘莓是梦见电子羊（据 BarrelWine.cs:149-152,161-164,295-346,379-382）'
+  - source: '酿造桶批量'
+    detail: '茉莉花可以浓缩, 4 朵一份原浆、一份 4 次用量; 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始, 果实组合照样决定出哪一款（据 BrewingFruits.cs:51;FruitPulp.cs:9;BrewingBarrel.cs:310-320,444-449）'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_moxiang_miniang_wine'
+  - 'be_moli_qingti_wine'
+  - 'be_pink_signal_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 220, 成品占 1×4 格; 配方收在《酿酒手册》的远来之酿一章, 是该章 4 条里的第 2 条。(据 BarrelWine.cs:34,442;BrewingManualRecipes.cs:212-218)'
+---

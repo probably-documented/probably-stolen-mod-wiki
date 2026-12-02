@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.gpu_body_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能用来装显卡：拿它配核心与显存装出的整卡直接带破损标记，机箱检测会报内部坏件，收购商与矿机都不收破损卡。'
+    source: '据 ComponentAssembly.cs:338-378、WorkroomComponentParts.cs:190-213、zh.csv:318'
+  - type: 'process'
+    text: '维修是唯一划算的出路：废金属 ×1 + 3D打印耗材 ×1（约 22 C），维修费为零；修好回到 40 C 的显卡通用机体，机体不带档位，修一次就能给任何档显卡用。'
+    source: '据 PartProcessing.cs:83-89、WorkroomComponentParts.cs:289-330、zh.csv:306'
+  - type: 'process'
+    text: '回收与报废都走不通：残值 8 C，回收预算只有 4 C，低于最便宜的废金属单价 10 C，一份材料也换不出；机体属于可修件，报废模式也只收不可修件。'
+    source: '据 Recycling.cs:42-55、Recycling.cs:94-109、PartProcessing.cs:40-58、zh.csv:1731'
+  - type: 'sell'
+    text: '破损部件没有人接：手机装机佬只收完好部件，下层装机佬与洛夕只收整件，所以别指望按 8 C 卖掉换现。'
+    source: '据 AssemblerTrading.cs:255-272、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '机体成型机出破损件'
+    detail: '显卡机体基础良率 90%，10% 的批次直接出破损机体；配方线缆 ×1、本机溶液 29 mL、加工费 0 C、每批 12 件（据 ProductionCatalog.cs:107、ProductionCatalog.cs:341-344、zh.csv:413）。'
+    probability: '每件 10%'
+  - source: '拆解破损显卡'
+    detail: '破损显卡拆件时按拆解种子判坏部件，机体损坏权重为 1，是机体、核心、显存里最低的一档，所以它相对不容易坏；反过来说，任何档破损显卡拆出来的坏机体都是这一件（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:193-315、BatchServiceConversion.cs:60-72）。'
+    probability: '按 25%、50%、75% 的部件比例分配'
+related:
+  - 'pcrepair.gpu_body'
+  - 'pcrepair.component_gpu_t1_broken'
+  - 'pcrepair.gpu_core_t1_broken'
+  - 'pcrepair.gpu_memory_4gb_broken'
+  - 'pcrepair.case_former'
+notes: '价值 8 C、占 2×4；破损价 = 40 ÷5；修料 22 C 换回 40 C，比回收（0 产物）与新造（16 C 材料）都稳；机体不挂 PCREPAIR_T1–T5 标签（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:83-89、ProductionCatalog.cs:107、ComponentCatalog.cs:81）。'
+---

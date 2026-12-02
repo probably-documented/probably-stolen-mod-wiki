@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.cooler_thermal_t4'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '三件套里的高端导热核心：与机体、风扇拼成 T4 整件，标准成品价 30＋474＋40＝544 C；T4/T5 整件的默认风扇是加强型，风扇槽只认种类，换标准型也能装，只是成品实价少 20 C。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentRecipes.cs:239-241、ComponentAssembly.cs:122-151、HardwareEconomyPrices.cs:34-41'
+  - type: 'craft'
+    text: '部件加工机：金属螺丝 ×4、电子零件 ×8、本机溶液 80 mL，加工费 16 C，单件工作量 20，每批最多 6 件，基础良率 86%；单件耗液与工时都比 T3 高一档。'
+    source: '据 ProductionCatalog.cs:265-269、ProductionCatalog.cs:341、ProductionRecipe.cs:80-90'
+  - type: 'learn'
+    text: 'T4 图纸第 40 天才在资料共享站开卖、720 C；扫描一件合格样品要 180 C 与 150 工作量，是提前拿图的另一条路。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:57-73、zh.csv:439'
+  - type: 'limit'
+    text: 'T4 与 T1 的其它件同机时极值差正好 3，仍在允许范围；和 T5 件搭配只差 1。跨档只会由同机其它件本身的 1 与 5 组合造成，例如 T1 内存配 T5 显卡，T4 自己不是那一对。'
+    source: '据 MachineAssessment.cs:40-49'
+sources:
+  - source: '部件加工机'
+    detail: '按 T4 图纸排产，每件扣金属螺丝 ×4、电子零件 ×8、本机溶液 80 mL；成品直接进储存箱，良率 86% 之外是破损件（据 ProductionCatalog.cs:265-269、ProductionRuntime.cs:1323-1327）。'
+  - source: '江白治安收缴箱'
+    detail: '收缴箱散件池的 T4 权重：大箱 40、小箱 20，低于 T3；完好与破损各半，拆箱能直接摸到完好或破损的 T4 导热模组（据 SeizureBoxes.cs:162-190、SeizureBoxRules.cs:75-93）。'
+    probability: '大箱 1550 C、小箱 1150 C，内容拆封才知道'
+  - source: '洛夕硬件预订'
+    detail: '每日 10 个整件型号覆盖 T1–T4，T4 散热器整件拆开就是这件；整件完好则子件全完好（据 ServerOrderCatalog.cs:26、ServerOrderCatalog.cs:81-100、ComponentAssembly.cs:193-336）。'
+    probability: '单个整件型号约 31%/天'
+related:
+  - 'pcrepair.cooler_thermal_t4_broken'
+  - 'pcrepair.cooler_thermal_t3'
+  - 'pcrepair.cooler_thermal_t5'
+  - 'pcrepair.cooler_fan_enhanced'
+  - 'pcrepair.component_cooler_t4'
+notes: '价值 474 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T4。整机检测不因它单独触发跨档，因为 T4 与 T1–T5 的最多差都是 3 档以内（据 HardwareEconomyPrices.cs:34-41、MachineAssessment.cs:40-49）。'
+---

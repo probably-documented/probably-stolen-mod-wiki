@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_test_supply_sterile'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '右键选择打开：面板是 10×8 的器械格、中间「消毒」按钮、底部「安装灭菌芯」槽；它不能双击直接开，也没有快捷键。'
+    source: '据 TestMod.cs:8239-8270、8267-8269'
+  - type: 'process'
+    text: '把污染的可复用器械放进格子、把灭菌芯装进槽，点消毒；一批把盒内所有污染清零并扣芯 1 点，器械耐久不变。洞巾、碘伏、纱布这类一次性耗材进不了格子，灭菌芯只能进专用槽。'
+    source: '据 TestMod.cs:8246-8253、8297-8315、InstrumentProfiles.cs:39-46'
+  - type: 'limit'
+    text: '手术进行中点消毒会报错，只能在术前或术后整理；盒内没有污染时点消毒只显示「盒内器械当前没有污染」，不消耗灭菌芯。'
+    source: '据 TestMod.cs:8276-8308'
+  - type: 'story'
+    text: '它只处理污染、不修复器械：耐久见底的器械消完毒仍是残血，耗完自动消失；消毒盒自身按 5 点耐久初始化，但消毒只扣灭菌芯，不扣盒体。'
+    source: '据 TestMod.cs:5803、6100-6125、8301-8315'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '开展医疗业务后在维克托货架购买，180 C，归「医疗器械」档；还没收徒时也能买到，买走约半秒补回。(据 ViktorShopCatalog.cs:41、TestMod.cs:15398-15411、17242-17288)'
+  - source: '实习医生开局'
+    detail: '以实习医生开局时随基础医疗箱发放一只，盒内已装好灭菌芯，开局面就能用。(据 TestMod.cs:8597-8637)'
+  - source: '备料页放入基础试用品'
+    detail: '「放入基础试用品」会补上库存里缺的消毒盒，要求 2×2 空位；它本身是 dsc_test_supply_ 器械，也能收进医疗箱。(据 TestMod.cs:19905-19926、20103-20110、7831-7835)'
+related:
+  - 'dsc_test_supply_sterilcore'
+  - 'dsc_test_supply_disinfectant'
+  - 'dsc_clinic_instrument_case'
+  - 'dsc_test_supply_universal'
+notes: '180 C、占 2×2、品类 MEDICAL 加 STORAGE；内部 10×8、灭菌芯槽 1 格、盒体耐久 5（消毒不扣）；只清污染不回耐久，手术期间不能开（据 TestMod.cs:8245-8270、5803、ViktorShopCatalog.cs:41）。'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'agri_scent_redpulp_essence'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'process'
+    text: '放进萃取机(agri_scent_extractor)的原料区,投入赤瓤果任意规格,按每件小／标准／大／巨大分别累计 5／10／20／30 点进度,满 100 点产出 1 份精华,残余进度保留;即时处理、不耗电。原料区只收能产出赤瓤果精华的作物'
+    source: '据 AgriPerfumeProcessor.cs:94-137,192,260,294-342、AgriPerfumeRules.cs:102-105、AgriPerfumeMachines.cs:224-228'
+  - type: 'refine'
+    text: '精加工模式每份消耗 10 mL 酸液,并指定一种香气整条去掉(至少要留一条),把果实／蜜甜里不想要的味道削干净。溶剂不足时暂停,作物和进度原地保留'
+    source: '据 AgriPerfumeProcessor.cs:66-76,242-265,304-316,260、AgriPerfumeRules.cs:242-265'
+  - type: 'blend'
+    text: '拿到香水制作机(agri_scent_blender)混香:一排三个槽各一份原料,启动后出一瓶,每轮耗电 16。精华是形态 2,两份精华同排会「冲突」,整瓶腐烂、价值减半;与粉末多为「衬托」,与油膏会「融合」'
+    source: '据 AgriPerfumeMachines.cs:104-117,125-219、AgriPerfumeRules.cs:107-127,195-197,267-288'
+  - type: 'stack'
+    text: '属于 MATERIAL,占 2×2 格,基准价 30;同名、香气配比相同、精加工状态一致的才能叠放,改过配比的精华会单独占一格'
+    source: '据 AgriPerfumeItems.cs:72-79,93-101,110-118'
+sources:
+  - source: '萃取机加工'
+    detail: '由赤瓤果在萃取机里处理而成,每 100 点进度产 1 份;精加工模式每份另耗 10 mL 酸液(据 AgriPerfumeCatalog.cs:12、AgriPerfumeRules.cs:102-105,242-265、AgriPerfumeProcessor.cs:294-316)'
+  - source: '售价'
+    detail: '所有香水原料统一 30,精加工不改变基准价(据 AgriPerfumeItems.cs:77)'
+related:
+  - 'redpulp'
+  - 'redpulp_s'
+  - 'redpulp_l'
+  - 'agri_scent_redpulp_paste'
+  - 'agri_scent_extractor'
+  - 'agri_scent_blender'
+notes: '香气是花朵 1、果实 2;游戏内说明写「香水工艺原料。精华C」。它是赤瓤果唯一带花朵调的形态,但精华之间相配会腐烂,混香时一头精华最好配粉末或油膏(据 AgriPerfumeCatalog.cs:11-12、AgriPerfumeRules.cs:107-127)。'
+---

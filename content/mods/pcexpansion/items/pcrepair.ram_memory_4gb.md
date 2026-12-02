@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.ram_memory_4gb'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '最小容量组：1 组配机体只有 4GB，仍是 T1；要 4 组才凑到 16GB 升 T2，6 组满载 24GB 也还是 T2，所以它只能装出 T1–T2 的内存条。'
+    source: '据 ComponentRecipes.cs:371-390、ComponentRecipe.cs:37-48'
+  - type: 'craft'
+    text: '芯片封装机最便宜的内存颗粒：内存裸片 ×1、金属锭 ×1，加工费 4 C，工作量 2，每批 24 件，基础良率 90%；图纸 120 C、难度 1，第 6 天开卖。'
+    source: '据 ProductionCatalog.cs:123-127、ProductionRecipe.cs:58-78'
+  - type: 'order'
+    text: '唯一能交市场零件委托的内存颗粒：下层区势力每 3 天一次的市场委托里约 1/3 会点名三件散件之一（4GB 颗粒、256GB 闪存、标准散热风扇），交 1 件完好组给 100 C 和 1 点声望，委托挂 3 天。'
+    source: '据 MarketPartRequests.cs:317、MarketPartRequests.cs:400-430、MarketPartRequests.cs:462-481、MarketPartRequests.cs:531-560'
+  - type: 'sell'
+    text: '平时仍只卖给手机装机佬；装成整条 T1／T2 内存后，下层与上层装机佬才按整件收货。'
+    source: '据 AssemblerTrading.cs:231-271'
+sources:
+  - source: '芯片封装机量产'
+    detail: '内存裸片 1 枚加 1 块金属锭，加工费 4 C、每批 24 件；失败时出 16 C 的破损组（据 ProductionCatalog.cs:123-127、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 90% 完好'
+  - source: '拆 T1 内存条'
+    detail: 'T1 内存标配是 1 机体加 2 组 4GB，拆一条完好 T1 内存正好退回 2 组；自组 T1 按实际组成退（据 ComponentRecipes.cs:55-62、ComponentAssembly.cs:193-315）。'
+related:
+  - 'pcrepair.ram_memory_4gb_broken'
+  - 'pcrepair.ram_memory_8gb'
+  - 'pcrepair.ram_memory_16gb'
+  - 'pcrepair.ram_body'
+  - 'pcrepair.component_ram_t1'
+  - 'pcrepair.chip_packager'
+notes: '价值 80 C、占 1×1；不带档位标签；破损版 16 C。四组 4GB 与两组 8GB 都是 16GB，但前者要 4 裸片加 4 金属锭、后者只要 4 裸片加 2 塑料加 6 电子零件，凑同容量的用料与格数不同（据 ComponentRecipes.cs:231-235、ProductionCatalog.cs:123-133、ComponentAssembly.cs:28-35）。'
+---

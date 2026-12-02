@@ -1,0 +1,32 @@
+---
+item_id: 'be_yellow_grape_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗黄葡萄; 一晚处理几颗按证书档位: 无证书 2 颗、初级 5 颗、中级 7 颗、高级 18 颗、顶级 24 颗, 成功产出一轮整台耗 12 kJ'
+    source: '据 BrewingSeeds.cs:36;IncubatorRecipes.cs:47-51;SeedIncubator.cs:12,184-191,228-230,248;BrewingCertificates.cs:10'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 1 档作物, 工作量 16, 单轮基础产量 4, 每轮耗水 120、养分 150(容差 75)、矿物质 50; 植株健康 ≥96 时每颗有 20%(健康 100 时 40%)概率换成巨大黄葡萄, 其余按健康拆成正常果与小果'
+    source: '据 BrewingHydroponics.cs:52,64-70,316-334'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:36,57-61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时摆出一批种子, 每晚颗数按证书 4/7/9/13/16; 无证书时凡间档占 81%, 9 种凡间种子等概率, 黄葡萄约 9% 一颗; 连续没出情思或遗光档时它们的权重会上调, 凡间档相应收窄（据 FormalVisitors.cs:335-347,381-396,536-551）'
+    probability: '约 9% 一颗(无证书)'
+  - source: '凡间盲盒'
+    detail: '双击凡间盲盒(基础价 70)开出两颗凡间种子, 在 9 种凡间种子之间等概率独立抽两次, 可能重复; 黄葡萄在种子表里排第 7 位（据 RemainingItems.cs:85;RemainingConsumables.cs:169,181-185;BrewingSeeds.cs:30-38）'
+    probability: '每颗 1/9'
+  - source: '水培留种'
+    detail: '黄葡萄属第 1 档, 要领到初级酿酒证书才解除不育、能留种; 非多年生植株每轮固定返 1 颗（据 BrewingHydroponics.cs:52,167-170,337-340;NiniCertificates.cs:160-164）'
+related:
+  - 'be_yellow_grape_fruit'
+  - 'be_yellow_grape_fruit_huge'
+  - 'be_yellow_grape_fruit_small'
+  - 'be_yellow_grape_wine'
+  - 'be_zilu_jinfeng_wine'
+  - 'be_incubator'
+  - 'be_basic_cert'
+notes: '种子价 20, 占 1×2 格; 与果实不同, 不能吃也不能酿酒, 只能孵化或水培; 在 16 款种子里排第 7 位, 属 9 种凡间种子之一。(据 BrewingSeeds.cs:28-46,58-61)'
+---

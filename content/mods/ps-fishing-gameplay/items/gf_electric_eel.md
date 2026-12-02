@@ -1,0 +1,32 @@
+---
+item_id: 'gf_electric_eel'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：55 信用点/公斤；体重 1500–4000 克，单条约 82–220 信用点，品质另有加成'
+    source: '据 Fishing.Fish.fish.json:208-246; TackleShop.Mod.Items.Fish/FishPrices.cs:83-110'
+  - type: 'process'
+    text: '整鱼可进罐装配方，鱼种适合油浸（FishCanRecipeRules 把 electric_eel 归到 oil）；风干架晒 3 天，保留 60% 重量，晒干后按 92 信用点/公斤计价'
+    source: '据 TackleShop/FishCanRecipeRules.cs:33-36; TackleShop.assets.fish_processing.json:58-64; TackleShop/NativeFishDryingRuntime.cs:37'
+  - type: 'process'
+    text: '体重满 2750 克时剖鱼会额外取出 1 根导电鱼筋；整鱼也能投进鱼杂粉碎机（配电池），次日产出兴奋粉'
+    source: '据 Fishing.Fish.products.json:25-29; TackleShop.Mod.Items.Fish/FishExtraProducts.cs:15-33; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62; Fishing.Items.powder.json:8-31'
+  - type: 'story'
+    text: '威利的鱼类研究委托点名要光鱼：净水鱼、火山鱼、光鱼、赤尾鱼各 1 条一起交付，交完推进鱼类研究'
+    source: '据 TackleShop/StoryRuntime.cs:85,236-243,1667-1680'
+sources:
+  - source: '远洋钓鱼（深水鱼群、稀有鱼）'
+    detail: '光鱼归在稀有鱼集合里，深水鱼群把稀有鱼权重再乘 2，连钓到第 5 条时池里只留稀有鱼；鱼点池按航线随机生成，不是每条航线都有它'
+    probability: '稀有鱼随连钓倍率 1.0→3.0，深水鱼群再 ×2（据 TackleShop/TidalExpeditionRuntime.cs:4377-4383,12660-12690）'
+  - source: '简易钓鱼（随身鱼竿拾荒）'
+    detail: '只在单日（奇数日）鱼池里出现；双重钩鱼竿权重 4，碳纤维鱼竿与渔网权重 5；每轮上鱼率固定 50%，失败时执行原版拾荒（据 Fishing.Gameplay.metadata.json:288,460,635; TackleShop/SimpleFishingRuntime.cs:17,384-386,469）'
+  - source: '循环水养殖'
+    detail: '光鱼受精卵孵成鱼苗后养大；该鱼种养殖体重上限 10000 克，成体阶段门槛为 2750 克（据 TackleShop/NativeFishFarmRuntime.cs:141-165; TackleShop/NativeFishFarmCore.cs:21; Fishing.Fish.profiles.json:356-368）'
+related:
+  - 'gf_electric_eel_fillet'
+  - 'gf_electric_eel_roe'
+  - 'gf_electric_eel_fry'
+  - 'gf_conductive_tendon'
+  - 'gf_powder_ember'
+notes: '价格按重量 55/公斤，体重 1500–4000 克；鱼种定义占 3×3 格，数据里的占格取自鱼苗贴图 1×1；可入缸暂养、非机械鱼；养殖上限 10000 克（据 Fishing.Fish.fish.json:208-246; TackleShop/NativeFishFarmCore.cs:21）'
+---

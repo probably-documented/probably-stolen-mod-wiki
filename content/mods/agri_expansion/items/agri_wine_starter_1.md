@@ -1,0 +1,32 @@
+---
+item_id: 'agri_wine_starter_1'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'slot'
+    text: '放进酿酒终端的酒曲位或酒曲存放栏（放在农场仓库里也算库存），开酿前先用「选择酒曲」点中它；普通款要按水箱容量级数扣，1 级扣 1 个、6 级扣 6 个，凑不齐就开不了酿'
+    source: '据 AgriWineTerminal.cs:114-124；AgriWineTerminal.cs:489-496；AgriWineTerminal.cs:498-503；AgriWineTerminal.cs:829-841'
+  - type: 'mod'
+    text: '给这一批的初始品质 +1，在基数 3、水质与投料品质之外叠加，成品酒按品质分档卖得更贵；发酵夜数不缩短，仍是 4 夜'
+    source: '据 AgriWineCatalog.cs:108-116；AgriWineCatalog.cs:99-106；AgriWineCatalog.cs:222-227；AgriWineBatch.cs:122-160'
+  - type: 'use'
+    text: '也可以直接塞进装了水的空酒瓶代替酵母做单瓶发酵；只认旱地荆藤、脆节瓜、酒葫芦、荧光莓四款，夜数折半成 2 夜，用完即消失'
+    source: '据 AgriWineBottleStartPatch.cs:23-47；AgriWineBottleStartPatch.cs:76'
+  - type: 'limit'
+    text: '一次性：普通款在「开始发酵」时就被从库存里扣掉，不会留在酒曲栏；也因为没有留场，发酵期间没有可回收的酒曲'
+    source: '据 AgriWineTerminal.cs:869-872；AgriWineItems.cs:127-133'
+sources:
+  - source: '酒曲制作机（酿酒终端内的制作窗）'
+    detail: '在终端的「制作酒曲」窗里选果曲，放 1 份普通酵母与 3 个赤瓤果，点「制作所选酒曲」即得 1 件；成品落进酒曲存放栏，栏满时材料不扣（据 AgriWineTerminal.cs:791-813；AgriWineTerminal.cs:763-765；AgriWineCatalog.cs:58-62）'
+    probability: '必定（原料齐且存放栏有空位）'
+related:
+  - 'agri_wine_starter_0'
+  - 'agri_wine_starter_2'
+  - 'agri_wine_starter_3'
+  - 'agri_wine_starter_4'
+  - 'agri_wine_starter_5'
+  - 'agri_brewing_terminal'
+  - 'agri_wine_barrel'
+  - 'redpulp'
+notes: '果曲只管品质，不改夜数：初始品质算完夹在 0–5，之后在酒桶里每陈化 7 天再 +1、上限 6（据 AgriWineCatalog.cs:222-227；AgriWineBatch.cs:87-95）。'
+---

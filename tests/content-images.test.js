@@ -36,11 +36,13 @@ test("findUnsupportedImagesIn: every file under the layout's image folders that 
   await put(root, 'mods/alpha/images/sub/b.JPG'); // extension case does not matter: it is a bitmap
   await put(root, 'sections/images/c.webp');
   const txt = await put(root, 'site/images/d.txt');
+  await put(root, 'installation_guide/guide/_index.md');
+  const guideUnsupported = await put(root, 'installation_guide/guide/images/e.svg');
   await put(root, 'mods/alpha/not-images/e.svg'); // outside every image folder: not looked at
 
   const unsupported = await findUnsupportedImagesIn(await readContentLayout(root));
 
-  assert.deepEqual(unsupported, [svg, txt].sort());
+  assert.deepEqual(unsupported, [svg, txt, guideUnsupported].sort());
 });
 
 test('copyLayoutImages: bitmaps go to every place their pages reference them from', async (t) => {
@@ -51,19 +53,22 @@ test('copyLayoutImages: bitmaps go to every place their pages reference them fro
   await put(content, 'mods/alpha/images/sub/b.png', 'b');
   await put(content, 'sections/images/c.png', 'c');
   await put(content, 'site/images/d.png', 'd');
+  await put(content, 'installation_guide/Main_page/index.md');
+  await put(content, 'installation_guide/Main_page/images/f.png', 'f');
   await put(content, 'images/e.png', 'e');
   await put(content, 'mods/alpha/images/logo.svg', '<svg/>'); // not a bitmap: never published
 
   const copied = await copyLayoutImages(await readContentLayout(content), dist);
 
   // a mod's images → 2 places each (entries, the mod's own page); sections, site and home → 1 each
-  assert.equal(copied, 7);
+  assert.equal(copied, 8);
   const expected = [
     'images/a.png', 'mods/images/a.png',
     'images/sub/b.png', 'mods/images/sub/b.png',
     'sections/images/c.png',
     'site/images/d.png',
     'images/e.png',
+    'installation_guide/Main_page/images/f.png',
   ];
   for (const rel of expected) {
     assert.equal(await fs.readFile(path.join(dist, ...rel.split('/')), 'utf8'), path.basename(rel).charAt(0), rel);

@@ -1,0 +1,33 @@
+---
+item_id: 'be_yellow_grape_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 一颗 70 卡路里; 凡间档九种果实里排第三, 只有稻米(180)和小麦(160)更高'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:46-54,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗黄葡萄、一份酵母和 750 毫升水发酵, 两颗同种出黄葡萄酒(游戏内显示名为白兰地酒, 基础价 115); 配小麦出爵士、黄瓜出碧珀流光、稻米出稻珀双甘、甘蔗出蜜金晚照(各 115)、青提出紫露金风(180), 配对不分先后'
+    source: '据 BarrelWine.cs:30,157,229-230,267,275,315,339;BrewingBarrel.cs:444-448;zh.csv:84'
+  - type: 'craft'
+    text: '与表里没列出的果实混酿时会按两人中更高的稀有度兜底: 两个凡间档出杂酿(基础价 80), 沾到远来档出异调、情思档出错付、遗光档出余烬'
+    source: '据 BarrelWine.cs:395,408-419'
+  - type: 'process'
+    text: '压原浆: 四颗同种黄葡萄一起放进原浆浓缩器的普通果实区, 出一份黄葡萄原浆; 一份原浆记 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:281-300,324-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:47,89,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗黄葡萄种子过夜出 1 颗黄葡萄并单独抽品质分: 没证书时 −1／1／2 各 30%／50%／20%, 有初级证书 10%／60%／30%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:6-16）'
+  - source: '水培收获'
+    detail: '黄葡萄是第 1 档作物, 单轮基础产量 4, 每轮耗水 120; 收获时按植株健康把份额拆成正常果与迷你黄葡萄, 健康 ≥96 时每颗另有概率换成巨大黄葡萄（据 BrewingHydroponics.cs:52,66,316-333）'
+related:
+  - 'be_yellow_grape_seed'
+  - 'be_yellow_grape_fruit_huge'
+  - 'be_yellow_grape_fruit_small'
+  - 'be_yellow_grape_wine'
+  - 'be_jazz_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 30, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:47,92,94)'
+---

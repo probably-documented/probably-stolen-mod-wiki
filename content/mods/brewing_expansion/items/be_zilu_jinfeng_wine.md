@@ -1,0 +1,32 @@
+---
+item_id: 'be_zilu_jinfeng_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '青提配黄葡萄: 一颗远来档、一颗凡间档, 两颗果实加酵母与 750 毫升水进空酒瓶, 出来就是紫露金风; 配对不分先后, 反着装也一样'
+    source: '据 BarrelWine.cs:55,315-318;Localization/zh.csv:653'
+  - type: 'process'
+    text: '压原浆走酿造桶: 青提与黄葡萄各压一份, 两份原浆各扣 1 次用量, 每瓶再加 750 毫升水; 两份原浆的品质分相加后除以 4 四舍五入, 整批按同一个加分结算'
+    source: '据 BrewingBarrel.cs:444-448,485-490;PulpConcentrator.cs:288-300;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 与荔枝糯米冰酿、碧麦流金、青提微风等同价; 卖成酒后按基础价值累计证书信用, 泥泥来店时达标发证'
+    source: '据 BarrelWine.cs:47-55,74-78,82,91;NiniCertificates.cs:16-24'
+  - type: 'limit'
+    text: '青提在远来档里配对很多: 配小麦、黄瓜、苦艾草、柠檬、茉莉、星尘莓各有专酒, 只有配黄葡萄才落到这一瓶; 它的单酿 220, 比这瓶 180 还高 40'
+    source: '据 BarrelWine.cs:35,307-346,383-386;Localization/zh.csv:654'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '青提+黄葡萄收在《酿酒手册》远凡交汇一章, 是该章 16 条里的第 9 条, 前后分别是青提+黄瓜与青提+苦艾草（据 BrewingManualRecipes.cs:219-237;BarrelWine.cs:315-318）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区、空瓶与酵母各就各位后点开始, 一批最多 4 瓶; 果实组合决定配方, 酵母只决定原版发酵规则（据 BrewingBarrel.cs:444-448;Localization/zh.csv:415）'
+related:
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_seed'
+  - 'be_yellow_grape_fruit'
+  - 'be_yellow_grape_seed'
+  - 'be_bimai_liujin_wine'
+  - 'be_cuiyu_qingzhu_wine'
+  - 'be_qingti_weifeng_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 青提与黄葡萄都属可浓缩果实, 零散果子可以压原浆再批量; 陈化每晚 +3。(据 BarrelWine.cs:55,442;BrewingFruits.cs:47,52;LiunianWineAge.cs:33,43)'
+---

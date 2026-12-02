@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_105'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '当纯整车货: 五维表里没有 MG36-A, 打开后没有武器与装备槽, 也建不出改装面板'
+    source: '据 MsVehicleStats.cs:60-86, 102-124'
+  - type: 'sell'
+    text: '马可与塔马都收 VEHICLE; 马可预算 2400-3600, 塔马 6000 且收购价 +15, 450 的标价对两人的预算都不算负担'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '450 已经高过展柜 145 的类型判定线, 一台就能让 VEHICLE 成为主导类型, 进而触发黑市收车人与载具订单客的排程'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:30-64'
+  - type: 'order'
+    text: '订单不收它: 判档读 MS_VEHICLE_TIER, 这个标签只对五维表里的载具生成'
+    source: '据 MsVehicleOrders.cs:115-121, 488-495; MsVehicleStats.cs:102-124'
+sources:
+  - source: '相川姐妹商店'
+    detail: '第 8 天起开放的夜间店铺, 每次上架 1 台无档位车, MG36-A 与另 8 台同池 (据 MsSistersShop.cs:79-90, 98; MsSistersShopLocation.cs:50-62)'
+    probability: '9 台里抽 1 台'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '两次抽取都按运气分档, 落到第 0 档时在这 9 台里随机取一台 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+related:
+  - 'ms_item_106'
+  - 'ms_item_107'
+  - 'ms_item_104'
+  - 'ms_item_013'
+notes: '价格 450, 占 4×3; 与 MG36-B 的尺寸和标签完全一致, 只差 50 的标价 (据 MsItemCatalog.cs:99-100)。'
+---

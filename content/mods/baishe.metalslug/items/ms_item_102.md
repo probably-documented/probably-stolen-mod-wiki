@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_102'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '锁芯是 LOCK_ID_SUP, 对应黄宝石; 不开锁就是一只封死的箱子, 5×3 的外壳里包着 10×8 的货格'
+    source: '据 MsBoxes.cs:103-124,158-164; MsNativeKey.cs:10-37'
+  - type: 'use'
+    text: '开锁后装两次载具: 基础幸运下每次 5% 抽 T3, 20% 抽 T2, 50% 抽 T1, 剩下 25% 空抽; 抽中的阶位池内等概率, 同一只箱子内已抽走的不会重复; 只收 Loot 为 material 或 vehicle 的载具本体, 配件与别的箱子都不进'
+    source: '据 MsBoxes.cs:314-374; MsCrateLuck.cs:7-27'
+  - type: 'sell'
+    text: '相川留美收这只箱子(清单里有 101/102 与大型箱, 也认 STORAGE), 预算 3000; 托勒密按 CONTRABAND 收; 1200 的基础估值在两人预算内'
+    source: '据 MsTradePolicy.cs:160-169,194-209; MsItemCatalog.cs:96'
+  - type: 'limit'
+    text: '两次抽选都可能落空, 25% 的空抽意味着开出 0 台载具不罕见; 装填 0 件时箱子保持密封, 开锁前会再试一次'
+    source: '据 MsBoxes.cs:34-46,294-299,365-373'
+sources:
+  - source: '小偷事件'
+    detail: '小偷对话结束后 25% 概率上前柜, 三只箱子等概率, 这只就是三选一里的载具箱 (据 MsSupply.cs:137-155)'
+    probability: '每次小偷事件 25% × 1/3'
+  - source: '前柜寄售'
+    detail: '未拥有的箱子直接摆上前柜, 前柜满时不出现 (据 MsSupply.cs:105-135)'
+related:
+  - 'ms_item_101'
+  - 'ms_sv_large'
+  - 'ms_item_019'
+  - 'ms_item_017'
+  - 'ms_item_098'
+notes: '价格 1200, 占 5×3; 类型 STORAGE|CONTRABAND|MS, 违禁等级 3; 内容格 10×8, 锁为 LOCK_ID_SUP(黄宝石), 描述里的黄光插口就是它 (据 MsItemCatalog.cs:96; MsBoxes.cs:158-164; MsContraband.cs:50)。'
+---

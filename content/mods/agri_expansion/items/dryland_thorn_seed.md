@@ -1,0 +1,36 @@
+---
+item_id: 'dryland_thorn_seed'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'plant'
+    text: '放进水培装置的种子位后按 24 点生长进度成熟,单轮产量 5;每轮只耗水 40、养分 100(范围 125)、矿物质 30,是全套作物里耗水最低的一档,适合水源紧张时种'
+    source: '据 AgriNextCatalog.cs:182-203;AgriNextCatalog.cs:319-364;AgriNextItems.cs:21-24'
+  - type: 'pack'
+    text: '根块可食用,食品打包台把它算菜类原料,也能直接喂动物;但料理机的菜谱类型表里没有它,不能当作料理原料'
+    source: '据 AgriCropHandbook.cs:39;AgriFoodItems.cs:51-82;AgriCookingRules.cs:9-13;AgriCookingProduction.cs:36-48'
+  - type: 'brew'
+    text: '酿酒终端做旱藤根酒,每 3 L 投旱地荆藤×4;单瓶路线也能做,放 2 个同种作物加 1 份酵母或酒曲、750 mL 水即可开始发酵'
+    source: '据 AgriWineCatalog.cs:45,64-67;AgriWineBottleStartPatch.cs:42-53'
+  - type: 'scent'
+    text: '在香水线可做成旱地荆藤粉末或油膏,没有精华;按小/普通/大/巨大计 5/10/20/30 点,凑够 100 点出一份'
+    source: '据 AgriPerfumeCatalog.cs:36-37;AgriPerfumeManualText.cs:40'
+sources:
+  - source: '退休农夫直售'
+    detail: '解锁水培(退休农夫)后,11 种新作物的种子一起进入商人的直售货单(据 AgriNextItems.cs:114-124)'
+  - source: '水培掉落表'
+    detail: '掉落表 agri_seeds 收录 12 种种子的等权条目(权重各 10),旱地荆藤种子是其中之一(据 LootTables/agri_seeds.json)'
+  - source: '埃诺莉来访货单'
+    detail: '埃诺莉的货单从 23 种种子里按访问次数轮换,每次备 8 到 15 个(据 AgriEleanorStockRules.cs:10-15,50-53)'
+  - source: '收获增殖'
+    detail: '非多年生,每次收获固定返 1 颗种子;命中增殖时改返 2 颗,是全套种子里几率最高的一种(据 AgriSeedPropagation.cs:57-75;AgriSeedPropagationRules.cs:19,37-53)'
+    probability: '20%'
+related:
+  - 'dryland_thorn'
+  - 'dryland_thorn_s'
+  - 'dryland_thorn_l'
+  - 'dryland_thorn_xl'
+  - 'agri_scent_dryland_thorn_powder'
+  - 'agri_scent_dryland_thorn_paste'
+notes: '种子价格 28,占 1×1 格。作物初始基因可食用Ⅰ、耐旱Ⅲ、强健Ⅱ、难以下咽Ⅱ、营养贫乏Ⅰ,基础热量 450,植物定义里另带 0.2 的污染参数(影响待补充)。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gf_niorun'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'story'
+    text: '鱼王委托的四选一：把尼奥伦（或金鱼、蓝晶鱼、洛芙琳）交给威利就算完成鱼王任务，剧情推进到第 5 阶段并解锁鱼王奖励货架'
+    source: '据 TackleShop/StoryRuntime.cs:49-51,1696-1723'
+  - type: 'process'
+    text: '切鱼得到紫辉鱼片；鱼体每满 1800 克额外出一张幽翼膜（1800–2400 克的成鱼通常 1 张），鱼片热量按档位 200/400/900/2300 千卡'
+    source: '据 Fishing.Fish.products.json:73-77; TackleShop.Mod.ItemHooks/FilletProductsPatch.cs:13-22; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62; Fishing.Fish.fish.json:1002-1020'
+  - type: 'sell'
+    text: '整鱼按重量 278 信用点/公斤（1200–2400 克约 333–667 信用点）；鱼肉另有 265.53/公斤的报价与 1755 克罐头标准份量；风干档是留存 40%、550/公斤'
+    source: '据 Fishing.Fish.fish.json:1002-1020; TackleShop/NativeFishMeatPrices.cs:34; TackleShop/NativeFishDryingRuntime.cs:53'
+sources:
+  - source: '远洋钓鱼（林冠·梦雾鱼王点）'
+    detail: '林冠星球的梦雾鱼王点只在林息 ≥ 50 时保持鱼王点形态，池里只有尼奥伦与拉恩的噩梦，权重 40 比 60；每个周期该点 1 次成功收获机会，静林状态不消耗，林心祭坛可以恢复'
+    probability: '同池两鱼权重 40 : 60（据 TackleShop/TidalExpeditionRuntime.cs:13077-13081,13160-13172,13212-13216,13540-13547,13665）'
+  - source: '随身钓鱼（简易钓鱼特性，双日鱼王）'
+    detail: '要林冠解锁、剧情第 4 阶段且已解锁高级鱼饵，并用碳纤维鱼竿或渔网，鱼王才会补进池子；尼奥伦在偶数日池，稀有度系数 1，与洛芙琳并列 16 种额外鱼里的最低档'
+    probability: '先 50% 判定上鱼，再按权重乘稀有度系数抽取（据 TackleShop/SimpleFishingRuntime.cs:21-40,384-401,424-449,465-472; TackleShop/StoryRuntime.cs:115-127）'
+  - source: '循环水养殖'
+    detail: '可以入缸；成熟雌鱼每晚产卵 120 克、卵占体重比 15%，养殖体重上限 10000 克（据 Fishing.Fish.fish.json:1002-1020; Fishing.Fish.profiles.json:1418-1443; TackleShop/NativeFishFarmCore.cs:37）'
+related:
+  - 'gf_niorun_fillet'
+  - 'gf_niorun_roe'
+  - 'gf_niorun_fry'
+  - 'gf_spectral_wing_membrane'
+  - 'gf_carbon_fiber_fishing_rod'
+notes: '价格按重量 278/公斤，体重 1200–2400 克；鱼种定义占 4×4 格，数据里的占格取自鱼苗贴图 2×2；可入缸暂养，非机械鱼；斗鱼赛定位敏捷型（据 Fishing.Fish.fish.json:1002-1020; Fishing.Fish.sprites.json:371-372; TackleShop.Logic.Items.Fish/FishDuelProfiles.cs:34）'
+---

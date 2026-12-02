@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_762x39_ap'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切穿甲弹，把 [[gw_mag_762x39]] 放进料格：一只空匣配金属锭 1，工作量 20，产出这只满匣；普通模式则要金属锭 1 + 废金属 1，成品换成普通满匣。'
+    source: '据 MagContent.cs:147-152、MachineController.cs:681-757'
+  - type: 'use'
+    text: '装 AK103：火力 +25、可靠性 +2，比普通满匣多 10 点火力少 1 点可靠性；7.62×39 只有这一把枪，所以数值只为它服务。'
+    source: '据 MagItems.cs:83-92、MagItems.cs:93-105、GunsContent.cs:1057'
+  - type: 'sell'
+    text: '柜台按 180 出售，是 7.62×39 线最贵的形态；代理人按 AMMUNITION 与违禁品类别收购，预算 800 + 天数×20。'
+    source: '据 MagContent.cs:235、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 2：要持枪证 II 才能转成 RESTRICTED_2，只持枪证 I 时仍算违禁品。'
+    source: '据 MagContent.cs:234-241、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机穿甲模式'
+    detail: '空匣加一份金属锭灌出来，没有货单也没有随机；7.62×39 两档齐全，穿甲模式不会被机器拒收（据 MachineController.cs:440-457、MachineController.cs:760-779）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '7.62×39 空匣本身只有垃圾场与革命军芯片配件机两条来源，满匣更不会上架（据 LootTables/armory_loot.json:8-13、MachineRecipes.cs:136-153）。'
+related:
+  - 'gw_mag_762x39'
+  - 'gw_mag_762x39_high_ap'
+  - 'gw_mag_762x39_full'
+  - 'gw_gun_ak103'
+  - 'gw_machine_ammo'
+notes: '价格 180 = 空匣 20 + 每盒 160，占 2×2，不堆叠（据 MagContent.cs:152、MagContent.cs:171、MagContent.cs:235、MagItems.cs:21-28）。7.62×39 的穿甲弹每盒 160，比同线 5.45 的 155 与 5.56 的 150 都贵（据 MagContent.cs:145-152）。'
+---

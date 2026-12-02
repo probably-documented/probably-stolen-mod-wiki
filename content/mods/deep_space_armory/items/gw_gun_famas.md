@@ -1,0 +1,31 @@
+---
+item_id: 'gw_gun_famas'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '在便携数控机床里插治安部芯片直接制造，不需要旧枪：单件工作量 110，材料是金属锭 1、治安部武器零件 1；同线的沙漠之鹰要拿 M1911 升阶，它可以直接从零做。'
+    source: '据 GunsContent.cs:638-659、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199、MachineController.cs:599-636'
+  - type: 'use'
+    text: '弹匣槽收 5.56 标准匣与加长匣；原版红点与原版下挂激光都被拒——它同时不在导轨兼容名单、又在不受下挂的名单里，只保留枪口消音器与补偿器。'
+    source: '据 GunItems.cs:165-173、VanillaAttachmentCompat.cs:111、VanillaAttachmentCompat.cs:119-124、VanillaAttachmentCompat.cs:189-215、VanillaAttachmentCompat.cs:550-580'
+  - type: 'sell'
+    text: '建物品时设为可出售；代理人每 7 天余 2 固定来访，按 WEAPON 与 FIREARM 收购，预算 800 + 天数×20。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:529-554、Suppliers.cs:2704-2712'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第三档；订单报酬不低于市场价 70%，三档及以上按 85% 兜底。'
+    source: '据 OrderTierCompatPatch.cs:15-20、OrderTierCompatPatch.cs:22-42、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '治安部武器盲盒'
+    detail: '盲盒池子 12 把治安部枪、权重合计 102.9，这把权重 22，约 21%，是池内仅次于 M1911 的第二高权重；箱子由治安部剩余物资商在有枪证时每次到店固定带一个（据 CratesContent.cs:100-124、Suppliers.cs:200-212、CrateItems.cs:255-303）。'
+    probability: '单次权重 22/102.9，约 21%'
+  - source: '治安部剩余物资商'
+    detail: '持枪证 II 且不是无枪证状态时，对白结束后还有一半概率直接补一把枪，M1911 与 L85A1 二选一（据 SecSurplusPatch.cs:8-14、Suppliers.cs:200-212）。'
+    probability: '50%，二选一'
+related:
+  - 'gw_gun_m1911'
+  - 'gw_gun_deagle'
+  - 'gw_chip_security'
+  - 'gw_mag_556'
+  - 'gw_crate_sec'
+notes: '价格 320、占 7×3；MIDLINE 系数 1.15，源码基础值威力 60、风格 52、可靠性 48、后坐 36、人机 58、精度 46、维修 45；违禁等级 2，治安部枪系不免受限。id 叫 famas，游戏内名称却是 L85A1，两者对不上时以本地化文本为准（据 GunsContent.cs:638-659、GunItems.cs:121-157、Localization/zh.csv:44）。'
+---

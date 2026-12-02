@@ -1,0 +1,33 @@
+---
+item_id: 'gw_gun_m16a1'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片上机直造，不需要旧枪：单件工作量 110，材料是金属锭 2 与治安部武器零件 1，是这条 5.56 线的起点。'
+    source: '据 GunsContent.cs:471-482、MachineRecipes.cs:39-46'
+  - type: 'use'
+    text: '弹匣收 5.56 标准与加长两档；原版枪口件有锚点可以挂，但导轨与下挂都不在支持名单（RailGuns / NoUnderrail），原版导轨件和下挂件会被直接拒绝。'
+    source: '据 GunItems.cs:158-173、VanillaAttachmentCompat.cs:565-576、VanillaAttachmentCompat.cs:111、VanillaAttachmentCompat.cs:220-222'
+  - type: 'story'
+    text: '白烨戈第二章如果身上有这把枪，对话里会多一个交枪选项，交出后她付 2000 现金并把剧情推到下一阶段。'
+    source: '据 Suppliers.cs:994-1011、BirchStory2.cs:195-203'
+  - type: 'order'
+    text: '枪械订单按档判定时被算进第三档；报酬有市场价 70% 的下限，三档及以上提到 85%。'
+    source: '据 OrderTierCompatPatch.cs:14-32、GunOrderValueFloorPatch.cs:7-35'
+sources:
+  - source: '治安部盲盒'
+    detail: '从 12 把治安部枪里按权重抽，M16A1 权重 25（池内合计 102.9），和 M1911 并列头名；盒子由治安部剩余物资商在持证店里补货（据 CratesContent.cs:110-125、Suppliers.cs:200-212）。'
+    probability: '单次权重 25/102.9，约 24.3%'
+  - source: '上层军火商'
+    detail: '30% 概率上一把枪，四把候选是 M1911、AK74、M16A1、蝎式 EVO3，因此这把枪只占其中四分之一（据 UpperGunSellerPatch.cs:5-13、Suppliers.cs:243-250）。'
+    probability: '到访时 30% × 1/4，约 7.5%'
+  - source: '白烨戈的货'
+    detail: '白烨戈到访时会从 AK105、M16A1、tac-9、UZI 四把里随机补 1 到 2 件，同时带配件与弹匣；她的到访本身要店里出现值钱酒并过 75% 判定（据 Suppliers.cs:1199-1204、Suppliers.cs:2690-2698）。'
+    probability: '到访时每件四选一'
+related:
+  - 'gw_gun_m16a4'
+  - 'gw_gun_ar15'
+  - 'gw_part_security'
+  - 'gw_mag_556'
+notes: '价格 420、占 8×3；MIDLINE 系数 1.15，源码基础值威力 62、风格 50、可靠性 55、后坐 40、人机 52、精度 48、维修 55（风格与后坐不缩放）；违禁等级 2（据 GunsContent.cs:461-482、GunItems.cs:152-157）。'
+---

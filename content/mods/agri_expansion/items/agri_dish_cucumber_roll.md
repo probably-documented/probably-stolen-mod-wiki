@@ -1,0 +1,32 @@
+---
+item_id: 'agri_dish_cucumber_roll'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)的投入栏放脆节瓜、黄金穗、阔叶菜、食用菇各 1 份,在「奢华菜品」分类里选中已学会的「脆瓜谷物卷」制作,即时出餐、不耗电;食用菇用游戏原有的菇类即可,配方只认「食用菇」这一类,投入栏缺的料可由所绑定农场的库存补上'
+    source: '据 AgriCookingRules.cs:34、AgriCookingProduction.cs:46-56,139-157、AgriCookingMachine.cs:140,156-157,357'
+  - type: 'method'
+    text: '冷餐单上的做法:黄金穗煮熟压松,用烫过的阔叶菜包住谷物、熟菇和脆瓜条;接缝朝下,切口擦净再装盘——抄自上城区餐厅,四种配料归在「奢华菜品」栏'
+    source: '据 AgriCookingRules.cs:34、AgriCookingMachine.cs:140,156-157'
+  - type: 'eat'
+    text: '可直接食用;热量按投入食材累计,成品继承原料里最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44,112-124、AgriCookingProduction.cs:197'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区,开门营业后逐步售出;也能凑齐阵营订单整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架'
+    source: '据 AgriDelivery.cs:107,214-218'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会「脆瓜谷物卷」食谱;4 种配料各 1 份,成品无固定售价,由食材标准价值合计×1.2 加 100 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '小偷兜售食谱'
+    detail: '烹饪工艺解锁后,小偷被创建时按其对话结束有 30% 概率上架一张尚未学会的非初始食谱,这张在候选里随机抽出;脆瓜谷物卷的食谱不是初始三张之一(据 AgriCookingThiefStockPatch.cs:10-13,31-39、AgriCookingAccess.cs:110-120)'
+    probability: '30% 上架一张,再在未学会的非初始食谱中随机'
+related:
+  - 'agri_recipe_cucumber_roll'
+  - 'crisp_gourd'
+  - 'golden_ear'
+  - 'broadleaf'
+  - 'agri_cooking_machine'
+  - 'agri_dish_cucumber_fish'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格且不堆叠,成品带 AGRI_COOKED_DISH 标签,不能再当料理原料下锅。四份标准料时双份概率为 0%,混合大小后按小 −25、大 +25、巨大 +50 个百分点累计,限制在 0—100%;穿厨师制服另有 15% 乘制服加成的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180、AgriCookingItems.cs:43,77)。'
+---

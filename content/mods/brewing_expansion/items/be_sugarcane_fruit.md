@@ -1,0 +1,30 @@
+---
+item_id: 'be_sugarcane_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每根 100 卡路里, 在凡间档九种果实里只低于水稻的 180 与小麦的 160'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:47-48,236-256'
+  - type: 'craft'
+    text: '酿酒原料: 两根甘蔗放进空酒瓶, 加酵母和 750 毫升水发酵出朗姆酒(基础价 115); 与柠檬、小麦、茉莉、荔枝、黄葡萄、杨梅各有一款双果配方, 配表外果实按凡间兜底成杂酿'
+    source: '据 BarrelWine.cs:231-232,263-266,279-282,303-306,327-330,339-342,351-354,410-419'
+  - type: 'process'
+    text: '压原浆: 四根甘蔗一起放进原浆浓缩器的普通果实区, 出一份甘蔗原浆; 一份 4 次用量, 送进酿造桶可批量酿酒'
+    source: '据 PulpConcentrator.cs:281-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 与另外八种凡间果实同价, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:41-49,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗甘蔗种子过夜产 1 根甘蔗; 品质分按持有证书抽, 无证书为 −1／1／2 分各 30%／50%／20%, 顶级证书固定 2 分（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '甘蔗是第 1 档作物, 单轮基础产量 4、每轮耗水 120; 收获时按植株健康把份额拆成正常果与迷你甘蔗, 健康 ≥96 时每颗另有概率换成巨大甘蔗（据 BrewingHydroponics.cs:53,64-70,316-333）'
+related:
+  - 'be_sugarcane_seed'
+  - 'be_sugarcane_fruit_huge'
+  - 'be_sugarcane_fruit_small'
+  - 'be_sugarcane_wine'
+  - 'be_suantian_banzhan_wine'
+  - 'be_maigan_niang_wine'
+notes: '价格 30, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:48,92,94)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_mushroom_fish_rice'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)里投入食用菇、黄金穗、任意「鱼」各 1 份,选中已学会的「菌菇鱼饭」制作,即时出餐、不耗电;投料规格按小/标准/大/巨大计 0.5/1/2/3 的品质系数,成品品质取三者均值'
+    source: '据 AgriCookingRules.cs:29、AgriCookingProduction.cs:16-71,129-199、AgriCookingMachine.cs:348-357'
+  - type: 'method'
+    text: '便签上的做法:菇和谷物一起焖,鱼肉铺在上面;装盒时轻些,别把鱼全压碎了——三种配料,归在「精致菜品」栏'
+    source: '据 AgriCookingRules.cs:29、AgriCookingMachine.cs:137-169'
+  - type: 'eat'
+    text: '可直接食用,热量按投入食材累计;成品会继承原料中最新鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端,开门营业后逐步售出;也可把整张阵营订单一次交付,订单按总价值 1.5 倍结算并给 1—3 点下单阵营声望,未卖出的成品仍会变质'
+    source: '据 AgriDelivery.cs:107、AgriCommerceRules.cs:18-28'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会「菌菇鱼饭」食谱;3 种配料各 1 份,成品无固定售价,由食材标准价值×1.2 加 60 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '不是解锁赠送的三张起始食谱之一,只能从小偷处买到:普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_mushroom_fish_rice'
+  - 'golden_ear'
+  - 'agri_cooking_machine'
+  - 'agri_dish_cucumber_fish_rice'
+  - 'agri_dish_mushroom_meat'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格,不能堆叠。食用菇与鱼都是游戏本体食材,本 mod 数据里没有独立词条,故 related 不列。三份标准料时双份概率为 0%,换大或巨大规格才加分;厨师制服另有 15%—30% 的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180)。'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'be_yellow_grape_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗黄葡萄塞进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是白兰地酒; 配方只认两颗同种黄葡萄, 换成任意别的果实都会走进另一款配方'
+    source: '据 BarrelWine.cs:30,213-230;Localization/zh.csv:653'
+  - type: 'process'
+    text: '成酒放进流年酒柜按夜陈化: 每个有效夜晚基础加 1 天、价值 +3, 并带上冰镇; 装模块后按 1 加 整数部分(质量÷125) 结算天数, 基础耗电每晚 24 kJ 按整台计'
+    source: '据 LiunianWineAge.cs:22-43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 115, 是 74 款配方酒里最低的一档; 卖给非泥泥的客人按基础价值累计证书信用, 攒够 1500 发初级、再 3000 中级、7000 高级、15000 顶级'
+    source: '据 BarrelWine.cs:24-32;NiniCertificates.cs:11,16-24,63-107;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '品质分看果实与辅料: 两颗 2 分果得 4 分, 用两颗果再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%)'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:10,118-145;BarrelWine.cs:448-454'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '黄葡萄单酿只有这一条; 黄葡萄配黄瓜、水稻、甘蔗各出碧珀流光、稻珀双甘、蜜金晚照, 配小麦出爵士, 配青提出紫露金风, 都不是这一瓶（据 BarrelWine.cs:157-160,267-278,315-318,339-342）'
+  - source: '酿造桶批量'
+    detail: '黄葡萄先压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:444-448,485-490;FruitPulp.cs:9）'
+related:
+  - 'be_yellow_grape_fruit'
+  - 'be_yellow_grape_seed'
+  - 'be_zilu_jinfeng_wine'
+  - 'be_mijin_wanzhao_wine'
+  - 'be_daopo_shuanggan_wine'
+  - 'be_bipo_liuguang_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方收在《酿酒手册》凡间单酿一章, 是该章 9 条里的第 7 条; 陈化每晚 +3。(据 BarrelWine.cs:30,442,450-451;BrewingManualRecipes.cs:183-194;LiunianWineAge.cs:33,43)'
+---

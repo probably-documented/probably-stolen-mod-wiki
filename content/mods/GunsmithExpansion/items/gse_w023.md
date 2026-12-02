@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w023'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一级管制手枪。I 级武器许可证摆进展示柜后,下层区公民按 50% 的基础概率来买;210 信用点的低价适合走量'
+    source: '据 gse_manual_zh.json 第 2 章 p005、GunsmithSign.cs:15'
+  - type: 'process'
+    text: '.22 口径用本体的 .22 手枪弹,复装机放 .22 复装模具可自己复装'
+    source: '据 Reloader.cs:77-80、Ammo.cs:37-89'
+  - type: 'process'
+    text: '开导轨、枪管与弹匣三个标准槽,共 7 件配件;弹匣槽只认 .22 手枪弹匣,它给 18% 火力加成,是少数能把 .22 手枪火力推上去的配件'
+    source: '据 Fittings.cs:683-686、Catalog.cs:156'
+  - type: 'sell'
+    text: '火力只有 17,但 .22 手枪弹匣的 18% 加成刚好能凑出一档改枪单要求的 8 点火力提升;也可以给收藏家的「比赛用枪」主题交枪,该主题要求成色极好且风格达标'
+    source: '据 Catalog.cs:28、ModOrders.cs:105-148、Collection.cs:27'
+sources:
+  - source: '林肯军火行'
+    detail: '一级常规货,到店从好感 Lv.0 起每天备货 1 把,电话要 Lv.1 起才开放;价格按价值的 100% 至 145%(据 LincolnGoods.cs:130-171、432-443;gse_manual_zh.json 第 6 章 p025-p026)'
+  - source: '卖枪的人'
+    detail: '枪械霓虹灯牌招来的卖枪顾客只带一档枪,下层区公民与雇佣兵按 100:90 出现(据 GunSellers.cs:33-44;gse_manual_zh.json 第 2 章 p006)'
+    probability: '卖枪来客 40%'
+  - source: '退休枪匠的枪械箱'
+    detail: '选手枪类别,箱内枪的等级等于店里最高的武器许可证;成色为较差 10%、一般 50%、良好 35%、极佳 5%(据 gse_manual_zh.json 第 6 章 p022)'
+  - source: '测绘与 3D 打印'
+    detail: '一级枪可用一级空白芯片测绘(要放大镜),打印用 3 份 3D 打印耗材、不要模组(据 Production.cs:84-91、271-297;gse_manual_zh.json 第 5 章 p018-p019)'
+related:
+  - 'gse_w095'
+  - 'gse_w102'
+  - 'gse_w135'
+  - 'gse_w076'
+  - 'gse_a023'
+notes: '收藏家的比赛用枪主题只把它列为候选型号,真正成交还要成色极好、合法且风格超过门槛;它的风格 47 并不算高(据 Collection.cs:27、69-83、154-170)。'
+---

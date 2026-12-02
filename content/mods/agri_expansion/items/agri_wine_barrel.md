@@ -1,0 +1,30 @@
+---
+item_id: 'agri_wine_barrel'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'fill'
+    text: '把酒桶放进酿酒终端的输出格，按「灌入酒桶」把成品酒灌进去；容量 30 L，装满就不再收，剩余酒液留在终端里'
+    source: '据 AgriWineItems.cs:282;AgriWineTerminal.cs:1001-1020'
+  - type: 'age'
+    text: '桶里有酒时每过一夜陈化 +1 天，陈化值参与成酒计价；空桶不陈化，装水或其它液体也不会自己变酒'
+    source: '据 AgriWineItems.cs:351-362,365-370'
+  - type: 'bottle'
+    text: '把空酒瓶放进桶内的酒瓶格，按「批量封装」逐瓶灌 750 mL，能一次封多瓶；同种酒可以合批，混入不同酒液会串味、封装只能装同一种酒'
+    source: '据 AgriWineItems.cs:285-322,263-266;AgriWineTerminal.cs:1010-1019'
+  - type: 'drain'
+    text: '「排空酒桶」要连点两次才把酒液倒掉，第一次只弹确认提示'
+    source: '据 AgriWineItems.cs:323-339'
+sources:
+  - source: '3D 打印'
+    detail: '用酒桶打印芯片在 3D 打印机里制作：芯片之外还要金属锭×4、线材×2、金属螺帽×4；芯片在解锁批量酿酒后向酿酒师购买（据 AgriWineItems.cs:31-51,140-155;AgriWineAccess.cs:43,97-104）'
+  - source: '售价与占格'
+    detail: '价格 120、占 3×3 格、属于家庭用品，可当液体容器，容量写着 30 L（据 AgriWineItems.cs:277-284）'
+related:
+  - 'agri_wine_chip_barrel'
+  - 'agri_brewing_terminal'
+  - 'agri_wine_bottle_fine'
+  - 'agri_wine_bottle_luxury'
+  - 'agri_wine_builtin_tank'
+notes: '容量上限 30 L（30000000 毫升单位），桶内酒瓶格是 9×5 格，只收空瓶或还没封装的酒瓶（据 AgriWineItems.cs:263-266,282,285）。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_101'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '锁芯是 LOCK_ID_ENG, 把蓝宝石拖到箱子上才能开; 锁着的时候箱子是密封容器, 里面 10×8 的货格打不开, 也拿不到东西'
+    source: '据 MsBoxes.cs:103-124,158-164; MsNativeKey.cs:10-37'
+  - type: 'use'
+    text: '开出来的货只放基础补给: 带 weapon, BATTERY 或 MILITARY 的一律排除, 成品药剂, 特殊箱, 材料与载具也不进这只箱子; 按货值加权反复抽取直到装不下, 1×1 小件再多补 80 次尝试'
+    source: '据 MsBoxes.cs:94-101,314-454'
+  - type: 'sell'
+    text: '相川留美点名收这只箱子(收购清单里有 101/102 与大型箱, 也认 STORAGE 标签), 预算 3000; 托勒密按 CONTRABAND 收; 1200 的估值两人都吃得住'
+    source: '据 MsTradePolicy.cs:160-169,194-209'
+  - type: 'limit'
+    text: '违禁等级 3; 装填 0 件时箱子保持密封, 下次开锁前再试一次, 不会交出一只空箱; 被销毁的箱子会被从柜台上清掉'
+    source: '据 MsContraband.cs:36; MsBoxes.cs:34-46,294-299; MsBrokenCrateStock.cs:52-60,62-121'
+sources:
+  - source: '小偷事件'
+    detail: '小偷的对话走完后有 25% 概率把一只箱子摆上前柜, 三只箱子(基础物资箱, 大型军备箱, 蛞蝓载具箱)等概率 (据 MsSupply.cs:137-155)'
+    probability: '每次小偷事件 25% × 1/3'
+  - source: '前柜寄售'
+    detail: '箱子以未拥有状态进前柜, 前柜没有空位时不会出现, 也不会丢到别处 (据 MsSupply.cs:105-135)'
+related:
+  - 'ms_item_102'
+  - 'ms_sv_large'
+  - 'ms_item_017'
+  - 'ms_item_019'
+  - 'ms_item_014'
+notes: '价格 1200, 占 5×3; 类型 STORAGE|CONTRABAND|MS, 违禁等级 3; 内容格 10×8, 锁为 LOCK_ID_ENG(蓝宝石), 描述里的蓝光插口就是它 (据 MsItemCatalog.cs:95; MsBoxes.cs:158-164; MsContraband.cs:36)。'
+---

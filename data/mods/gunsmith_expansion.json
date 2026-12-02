@@ -1,0 +1,2885 @@
+{
+  "id": "gunsmith_expansion",
+  "name": "Vanilla Overhaul - Gunsmith",
+  "version": "3.0.0",
+  "author": "mazz",
+  "prerequisites": [],
+  "description": "Underground gunsmithing for Probably Stolen.\n- 11 new guns, 2 non-lethal guns with a lethal conversion kit, 14 attachments drawn on the gun.\n- 3D printing for the new guns, a refurbishing bench, a gun locker, ammo cases and 4 crates.\n- Vex's Night Armory: her stock follows your gun permits or your Black Market Reputation. Contracts, an order book, events and a phone line.\n- A Clandestine Gunsmith start and 6 perks.\nIn English, French, German, Spanish, Japanese, Russian and Simplified Chinese.",
+  "itemCount": 94,
+  "items": [
+    {
+      "id": "gsx_pocket_pistol",
+      "aliases": [],
+      "name": "“蝰蛇”.22手枪",
+      "mod": "gunsmith_expansion",
+      "price": 120,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_pocket_pistol.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MAKESHIFT"
+      ],
+      "tags": [],
+      "description": "一把采用.22 SR弹药的上下双管袖珍手枪，用塑料3D打印而成。",
+      "flavor": "小到能藏在掌心。两根枪管，两次机会；之后就快跑吧。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:3",
+        "price": "declared:GunsmithExpansion/Guns.cs:142",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:4",
+        "flavor": "declared:Localization/zh.csv:5",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_pocket_pistol.png 48x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_slug_gun",
+      "aliases": [],
+      "name": "“喇叭管”霰弹枪",
+      "mod": "gunsmith_expansion",
+      "price": 210,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_slug_gun.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把采用12号口径弹药的截短双管霰弹枪，配有暗红色握把和护木。",
+      "flavor": "枪管截得比治安部能容忍的短得多。在下层区，有什么争执，抵近一枪就了结了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:6",
+        "price": "declared:GunsmithExpansion/Guns.cs:143",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:7",
+        "flavor": "declared:Localization/zh.csv:8",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_slug_gun.png 96x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_service_10",
+      "aliases": [],
+      "name": "“哨兵10”冲锋手枪",
+      "mod": "gunsmith_expansion",
+      "price": 240,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_service_10.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把采用10毫米弹药的冲锋手枪，由聚合物和钢材制成。",
+      "flavor": "比空间站还要古老的设计，经下层区枪匠之手焕然一新。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:9",
+        "price": "declared:GunsmithExpansion/Guns.cs:144",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:10",
+        "flavor": "declared:Localization/zh.csv:11",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_service_10.png 64x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_compact_smg",
+      "aliases": [],
+      "name": "“大黄蜂”冲锋枪",
+      "mod": "gunsmith_expansion",
+      "price": 250,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_compact_smg.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把采用.22 SR弹药的单兵自卫武器，用塑料3D打印而成，配有顶置弹匣和折叠枪托。",
+      "flavor": "打印机里一次成型，出来就是整把枪。稍微打磨打磨就能卖。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:12",
+        "price": "declared:GunsmithExpansion/Guns.cs:145",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:13",
+        "flavor": "declared:Localization/zh.csv:14",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_compact_smg.png 96x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_hand_cannon",
+      "aliases": [],
+      "name": "“打桩机”左轮手枪",
+      "mod": "gunsmith_expansion",
+      "price": 400,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_hand_cannon.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把采用.45 AFP弹药的长枪管左轮手枪，木质握把。威力巨大，后坐力凶猛。",
+      "flavor": "六发子弹。大多数顾客买它就是为了听个响。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:15",
+        "price": "declared:GunsmithExpansion/Guns.cs:146",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:16",
+        "flavor": "declared:Localization/zh.csv:17",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_hand_cannon.png 112x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_carbine",
+      "aliases": [],
+      "name": "“远瞻”卡宾枪",
+      "mod": "gunsmith_expansion",
+      "price": 520,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_carbine.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把采用10毫米弹药的无托卡宾枪，带有安装瞄具的导轨，弹匣位于握把后方。",
+      "flavor": "紧凑的枪身里藏着长枪管。维克丝挂上货架的枪里，数它最精准。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:18",
+        "price": "declared:GunsmithExpansion/Guns.cs:147",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:19",
+        "flavor": "declared:Localization/zh.csv:20",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_carbine.png 112x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_malorian",
+      "aliases": [],
+      "name": "Malorian Arms 3516",
+      "mod": "gunsmith_expansion",
+      "price": 1600,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_malorian.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把定制的10毫米大威力手枪：镀铬套筒、黑色框架、镂空红色握把。枪管下方的安装位已由内置组件占用。",
+      "flavor": "独一无二。它曾属于一位痛恨大公司的摇滚小子；据说它比他的歌还要猛。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:24",
+        "price": "declared:GunsmithExpansion/Guns.cs:148",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:25",
+        "flavor": "declared:Localization/zh.csv:26",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_malorian.png 96x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_gilded_pistol",
+      "aliases": [],
+      "name": "“极光”左轮手枪",
+      "mod": "gunsmith_expansion",
+      "price": 900,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_gilded_pistol.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把采用10毫米弹药的镀金左轮手枪，木质握把。",
+      "flavor": "任何芯片都打印不出来的收藏品。只在密封箱里出现过，没人知道箱子是谁装的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:21",
+        "price": "declared:GunsmithExpansion/Guns.cs:149",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:22",
+        "flavor": "declared:Localization/zh.csv:23",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_gilded_pistol.png 80x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_snub_revolver",
+      "aliases": [],
+      "name": "“斗牛犬”短管左轮",
+      "mod": "gunsmith_expansion",
+      "price": 360,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_snub_revolver.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把10毫米短管左轮手枪，配有暗红色木质短握把。",
+      "flavor": "能塞进外套口袋，扫一眼根本看不出来。这枪不用瞄，贴近了开火就行。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:304",
+        "price": "declared:GunsmithExpansion/Guns.cs:150",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:305",
+        "flavor": "declared:Localization/zh.csv:306",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_snub_revolver.png 64x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_fries",
+      "aliases": [],
+      "name": "“炸鸡”ZHA-J1智能手枪",
+      "mod": "gunsmith_expansion",
+      "price": 280,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_fries.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把10毫米智能手枪。侧面的青绿色小屏幕上，它的AI正板着脸。",
+      "flavor": "型号ZHA-J1，熟人叫它“炸鸡”：它能把你的敌人炸了，心情不好时连你一起炸。它心情从来没好过。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:317",
+        "price": "declared:GunsmithExpansion/Guns.cs:151",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:318",
+        "flavor": "declared:Localization/zh.csv:319",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_fries.png 64x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_five_seven",
+      "aliases": [],
+      "name": "“五七”手枪",
+      "mod": "gunsmith_expansion",
+      "price": 260,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_five_seven.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把采用.22高速弹药的聚合物手枪，配20发弹匣。",
+      "flavor": "凡塔军械本来是给上层区保镖造的。子弹虽小，却能打穿防弹衣，所以在下层区也很好卖。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:307",
+        "price": "declared:GunsmithExpansion/Guns.cs:152",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:308",
+        "flavor": "declared:Localization/zh.csv:309",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_five_seven.png 80x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_ll_pistol",
+      "aliases": [],
+      "name": "“守卫”10非致命手枪",
+      "mod": "gunsmith_expansion",
+      "price": 100,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_ll_pistol.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把橙色框架的10毫米非致命手枪，专为橡胶弹设计。",
+      "flavor": "能把人制住又不要命，治安部允许谁都能卖。不过到了枪匠手里，照样能给它把牙装回去。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:280",
+        "price": "declared:GunsmithExpansion/Guns.cs:156",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:281",
+        "flavor": "declared:Localization/zh.csv:282",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_ll_pistol.png 64x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_riot_gun",
+      "aliases": [],
+      "name": "“破暴”防暴枪",
+      "mod": "gunsmith_expansion",
+      "price": 160,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_riot_gun.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "一把12号口径非致命短双管防暴枪，握把与护木为橙色。",
+      "flavor": "巡逻队在下层区拿它驱散人群。可它的枪管，装得下狠得多的弹药。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:283",
+        "price": "declared:GunsmithExpansion/Guns.cs:157",
+        "icon": "declared:GunsmithExpansion/Guns.cs:212",
+        "description": "declared:Localization/zh.csv:284",
+        "flavor": "declared:Localization/zh.csv:285",
+        "categories": "declared:GunsmithExpansion/Guns.cs:221-223",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_riot_gun.png 96x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_holo_sight",
+      "aliases": [],
+      "name": "全息瞄准镜",
+      "mod": "gunsmith_expansion",
+      "price": 90,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款投射青色准星的全息瞄准镜，便于快速瞄准目标。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:31",
+        "price": "declared:GunsmithExpansion/GunMods.cs:58",
+        "description": "declared:Localization/zh.csv:32",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1016 (sprite gsx_holo_sight 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_scope_2x",
+      "aliases": [],
+      "name": "2倍瞄准镜",
+      "mod": "gunsmith_expansion",
+      "price": 140,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款装在导轨上的2倍放大瞄准镜。非常精准，但较为笨重。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:33",
+        "price": "declared:GunsmithExpansion/GunMods.cs:59",
+        "description": "declared:Localization/zh.csv:34",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1826 (sprite gsx_scope_2x 32x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_muzzle_brake",
+      "aliases": [],
+      "name": "枪口制退器",
+      "mod": "gunsmith_expansion",
+      "price": 70,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一种枪口装置，通过排出火药燃气来减轻后坐力。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:35",
+        "price": "declared:GunsmithExpansion/GunMods.cs:60",
+        "description": "declared:Localization/zh.csv:36",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1454 (sprite gsx_muzzle_brake 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_heavy_suppressor",
+      "aliases": [],
+      "name": "重型消音器",
+      "mod": "gunsmith_expansion",
+      "price": 160,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款又长又重的多口径消音器，可降低枪声并稳定枪口。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:37",
+        "price": "declared:GunsmithExpansion/GunMods.cs:61",
+        "description": "declared:Localization/zh.csv:38",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:954 (sprite gsx_heavy_suppressor 64x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_angled_grip",
+      "aliases": [],
+      "name": "斜握把",
+      "mod": "gunsmith_expansion",
+      "price": 60,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款适用于长枪的倾斜前握把，可提升操控性。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:39",
+        "price": "declared:GunsmithExpansion/GunMods.cs:62",
+        "description": "declared:Localization/zh.csv:40",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:224 (sprite gsx_angled_grip 16x32 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_tactical_light",
+      "aliases": [],
+      "name": "战术灯",
+      "mod": "gunsmith_expansion",
+      "price": 75,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_tactical_light.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款下挂式战术灯，可照亮目标，便于在黑暗中瞄准。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:41",
+        "price": "declared:GunsmithExpansion/GunMods.cs:63",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:42",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_tactical_light.png 16x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_mag_10_ext",
+      "aliases": [],
+      "name": "聚合物加长10毫米弹匣",
+      "mod": "gunsmith_expansion",
+      "price": 85,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款聚合物加长10毫米弹匣，适用于使用可拆卸弹匣的10毫米枪械。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:43",
+        "price": "declared:GunsmithExpansion/GunMods.cs:64",
+        "description": "declared:Localization/zh.csv:44",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1056 (sprite gsx_mag_10_ext 16x48 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_folding_stock",
+      "aliases": [],
+      "name": "折叠枪托",
+      "mod": "gunsmith_expansion",
+      "price": 95,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款钢制折叠枪托，适用于“和平使者”冲锋枪和“壁垒”霰弹枪，可改善后坐力控制。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:45",
+        "price": "declared:GunsmithExpansion/GunMods.cs:65",
+        "description": "declared:Localization/zh.csv:46",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:799 (sprite gsx_folding_stock 16x32 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_polished_slide",
+      "aliases": [],
+      "name": "抛光套筒",
+      "mod": "gunsmith_expansion",
+      "price": 80,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_polished_slide.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "为套筒做的镜面抛光。纯装饰。仅限手枪和“大黄蜂”。不能与金色镶嵌同时安装。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:47",
+        "price": "declared:GunsmithExpansion/GunMods.cs:66",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:48",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_polished_slide.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_match_trigger",
+      "aliases": [],
+      "name": "竞赛扳机",
+      "mod": "gunsmith_expansion",
+      "price": 110,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_match_trigger.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "一款精调到克的扳机，扣压更轻，射击更准。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:49",
+        "price": "declared:GunsmithExpansion/GunMods.cs:67",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:50",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_match_trigger.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_gold_inlay",
+      "aliases": [],
+      "name": "金色镶嵌",
+      "mod": "gunsmith_expansion",
+      "price": 250,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_gold_inlay.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "镶嵌在金属上的金丝。非常抢眼。不能与抛光套筒同时安装。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:51",
+        "price": "declared:GunsmithExpansion/GunMods.cs:68",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:52",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_gold_inlay.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_reinforced_frame",
+      "aliases": [],
+      "name": "强化框架",
+      "mod": "gunsmith_expansion",
+      "price": 120,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_reinforced_frame.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "装在框架内的钢制加强件，可降低卡壳的风险。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:53",
+        "price": "declared:GunsmithExpansion/GunMods.cs:69",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:54",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_reinforced_frame.png 16x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_overpressure_kit",
+      "aliases": [],
+      "name": "超压套件",
+      "mod": "gunsmith_expansion",
+      "price": 150,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_overpressure_kit.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "重新调校的弹簧和弹膛，可使用高压弹药。威力更大，但会加速枪械磨损。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:55",
+        "price": "declared:GunsmithExpansion/GunMods.cs:70",
+        "icon": "declared:GunsmithExpansion/GunMods.cs:82",
+        "description": "declared:Localization/zh.csv:56",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GunModHelper.InitGunMod -> GUN_MOD)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_overpressure_kit.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_bayonet",
+      "aliases": [],
+      "name": "刺刀",
+      "mod": "gunsmith_expansion",
+      "price": 110,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "GUN_MOD",
+        "WEAPON",
+        "MELEE_WEAPON"
+      ],
+      "tags": [],
+      "description": "装在长枪枪口下方的钢制刀刃。提升风格，但会让枪口变沉。也可以当作近战武器出售。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:57",
+        "price": "declared:GunsmithExpansion/GunMods.cs:73",
+        "description": "declared:Localization/zh.csv:58",
+        "categories": "declared:GunsmithExpansion/GunMods.cs:110 (GUN_MOD) + GunsmithExpansion/GunMods.cs:123-124 (Melee)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:381 (sprite gsx_bayonet 64x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_ammo_22_reload",
+      "aliases": [],
+      "name": "复装.22子弹",
+      "mod": "gunsmith_expansion",
+      "price": 12,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "少量用回收弹壳手工复装的.22 SR子弹。更便宜，但效果差不了多少。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:76",
+        "price": "declared:GunsmithExpansion/Ammo.cs:21",
+        "flavor": "declared:Localization/zh.csv:77",
+        "categories": "declared:GunsmithExpansion/Ammo.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:184 (sprite gsx_ammo_22_reload 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_ammo_10_reload",
+      "aliases": [],
+      "name": "复装10毫米子弹",
+      "mod": "gunsmith_expansion",
+      "price": 20,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "少量在维克丝后屋里复装的10毫米子弹。每一发都有点小毛病。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:78",
+        "price": "declared:GunsmithExpansion/Ammo.cs:22",
+        "flavor": "declared:Localization/zh.csv:79",
+        "categories": "declared:GunsmithExpansion/Ammo.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:64 (sprite gsx_ammo_10_reload 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_ammo_10_steel",
+      "aliases": [],
+      "name": "10毫米钢芯弹",
+      "mod": "gunsmith_expansion",
+      "price": 34,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "少量硬化钢弹头的10毫米子弹。能穿甲，而且非常违法。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:80",
+        "price": "declared:GunsmithExpansion/Ammo.cs:23",
+        "flavor": "declared:Localization/zh.csv:81",
+        "categories": "declared:GunsmithExpansion/Ammo.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:84 (sprite gsx_ammo_10_steel 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_ammo_45",
+      "aliases": [],
+      "name": ".45 AFP弹药",
+      "mod": "gunsmith_expansion",
+      "price": 36,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "少量沉甸甸的黄铜子弹，供兰斯维尔左轮手枪之类使用。如今还卖这种弹的店不多了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:438",
+        "price": "declared:GunsmithExpansion/Ammo.cs:24",
+        "flavor": "declared:Localization/zh.csv:439",
+        "categories": "declared:GunsmithExpansion/Ammo.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:204 (sprite gsx_ammo_45 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_ammo_12",
+      "aliases": [],
+      "name": "12号口径弹药",
+      "mod": "gunsmith_expansion",
+      "price": 40,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "少量红色霰弹。“壁垒”霰弹枪终于有东西可打了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:440",
+        "price": "declared:GunsmithExpansion/Ammo.cs:25",
+        "flavor": "declared:Localization/zh.csv:441",
+        "categories": "declared:GunsmithExpansion/Ammo.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:124 (sprite gsx_ammo_12 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_crate_parts",
+      "aliases": [],
+      "name": "零件箱",
+      "mod": "gunsmith_expansion",
+      "price": 180,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "内有两个符合当前维克丝合同等级的枪械配件。如果该等级能获得稀有配件，则有15%的概率额外获得一个。",
+      "flavor": "“从卡车上掉下来的”备用零件。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:86",
+        "price": "declared:GunsmithExpansion/Crates.cs:119",
+        "description": "declared:Localization/zh.csv:87",
+        "flavor": "declared:Localization/zh.csv:88",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:695 (sprite gsx_crate_parts 64x48 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_crate_ammo",
+      "aliases": [],
+      "name": "弹药箱",
+      "mod": "gunsmith_expansion",
+      "price": 105,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "一个没有标签的铅封箱子，装有4到6发.22或10毫米弹药。",
+      "flavor": "摇一摇会哗啦作响。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:83",
+        "price": "declared:GunsmithExpansion/Crates.cs:120",
+        "description": "declared:Localization/zh.csv:84",
+        "flavor": "declared:Localization/zh.csv:85",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:590 (sprite gsx_crate_ammo 64x48 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_crate_weapon",
+      "aliases": [],
+      "name": "密封武器箱",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "一个密封武器箱，装有一把随机枪械，状态随机（3%为全新）。2%概率获得镀金的“极光”，25%概率附带一发弹药。",
+      "flavor": "维克丝从不亲手打开这种箱子。她说：“晦气。”",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:89",
+        "price": "declared:GunsmithExpansion/Crates.cs:121",
+        "description": "declared:Localization/zh.csv:90",
+        "flavor": "declared:Localization/zh.csv:91",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:747 (sprite gsx_crate_weapon 64x48 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_crate_collector",
+      "aliases": [],
+      "name": "收藏家箱子",
+      "mod": "gunsmith_expansion",
+      "price": 1200,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "收藏家箱子。内有一把全新的高端枪械和两个当前维克丝合同等级可获得的枪械配件。",
+      "flavor": "黑色天鹅绒，金色搭扣。附带一张没人会看的证书。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:92",
+        "price": "declared:GunsmithExpansion/Crates.cs:122",
+        "description": "declared:Localization/zh.csv:93",
+        "flavor": "declared:Localization/zh.csv:94",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:642 (sprite gsx_crate_collector 64x48 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_crucible",
+      "aliases": [],
+      "name": "Crucible",
+      "mod": "gunsmith_expansion",
+      "price": 1500,
+      "shape": [
+        10,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_crucible.png",
+      "categories": [
+        "WEAPON",
+        "MELEE_WEAPON"
+      ],
+      "tags": [],
+      "description": "一把能量剑：刻满符文的红色剑刃、圆章护手、T形剑尖。",
+      "flavor": "独一无二。它的上一任主人从不说话：他只会撕碎、扯烂，直到一切结束。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:27",
+        "price": "declared:GunsmithExpansion/Crucible.cs:25",
+        "icon": "declared:GunsmithExpansion/Crucible.cs:21",
+        "description": "declared:Localization/zh.csv:28",
+        "flavor": "declared:Localization/zh.csv:29",
+        "categories": "declared:GunsmithExpansion/Crucible.cs:26-27",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_crucible.png 160x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_slug_gun_frame",
+      "aliases": [],
+      "name": "“喇叭管”霰弹枪打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 100,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_slug_gun_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:6)",
+        "price": "declared:GunsmithExpansion/Printing.cs:41",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_slug_gun_frame.png 96x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_slug_gun",
+      "aliases": [],
+      "name": "3D打印机芯片（“喇叭管”霰弹枪框架）",
+      "mod": "gunsmith_expansion",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:6)",
+        "price": "declared:GunsmithExpansion/Printing.cs:41",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_service_10_frame",
+      "aliases": [],
+      "name": "“哨兵10”冲锋手枪打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 110,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_service_10_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:9)",
+        "price": "declared:GunsmithExpansion/Printing.cs:50",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_service_10_frame.png 64x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_service_10",
+      "aliases": [],
+      "name": "3D打印机芯片（“哨兵10”冲锋手枪框架）",
+      "mod": "gunsmith_expansion",
+      "price": 500,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:9)",
+        "price": "declared:GunsmithExpansion/Printing.cs:50",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_hand_cannon_frame",
+      "aliases": [],
+      "name": "“打桩机”左轮手枪打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 170,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_hand_cannon_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:15)",
+        "price": "declared:GunsmithExpansion/Printing.cs:59",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_hand_cannon_frame.png 112x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_hand_cannon",
+      "aliases": [],
+      "name": "3D打印机芯片（“打桩机”左轮手枪框架）",
+      "mod": "gunsmith_expansion",
+      "price": 750,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:15)",
+        "price": "declared:GunsmithExpansion/Printing.cs:59",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_carbine_frame",
+      "aliases": [],
+      "name": "“远瞻”卡宾枪打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 220,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_carbine_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:18)",
+        "price": "declared:GunsmithExpansion/Printing.cs:68",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_carbine_frame.png 112x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_carbine",
+      "aliases": [],
+      "name": "3D打印机芯片（“远瞻”卡宾枪框架）",
+      "mod": "gunsmith_expansion",
+      "price": 950,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:18)",
+        "price": "declared:GunsmithExpansion/Printing.cs:68",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_snub_revolver_frame",
+      "aliases": [],
+      "name": "“斗牛犬”短管左轮打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 150,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_snub_revolver_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:304)",
+        "price": "declared:GunsmithExpansion/Printing.cs:77",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_snub_revolver_frame.png 64x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_snub_revolver",
+      "aliases": [],
+      "name": "3D打印机芯片（“斗牛犬”短管左轮框架）",
+      "mod": "gunsmith_expansion",
+      "price": 650,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:304)",
+        "price": "declared:GunsmithExpansion/Printing.cs:77",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_five_seven_frame",
+      "aliases": [],
+      "name": "“五七”手枪打印框架",
+      "mod": "gunsmith_expansion",
+      "price": 115,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_five_seven_frame.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:192 (frame_name 模板 + Localization/zh.csv:307)",
+        "price": "declared:GunsmithExpansion/Printing.cs:86",
+        "icon": "declared:GunsmithExpansion/Printing.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_five_seven_frame.png 80x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_chip_five_seven",
+      "aliases": [],
+      "name": "3D打印机芯片（“五七”手枪框架）",
+      "mod": "gunsmith_expansion",
+      "price": 520,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:193 (chip_frame_name 模板 + Localization/zh.csv:307)",
+        "price": "declared:GunsmithExpansion/Printing.cs:86",
+        "icon": "declared:GunsmithExpansion/Printing.cs:210",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_chip_pocket_pistol",
+      "aliases": [],
+      "name": "“蝰蛇”.22手枪",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:3 (chip_gun_name 缺省, 回退枪名)",
+        "price": "declared:GunsmithExpansion/Printing.cs:138",
+        "icon": "declared:GunsmithExpansion/Printing.cs:236",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_chip_compact_smg",
+      "aliases": [],
+      "name": "“大黄蜂”冲锋枪",
+      "mod": "gunsmith_expansion",
+      "price": 600,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:12 (chip_gun_name 缺省, 回退枪名)",
+        "price": "declared:GunsmithExpansion/Printing.cs:146",
+        "icon": "declared:GunsmithExpansion/Printing.cs:236",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_chip_ll_pistol",
+      "aliases": [],
+      "name": "“守卫”10非致命手枪",
+      "mod": "gunsmith_expansion",
+      "price": 250,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:280 (chip_gun_name 缺省, 回退枪名)",
+        "price": "declared:GunsmithExpansion/Printing.cs:154",
+        "icon": "declared:GunsmithExpansion/Printing.cs:236",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_chip_printed_part",
+      "aliases": [],
+      "name": "塑料枪械零件",
+      "mod": "gunsmith_expansion",
+      "price": 210,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:490 (chip_gun_name 缺省, 回退枪名)",
+        "price": "declared:GunsmithExpansion/Printing.cs:162",
+        "icon": "declared:GunsmithExpansion/Printing.cs:236",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_press_22",
+      "aliases": [],
+      "name": "3D打印机芯片（.22复装机）",
+      "mod": "gunsmith_expansion",
+      "price": 260,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "让打印机复装.22弹壳：1块废金属可做出3发复装.22子弹。无需模组。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:207",
+        "price": "declared:GunsmithExpansion/Workshop.cs:810",
+        "description": "declared:Localization/zh.csv:208",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1710 (sprite gsx_press_chip 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_press_10",
+      "aliases": [],
+      "name": "3D打印机芯片（10毫米复装机）",
+      "mod": "gunsmith_expansion",
+      "price": 380,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "让打印机复装10毫米弹壳：2块废金属可做出4发复装10毫米子弹。需要金属打印模组。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:209",
+        "price": "declared:GunsmithExpansion/Workshop.cs:811",
+        "description": "declared:Localization/zh.csv:210",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1710 (sprite gsx_press_chip 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_press_45",
+      "aliases": [],
+      "name": "3D打印机芯片（.45 AFP复装机）",
+      "mod": "gunsmith_expansion",
+      "price": 400,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "让打印机复装.45 AFP弹壳：4块废金属可做出3发.45 AFP子弹。需要金属打印模组。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:442",
+        "price": "declared:GunsmithExpansion/Workshop.cs:812",
+        "description": "declared:Localization/zh.csv:443",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1710 (sprite gsx_press_chip 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_press_12",
+      "aliases": [],
+      "name": "3D打印机芯片（12号霰弹压制机）",
+      "mod": "gunsmith_expansion",
+      "price": 400,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "让打印机制作12号口径霰弹：1卷3D打印耗材和2块废金属可做出2发12号口径霰弹。需要金属打印模组。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:444",
+        "price": "declared:GunsmithExpansion/Workshop.cs:813",
+        "description": "declared:Localization/zh.csv:445",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1710 (sprite gsx_press_chip 16x16 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_modchip_match_trigger",
+      "aliases": [],
+      "name": "3D打印机芯片（竞赛扳机）",
+      "mod": "gunsmith_expansion",
+      "price": 250,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:49)",
+        "price": "declared:GunsmithExpansion/Production.cs:50",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_angled_grip",
+      "aliases": [],
+      "name": "3D打印机芯片（斜握把）",
+      "mod": "gunsmith_expansion",
+      "price": 220,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:39)",
+        "price": "declared:GunsmithExpansion/Production.cs:58",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_muzzle_brake",
+      "aliases": [],
+      "name": "3D打印机芯片（枪口制退器）",
+      "mod": "gunsmith_expansion",
+      "price": 260,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:35)",
+        "price": "declared:GunsmithExpansion/Production.cs:66",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_folding_stock",
+      "aliases": [],
+      "name": "3D打印机芯片（折叠枪托）",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:45)",
+        "price": "declared:GunsmithExpansion/Production.cs:74",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_mag_10_ext",
+      "aliases": [],
+      "name": "3D打印机芯片（聚合物加长10毫米弹匣）",
+      "mod": "gunsmith_expansion",
+      "price": 350,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip2.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:43)",
+        "price": "declared:GunsmithExpansion/Production.cs:83",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_reinforced_frame",
+      "aliases": [],
+      "name": "3D打印机芯片（强化框架）",
+      "mod": "gunsmith_expansion",
+      "price": 350,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:53)",
+        "price": "declared:GunsmithExpansion/Production.cs:95",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_modchip_heavy_suppressor",
+      "aliases": [],
+      "name": "3D打印机芯片（重型消音器）",
+      "mod": "gunsmith_expansion",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/printer_chip4.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:212 (attachment_chip_name 模板 + Localization/zh.csv:37)",
+        "price": "declared:GunsmithExpansion/Production.cs:104",
+        "icon": "declared:GunsmithExpansion/Production.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_module_cnc_series",
+      "aliases": [],
+      "name": "批量数控模组",
+      "mod": "gunsmith_expansion",
+      "price": 600,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": null,
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "一种打印机模组，每次打印枪械框架时多产出一个框架，材料不变。对用塑料整体打印的枪械（“蝰蛇”、“大黄蜂”、“解放者”）无效。速度慢，耗电大。可叠加。输出槽放不下的会放进你的店里。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:215",
+        "price": "declared:GunsmithExpansion/Production.cs:230",
+        "description": "declared:Localization/zh.csv:216",
+        "categories": "declared:GunsmithExpansion/Production.cs:271 (ModuleHelper.InitModuleItem)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1386 (sprite gsx_module_cnc_series 16x64 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_module_nozzle",
+      "aliases": [],
+      "name": "精密喷嘴",
+      "mod": "gunsmith_expansion",
+      "price": 350,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/module_black_4.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "一种打印机模组，可提升用塑料整体打印的枪械（“守卫”10、“蝰蛇”、“大黄蜂”、“解放者”）：属性+20%，装两个则+40%。打印速度稍慢。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:217",
+        "price": "declared:GunsmithExpansion/Production.cs:231",
+        "icon": "declared:GunsmithExpansion/Production.cs:301",
+        "description": "declared:Localization/zh.csv:218",
+        "categories": "declared:GunsmithExpansion/Production.cs:271 (ModuleHelper.InitModuleItem)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_module_ammo_batch",
+      "aliases": [],
+      "name": "批量复装模组",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": null,
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "一种打印机模组，每次用复装机打印时额外产出1盒子弹，消耗的材料不变。打印速度较慢，耗电量大。可叠加。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:298",
+        "price": "declared:GunsmithExpansion/Production.cs:232",
+        "description": "declared:Localization/zh.csv:299",
+        "categories": "declared:GunsmithExpansion/Production.cs:271 (ModuleHelper.InitModuleItem)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1318 (sprite gsx_module_ammo_batch 16x64 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_refurb_bench",
+      "aliases": [],
+      "name": "翻新工作台",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_refurb_bench.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚把你的一把枪的状态提升一级，不会失败。消耗金属锭（一个金属锭算2个枪械零件，极高纯度算{1}个，完美纯度算{2}个），也可用枪械零件。枪越值钱，消耗越多。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:262",
+        "price": "declared:GunsmithExpansion/Bench.cs:225",
+        "icon": "declared:GunsmithExpansion/Bench.cs:212",
+        "description": "declared:Localization/zh.csv:264",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_refurb_bench.png 48x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_caliber_kit_10",
+      "aliases": [],
+      "name": "10毫米口径改装套件",
+      "mod": "gunsmith_expansion",
+      "price": 75,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_caliber_kit_10.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "在翻新工作台上一夜把.22口径枪改成10毫米：火力+10，后坐力控制-15（最多{3}），塑料打印枪可靠性-10。",
+      "flavor": "维克丝发誓，凡是打.22的都能装。大部分吧。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:450",
+        "price": "declared:GunsmithExpansion/Caliber.cs:41",
+        "icon": "declared:GunsmithExpansion/Caliber.cs:36",
+        "description": "declared:Localization/zh.csv:451 (args 10/15/10)",
+        "flavor": "declared:Localization/zh.csv:452",
+        "categories": "declared:GunsmithExpansion/Caliber.cs:42",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_caliber_kit_10.png 16x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_commission_slip",
+      "aliases": [],
+      "name": "枪械订购凭单",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/slip.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "定制枪械的订单：写着顾客的要求和取货日期。双击查看。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:471",
+        "price": "declared:GunsmithExpansion/Commission.cs:375",
+        "icon": "declared:GunsmithExpansion/Commission.cs:371",
+        "description": "declared:Localization/zh.csv:472",
+        "categories": "declared:GunsmithExpansion/Commission.cs:374",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_printed_part",
+      "aliases": [],
+      "name": "塑料枪械零件",
+      "mod": "gunsmith_expansion",
+      "price": 12,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": null,
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "一个塑料枪械零件。可修理塑料打印枪，最多修到“良好”。",
+      "flavor": "反正枪也是打印出来的，够用了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:490",
+        "price": "declared:GunsmithExpansion/PrintedParts.cs:24",
+        "description": "declared:Localization/zh.csv:491",
+        "flavor": "declared:Localization/zh.csv:492",
+        "categories": "declared:GunsmithExpansion/PrintedParts.cs:25",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:1730 (sprite gsx_printed_part 48x32 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_chip_pouch",
+      "aliases": [],
+      "name": "芯片收纳袋",
+      "mod": "gunsmith_expansion",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": null,
+      "categories": [],
+      "tags": [],
+      "description": "最多可装16枚3D打印机芯片。放进芯片槽后选择配方，或收起来：补给套件会找到里面的芯片。",
+      "flavor": "所有图纸，一袋装下。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:493",
+        "price": "declared:GunsmithExpansion/ChipPouch.cs:139",
+        "description": "declared:Localization/zh.csv:494 (args 16)",
+        "flavor": "declared:Localization/zh.csv:495",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Recipes/sprites.txt:549 (sprite gsx_chip_pouch 32x32 / 16, SpriteRecipes 运行时重建)"
+      }
+    },
+    {
+      "id": "gsx_material_bin",
+      "aliases": [],
+      "name": "材料箱",
+      "mod": "gunsmith_expansion",
+      "price": 30,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/toolbox_old.png",
+      "categories": [],
+      "tags": [],
+      "description": "只能装3D打印材料：废金属、耗材、金属锭、枪械零件。",
+      "flavor": "打印机吃的东西，全放在一处。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:502",
+        "price": "declared:GunsmithExpansion/MaterialBin.cs:51",
+        "icon": "declared:GunsmithExpansion/MaterialBin.cs:46",
+        "description": "declared:Localization/zh.csv:503",
+        "flavor": "declared:Localization/zh.csv:504",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_autoloader_kit",
+      "aliases": [],
+      "name": "补给套件",
+      "mod": "gunsmith_expansion",
+      "price": 300,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_autoloader_kit.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "对3D打印机使用：打印机会从店铺取出芯片所需的材料，“配方”栏会列出店铺里的芯片。",
+      "flavor": "总算有人把最无聊的活儿自动化了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:505",
+        "price": "declared:GunsmithExpansion/Autoloader.cs:70",
+        "icon": "declared:GunsmithExpansion/Autoloader.cs:66",
+        "description": "declared:Localization/zh.csv:506",
+        "flavor": "declared:Localization/zh.csv:507",
+        "categories": "declared:GunsmithExpansion/Autoloader.cs:71",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_autoloader_kit.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_ammo_case",
+      "aliases": [],
+      "name": "弹药盒",
+      "mod": "gunsmith_expansion",
+      "price": 20,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_ammo_case.png",
+      "categories": [],
+      "tags": [],
+      "description": "一个钢制弹药盒，最多装10发子弹。收弹药的顾客要是全都要，就连盒带弹一起卖给他。",
+      "flavor": "再也不用在柜台上一发一发地数子弹了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:101",
+        "price": "declared:GunsmithExpansion/AmmoCase.cs:39",
+        "icon": "declared:GunsmithExpansion/AmmoCase.cs:162",
+        "description": "declared:Localization/zh.csv:102 (args 10)",
+        "flavor": "declared:Localization/zh.csv:103",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_ammo_case.png 48x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_ammo_case_large",
+      "aliases": [],
+      "name": "大号弹药盒",
+      "mod": "gunsmith_expansion",
+      "price": 60,
+      "shape": [
+        5,
+        4
+      ],
+      "icon": "items/gunsmith_expansion/gsx_ammo_case_large.png",
+      "categories": [],
+      "tags": [],
+      "description": "一个钢制弹药箱，最多装32发子弹。收弹药的顾客要是全都要，就连箱带弹一起卖给他。",
+      "flavor": "压弹机一晚的产量全装得下。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:104",
+        "price": "declared:GunsmithExpansion/AmmoCase.cs:40",
+        "icon": "declared:GunsmithExpansion/AmmoCase.cs:162",
+        "description": "declared:Localization/zh.csv:105 (args 32)",
+        "flavor": "declared:Localization/zh.csv:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_ammo_case_large.png 80x64 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_conversion_kit",
+      "aliases": [],
+      "name": "致命改装套件",
+      "mod": "gunsmith_expansion",
+      "price": 90,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_conversion_kit.png",
+      "categories": [
+        "GUN_MOD"
+      ],
+      "tags": [],
+      "description": "为“守卫”10和“破暴”准备的枪管与强化弹簧。装上后，枪械可发射实弹，即使拆下套件也仍是违禁品。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:286",
+        "price": "declared:GunsmithExpansion/LessLethal.cs:150",
+        "icon": "declared:GunsmithExpansion/LessLethal.cs:147",
+        "description": "declared:Localization/zh.csv:287",
+        "categories": "declared:GunsmithExpansion/LessLethal.cs:152",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_conversion_kit.png 16x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_gun_rack",
+      "aliases": [],
+      "name": "枪柜",
+      "mod": "gunsmith_expansion",
+      "price": 120,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/gunsmith_expansion/gsx_gun_rack.png",
+      "categories": [],
+      "tags": [],
+      "description": "可存放4把枪械，每个槽位一把。出售时连同里面的枪械一起卖出。",
+      "flavor": "枪械再也不用堆在柜台上了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:288",
+        "price": "declared:GunsmithExpansion/GunRack.cs:52",
+        "icon": "declared:GunsmithExpansion/GunRack.cs:47",
+        "description": "declared:Localization/zh.csv:289 (args 4)",
+        "flavor": "declared:Localization/zh.csv:290",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_gun_rack.png 64x64 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_gunsmith_guide",
+      "aliases": [],
+      "name": "枪匠手册",
+      "mod": "gunsmith_expansion",
+      "price": 30,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/gunsmith_expansion/gsx_gunsmith_guide.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一本实用手册，收录了维克丝的合同、武器许可证和枪械打印的全部信息。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:223",
+        "price": "declared:GunsmithExpansion/Guide.cs:423",
+        "icon": "declared:GunsmithExpansion/Guide.cs:415",
+        "description": "declared:Localization/zh.csv:224",
+        "categories": "declared:GunsmithExpansion/Guide.cs:419",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_gunsmith_guide.png 32x48 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_vex_card",
+      "aliases": [],
+      "name": "名片（维克丝）",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_vex_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "只在夜里营业。少打听多余的。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:145",
+        "price": "declared:GunsmithExpansion/VexPhone.cs:403",
+        "icon": "declared:GunsmithExpansion/VexPhone.cs:400",
+        "flavor": "declared:Localization/zh.csv:146",
+        "categories": "declared:GunsmithExpansion/VexPhone.cs:404",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_vex_card.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_vex_cat_1",
+      "aliases": [],
+      "name": "维克丝的I级招财猫",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_vex_cat_1.png",
+      "categories": [],
+      "tags": [],
+      "description": "放进展示柜，维克丝介绍的买枪顾客会来得更勤，而且多付25%。持有武器许可证 I时无效。黑市声望低于0时，维克丝会把它收回。",
+      "flavor": "一只白色招财猫。治安部只当它是个摆件，维克丝的买家却知道这是暗号。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:421 (VexCats.cs:78)",
+        "price": "declared:GunsmithExpansion/VexCats.cs:81",
+        "icon": "declared:GunsmithExpansion/VexCats.cs:77",
+        "description": "declared:Localization/zh.csv:422 (args 0)",
+        "flavor": "declared:Localization/zh.csv:424 (VexCats.cs:80)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_vex_cat_1.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_vex_cat_2",
+      "aliases": [],
+      "name": "维克丝的II级招财猫",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_vex_cat_2.png",
+      "categories": [],
+      "tags": [],
+      "description": "放进展示柜，维克丝介绍的买枪顾客会来得更勤，而且多付25%。持有武器许可证 II时无效。黑市声望低于20时，维克丝会把它收回。",
+      "flavor": "一只黑色招财猫。治安部只当它是个摆件，维克丝的买家却知道这是暗号。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:425 (VexCats.cs:78)",
+        "price": "declared:GunsmithExpansion/VexCats.cs:81",
+        "icon": "declared:GunsmithExpansion/VexCats.cs:77",
+        "description": "declared:Localization/zh.csv:426 (args 20)",
+        "flavor": "declared:Localization/zh.csv:428 (VexCats.cs:80)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_vex_cat_2.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_vex_cat_3",
+      "aliases": [],
+      "name": "维克丝的III级招财猫",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_vex_cat_3.png",
+      "categories": [],
+      "tags": [],
+      "description": "放进展示柜，维克丝介绍的买枪顾客会来得更勤，而且多付25%。持有武器许可证 III时无效。黑市声望低于40时，维克丝会把它收回。",
+      "flavor": "一只金色招财猫。治安部只当它是个摆件，维克丝的买家却知道这是暗号。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:429 (VexCats.cs:78)",
+        "price": "declared:GunsmithExpansion/VexCats.cs:81",
+        "icon": "declared:GunsmithExpansion/VexCats.cs:77",
+        "description": "declared:Localization/zh.csv:430 (args 40)",
+        "flavor": "declared:Localization/zh.csv:432 (VexCats.cs:80)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_vex_cat_3.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_poster_vex",
+      "aliases": [],
+      "name": "维克丝海报",
+      "mod": "gunsmith_expansion",
+      "price": 25,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "维克丝军火铺的广告，配色取自她的霓虹招牌，印着她的线路号码。",
+      "flavor": "在店里双击它，即可把它贴到墙上，换下原来的海报（原海报会回到你手中）。暗格依然藏在后面。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:415",
+        "price": "declared:GunsmithExpansion/VexPoster.cs:198",
+        "description": "declared:Localization/zh.csv:416",
+        "flavor": "declared:Localization/zh.csv:417",
+        "categories": "declared:GunsmithExpansion/VexPoster.cs:196",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/VexPoster.cs:344 (48x48 / 16)"
+      }
+    },
+    {
+      "id": "gsx_poster_nutrifruit",
+      "aliases": [],
+      "name": "营养果海报",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "店里原来那张宣传营养果的旧海报。",
+      "flavor": "在店里双击它，即可把它重新贴回墙上。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:418",
+        "price": "declared:GunsmithExpansion/VexPoster.cs:198",
+        "description": "declared:Localization/zh.csv:419",
+        "flavor": "declared:Localization/zh.csv:420",
+        "categories": "declared:GunsmithExpansion/VexPoster.cs:196",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:GunsmithExpansion/VexPoster.cs:344 (48x48 / 16)"
+      }
+    },
+    {
+      "id": "gsx_antique_guide",
+      "aliases": [],
+      "name": "古董左轮手枪鉴定指南",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": null,
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "用来给古董左轮手枪精准估价的指南。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:948",
+        "price": "declared:GunsmithExpansion/Appraisal.cs:348",
+        "icon": "vanilla-sprite:Items/items_misc/manual5",
+        "description": "declared:Localization/zh.csv:949",
+        "categories": "declared:GunsmithExpansion/Appraisal.cs:344",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_chem_capsule",
+      "aliases": [],
+      "name": "装药胶囊",
+      "mod": "gunsmith_expansion",
+      "price": 15,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_chem_capsule.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "对液体容器使用可吸取25毫升，再对弹药使用：混合液会给5发子弹加上一种特性。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:813",
+        "price": "declared:GunsmithExpansion/ChemAmmo.cs:169",
+        "icon": "declared:GunsmithExpansion/ChemAmmo.cs:166",
+        "description": "declared:Localization/zh.csv:814",
+        "categories": "declared:GunsmithExpansion/ChemAmmo.cs:170",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_chem_capsule.png 16x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_filament_die",
+      "aliases": [],
+      "name": "耗材挤出模头",
+      "mod": "gunsmith_expansion",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_filament_die.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "生物塑料用的挤出模头。用在装有营养果（经搅拌机打碎）和少量酸、并用蒸发器烘干的容器上，可制出3D打印耗材。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:742",
+        "price": "declared:GunsmithExpansion/ChemFilament.cs:42",
+        "icon": "declared:GunsmithExpansion/ChemFilament.cs:39",
+        "description": "declared:Localization/zh.csv:743",
+        "categories": "declared:GunsmithExpansion/ChemFilament.cs:43",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_filament_die.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_charge_mold",
+      "aliases": [],
+      "name": "炸药成型模具",
+      "mod": "gunsmith_expansion",
+      "price": 100,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_charge_mold.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "炸药用的成型模具。用在装有还原剂和少量酸的干燥容器上，可制出炸药坯。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:999",
+        "price": "declared:GunsmithExpansion/Explosives.cs:165",
+        "icon": "declared:GunsmithExpansion/Explosives.cs:162",
+        "description": "declared:Localization/zh.csv:1000",
+        "categories": "declared:GunsmithExpansion/Explosives.cs:166",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_charge_mold.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_raw_charge",
+      "aliases": [],
+      "name": "炸药坯",
+      "mod": "gunsmith_expansion",
+      "price": 10,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_raw_charge.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "还没做完的炸药。用3D打印机做完。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1004",
+        "price": "declared:GunsmithExpansion/Explosives.cs:180",
+        "icon": "declared:GunsmithExpansion/Explosives.cs:177",
+        "description": "declared:Localization/zh.csv:1005",
+        "categories": "declared:GunsmithExpansion/Explosives.cs:182",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_raw_charge.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_improvised_charge",
+      "aliases": [],
+      "name": "土制炸药",
+      "mod": "gunsmith_expansion",
+      "price": 70,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/gunsmith_expansion/gsx_improvised_charge.png",
+      "categories": [
+        "WEAPON",
+        "MUNITION"
+      ],
+      "tags": [],
+      "description": "装在打印外壳里的自制炸药。威力不如塑性炸药。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1006",
+        "price": "declared:GunsmithExpansion/Explosives.cs:192",
+        "icon": "declared:GunsmithExpansion/Explosives.cs:189",
+        "description": "declared:Localization/zh.csv:1007",
+        "categories": "declared:GunsmithExpansion/Explosives.cs:193-194",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_improvised_charge.png 32x32 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_faction_letter",
+      "aliases": [],
+      "name": "封口信",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/slip.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "你武装过的阵营给你的一封信。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:888",
+        "price": "declared:GunsmithExpansion/FactionArms.cs:641",
+        "icon": "declared:GunsmithExpansion/FactionArms.cs:637",
+        "description": "declared:Localization/zh.csv:889",
+        "categories": "declared:GunsmithExpansion/FactionArms.cs:640",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gsx_corpo_data",
+      "aliases": [],
+      "name": "“炸鸡”存档盘",
+      "mod": "gunsmith_expansion",
+      "price": 140,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/gunsmith_expansion/gsx_corpo_data.png",
+      "categories": [],
+      "tags": [],
+      "description": "ZHA-J1的存档：她的整个AI，从被盯上的身体里吐了出来。放到任意武器上就能把她装进去；用螺丝刀可以取出。",
+      "flavor": "企业加密，里面是她的声音。搜查时被没收，她就永远没了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:709",
+        "price": "declared:GunsmithExpansion/FriesStory.cs:887",
+        "icon": "declared:GunsmithExpansion/FriesStory.cs:883",
+        "description": "declared:Localization/zh.csv:710",
+        "flavor": "declared:Localization/zh.csv:711",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/gsx_corpo_data.png 32x16 / 16 (GameItem.SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "gsx_patron_slip",
+      "aliases": [],
+      "name": "赞助人的清单",
+      "mod": "gunsmith_expansion",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/gunsmith_expansion/slip.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "赞助人想收进藏品的东西。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:771",
+        "price": "declared:GunsmithExpansion/Patron.cs:653",
+        "icon": "declared:GunsmithExpansion/Patron.cs:649",
+        "description": "declared:Localization/zh.csv:772",
+        "categories": "declared:GunsmithExpansion/Patron.cs:652",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

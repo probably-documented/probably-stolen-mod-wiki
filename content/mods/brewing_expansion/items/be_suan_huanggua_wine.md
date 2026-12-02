@@ -1,0 +1,30 @@
+---
+item_id: 'be_suan_huanggua_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '柠檬配黄瓜: 两种果实各一颗放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是酸黄瓜(基础价 115); 两颗黄瓜是黄瓜酒, 两颗柠檬是柠檬酒, 只有混着放才出这一瓶'
+    source: '据 BarrelWine.cs:193-196,227-228,233-234;FormalRecipeFermentation.cs:16-30'
+  - type: 'process'
+    text: '批量酿: 柠檬原浆与黄瓜原浆各一份进酿造桶原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 每瓶 750 毫升水; 两份原浆各 4 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与黄瓜酒、柠檬酒同价; 卖给任何客人都按基础价值累计证书进度, 进流年酒柜每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:28,32,445-451;NiniCertificates.cs:15-34;LiunianWineAge.cs:15,33'
+  - type: 'limit'
+    text: '品质只看果实与辅料: 两颗 2 分果实得 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%)'
+    source: '据 zh.csv `be_manual_quality_rules`;BrewingWineQuality.cs:10,110-121'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '柠檬与黄瓜是它唯一的主配方; 柠檬是配方最多的一味: 配辣椒出熔岩、配苦艾出半盏酸苦、配青提出青提微风、配桂花出桂信迟酸、配甘蔗出酸甜半盏、配星尘莓出冷星入盏、配荔枝出甜梦拼图（据 BarrelWine.cs:165-168,173-176,193-196,263-266,271-274,331-334,347-350,375-378）'
+  - source: '酿造桶批量'
+    detail: '柠檬与黄瓜都能压原浆, 两份按果实 id 结算配方, 与单瓶发酵出同一款酒; 一份原浆 4 次用量, 用完即弃（据 PulpConcentrator.cs:281-300;BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_lemon_fruit'
+  - 'be_cucumber_fruit'
+  - 'be_cucumber_wine'
+  - 'be_lemon_wine'
+  - 'be_banzhan_suanku_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 名字像道凉菜, 实际是柠檬与黄瓜混酿的果酒。(据 BarrelWine.cs:81,193-196,442)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_037'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的军备槽; 五维变成风格 +2, 火力 +6, 机动 +3, 其余不变, 占 1 空间'
+    source: '据 MsVehicleParts.cs:58 与 MsVehicleSlots.cs:19-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '不在任何商人的固定货单里, 只能摆给收枪械的客人: 英里, 叛军士兵, 艾伦, 摩登与托勒密士兵都会收'
+    source: '据 MsTradePolicy.cs:32-42, 79-89, 171-193; MsCustomers.cs:311-338'
+  - type: 'limit'
+    text: '带 2 级违禁标签, 卖出去会记一条军火走私; 想留着自己用就得接受治安对违禁品的注意'
+    source: '据 MsContraband.cs:96-99 与 原版 SecData.cs:599-621'
+sources:
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: 'S.V 大型军备箱'
+    detail: '大型箱只抽 weapon / MILITARY / BATTERY 类, 弹跳枪在池内 (据 MsBoxes.cs:94-101, 375-393)'
+    probability: '按价值加权'
+  - source: '相川姐妹商店'
+    detail: '每次从 22 种配件里抽 6 件不重复上架, 弹跳枪在池内 (据 MsSistersShop.cs:66-100 与 MsSistersShopLocation.cs:50-62)'
+    probability: '6/22 抽 6 件'
+related:
+  - 'ms_item_039'
+  - 'ms_item_034'
+  - 'ms_item_055'
+  - 'ms_item_092'
+notes: '2×2 格, 价格 160; 违禁品 2 级(中级); 军备槽配件, 与双持机枪同槽, 一个偏火力一个偏机动 (据 MsItemCatalog.cs:35; MsVehicleParts.cs:58; MsContraband.cs:96-99)。'
+---

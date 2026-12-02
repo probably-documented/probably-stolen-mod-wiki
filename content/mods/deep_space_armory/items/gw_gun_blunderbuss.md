@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_blunderbuss'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者只收奢侈品与磁带，这把古董按 LUXURY_ITEM 算，可以卖给他换现，预算 350 + 天数×15。'
+    source: '据 Suppliers.cs:789-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '摆进展示柜时入侵者的当天到访概率 +10 个百分点（6% 到 16%），是这批古董最稳的用法。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '收集品分支只当奢侈品建物品，不建改装窗口、没有弹匣槽与制造配方；口径值是 12，不走本 mod 的自定义口径名表，也没有任何本 mod 弹匣能配它。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:146-159'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价上架（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '对话结束后 35% 概率塞一件古董，按 1.6 倍标价，这把要 256（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '池内 18 把可用枪，喇叭口短铳权重 1.0、权重合计 88.3；幸运多抽时取价值最高的一把，160 的定价很难竞争过现代枪（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.0/88.3，约 1.1%'
+related:
+  - 'gw_gun_baker'
+  - 'gw_gun_brown_bess'
+  - 'gw_gun_charleville'
+  - 'gw_crate_black_small'
+notes: '价格 160、占 8×3；威力 72 是四把里最高，但可靠性 26、精度 24 最低，后坐 62、风格 50、人机 40、维修 30；LOWTECH、违禁等级 0（据 EarlyGunsContent.cs:142-160）。'
+---

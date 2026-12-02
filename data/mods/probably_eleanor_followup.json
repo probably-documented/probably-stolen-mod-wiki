@@ -1,0 +1,313 @@
+{
+  "id": "probably_eleanor_followup",
+  "name": "落魄千金-埃莉诺",
+  "version": "1.0.2",
+  "author": "不问世事",
+  "prerequisites": [
+    "probably_adult_goods"
+  ],
+  "description": "落魄千金-埃莉诺：成人用品后续——意外、自由与囚禁，以及妓女/纯洁两条分支。需要已启用「可能是成人用品」v1.1.0 正式版。",
+  "itemCount": 10,
+  "items": [
+    {
+      "id": "eleanor_little_toy",
+      "aliases": [],
+      "name": "埃莉诺的小玩具",
+      "mod": "probably_eleanor_followup",
+      "price": 76,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/probably_adult_goods/dildo_red.png",
+      "categories": [],
+      "tags": [],
+      "description": "她一直想要卖掉的私人物件。除了大小之外，用料规格和制作工艺都配得上她的出身。",
+      "flavor": "又细又短的假阳具，特意设计成不会破坏处女膜的大小——恰好贴合少女的手掌。现在它落到了你的手里，看来它的主人将连带着它被设计的初衷一并折旧卖给了你。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:4",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:111 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:107 (ApplyAdultSprite 借前置 mod 的贴图, 解析见 AdultModHelper.cs:15-21)",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:5",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:6",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:242,246 (ApplyAdultSprite: 有前置 mod 时 ForceRect, 没有时 SetDataFill, 都是 1x3)"
+      }
+    },
+    {
+      "id": "eleanor_heels",
+      "aliases": [],
+      "name": "妓女的廉价高跟鞋",
+      "mod": "probably_eleanor_followup",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_heels.png",
+      "categories": [],
+      "tags": [],
+      "description": "粉色的水晶底高跟鞋，有着极高的鞋跟与透明的鞋底。如果放在柜台里，就能吸引它的主人前来。",
+      "flavor": "不适合行走但又适合长时间保持足部洁净的高台设计摆明了它主人的身份。你能认出这种款式，偶尔会有自信的妓女踩着它向你祈求怜悯。承她们的美意可不容易，现在这一扇空间站里的女孩们都知道哪家店最好落脚了。毕竟有人不用献媚就得到了你的怜爱，在生存困难的下层区，谁会舍得放弃这份珍贵的好意呢？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:20",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:128 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:123",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:21",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:22",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:124 (ForceRect)"
+      }
+    },
+    {
+      "id": "eleanor_sex_diary",
+      "aliases": [],
+      "name": "埃莉诺的日记",
+      "mod": "probably_eleanor_followup",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_sex_diary.png",
+      "categories": [],
+      "tags": [],
+      "description": "记录埃莉诺当前状态的小册子",
+      "flavor": "如果双击就能看到状态，谁还乐意用它呢？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:14",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:143 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:138",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:15",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:16",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:139 (ForceRect)"
+      }
+    },
+    {
+      "id": "eleanor_note",
+      "aliases": [],
+      "name": "埃莉诺的纸条",
+      "mod": "probably_eleanor_followup",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_note.png",
+      "categories": [],
+      "tags": [],
+      "description": "通过王尔德的线人带回的纸条",
+      "flavor": "笔锋瑰丽，字体秀气。能看得出来每个字都写的很认真",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:17",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:163 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:158",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:18",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:19",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:159 (ForceRect)"
+      }
+    },
+    {
+      "id": "eleanor_downfall_intel",
+      "aliases": [],
+      "name": "被丢弃的调查情报",
+      "mod": "probably_eleanor_followup",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_downfall_intel.png",
+      "categories": [],
+      "tags": [],
+      "description": "一沓被雨泡过的文件，防水的纸上粘着干掉的泥。",
+      "flavor": "调查报告上详细列出了十数个女性人名和她们的去向，即使你闭上眼睛也能看到她们过得似乎不太好。\n  安塔莎——确认死亡，部分身体组织发现于下水道，从检测结果包含大量违禁品药物成分，同时伴随有大量皮质醇。怀疑死因为药物过量，且生前或死亡同时即刻遭到肢解。诺埃尔——怀疑遭受人身监禁，有线人曾在上层区的某个富人住宅后院里发现了她，据称当时正在进行私人拍卖。乔夫娜——确认死亡，未找到明确的遗体组织，目击证人声称她被当做治安部的“内部福利”遭受轮奸致死的私刑。唐卡——确认死亡……",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:23",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:190 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:189",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:24",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:25 (经 ProbablyEleanorFollowup/Loc.cs:79 把 {换行} 换成换行)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:189 (BuildDownfallItem)"
+      }
+    },
+    {
+      "id": "eleanor_downfall_pistol",
+      "aliases": [],
+      "name": "被丢弃的革命军配枪",
+      "mod": "probably_eleanor_followup",
+      "price": 60,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_downfall_pistol.png",
+      "categories": [],
+      "tags": [],
+      "description": "革命军没有发配制式手枪，但你能一眼看出革命军独特的改造痕迹。",
+      "flavor": "捡到的时候枪身保险开着，弹匣里少了一发。所幸附近没有发现尸体，你将枪捡起然后擦拭干净。不论如何，革命军人拿起武器时的出发点总是好的，是什么改变了呢？",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:26",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:199 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:198",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:27",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:198 (BuildDownfallItem)"
+      }
+    },
+    {
+      "id": "eleanor_downfall_dogtag",
+      "aliases": [],
+      "name": "被丢弃的革命军狗牌",
+      "mod": "probably_eleanor_followup",
+      "price": 100,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_downfall_dogtag.png",
+      "categories": [],
+      "tags": [],
+      "description": "两片金属牌，绳子上有血迹。",
+      "flavor": "当你捡起它时，绳子上干掉的血迹碎成粉末落了下去——金属牌上的名字是“埃莉诺”。导师曾告诉你买卖革命军的狗牌也是一项好生意。很多人至死都在收集战友的狗牌，直到他的绳子上再也穿不下更多……不论如何，希望她一切安好。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:29",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:207 (SetValue)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:206",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:30",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:31",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:206 (BuildDownfallItem)"
+      }
+    },
+    {
+      "id": "eleanor_perfume",
+      "aliases": [],
+      "name": "埃莉诺的香水",
+      "mod": "probably_eleanor_followup",
+      "price": 1000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_perfume.png",
+      "categories": [],
+      "tags": [],
+      "description": "瓶身能够每隔三天就自动补充其中的活体香水。使用获得15%的买卖折扣。",
+      "flavor": "味道毫无特色的神经香水。若非遭遇意外，埃莉诺会如大部分上层区的人一样碌碌生活吧……",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:7",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:27 (BuildPerfume 的 value 参数)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:27",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:8",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:44 (ForceRect)"
+      }
+    },
+    {
+      "id": "eleanor_perfume_purity",
+      "aliases": [],
+      "name": "埃莉诺的香水",
+      "mod": "probably_eleanor_followup",
+      "price": 2000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_perfume_purity.png",
+      "categories": [],
+      "tags": [],
+      "description": "瓶身能够每隔三天就自动补充其中的活体香水。使用获得25%的买卖折扣。",
+      "flavor": "微酸的橘香前调搭配青涩的茶香尾调，混杂着不认识的木香。你感觉自己头脑变得清醒了",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:7",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:32 (BuildPerfume 的 value 参数)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:32",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:12",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:13",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:44 (ForceRect)"
+      }
+    },
+    {
+      "id": "eleanor_perfume_prostitute",
+      "aliases": [],
+      "name": "埃莉诺的香水",
+      "mod": "probably_eleanor_followup",
+      "price": 2000,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_eleanor_followup/eleanor_perfume_prostitute.png",
+      "categories": [],
+      "tags": [],
+      "description": "瓶身能够每隔三天就自动补充其中的活体香水。使用获得25%的买卖折扣。",
+      "flavor": "甜腻脂粉香气扑面而来，成熟魅惑的荷尔蒙能激发人的欲望。你感觉有些心慌",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:EleanorEmbedded/Localization/zh.csv:7",
+        "price": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:37 (BuildPerfume 的 value 参数)",
+        "icon": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:37",
+        "description": "declared:EleanorEmbedded/Localization/zh.csv:10",
+        "flavor": "declared:EleanorEmbedded/Localization/zh.csv:11",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablyEleanorFollowup/ItemRegistry.cs:44 (ForceRect)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+item_id: 'agri_dish_milk_grain_tuber'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入封装奶 1 份、黄金穗 1 份、营养果 1 份,在「精致菜品」(3 种配料)分类里选中已学会的「奶焗谷薯」制作,即时出餐、不耗电;投入栏缺的料可由所绑定农场的库存补上'
+    source: '据 AgriLivestockCooking.cs:23,56-75、AgriCookingProduction.cs:134-157、AgriCookingMachine.cs:140,156-157,357'
+  - type: 'method'
+    text: '便签上的做法:营养果蒸软,和熟黄金穗拌匀,浇奶后铺平烘熟,边上留一点焦色,拿勺子从底下舀'
+    source: '据 AgriLivestockCooking.cs:23'
+  - type: 'eat'
+    text: '可直接食用;整批热量按投入食材累计、再平分到每份(封装奶每份计 600,黄金穗与营养果按它们自身的热量标签),成品继承原料里最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriLivestockCooking.cs:131-149、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区,开门营业后逐步售出;也可凑齐阵营订单整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架,未卖出的仍会变质'
+    source: '据 AgriDelivery.cs:107,214-221,300-330'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会「奶焗谷薯」食谱;3 种配料各 1 份,成品无固定售价,由食材标准价值合计×1.2 加 60 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '小偷兜售食谱'
+    detail: '烹饪工艺解锁后,普通小偷对话结束时有 30% 概率上架一张尚未学会的非初始食谱,食物小偷则必定上架一张,这张在候选里随机抽出;该食谱不是初始三张之一(据 AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12,38、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+  - source: '配方出处'
+    detail: '2.0.12 新增的 12 道牧场料理之一,用三种兽肉、鸟蛋、兽脂、封装奶和原有作物(据 README 第 4 行)'
+related:
+  - 'agri_recipe_milk_grain_tuber'
+  - 'agri_livestock_milk'
+  - 'golden_ear'
+  - 'agri_cooking_machine'
+  - 'agri_cookbook'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格且不堆叠,成品带 AGRI_COOKED_DISH 标签,不能再当料理原料下锅。三份标准料时双份概率为 0%,混合大小后按小 −25、大 +25、巨大 +50 个百分点累计,限制在 0—100%;穿厨师制服另有 15% 乘制服加成的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180、AgriCookingItems.cs:43,77)。'
+---

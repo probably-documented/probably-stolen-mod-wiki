@@ -1,0 +1,33 @@
+---
+item_id: 'gw_mag_762x39'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '配件制造机插革命军芯片，选 7.62×39 弹匣：打印机塑料 2 个、工作量 25、一只 2×2；3 批就是塑料 6 个、工作量 75、一次 3 只。5.45 与 7.62×39 都在革命军芯片的口径权限里。'
+    source: '据 MagContent.cs:152、MagContent.cs:201-203、MachineRecipes.cs:108-127、MachineRecipes.cs:136-153'
+  - type: 'process'
+    text: '放进灌装机切普通弹：每只空匣配金属锭 1 + 废金属 1，装填工作量 20，产出 [[gw_mag_762x39_full]]；切穿甲弹只收金属锭 1，产出 [[gw_mag_762x39_ap]]。'
+    source: '据 MagContent.cs:147-152、MachineController.cs:693-757'
+  - type: 'use'
+    text: '空匣挂到枪上给可靠性 +3、火力 0；7.62×39 目前只有 AK103 一把枪吃这个口径，别的枪装不上去。'
+    source: '据 MagItems.cs:83-92、MagItems.cs:93-105、GunsContent.cs:1057'
+  - type: 'sell'
+    text: '柜台按 20 出售；代理人按 GUN_MOD 收购，预算 800 + 天数×20，属于最便宜的弹匣一档。'
+    source: '据 MagContent.cs:171、Suppliers.cs:529-554'
+sources:
+  - source: '配件制造机产出'
+    detail: '配件机插革命军芯片后在配方表里出现，材料只有打印机塑料 2，是无芯片机床做不出的东西（据 MachineRecipes.cs:136-153、MagContent.cs:203）。'
+    probability: '配方确定，无随机'
+  - source: '垃圾场搜刮'
+    detail: '垃圾场军备小节（整表权重 30）的 6 种空匣里包含 7.62×39，各占 1 份（据 LootTables/armory_loot.json:8-24）。'
+    probability: '表内 14 份权重里占 1 份'
+  - source: '不直接出售'
+    detail: '商人不进 7.62×39：治安部与革命军军需官、黑市军火贩子只补 5.56 与 7.62×51，白烨戈只给 9mm、5.56、5.45（据 Suppliers.cs:200-284、Suppliers.cs:1199-1204）。'
+related:
+  - 'gw_mag_762x39_ap'
+  - 'gw_mag_762x39_full'
+  - 'gw_mag_762x39_high'
+  - 'gw_gun_ak103'
+  - 'gw_chip_revolution'
+notes: '价格 20；占 2×2；不堆叠（据 MagItems.cs:21、MagItems.cs:25-28、MagContent.cs:171）。描述写「1 盒（30 发）」，30 是每盒发数，标准匣只挂 1 盒（据 MagContent.cs:152、MagContent.cs:189-195）。空匣把普通与穿甲成品 id 写进标签供灌装机读取（据 MagItems.cs:42-61）。'
+---

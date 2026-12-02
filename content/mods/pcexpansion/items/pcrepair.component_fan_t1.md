@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_fan_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱的风扇槽，每只机箱至少要有 1 只风扇才能过检测；风扇槽数看机箱档位，T1/T2 各 1 个、T3 两个、T4 三个、T5 四个。'
+    source: '据 MachineLayout.cs:178-198、MachineAssessment.cs:20-35、zh.csv:318'
+  - type: 'use'
+    text: '跑分按 T1 计 40 点散热容量，和散热器容量一起进冷却比；T1 整机（CPU 20 + 显卡 30）配 T1 散热器 25 时，散热器单独只有 0.5，加一只 T1 风扇后 (25+40)/50 到 1.3。'
+    source: '据 BenchmarkOperatingModel.cs:11-19、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'limit'
+    text: 'T1 会把整机档压到 1：档位取所有件的最低档，采购客按精确档位收货，装 T1 风扇就接不到 T2 以上的单；和 T5 件同机还会超三档跨度。'
+    source: '据 MachineAssessment.cs:46-49、MachineAssessment.cs:88-91、BenchmarkVisitorClients.cs:149-153、zh.csv:593'
+  - type: 'process'
+    text: '在配件工作台拆成风扇通用机体与 T1 转子模组；整件 50 C 正好是 20 C 机体加 30 C 转子，转子决定重组后的档位，拆开重装不掉价。'
+    source: '据 ComponentRecipes.cs:191-195、ComponentRecipes.cs:239-251、ComponentAssembly.cs:122-141、ProductionCatalog.cs:111、ProductionCatalog.cs:237'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '洛夕剧情解锁后，机房电脑每天从 32 个 T1–T4 型号里抽 10 个上架，风扇是其中一类；到货后到柜付款，单个型号每天约三成机会上架（据 ServerOrderCatalog.cs:17-18、ServerOrderCatalog.cs:95-112、ServerOrdersRuntime.cs:399-420、zh.csv:569）。'
+  - source: '破损机箱（盲盒）拆卸'
+    detail: '破损机箱按槽位随机装填，风扇占固定槽位；拆出的完好 T1 风扇能直接装机，破损件要先拆件修复（据 CaseContents.cs:5-9、CaseUnboxing.cs:81-97、CrateLootPlanner.cs:314-329）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '散件组装'
+    detail: '机体成型机用 3D打印耗材 ×1 做风扇通用机体，部件加工机用线缆 ×1 做 T1 转子，再在配件工作台装配成整件（据 ProductionCatalog.cs:111、ProductionCatalog.cs:237、zh.csv:1645）。'
+related:
+  - 'pcrepair.component_fan_t2'
+  - 'pcrepair.fan_body'
+  - 'pcrepair.fan_rotor_t1'
+  - 'pcrepair.component_cooler_t1'
+  - 'pcrepair.computer_case_t1'
+notes: '价值 50 C、占 2×2；档位 T1、散热容量 40；破损件 10 C（20%）；风扇只装普通机箱，服务器与矿机没有风扇槽（据 ComponentCatalog.cs:95、ComponentCatalog.cs:141-149、BenchmarkOperatingModel.cs:11-19、ServerRoomMachineCatalog.cs:36-50）。'
+---

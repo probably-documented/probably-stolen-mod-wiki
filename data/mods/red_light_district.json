@@ -1,0 +1,1781 @@
+{
+  "id": "red_light_district",
+  "name": "红灯区",
+  "version": "1.0.0",
+  "author": "hao",
+  "prerequisites": [],
+  "description": "红灯区: 人才与客人系统, 含五个地点房间, 弹珠小游戏和口嚼酒酿造链.",
+  "summaryNote": "manifest 描述含群号和获取方式, 改写为一句话简介; 原文见 manifestDescription",
+  "manifestDescription": "红灯区，本MOD完全免费，进群1131045328免费获取，请勿相信倒狗。",
+  "itemCount": 56,
+  "items": [
+    {
+      "id": "redlight_injector_lactation",
+      "aliases": [],
+      "name": "空孕催乳剂",
+      "mod": "red_light_district",
+      "price": 20,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/red_light_district/injector_alt_creamwhite_64.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "拖动给人才使用，给人才催乳",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RldChemInjectors.cs:45",
+        "price": "declared:RedLightDistrict/RldChemInjectors.cs:45",
+        "icon": "declared:RedLightDistrict/RldChemInjectors.cs:45",
+        "description": "declared:RedLightDistrict/RldChemInjectors.cs:45",
+        "categories": "declared:RedLightDistrict/RldChemInjectors.cs:151",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RldChemInjectors.cs:141"
+      }
+    },
+    {
+      "id": "redlight_injector_mental",
+      "aliases": [],
+      "name": "精神恢复剂",
+      "mod": "red_light_district",
+      "price": 25,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/red_light_district/injector_alt_blue_64.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "拖动给人才使用，+30精神",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RldChemInjectors.cs:46",
+        "price": "declared:RedLightDistrict/RldChemInjectors.cs:46",
+        "icon": "declared:RedLightDistrict/RldChemInjectors.cs:46",
+        "description": "declared:RedLightDistrict/RldChemInjectors.cs:46",
+        "categories": "declared:RedLightDistrict/RldChemInjectors.cs:151",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RldChemInjectors.cs:141"
+      }
+    },
+    {
+      "id": "redlight_injector_ovulation",
+      "aliases": [],
+      "name": "必孕排卵剂",
+      "mod": "red_light_district",
+      "price": 80,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/red_light_district/injector_alt_pink_64.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "拖动给人才使用，下次怀孕判定必怀孕",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RldChemInjectors.cs:47",
+        "price": "declared:RedLightDistrict/RldChemInjectors.cs:47",
+        "icon": "declared:RedLightDistrict/RldChemInjectors.cs:47",
+        "description": "declared:RedLightDistrict/RldChemInjectors.cs:47",
+        "categories": "declared:RedLightDistrict/RldChemInjectors.cs:151",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RldChemInjectors.cs:141"
+      }
+    },
+    {
+      "id": "redlight_injector_hymen",
+      "aliases": [],
+      "name": "处女膜修复剂",
+      "mod": "red_light_district",
+      "price": 120,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/red_light_district/injector_alt_red_64.png",
+      "categories": [
+        "MEDICAL"
+      ],
+      "tags": [],
+      "description": "拖动给人才使用，人才恢复处女",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RldChemInjectors.cs:48",
+        "price": "declared:RedLightDistrict/RldChemInjectors.cs:48",
+        "icon": "declared:RedLightDistrict/RldChemInjectors.cs:48",
+        "description": "declared:RedLightDistrict/RldChemInjectors.cs:48",
+        "categories": "declared:RedLightDistrict/RldChemInjectors.cs:151",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RldChemInjectors.cs:141"
+      }
+    },
+    {
+      "id": "redlight_injector_rejuvenation",
+      "aliases": [],
+      "name": "永恒焕活剂",
+      "mod": "red_light_district",
+      "price": 200,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/red_light_district/injector_alt_yellow_64.png",
+      "categories": [
+        "MEDICAL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "拖动给人才使用，人才年龄-10",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RldChemInjectors.cs:49",
+        "price": "declared:RedLightDistrict/RldChemInjectors.cs:49",
+        "icon": "declared:RedLightDistrict/RldChemInjectors.cs:49",
+        "description": "declared:RedLightDistrict/RldChemInjectors.cs:49",
+        "categories": "declared:RedLightDistrict/RldChemInjectors.cs:151,160",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RldChemInjectors.cs:141"
+      }
+    },
+    {
+      "id": "redlight_clothing_bride",
+      "aliases": [],
+      "name": "纯白誓约",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_bride.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +20、身材 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:69",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:69",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:69",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,69",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_maid",
+      "aliases": [],
+      "name": "月下绒侍",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_maid.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +20、气质 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:70",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:70",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:70",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,70",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_jk",
+      "aliases": [],
+      "name": "狂赌之渊",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_jk.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 身材 +10、气质 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:71",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:71",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:71",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,71",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_qipao",
+      "aliases": [],
+      "name": "踏雪寻梅",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_qipao.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 身材 +10、气质 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:72",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:72",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:72",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,72",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_aria",
+      "aliases": [],
+      "name": "圣心咏叹调",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_aria.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +20、身材 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:73",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:73",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:73",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,73",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_angel",
+      "aliases": [],
+      "name": "天使庭院",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_angel.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +10、身材 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:74",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:74",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:74",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,74",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_fairy",
+      "aliases": [],
+      "name": "爱愿妖精",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_fairy.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +20、气质 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:75",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:75",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:75",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,75",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_bunny",
+      "aliases": [],
+      "name": "幸运兔脚",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_bunny.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 身材 +20、气质 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:76",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:76",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:76",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,76",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_tea",
+      "aliases": [],
+      "name": "茶会礼仪",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_tea.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +10、身材 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:77",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:77",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:77",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,77",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_death",
+      "aliases": [],
+      "name": "死之执政",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_death.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 身材 +10、气质 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:78",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:78",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:78",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,78",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_arcana",
+      "aliases": [],
+      "name": "奥秘天使·暗影",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_arcana.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +10、气质 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:79",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:79",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:79",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,79",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_chain",
+      "aliases": [],
+      "name": "羁绊锁链",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_chain.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +10、身材 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:80",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:80",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:80",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,80",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_ripple",
+      "aliases": [],
+      "name": "往昔涟漪",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_ripple.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +20、身材 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:81",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:81",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:81",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,81",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_frost",
+      "aliases": [],
+      "name": "银雪凝光",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_frost.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 身材 +20、气质 +10（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:82",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:82",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:82",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,82",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_clothing_dongqu",
+      "aliases": [],
+      "name": "冬去煦至",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_clothing_dongqu.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "人才衣物装备。拖到人才身上即可穿上，立绘同步换装；双击人才可在状态面板脱下。穿上后 颜值 +10、气质 +20（脱下还原）。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentEquipment.cs:83",
+        "price": "declared:RedLightDistrict/TalentEquipment.cs:83",
+        "icon": "declared:RedLightDistrict/TalentEquipment.cs:83",
+        "description": "declared:RedLightDistrict/TalentEquipment.cs:156,166,170,174,187,83",
+        "categories": "declared:RedLightDistrict/TalentEquipment.cs:311,312",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentEquipment.cs:280"
+      }
+    },
+    {
+      "id": "redlight_accessory_buzz",
+      "aliases": [],
+      "name": "嗡",
+      "mod": "red_light_district",
+      "price": 60,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_accessory_buzz.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "人才配件。拖到人才身上即可装备；佩戴后每晚 +3 服从；在人才面板点「脱下」即可取下，放回背包。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentAccessory.cs:49",
+        "price": "declared:RedLightDistrict/TalentAccessory.cs:49",
+        "icon": "declared:RedLightDistrict/TalentAccessory.cs:49",
+        "description": "declared:RedLightDistrict/TalentAccessory.cs:184,189,193,196",
+        "categories": "declared:RedLightDistrict/TalentAccessory.cs:199,200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentAccessory.cs:49"
+      }
+    },
+    {
+      "id": "redlight_accessory_buzz2",
+      "aliases": [],
+      "name": "嗡嗡",
+      "mod": "red_light_district",
+      "price": 80,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_accessory_buzz2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "人才配件。拖到人才身上即可装备；佩戴后每晚 +4 服从；在人才面板点「脱下」即可取下，放回背包。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentAccessory.cs:50",
+        "price": "declared:RedLightDistrict/TalentAccessory.cs:50",
+        "icon": "declared:RedLightDistrict/TalentAccessory.cs:50",
+        "description": "declared:RedLightDistrict/TalentAccessory.cs:184,189,193,196",
+        "categories": "declared:RedLightDistrict/TalentAccessory.cs:199,200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentAccessory.cs:50"
+      }
+    },
+    {
+      "id": "redlight_accessory_buzz3",
+      "aliases": [],
+      "name": "嗡嗡嗡",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_accessory_buzz3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "人才配件。拖到人才身上即可装备；佩戴后每晚 +5 服从；在人才面板点「脱下」即可取下，放回背包。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentAccessory.cs:51",
+        "price": "declared:RedLightDistrict/TalentAccessory.cs:51",
+        "icon": "declared:RedLightDistrict/TalentAccessory.cs:51",
+        "description": "declared:RedLightDistrict/TalentAccessory.cs:184,189,193,196",
+        "categories": "declared:RedLightDistrict/TalentAccessory.cs:199,200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentAccessory.cs:51"
+      }
+    },
+    {
+      "id": "redlight_accessory_fluffy_tail",
+      "aliases": [],
+      "name": "喵呜",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_accessory_fluffy_tail.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "人才配件。拖到人才身上即可装备；佩戴后 +10 气质；佩戴后每晚 +2 服从；在人才面板点「脱下」即可取下，放回背包。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentAccessory.cs:52",
+        "price": "declared:RedLightDistrict/TalentAccessory.cs:52",
+        "icon": "declared:RedLightDistrict/TalentAccessory.cs:52",
+        "description": "declared:RedLightDistrict/TalentAccessory.cs:184,189,193,196",
+        "categories": "declared:RedLightDistrict/TalentAccessory.cs:199,200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentAccessory.cs:52"
+      }
+    },
+    {
+      "id": "rld_lucky_milk_loli",
+      "aliases": [],
+      "name": "好运乳汁(萝莉)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/lucky_milk_loli.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "WATER_RATION"
+      ],
+      "tags": [],
+      "description": "清甜莹润，带着不谙世事的纯净。饮用可获三日好运。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/LuckyMilk.cs:68",
+        "price": "declared:RedLightDistrict/LuckyMilk.cs:94",
+        "icon": "declared:RedLightDistrict/LuckyMilk.cs:68",
+        "description": "declared:RedLightDistrict/LuckyMilk.cs:68",
+        "categories": "declared:RedLightDistrict/LuckyMilk.cs:134,141,148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/LuckyMilk.cs:117"
+      }
+    },
+    {
+      "id": "rld_lucky_milk_teen",
+      "aliases": [],
+      "name": "好运乳汁(少女)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/lucky_milk_teen.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "WATER_RATION"
+      ],
+      "tags": [],
+      "description": "甜中带涩，似初绽的花苞。饮用可获三日好运。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/LuckyMilk.cs:69",
+        "price": "declared:RedLightDistrict/LuckyMilk.cs:94",
+        "icon": "declared:RedLightDistrict/LuckyMilk.cs:69",
+        "description": "declared:RedLightDistrict/LuckyMilk.cs:69",
+        "categories": "declared:RedLightDistrict/LuckyMilk.cs:134,141,148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/LuckyMilk.cs:117"
+      }
+    },
+    {
+      "id": "rld_lucky_milk_adult",
+      "aliases": [],
+      "name": "好运乳汁(成女)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/lucky_milk_adult.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "WATER_RATION"
+      ],
+      "tags": [],
+      "description": "温润醇厚，如冬日的暖阳。饮用可获三日好运。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/LuckyMilk.cs:70",
+        "price": "declared:RedLightDistrict/LuckyMilk.cs:94",
+        "icon": "declared:RedLightDistrict/LuckyMilk.cs:70",
+        "description": "declared:RedLightDistrict/LuckyMilk.cs:70",
+        "categories": "declared:RedLightDistrict/LuckyMilk.cs:134,141,148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/LuckyMilk.cs:117"
+      }
+    },
+    {
+      "id": "rld_lucky_milk_mature",
+      "aliases": [],
+      "name": "好运乳汁(熟女)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/lucky_milk_mature.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "WATER_RATION"
+      ],
+      "tags": [],
+      "description": "浓香张扬，余韵悠长。饮用可获三日好运。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/LuckyMilk.cs:71",
+        "price": "declared:RedLightDistrict/LuckyMilk.cs:94",
+        "icon": "declared:RedLightDistrict/LuckyMilk.cs:71",
+        "description": "declared:RedLightDistrict/LuckyMilk.cs:71",
+        "categories": "declared:RedLightDistrict/LuckyMilk.cs:134,141,148",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/LuckyMilk.cs:117"
+      }
+    },
+    {
+      "id": "rld_cassette_01",
+      "aliases": [],
+      "name": "红灯区磁带·Breakthru",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette8b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,42",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,42",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "rld_cassette_02",
+      "aliases": [],
+      "name": "红灯区磁带·Whatcha;Whatcha Doin'",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette9b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,43",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,43",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "rld_cassette_03",
+      "aliases": [],
+      "name": "红灯区磁带·dndndn.dn",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette10b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,44",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,44",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "rld_cassette_04",
+      "aliases": [],
+      "name": "红灯区磁带·rambling pleat",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette11b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,45",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,45",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "rld_cassette_05",
+      "aliases": [],
+      "name": "红灯区磁带·あかときやみから",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette12b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,46",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,46",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "rld_cassette_06",
+      "aliases": [],
+      "name": "红灯区磁带·プレパララ",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/red_light_district/cassette13b.png",
+      "categories": [
+        "ART"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentCassette.cs:237,47",
+        "price": "declared:RedLightDistrict/TalentCassette.cs:241",
+        "icon": "declared:RedLightDistrict/TalentCassette.cs:236,47",
+        "categories": "declared:RedLightDistrict/TalentCassette.cs:242",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "redlight_semen_vial",
+      "aliases": [],
+      "name": "一小瓶“精液”",
+      "mod": "red_light_district",
+      "price": 10,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/semen_vial_cream_16.png",
+      "categories": [
+        "MEDICAL",
+        "NARCOTIC",
+        "SUBSTANCE"
+      ],
+      "tags": [],
+      "description": "装在玻璃小瓶里的米黄色液体。",
+      "flavor": "标签被指甲刮掉了，只余一点温热的气味。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/SemenVial.cs:55",
+        "price": "declared:RedLightDistrict/SemenVial.cs:60",
+        "icon": "declared:RedLightDistrict/SemenVial.cs:242",
+        "description": "declared:RedLightDistrict/SemenVial.cs:63",
+        "flavor": "declared:RedLightDistrict/SemenVial.cs:64",
+        "categories": "declared:RedLightDistrict/SemenVial.cs:91,RedLightDistrict/SemenVial.cs:98,RedLightDistrict/SemenVial.cs:105",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/SemenVial.cs:81"
+      }
+    },
+    {
+      "id": "rld_kuchikami_yeast",
+      "aliases": [],
+      "name": "口嚼酒酵母",
+      "mod": "red_light_district",
+      "price": 30,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/red_light_district/kuchikami_yeast.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "未嫁番女口嚼糯米后，藏三日，略有酸味为曲，舂碎米和曲置瓮中，数日发气，取出搅水而饮，亦名姑待酒。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/KuchikamiWine.cs:488",
+        "price": "declared:RedLightDistrict/KuchikamiWine.cs:489",
+        "icon": "declared:RedLightDistrict/KuchikamiWine.cs:88",
+        "description": "declared:RedLightDistrict/KuchikamiWine.cs:490",
+        "categories": "declared:RedLightDistrict/KuchikamiWine.cs:539",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/KuchikamiWine.cs:508"
+      }
+    },
+    {
+      "id": "rld_rice_grain",
+      "aliases": [],
+      "name": "稻米",
+      "mod": "red_light_district",
+      "price": 30,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/rld_rice_grain.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "雪白米粒，颗颗饱满。可作口粮，亦可交与处子之人嚼而制曲。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/KuchikamiWine.cs:566",
+        "price": "declared:RedLightDistrict/KuchikamiWine.cs:567",
+        "icon": "declared:RedLightDistrict/KuchikamiWine.cs:80",
+        "description": "declared:RedLightDistrict/KuchikamiWine.cs:568",
+        "categories": "declared:RedLightDistrict/KuchikamiWine.cs:604",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/KuchikamiWine.cs:586"
+      }
+    },
+    {
+      "id": "rld_shengdi_wine",
+      "aliases": [],
+      "name": "圣地之酒",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/shengdi_wine.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "「口嚼酒不是神明贡品，是少女把心跳酿成了琥珀」\n「我们以为在追逐彼此，其实是在寻找被彗星击碎的自己」\n「当黄昏吞噬名字，爱成了比记忆更古老的语言」\n「绳结会断裂，时空会错位，但掌心的温度永远朝向你的坐标」\n「我们记住的从来不是名字，而是灵魂相认的震颤」\n致所有寻找「那个人」的你 ----「你的名字」",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/KuchikamiWine.cs:1577",
+        "price": "declared:RedLightDistrict/KuchikamiWine.cs:1596",
+        "icon": "declared:RedLightDistrict/KuchikamiWine.cs:90",
+        "description": "declared:RedLightDistrict/KuchikamiWine.cs:1578",
+        "categories": "declared:RedLightDistrict/KuchikamiWine.cs:1599,RedLightDistrict/KuchikamiWine.cs:1606,RedLightDistrict/KuchikamiWine.cs:1613",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/KuchikamiWine.cs:1589"
+      }
+    },
+    {
+      "id": "redlight_milking",
+      "aliases": [],
+      "name": "榨乳室",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/red_light_district/milking_furniture.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "榨乳室（囚室家具·3×4）\n往左侧人才栏放入人才即可榨乳\n右侧产物栏（10×4）仅可取出来、不可放入",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/MilkingRoom.cs:653",
+        "price": "declared:RedLightDistrict/MilkingRoom.cs:666",
+        "icon": "declared:RedLightDistrict/MilkingRoom.cs:154",
+        "description": "declared:RedLightDistrict/MilkingRoom.cs:654",
+        "categories": "declared:RedLightDistrict/MilkingRoom.cs:738",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/MilkingRoom.cs:677"
+      }
+    },
+    {
+      "id": "redlight_shower_room",
+      "aliases": [],
+      "name": "淋浴间",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/red_light_district/shower_room.png",
+      "categories": [],
+      "tags": [],
+      "description": "淋浴间（家具）\n拖入水或清洁日用品补充清洁值（上限3000）\n拖入人才消耗清洁值为其沐浴",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/ShowerRoom.cs:96",
+        "price": "declared:RedLightDistrict/ShowerRoom.cs:113",
+        "icon": "declared:RedLightDistrict/ShowerRoom.cs:1562",
+        "description": "declared:RedLightDistrict/ShowerRoom.cs:101",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/ShowerRoom.cs:124"
+      }
+    },
+    {
+      "id": "redlight_sewing",
+      "aliases": [],
+      "name": "缝纫机",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/red_light_district/icon_sewing.png",
+      "categories": [],
+      "tags": [],
+      "description": "缝纫机（机器）\n安置一名非已指名人才即可自动工作\n每晚推进进度，满3格产出一件人才服装\n产出服装进入右侧产物栏，可取用",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/SewingMachine.cs:205",
+        "price": "declared:RedLightDistrict/SewingMachine.cs:218",
+        "icon": "declared:RedLightDistrict/SewingMachine.cs:1746",
+        "description": "declared:RedLightDistrict/SewingMachine.cs:206",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/SewingMachine.cs:229"
+      }
+    },
+    {
+      "id": "redlight_prison_cell",
+      "aliases": [],
+      "name": "红灯区的囚室",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/red_light_district/prison_cell.png",
+      "categories": [
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": "用于存放[人才]，不会被治安部查到，可用金属锭升级",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentPrison.cs:140",
+        "price": "declared:RedLightDistrict/TalentPrison.cs:153",
+        "icon": "declared:RedLightDistrict/TalentSystem.cs:1500",
+        "description": "declared:RedLightDistrict/TalentPrison.cs:141",
+        "categories": "declared:RedLightDistrict/TalentPrison.cs:161",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentPrison.cs:197"
+      }
+    },
+    {
+      "id": "redlight_signboard",
+      "aliases": [],
+      "name": "红灯区灯牌",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/icon_signboard.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区灯牌，挂在展示柜里解锁红灯区内容，本MOD完全免费，进群1131045328免费获取",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentSignboard.cs:88",
+        "price": "declared:RedLightDistrict/TalentSignboard.cs:92",
+        "icon": "declared:RedLightDistrict/TalentSignboard.cs:292",
+        "description": "declared:RedLightDistrict/TalentSignboard.cs:90",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentSignboard.cs:81"
+      }
+    },
+    {
+      "id": "redlight_chem_finisher",
+      "aliases": [],
+      "name": "红灯区化学制剂成型机",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/red_light_district/icon_chem_redlight.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "红灯区化学制剂成型机（机器）\n放入装有精液的容器 → 点「配置」切换配方 → 点「产出」\n配方：空孕催乳剂5ml / 精神恢复剂6ml / 必孕排卵剂20ml / 处女膜修复剂30ml / 永恒焕活剂50ml / 一小瓶\"精液\"2ml",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/RedLightChemFinisher.cs:108",
+        "price": "declared:RedLightDistrict/RedLightChemFinisher.cs:121",
+        "icon": "declared:RedLightDistrict/RedLightChemFinisher.cs:27",
+        "description": "declared:RedLightDistrict/RedLightChemFinisher.cs:109",
+        "categories": "declared:RedLightDistrict/RedLightChemFinisher.cs:254",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/RedLightChemFinisher.cs:132"
+      }
+    },
+    {
+      "id": "rld_talent_intel_yanzhi",
+      "aliases": [],
+      "name": "人才的情报(颜值)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:162",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:162",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:162",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:162"
+      }
+    },
+    {
+      "id": "rld_talent_intel_shencai",
+      "aliases": [],
+      "name": "人才的情报(身材)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:167",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:167",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:167",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:167"
+      }
+    },
+    {
+      "id": "rld_talent_intel_qizhi",
+      "aliases": [],
+      "name": "人才的情报(气质)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:172",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:172",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:172",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:172"
+      }
+    },
+    {
+      "id": "rld_talent_intel_chu",
+      "aliases": [],
+      "name": "人才的情报(处)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:177",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:177",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:177",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:177"
+      }
+    },
+    {
+      "id": "rld_talent_intel_luoli",
+      "aliases": [],
+      "name": "人才的情报(萝莉)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:182",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:182",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:182",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:182"
+      }
+    },
+    {
+      "id": "rld_talent_intel_texing",
+      "aliases": [],
+      "name": "人才的情报(特性)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:187",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:187",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:187",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:187"
+      }
+    },
+    {
+      "id": "rld_talent_intel_unknown",
+      "aliases": [],
+      "name": "人才的情报(未知)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报(未知)。在红灯区灯牌双击后可踩点使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:192",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:192",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:192",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:192",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:192"
+      }
+    },
+    {
+      "id": "rld_talent_intel_investigated",
+      "aliases": [],
+      "name": "人才的情报(已调查)",
+      "mod": "red_light_district",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/red_light_district/tutorial_page.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报(已调查)。在红灯区灯牌后可出手使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:197",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:197",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:197",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:197",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:197"
+      }
+    },
+    {
+      "id": "rld_talent_intel_yanzhi_xiao",
+      "aliases": [],
+      "name": "人才的情报(颜值)(小)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:202",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:202",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:202",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:202"
+      }
+    },
+    {
+      "id": "rld_talent_intel_shencai_xiao",
+      "aliases": [],
+      "name": "人才的情报(身材)(小)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:207",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:207",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:207",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:207"
+      }
+    },
+    {
+      "id": "rld_talent_intel_qizhi_xiao",
+      "aliases": [],
+      "name": "人才的情报(气质)(小)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:212",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:212",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:212",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:212"
+      }
+    },
+    {
+      "id": "rld_talent_intel_shaonv",
+      "aliases": [],
+      "name": "人才的情报(少女)",
+      "mod": "red_light_district",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/red_light_district/slip.png",
+      "categories": [],
+      "tags": [],
+      "description": "红灯区人才情报。可在红灯区灯牌处使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:RedLightDistrict/TalentIntel.cs:217",
+        "price": "declared:RedLightDistrict/TalentIntel.cs:217",
+        "icon": "declared:RedLightDistrict/TalentIntel.cs:217",
+        "description": "declared:RedLightDistrict/TalentIntel.cs:131",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RedLightDistrict/TalentIntel.cs:217"
+      }
+    }
+  ]
+}

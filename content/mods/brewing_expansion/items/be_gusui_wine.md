@@ -1,0 +1,30 @@
+---
+item_id: 'be_gusui_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗小麦配一颗水稻, 顺序不分先后, 进空酒瓶加酵母和 750 毫升水发酵, 出来就是故穗'
+    source: '据 BarrelWine.cs:40,255-258'
+  - type: 'process'
+    text: '批量酿: 小麦原浆与水稻原浆各一份放进酿造桶, 空瓶区放原版空酒瓶、酵母区放酵母, 每瓶耗 750 毫升水'
+    source: '据 BrewingBarrel.cs:310-320,444-448'
+  - type: 'sell'
+    text: '基础价 115, 与两颗同种果实酿的单酿同价; 放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:24-32,40,450-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '两颗同种小麦是啤酒、同种水稻是米酒, 只有一麦一米混酿才是故穗'
+    source: '据 BarrelWine.cs:219-222,255-258'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '小麦与水稻都是凡间档, 这条收在手册的凡间双穗一章, 也是该章第一条; 小麦配甘蔗、小麦配苦艾另出麦甘酿与旧布料（据 BrewingManualRecipes.cs:195-211;BarrelWine.cs:279-282,169-172）'
+  - source: 'xuxu酿造桶批量'
+    detail: '两份原浆各 1 次用量配一瓶, 瓶数取两份剩余用量的较小值, 一批最多 4 瓶（据 BrewingBarrel.cs:315-320;FruitPulp.cs:9）'
+related:
+  - 'be_wheat_fruit'
+  - 'be_rice_fruit'
+  - 'be_wheat_wine'
+  - 'be_rice_wine'
+  - 'be_hero_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在手册凡间双穗一章, 是该章 14 条里的第 1 条。(据 BarrelWine.cs:40,442;BrewingManualRecipes.cs:197)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'be_cucumber_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 根黄瓜; 一晚能处理几颗由证书决定: 无证书 2 颗, 初级证书 5 颗; 一晚成功产出一次整台耗 12 kJ'
+    source: '据 BrewingSeeds.cs:38;IncubatorRecipes.cs:47-51;SeedIncubator.cs:12,191,228-230,248'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 1 档作物, 生长进度 16, 单轮基础产量 4, 每轮耗水 120 毫升、养分档 150(范围 75)、矿物质 50; 收获按植株健康拆成正常果与小果, 健康够高时还有机会出巨大黄瓜'
+    source: '据 BrewingHydroponics.cs:54,64-70,124-128,316-333'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:38,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时会摆出一批种子, 颗数按证书 4/7/9/13/16; 黄瓜属凡间档, 无证书时凡间约占 81%, 九种凡间种子均分（据 FormalVisitors.cs:337,380-390,536-548）'
+    probability: '每颗约 9%（无证书）'
+  - source: '凡间盲盒'
+    detail: '双击凡间盲盒(基础价 70)开出两颗种子, 在辣椒、水稻、小麦、苦艾草、花椒、柠檬、黄葡萄、甘蔗、黄瓜九种凡间种子里等概率（据 RemainingConsumables.cs:169,181-185,193-196）'
+    probability: '每颗 1/9'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 黄瓜是第 1 档, 拿到初级酿酒证书就永久解除不育（据 BrewingHydroponics.cs:168,203-211,316-339;NiniCertificates.cs:162-164）'
+related:
+  - 'be_cucumber_fruit'
+  - 'be_cucumber_fruit_huge'
+  - 'be_cucumber_fruit_small'
+  - 'be_cucumber_wine'
+  - 'be_incubator'
+  - 'be_low_blindbox'
+notes: '种子价 20, 占 1×2 格; 与果实不同, 不能吃也不能酿酒; 未解锁时自带不育 10 级, 种进水培也只长不收种。(据 BrewingSeeds.cs:38,60;BrewingHydroponics.cs:124-128)'
+---

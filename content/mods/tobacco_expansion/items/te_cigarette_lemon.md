@@ -1,0 +1,31 @@
+---
+item_id: 'te_cigarette_lemon'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'craft'
+    text: '1 剂柠檬提取液配 1 份烟丝、2 张卷烟纸、4 点电, 在制烟机里出 1 包; 提取液从 1 颗柠檬果实抽, 或从酿酒线的柠檬原浆里每次抽四分之一, 都能得到 1 剂'
+    source: '据 Machines.cs:331-386;ToolActions.cs:146-154、231-258'
+  - type: 'sell'
+    text: '基础价 180, 凡间档; 只因烟况打折, 瑕疵 -30%, 不存在赝品折价; 手工自制公司还会再 -20%, 想抬价得贴牌或盖印章'
+    source: '据 GameplaySettings.cs:27、29;Items.cs:409;Rules.cs:368-371'
+  - type: 'use'
+    text: '双击查烟况, 有尼古丁成瘾时右键摄入, 摄入强度 3; 抽完的效果写在描述里, 实际结算走原版尼古丁规则, 不额外加属性'
+    source: '据 CigaretteActions.cs:7-14、22;zh.csv:28、42'
+  - type: 'order'
+    text: '凡间档能顶保底委托的「2 包任意凡间风味烟」; 稀有及以上的委托只收远来以上, 这一包交不进去'
+    source: '据 OrderGeneration.cs:134-159、178-190;OrderLine.cs:28-43'
+sources:
+  - source: '自制'
+    detail: '空针管拖 1 颗柠檬果实得 1 剂, 这剂进制烟机就消耗掉, 针管随之消失; 用原浆路线时一支针管最多抽 2 次, 余液不能换成别口味（据 ToolActions.cs:148-152、244-258;Rules.cs:373-388）'
+  - source: '烟贩'
+    detail: '凡间档约占烟贩货的 81%, 抽中档位后再在辣椒、柠檬、黄瓜三款里随机; 凡间档不会带赝品, 只按 20%(下层 40%)概率带瑕疵, 30% 概率带一次性贴牌（据 Visitors.cs:484-500;VendorOddsRules.cs:7-13）'
+    probability: '凡间档约 81%, 同档三款再随机'
+related:
+  - 'te_cigarette_chili'
+  - 'te_cigarette_cucumber'
+  - 'be_lemon_fruit'
+  - 'be_lemon_wine'
+  - 'te_cigarette_machine'
+  - 'te_partial_fruit_pulp'
+notes: '价格 180, 占 2×2 格; 凡间三款同价, 差别只在提取液口味与描述。柠檬果实同时是酿酒拓展柠檬酒的原料。(据 GameplaySettings.cs:27;Flavor.cs:6-14;Items.cs:148)'
+---

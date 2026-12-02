@@ -1,0 +1,30 @@
+---
+item_id: 'ce_soldering_iron'
+mod: 'CyberElectronics'
+usage:
+  - type: 'use'
+    text: '先用吸盘取下外壳，再把焊枪拖到主板上的芯片槽，拆下基础灰芯片；八类部件里第 6 类芯片只能用焊枪拆，拖错工具会提示「基础灰芯片需使用焊接工具拆除」。'
+    source: '据 CyberElectronics.decompiled.cs:66800-66830、69029-69043、72294-72323'
+  - type: 'drag-target'
+    text: '拖到工作间工具挂板第 8 格保存，之后从挂板反复取用；这一格按 200×275 排布，宽度仅次于热风机的 318。'
+    source: '据 CyberElectronics.decompiled.cs:93181-93196'
+  - type: 'limit'
+    text: '只负责拆芯片：电池与连接排线归撬片，充电小板与摄像头归螺丝刀，外壳归吸盘；检测和清污另有检测仪与清洁刷，别拿焊枪顶替。'
+    source: '据 CyberElectronics.decompiled.cs:69003、69029-69043'
+  - type: 'process'
+    text: '拆下芯片会掉 10 点完好度，主板本身不扣；学拆装技能或带特定附魔能减免这次损耗。拆下来的芯片可以单独检测，修好后能放进组件强化台升品质。'
+    source: '据 CyberElectronics.decompiled.cs:64189-64199、37020-37060'
+sources:
+  - source: '手机商店'
+    detail: '在手机的「商店」工具分类出售：每周从六件维修工具里随机抽 1 到 2 件上架，每件只有 1 个库存；下单后次日上门付款，加急当天到、总价×1.2。(据 CyberElectronics.decompiled.cs:80012-80039、79702-79726、78204-78222)'
+    probability: '每周 1 到 2 件工具中'
+  - source: '手机维修用品商人'
+    detail: '每周 day%7=5 到访一次，固定货单第七位就是焊枪 1 件；同批还带吸盘、撬片、螺丝刀、清洁刷、检测仪、各 5 份强化剂与保险剂、T1 芯片、完整玻璃和 1 台机器。(据 CyberElectronics.decompiled.cs:90598-90605、80227-80240、91100-91155)'
+    probability: '每 7 天一次'
+related:
+  - 'ce_suction_cup'
+  - 'ce_multimeter'
+  - 'ce_cleaning_brush'
+  - 'ce_opening_pick'
+notes: '价值 50，占 3×3，稀有度 common；六件维修工具之一，每次加载都按数据表把价值和基础价值刷回 50，用旧了也不掉价；工具挂板第 8 格。(据 CyberElectronics.Content.catalog.json:358-369；CyberElectronics/Items.cs:362-399；CyberElectronics.decompiled.cs:93181-93196)'
+---

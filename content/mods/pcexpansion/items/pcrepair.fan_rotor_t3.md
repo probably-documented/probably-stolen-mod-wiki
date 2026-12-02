@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.fan_rotor_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '配风扇通用机体成 T3 风扇：20 + 163 = 183 C；T3 机箱有两个风扇槽，凑两只 T3 风扇正好把这一档的槽位填满。'
+    source: '据 ComponentAssembly.cs:110-141、HardwareEconomyPrices.cs:61-77、MachineLayout.cs:178-198'
+  - type: 'process'
+    text: '破损要线缆 ×6 修回 163 C；这一档的维修线缆量已经是 T2 的两倍。'
+    source: '据 PartProcessing.cs:103-106'
+  - type: 'learn'
+    text: '把完好 T3 转子当扫描样品：扣 63 C、110 点工作量后学会图纸；破损样品要求设备品质至少 40。'
+    source: '据 ProductionRecipe.cs:60-78'
+  - type: 'sell'
+    text: '完好转子只有手机装机佬收，下层装机佬只收整件；破损件没人收，只能修好或回收材料。'
+    source: '据 AssemblerTrading.cs:23-45、AssemblerTrading.cs:265-270、Recycling.cs:16-31'
+sources:
+  - source: '部件加工机'
+    detail: 'T3 转子配方要线缆 ×2、电子零件 ×2 与 20 mL 溶液：工作量 7、单批上限 8、基础良率 87%、加工费 21 C（据 ProductionCatalog.cs:239-243、ProductionRecipe.cs:84-96、zh.csv:452）。'
+    probability: '基础良率 87%'
+  - source: '洛夕硬件预订'
+    detail: '每日配件目录会给出 T1–T4 风扇整件，T3 型号按目录刷新；订到后拆开得到机体与这件转子（据 ServerOrderCatalog.cs:95-131、zh.csv:1244）。'
+  - source: '拆解 T3 风扇'
+    detail: '完好 T3 风扇拆件按原价分摊、不掉价；破损整件拆出的转子按损坏种子可能带伤（据 ComponentAssembly.cs:193-215、BatchServiceConversion.cs:54-72）。'
+related:
+  - 'pcrepair.fan_rotor_t3_broken'
+  - 'pcrepair.fan_rotor_t2'
+  - 'pcrepair.component_fan_t3'
+  - 'pcrepair.parts_mill'
+notes: '价值 163 C、占 1×1；带 PCREPAIR_T3，整件档位取它；破损件 32 C（163 C 的 1/5，向下取整）。T4 起转子换用高级贴图，T1–T3 共用普通型（据 ComponentAssembly.cs:28-35、WorkroomComponentParts.cs:494-496、ComponentItemDefinitions.cs:326-334）。'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_drink_grain_latte'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入咖啡豆 1 份、厚荚豆 1 份、黄金穗 1 份,选中已学会的「穗香拿铁」制作,即时出餐、不耗电,归入料理机的「饮品」分类。厚荚豆与黄金穗任意规格都算数;没读过同名食谱便签就做不了'
+    source: '据 AgriDrinkRules.cs:20,24-39、AgriCookingProduction.cs:21-25,139-157、AgriCookingMachine.cs:137-169,204-221,357'
+  - type: 'water'
+    text: '每份另需 500 mL 普通水、优质水或纯水,同一批只能用同一水质,手动供水会保留容器;水质系数普通 1.0、优质 1.25、纯水 1.5。成品品质 = 三样食材规格系数的均值 × 水质系数;双份概率按食材规格累计,多做一份就多耗 500 mL 水,水量不足时整批不制作、原料不消耗'
+    source: '据 AgriDrinkRules.cs:8,68-87、AgriDrinkWater.cs:18-56、AgriCookingRules.cs:67-75、AgriCookingProduction.cs:169-190,208-213'
+  - type: 'drink'
+    text: '可直接饮用,一份 500 mL,纸盒装;热量按咖啡豆、厚荚豆、黄金穗累计后按份数均分。成品继承原料中最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上。非酒精饮品'
+    source: '据 AgriCookingItems.cs:46-53,60-75,112-124、AgriCookingProduction.cs:197'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或凑齐阵营订单后整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架。未卖出的饮品仍会变质'
+    source: '据 AgriDelivery.cs:107,218,322-347、AgriCommerceRules.cs:9-30'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;3 种配料各 1 份,成品没有固定售价,由食材标准价值合计加饮品额外 2 后×1.2,再加 100,最后乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '不是解锁赠送的起始食谱,只能从小偷处买到:普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 AgriCookingRules.cs:43,50-65、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_drink_grain_latte'
+  - 'podbean'
+  - 'golden_ear'
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+notes: '数据里 price 为空,售价是动态的;占 2×3 格,不能堆叠。配料里的咖啡豆在导出数据里没有独立条目,只能按配方名提到。做法抄自餐厅饮品档:咖啡焙香滤取、熟豆磨浆、黄金穗煮出谷物香,分别过滤后兑匀,装杯时留一层浅色豆乳(据 AgriDrinkRules.cs:20)。食客留言出自餐厅账房,说搅匀前后各喝一口各有意思(据 AgriCookbookText.cs:53)。'
+---

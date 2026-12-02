@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_ram_t1_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '插上就是坏件：整机检测遇到任一破损件直接判内部坏件，内存不匹配、档位跨度这些检查都不会执行，机器也跑不了分。'
+    source: '据 MachineAssessment.cs:27-30、zh.csv:318'
+  - type: 'process'
+    text: '整件不能修也不能整件回收，只能拆：拆出内存机体与 2 条 4GB 颗粒，拆解预算按完好价 180 C 分摊（机体 20/180，颗粒各 80/180），再按种子给 25%、50% 或 75% 的子件判损。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentAssembly.cs:216-335、MachineRepair.cs:63-79'
+  - type: 'process'
+    text: '拆出的 4GB 颗粒没有维修配方，判损坏或原本带伤都只能回收；内存机体要 3D打印耗材 ×1 修好，修齐后在配件工作台重装回 T1（8GB）。'
+    source: '据 PartProcessing.cs:82-94、ComponentAssembly.cs:364-378'
+  - type: 'sell'
+    text: '破损整件不收购，装机佬只收完好件；拆出来的完好颗粒与修好的机体能当散件卖，剩下的带伤颗粒走回收。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:255-315'
+sources:
+  - source: '下层装机佬货单'
+    detail: '每次附 3–4 件随机破损整件，档位只到 T3，内存也在候选里，破损 T1 内存多从这里来（据 NpcCommerceRuntime.cs:324-330、AssemblerCommerceRules.cs:90-119）。'
+    probability: '每店 3–4 件破损整件'
+  - source: '破损机箱（盲盒）'
+    detail: '内存占 4 个槽位，出件里 40% 权重为破损；T1 箱开出的内存绝大多数是 T1，破损直接进拆件流程（据 CaseContents.cs:5-9、CrateLootPlanner.cs:80-100）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '带伤子件组装'
+    detail: '拿带伤的内存机体或颗粒在配件工作台拼装，成品按破损件出；自制的破损内存走的就是这条路（据 ComponentAssembly.cs:364-378、ComponentItemDefinitions.cs:20-25）。'
+related:
+  - 'pcrepair.component_ram_t1'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.ram_memory_4gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 36 C（完好 180 C 的 20%）、占 1×3；PCREPAIR_BROKEN。拆件预算按生成时记下的完好价还原成 180 C 的份额，所以拆出的机体与颗粒合计不打两折，只有被判损的子件按 20% 计价（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:20-25、ComponentAssembly.cs:193-215）。'
+---

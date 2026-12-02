@@ -1,0 +1,31 @@
+---
+item_id: 'agri_dish_bean_meat_gourd'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)的投入栏放厚荚豆、任意一种「肉」、倭瓜各 1 份,在「精致菜品」分类里选中已学会的「豆香肉烩」制作,即时出餐、不耗电;三种兽肉(穗羽鸟、短角豚、卷绒兽)都算「肉」,投入栏缺的料可由所绑定农场的库存补上'
+    source: '据 AgriCookingRules.cs:32、AgriCookingProduction.cs:16-71,139-157、AgriCookingMachine.cs:140,156-157,357'
+  - type: 'method'
+    text: '便签上的做法:肉先焖,倭瓜后放,熟豆子最后下——锅里留点汁,明天热一热还能吃;三种配料,归在料理机的「精致菜品」栏'
+    source: '据 AgriCookingRules.cs:32、AgriCookingMachine.cs:140,156-157'
+  - type: 'eat'
+    text: '可直接食用;热量按投入食材累计,成品继承原料里最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44,112-124、AgriCookingProduction.cs:197'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区,开门营业后逐步售出;也能凑齐阵营订单整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架'
+    source: '据 AgriDelivery.cs:107,214-218'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会「豆香肉烩」食谱;3 种配料各 1 份,成品无固定售价,由食材标准价值合计×1.2 加 60 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '小偷兜售食谱'
+    detail: '烹饪工艺解锁后,小偷被创建时按其对话结束有 30% 概率上架一张尚未学会的非初始食谱,这张在候选里随机抽出;豆香肉烩不是初始三张之一(据 AgriCookingThiefStockPatch.cs:10-13,31-39、AgriCookingAccess.cs:110-120)'
+    probability: '30% 上架一张,再在未学会的非初始食谱中随机'
+related:
+  - 'agri_recipe_bean_meat_gourd'
+  - 'podbean'
+  - 'wagua'
+  - 'agri_shorthog_meat_m'
+  - 'agri_cooking_machine'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格且不堆叠,成品带 AGRI_COOKED_DISH 标签,不能再当料理原料下锅。三份标准料时双份概率为 0%,换大或巨大规格才分别加 25、50 个百分点;穿厨师制服另有 15% 乘制服加成的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180、AgriCookingItems.cs:43,77)。'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_gpu_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '拆件预算按完好价 807 C 分摊到机体、T3 核心与 3 条 4 GB 显存，五件里按种子判损 2、3 或 4 件；核心与显存权重 3、机体 1，判损几乎总会落在核心或显存上。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentRecipe.cs:60-73、ComponentItemDefinitions.cs:20-25'
+  - type: 'process'
+    text: '机体可修，废金属 ×1 + 3D打印耗材 ×1 即可；核心与显存没有维修配方，坏一件就只能报废换材料或补一件完好件，整卡的可用显存也会相应少 4 GB。'
+    source: '据 PartProcessing.cs:83-89、PartProcessing.cs:162-174、ComponentAssembly.cs:143-186'
+  - type: 'limit'
+    text: '不能装机、不能上矿机：整机检测先判内部坏件，矿机只认完好卡；破损 T3 也不在拾荒的破损电脑件表里，那张表只到 T2。'
+    source: '据 MachineAssessment.cs:27-34、ServerRoomMiningModel.cs:195-201、ScavengingIntegration.cs:224-232'
+  - type: 'sell'
+    text: '三家收购方都不收破损散件，旧件回收也不收显卡整件；拆出的完好子件仍可按散件卖，坏子件只能报废。'
+    source: '据 AssemblerCommerceRules.cs:77-88、UpperBuyerRules.cs:27-33、ItemSnapshotFacts.cs:355-372、Recycling.cs:13-31'
+sources:
+  - source: '下层装机佬货单'
+    detail: '来访时带 3–4 件破损散件，档位 T1–T3 且种类不重复，T3 显卡是这张破损货单能给到的上限（据 AssemblerCommerceRules.cs:90-119）。'
+  - source: '破损机箱（盲盒）'
+    detail: '显卡槽出货里 40% 为破损，T3 及以上箱子都可能掉出破损 T3 卡；箱子内容在生成时已定，开箱只是解锁（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-316）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+related:
+  - 'pcrepair.component_gpu_t3'
+  - 'pcrepair.component_gpu_t2_broken'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.gpu_core_t3_broken'
+  - 'pcrepair.gpu_memory_4gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 161 C（完好 807 C 的 20%）、占 2×4；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，挂 PCREPAIR_GPU、PCREPAIR_T3 与 PCREPAIR_BROKEN。拆件预算按 807 C 而不是 161 C，子件完好值合计仍是 807 C，被判损的子件按各自 20% 计价（据 ComponentCatalog.cs:94、ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215）。'
+---

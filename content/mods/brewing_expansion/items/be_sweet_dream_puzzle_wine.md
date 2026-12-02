@@ -1,0 +1,33 @@
+---
+item_id: 'be_sweet_dream_puzzle_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗荔枝配一只柠檬, 顺序不分先后, 塞进空酒瓶加酵母和 750 毫升水发酵, 出来就是美梦拼图'
+    source: '据 BarrelWine.cs:165-168,439-442'
+  - type: 'process'
+    text: '荔枝与柠檬都能压原浆: 4 颗一份, 两份原浆进酿造桶原料区, 空瓶与酵母各就其位, 加水点开始; 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 与荔枝糯米冰酿、箬叶幽香、清荔流霞、茉香米酿、茉柠清晓、花蔗流年、碧麦流金、翠玉清珠、紫露金风、青提微风同为 180 一档'
+    source: '据 BarrelWine.cs:47-55,450-451'
+  - type: 'process'
+    text: '放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '配方收在《酿酒手册》远凡交汇一章的 16 条里, 排最后一条; 两颗都要 2 分才够 7 分云液玉髓(+100%), 酿造桶路线果实分最高 4 分(+25%)'
+    source: '据 BrewingManualRecipes.cs:219-237;BrewingWineQuality.cs:8,113-118;BrewingBarrel.cs:485-489'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '荔枝配柠檬是远凡交汇的最后一条; 荔枝配水稻是荔枝糯米冰酿, 配苦艾草是箬叶幽香, 配辣椒是清荔流霞, 配甘蔗是荔语微甜, 两份荔枝则是荔枝酒, 都排在 180 或 220 一档（据 BarrelWine.cs:165-168,283-330;Localization/zh.csv:379）'
+  - source: '酿造桶批量'
+    detail: '两种果实先各压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 品质分等于两份原浆总分除以 4 后四舍五入（据 BrewingBarrel.cs:310-320,444-448,485-489）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_lemon_fruit'
+  - 'be_lychee_wine'
+  - 'be_lemon_wine'
+  - 'be_moning_qingxiao_wine'
+  - 'be_recipe_5'
+notes: '价格 180, 成品占 1×4 格; 荔枝单酿是 220, 荔枝配柠檬这一瓶是 180。(据 BarrelWine.cs:35,50,442)'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'be_pink_signal_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗杨梅配一朵茉莉花, 顺序不分先后, 塞进空酒瓶加酵母和 750 毫升水发酵, 出来就是粉色信号'
+    source: '据 BarrelWine.cs:161-164;Localization/zh.csv:653'
+  - type: 'process'
+    text: '两种果实都能压原浆: 4 颗一份, 两份原浆进酿造桶原料区、空瓶与酵母各就其位, 加水点开始; 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9;Localization/zh.csv:415'
+  - type: 'process'
+    text: '放进流年酒柜按夜陈化, 每晚加 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3 并带上冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 300, 与桂荔荔同价, 夹在 220 的茉莉系与 380 的桂花／杨梅单酿之间; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度'
+    source: '据 BarrelWine.cs:85,90,445-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '杨梅配小麦是在路上, 配花椒是猩红马戏团, 配甘蔗是绛痕沉蔗; 茉莉单酿是夜香浮雪, 配柠檬是茉柠清晓。只有这两颗凑在一起才落到这一瓶'
+    source: '据 BarrelWine.cs:161-164,181-192,295-306,351-358'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '杨梅配茉莉是它唯一的主配方, 收在手册情思手记一章第 8 条; 情思手记共 10 条, 前一条是桂花杨梅的错季书（据 BarrelWine.cs:161-164;BrewingManualRecipes.cs:239-251）'
+  - source: '酿造桶批量'
+    detail: '杨梅与茉莉都可压原浆, 两份原浆按果实 id 结算配方; 品质分等于两份原浆总分除以 4 后四舍五入, 高低分混用时同批酒一致（据 BrewingBarrel.cs:444-448,485-489;Localization/zh.csv:415）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_jasmine_fruit'
+  - 'be_bayberry_wine'
+  - 'be_jasmine_wine'
+  - 'be_recipe_7'
+  - 'be_large_brewing_barrel'
+notes: '价格 300, 成品占 1×4 格; 配方在手册情思手记一章的 10 条里排第 8。(据 BarrelWine.cs:90,442;BrewingManualRecipes.cs:239-251)'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_raw_dream_sail'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '鱼生无厨具无火：清空厨具区、火力无火；主材尼奥伦鱼肉，合成奶酪放食材区，糖才是调料，整个过程不耗电；手册写的是把鱼肢解后放奶酪和糖拼盘'
+    source: '据 CookingMethodRules.cs:7-14；Runtime.cs:228；CookingService.cs:60-68；ManualSession.cs:309'
+  - type: 'craft'
+    text: '目标分 95，尼奥伦鱼片鱼生适性 +20，合计 115 压到 100；份量降到轻食也还是 100，评分恒定'
+    source: '据 CookingScoringRules.cs:387-397；CookingOutcomeCore.cs:10-22'
+  - type: 'limit'
+    text: '糖占一个调料位，合成奶酪不占；空位能补盐或辣椒，但奶酪之外再塞别的辅料或调料就会失配'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁；目标分 95 对订单最低评分最宽松，但缺了奶酪或糖就连做法都成不了'
+    source: '据 OrderService.cs:64-72；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写尾鳍做成船帆、奶酪与糖带出微凉奶香，主材尼奥伦鱼肉，特性翼膜珍贵、嫩肉宜鱼生或清蒸'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:679-682'
+sources:
+  - source: '料理台'
+    detail: '无厨具无火出鱼生，尼奥伦鱼肉配合成奶酪和糖；奶酪整份消耗，糖扣 1 次使用次数.(据 Runtime.cs:228；CookingService.cs:142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 24 行：鱼生梦帆、主材尼奥伦鱼肉、辅料合成奶酪与糖.(据 厨师菜谱.txt:24)'
+related:
+  - 'fce_dish_recipe_raw_crystal'
+  - 'fce_dish_recipe_raw_berry'
+  - 'fce_dish_recipe_steam_fallen_red'
+  - 'fce_sugar'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 2×2 格；带 dish 附件；尼奥伦鱼片鱼生 +20、清蒸 +18，两种做法都能拿高分.(据 FishingCuisineExpansion.content.items.json:196-211；CookingScoringRules.cs:387-397)'
+---

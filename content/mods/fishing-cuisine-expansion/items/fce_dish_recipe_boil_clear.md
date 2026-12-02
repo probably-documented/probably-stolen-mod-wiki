@@ -1,0 +1,31 @@
+---
+item_id: 'fce_dish_recipe_boil_clear'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅放进厨具区、火候调到大火、整锅不放鱼油才出白灼；食材区只放小黄鱼，这道配方没有必需辅料，多放酱油、料酒之类反而匹配不上，直接落成难吃的饭'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:230；CookingRecipeRules.cs:20-39'
+  - type: 'craft'
+    text: '首选小黄鱼时评分从目标分 80 起，加上小黄鱼白灼适性 3，再补份量分：150 克及以下轻食 -2、151 到 500 克标准 0、501 到 1500 克大份 +2、1500 克以上盛宴 +3，标准份就是 83 分'
+    source: '据 CookingScoringRules.cs:410-419；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '三个初始配方之一，没解锁也始终留在订单池里；端给点了一尾清汤的食客时菜名要对上，盐度、辣度、份量、食材价值与最低评分再逐项扣星'
+    source: '据 OrderService.cs:66-72,435；CuisineProgressStore.cs:43-49；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '不放盐也不放辣椒，调味固定是少盐、不要辣；遇到要正常盐或多盐、正常辣或重辣的订单会各扣一星，想补只能另加盐和辣椒，且调料最多同时三种'
+    source: '据 CookingIngredientRules.cs:19-27,67-80；CookingSelectionRules.cs:17-22'
+  - type: 'eat'
+    text: '成品是食物，详情开头是小黄鱼清汤的简介，后面列出主材、特性、做法、调味、份量、评分、食材价值与按材料累加的总热量'
+    source: '据 CookingService.cs:84,102-113；Runtime.cs:735-746'
+sources:
+  - source: '料理台'
+    detail: '煮锅大火白灼一条或几条小黄鱼出餐，不需要任何辅料；投入的主材整批消耗，调料按次扣.(据 Runtime.cs:230；CookingService.cs:60-68,142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱第一行写着白灼一尾清汤、主材小黄鱼、辅料栏是破折号，可以照抄；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:1；Runtime.cs:1675,1783-1798)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_fishing_kitchen'
+  - 'fce_dish_recipe_boil_soy'
+  - 'fce_dish_recipe_steam_plain'
+notes: '价格 1（模板价）；无品类；占 4×3 格；带 dish 附件，出餐时 unitValue 改为食材价值×0.7×(1＋评分/100)，四舍五入且至少 1.(据 FishingCuisineExpansion.content.items.json:451-467；CookingOutcomeCore.cs:22)'
+---

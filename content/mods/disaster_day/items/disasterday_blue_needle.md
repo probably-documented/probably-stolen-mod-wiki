@@ -1,0 +1,33 @@
+---
+item_id: 'disasterday_blue_needle'
+mod: 'disaster_day'
+usage:
+  - type: 'sell'
+    text: '下层最抢手的黑市货，标价 900；卖出去的支数会被记账（blue_needle_sold），奥罗拉、姜智安、乔治奥都据此多说几句'
+    source: '据 DisasterDayEvents.cs:1085-1088, :1429-1433, :1228-1236'
+  - type: 'story'
+    text: '第三章姜智安认出蓝针后可以「把蓝针交给她」：蓝针被销毁，她的好感 +2、灯塔声望 +10，她请你以后看到别人手上有也告诉她'
+    source: '据 DisasterDayEvents.cs:1496-1505, :1544-1570, zh.csv:695-697'
+  - type: 'story'
+    text: '第四章乔治奥来访时身上带一支，他会把第三章送出去的那支收回去（物品销毁），顺手说出飞船的事'
+    source: '据 DisasterDayEvents.cs:2228-2252, zh.csv:927-929'
+  - type: 'drag-target'
+    text: '同样登记为注射剂（injector、医疗标签、医疗熟练度）：黑市说打一针伤口就好、人也有精神，但源码只给了这套标记与 900 的估价，没写具体数值效果'
+    source: '据 DisasterDayItems.cs:438-446'
+  - type: 'limit'
+    text: '卖不进回购机：回购资格判定对蓝针强行返回否，和两只剧情箱子一样'
+    source: '据 DisasterDay_RepoEligible_Patch.cs:5-14'
+sources:
+  - source: '乔治奥的礼物'
+    detail: '第三章乔治奥来访时白送一支（据 DisasterDayEvents.cs:1366-1374, zh.csv:655-661）'
+    probability: '剧情固定给一支'
+  - source: '凯尔的黑市'
+    detail: '第三章凯尔带一包蓝针来，1500 买 5 支，钱不够时选项不出现；第四章他又来一次，最后一批 5 支 1200（据 DisasterDayEvents.cs:1751-1775, :2530-2553, zh.csv:775-786, zh.csv:1051-1056）'
+    probability: '每章各一次，卖完为止'
+related:
+  - 'disasterday_aurora_notes'
+  - 'disasterday_asimov'
+  - 'disasterday_lh_antibiotic'
+  - 'empty_syringe'
+notes: '价格 900，占 4×1 格，管制品等级 1，医疗兼奢侈品；交出去的那几支都不进销量（据 DisasterDayItems.cs:438-446, DisasterDay_RepoEligible_Patch.cs:5-14）。'
+---

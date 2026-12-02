@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_27'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 0, 无酒精, 按普通食品初始化; 薄荷的清凉只写在描述里, 没有降温或加心情的效果'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:566-570 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true, 冰箱判定由补丁交给定义; AudioKind=1 是玻璃瓶音, 与同批花草茶一致'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:568-574 + ProbableFoodPack/ItemCatalog.cs:2083-2086 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 单趟软饮上限 4 件; 它是池里最便宜的扩展软饮之一, 与轨道伯爵红茶同为 58 元, 抽中概率不因价低而提高'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 57-59'
+  - type: 'sell'
+    text: '商贩替换: 扩展饮专池权重 1, 无酒精无加成; 普通商贩只换原版食品报价, 不会把它当常备货'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮名单之一, 单趟无酒精最多 4 件, 总件数按档位 2-4 或 5-7; 买入修正 -9, 赠出桂花糕后 -18, 整摊 8% 批发(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '触发前提是单件、未装袋的原版 FOOD/BREVAGE 报价, 件数配平通过后还要 1% 扩展饮判定, 再在 27 款扩展饮里等权抽取(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / Daylight Mint Herbal Tea」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_18'
+  - 'visual_probe_20261031_three.drink_ext_20'
+  - 'visual_probe_20261031_three.drink_ext_28'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 58, 占 1x2 格, 热量 0, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=1(玻璃); 定义 Retired=false. 名称与描述来自 zh.csv:241-242. 与轨道伯爵红茶并列为 58 元, 比午夜浆果冷萃茶便宜 10 元、比天穹洋甘菊舒缓茶便宜 20 元; 名字里的「白昼」与午夜浆果冷萃茶、午夜伯爵奶茶的「午夜」只是命名对照(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:557-578).'
+---

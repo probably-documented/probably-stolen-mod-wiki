@@ -1,0 +1,33 @@
+---
+item_id: 'gw_machine_cnc'
+mod: 'deep_space_armory'
+usage:
+  - type: 'use'
+    text: '开机流程：把本 mod 芯片或原版打印芯片放进芯片格，点「选择配方」从配方浏览器挑目标，再点开始；每过一个夜晚推进一个周期，电力不足当晚不推进，加工期间芯片与模组槽一起锁住，完工或取消才解锁。'
+    source: '据 MachineController.cs:146-197、MachineController.cs:251-268、MachineController.cs:559-648、MachineController.cs:862-893'
+  - type: 'craft'
+    text: '四系芯片各带一套枪械配方：民用 2 把、黑市 1 把（黑市芯片还会叠上民用的 2 把）、安全系 15 条、革命军 13 条（VSS 与 WA2000 标了 NoRecipe，被跳过）；升阶配方要把旧枪放进「旧枪」格，旧枪配件必须先全部卸下，开工后旧枪销毁。'
+    source: '据 MachineRecipes.cs:23-62、MachineRecipes.cs:187-199、MachineController.cs:599-636、GunsContent.cs:88-104、GunsContent.cs:1165-1169'
+  - type: 'craft'
+    text: '同一张芯片下还能造四种枪械零件（安全件、革命军件、高精组件、集成电路件），它们就是枪械配方的中间产物；塞原版打印芯片时走原版配方，产出目标与材料直接读芯片自带的标签。'
+    source: '据 MachineRecipes.cs:47-60、MachineRecipes.cs:253-289、MachineController.cs:267-268'
+  - type: 'mod'
+    text: '只有机床有模组槽：装性能模组能提速，模组自带的质量值还会乘到产出的枪上——每件带 ADV_GUN_TAG 的产出按质量百分比整体调整基础值，上下限各 40%，质量按 MACHINE_QUALITY_RATIO_INT=1 累计。'
+    source: '据 MachineController.cs:181-186、MachineController.cs:1190-1235、MachineController.cs:216-235'
+  - type: 'limit'
+    text: '机床一次只能做 1 件，批量固定为 1（配件制造机才有 1/2/3 批）；产出格满了这一晚不收工，会先占储存格。'
+    source: '据 MachineController.cs:599-601、MachineController.cs:877-889'
+sources:
+  - source: '铁血工造前哨站货架'
+    detail: '前哨站固定货架 8 项里就有机床，价格由 PriceOf 给出，机床按物品价值 620 出售；钱当场扣，柜台或夜间仓放得下才成交（据 IronbloodOutpostLocation.cs:15、IronbloodOutpostLocation.cs:76-100、IronbloodOutpostLocation.cs:346-429）。'
+  - source: '铁血通讯终端（铁血采购）'
+    detail: '终端的采购页列的就是前哨站这份货架，把机床加进购物车点下单，钱当场扣、次日由配送的猎手上门交货；货单在途时不能重复下单（据 TerminalUI.cs:1117-1128、TerminalUI.cs:1440-1500、ProcurementOrders.cs:92-100、ProcurementOrders.cs:116-140、Suppliers.cs:1304-1312）。'
+related:
+  - 'gw_machine_parts'
+  - 'gw_machine_ammo'
+  - 'gw_chip_civil'
+  - 'gw_chip_security'
+  - 'gw_chip_revolution'
+  - 'gw_part_precision'
+notes: '价格 620、占 4×5；PowerDraw 12、速度 50，质量比例 1；带 CONTAINER_TAG、manufacture、STANDARD_MACHINE_TAG，并额外带 PRINTER_TAG、Metal Printing Module 与 CNC Module 标签，所以原版打印芯片也能直接跑（据 MachinesContent.cs:12-22、MachineController.cs:203-236）。'
+---

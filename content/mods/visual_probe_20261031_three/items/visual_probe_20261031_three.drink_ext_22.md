@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_22'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 80, 无酒精, 按普通食品初始化; 描述说「配方里却没有奶油」, 代码里也确实只有一段文案, 没有配料表, 也没有香草或奶油物品参与'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:456-460 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true 能进冰箱; AudioKind=2 走铝罐音, 但 Canned=false, 食品初始化时罐头标记是关的, 罐感只来自音效分支'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:458-464 + ProbableFoodPack/ItemCatalog.cs:2087-2090 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 35 元照样占用一个软饮名额, 顾玉京单趟最多带 4 件无酒精饮品; 便宜不等于能多拿'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 57-59'
+  - type: 'sell'
+    text: '商贩替换: 只有 1% 分支落到扩展饮池时才有机会, 权重 1; 非酒精不乘 1.18, 与同价位的软饮机会完全一样'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮名单之一, 单趟无酒精上限 4 件, 总件数按档位 2-4 或 5-7; 买入修正 -9, 送过桂花糕后 -18, 整摊再享 8% 批发(据 ProbableFoodPack/NpcStock.cs:18, 24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607 + ProbableFoodPack/NpcCakeState.cs:71-78)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '只换单件、未装袋的原版 FOOD/BREVAGE; 件数配平通过后还要命中 1% 扩展饮判定, 再与 27 款扩展饮等权抽取(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / Synthetic Vanilla Cream Soda」, 退役物品会被跳过(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_15'
+  - 'visual_probe_20261031_three.drink_ext_23'
+  - 'visual_probe_20261031_three.drink_ext_14'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 35, 占 1x2 格, 热量 80, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=2(铝罐); 定义 Retired=false. 名称与描述来自 zh.csv:231-232. 35 元是 15 款扩展软饮里的最低价, 比次低的 β-谷物奶茶(38)还便宜 3 元; 整池比它便宜的只有七件: 18 元档的气泡真水与四种真果汁袋装, 以及 23 元的超频柑橘浓冰茶、28 元的永昼缓释提神茶; 80 卡与夜班柚子提神饮、轨道冰镇酸梅汤、殖民地蜜桃冰茶同档(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:447-468).'
+---

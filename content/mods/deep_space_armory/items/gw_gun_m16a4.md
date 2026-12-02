@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_m16a4'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片 + M16A1 升阶：工作量 120，材料为治安部武器零件 1 与高精组件 1；旧枪上的配件要先卸空，成品沿用旧枪当前状态。'
+    source: '据 GunsContent.cs:572-583、MachineController.cs:603-636'
+  - type: 'use'
+    text: '5.56 弹匣；原版导轨、下挂与枪口三处都有锚点，导轨贴在 44,5、下挂在 82,-12、枪口在 126,11，所以三类原版挂件都能画在枪身上。'
+    source: '据 VanillaAttachmentCompat.cs:56-62、VanillaAttachmentCompat.cs:125-171、VanillaAttachmentCompat.cs:236-238'
+  - type: 'order'
+    text: '订单持有判定里算第三档；非最佳订单的报酬不低于市场价 70%，第三档起按 85% 兜底。'
+    source: '据 OrderTierCompatPatch.cs:14-32、GunOrderValueFloorPatch.cs:7-35'
+  - type: 'sell'
+    text: '建物品时设为可出售，代理人按 WEAPON、FIREARM 收购；它的价格 640 对早期预算 800 起步的代理人刚好在可收范围内。'
+    source: '据 GunItems.cs:285-306、Suppliers.cs:532-554、Suppliers.cs:2704-2712'
+sources:
+  - source: '黑市大箱'
+    detail: '大箱 8 个枪械权重里 M16A4 占 15（池内合计 96.6），与 M4A1、Tavor 21 并列第二梯队；箱子由黑市军火贩子上架，也能从计量官电话订货里抽到（据 CratesContent.cs:48-71、Suppliers.cs:252-282、MetrologyPhone.cs:363）。'
+    probability: '单次权重 15/96.6，约 15.5%'
+  - source: '治安部盲盒'
+    detail: '治安部箱的 12 把枪里它只有 2 点权重（池内合计 102.9），远低于 M1911 与 M16A1 的 25（据 CratesContent.cs:110-125、CrateItems.cs:255-303）。'
+    probability: '单次权重 2/102.9，约 1.9%'
+related:
+  - 'gw_gun_m16a1'
+  - 'gw_gun_m110'
+  - 'gw_gun_m4a1'
+  - 'gw_mag_556'
+notes: '价格 640、占 8×3；MIDLINE 系数 1.15，源码基础值威力 58、风格 52、可靠性 56、后坐 42、人机 50、精度 52、维修 54；违禁等级 2（据 GunsContent.cs:562-584、GunItems.cs:152-157）。'
+---

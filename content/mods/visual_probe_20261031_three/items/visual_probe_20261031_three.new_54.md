@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_54'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 1200, 是所有成品里最高的一件, 全名册只有全食品人造黄油块(1400)更高; 占 3×2 六格, 每格 200 卡, 描述里的「压缩饼、蛋白干、代餐泥分袋」在数据里仍是一件整包, 不拆成三份'
+    source: '据 ItemCatalog.cs:1338-1349、ItemCatalog.cs:2077-2082'
+  - type: 'sell'
+    text: '上柜零售: 标价取 d.Value = 68, 是本批最贵的一件; 同时在康陶成品名单第 4 位, 康陶食品上门摆货时按权重从 25 种成品里抽 4~6 种, 它是候选之一'
+    source: '据 ItemCatalog.cs:1338、NpcStock.cs:13、NpcRuntime.cs:767-798'
+  - type: 'use'
+    text: '3×2 的六格由 SetShape 按 Width × Height 铺满; 它不在会从 3×2 收成 1×3 的旧档迁移名单里(那份名单只有合成香肠、new_08、皮埃尔可颂三件), 读档后形状不变'
+    source: '据 ItemCatalog.cs:1332-1349、ItemCatalog.cs:2128-2154'
+  - type: 'mod'
+    text: '货源结构: 摊位与换货两条路都通, 但摊位每次只摆 4~8 件, 这件的单件热量最高, 适合整包囤着慢慢吃, 而不是按份拆买'
+    source: '据 NpcStock.cs:82-128、NpcRuntime.cs:767-798、VendorSpawning.cs:401-480'
+sources:
+  - source: '康陶摊位摆货'
+    detail: 'Cheng 名单第 4 位, 摊位权重 1.0; 康陶食品每次摆货从 25 种成品里按权重抽 4~6 种, 再补齐到 4~8 件, 同键最多 2 份, 所以一趟最多能见到两包(据 NpcStock.cs:11-16,98-128、NpcRuntime.cs:767-798)'
+  - source: '食物商贩换货'
+    detail: 'Weight 10 非酒, 换货池权重 10; 与摊位不同, 换货只换 1 件(报价那件的 unitCount), 不叠加(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Long-Haul Ration Pack」刷一件; 这件没有退役标记(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.new_55'
+  - 'visual_probe_20261031_three.new_56'
+  - 'visual_probe_20261031_three.new_52'
+  - 'visual_probe_20261031_three.ingredient_beta_wheat_flour'
+notes: '价格 68, 占 3×2 格(宽 3 × 高 2), 热量 1200, 非罐头非肉类, 商贩池权重 10; Chill=false, IsDrink=false, AudioKind=0. 每元约 17.6 卡, 在本批里属中游, 但单件热量和体积都是最大的一份, 六格里有两格落在第三列上, 柜台摆位要比 2 格宽的口粮多留一列; 名称与描述来自 zh.csv:125-126(据 ItemCatalog.cs:1330-1350、ItemDef.cs:43-53).'
+---

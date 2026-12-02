@@ -1,0 +1,30 @@
+---
+item_id: 'gf_fish_mince_bait'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'use'
+    text: '出海用：双击把实体转进出航装备库，保存剩余耐久 15；普通鱼点的成功率提高 25 个百分点，对血色鱼影和巨型鱼影都不生效'
+    source: '据 TackleShop/FishingBaitRuntime.cs:103-128,146-166; TackleShop.Logic.Items/BaitRules.cs:25-50; Fishing.Items.bait.json:29-54'
+  - type: 'use'
+    text: '拾荒用：拖进随身鱼竿的鱼饵槽，把净水鱼、火山鱼、独角剑鱼在该钓点的权重各加 8，每轮消耗 1 点耐久，上鱼率固定 50%'
+    source: '据 TackleShop/FishingBaitRuntime.cs:241-290,292-319; TackleShop/SimpleFishingRuntime.cs:469'
+  - type: 'craft'
+    text: '在加工台能改造成持久鱼肉糜（鱼肉糜×1 + 鱼油×1）或强效鱼肉糜（鱼肉糜×1 + 发热腺体×1）；要先完成威利的改良鱼饵委托，这两条配方才会出现'
+    source: '据 Fishing.Items.station.json:896-930; TackleShop/AdvancedBaitRecipeRuntime.cs:9-68; TackleShop/StoryRuntime.cs:1846-1866'
+  - type: 'story'
+    text: '威利的改良鱼饵委托点名收四种基础鱼饵各 1 个，鱼肉糜是其中之一；交齐后他隔一天整理出改良配方'
+    source: '据 TackleShop/StoryRuntime.cs:83,333,1846-1866'
+sources:
+  - source: '威利渔具铺简易鱼饵货架'
+    detail: '渔具铺的简易鱼饵货架把鱼肉糜当基础鱼饵卖，每次补 3 件，价格按物品价值 60 结算（据 TackleShop/SimpleFishingRuntime.cs:474-490; TackleShop/Runtime.cs:98-110）'
+    probability: '每次补货 3 件'
+  - source: '远洋出航港口装备'
+    detail: '出航整备的港口装备商店直接卖 60 信用点，买下后加入出航装备库，占的是鱼饵位（据 TackleShop/TidalExpeditionRuntime.cs:22213）'
+related:
+  - 'gf_durable_fish_mince_bait'
+  - 'gf_strong_fish_mince_bait'
+  - 'gf_fish_oil'
+  - 'gf_double_hook_fishing_rod'
+  - 'gf_fishing_net'
+notes: '价格 60，占 1×1 格，类型 FOOD，带 FISHING_BAIT；耐久 15，普通鱼点 +25 个百分点，血色鱼影与巨型鱼影无效（据 Fishing.Items.bait.json:29-54; TackleShop.Logic.Items/BaitRules.cs:23-51）'
+---

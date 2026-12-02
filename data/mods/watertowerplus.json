@@ -1,0 +1,70 @@
+{
+  "id": "watertowerplus",
+  "name": "WaterTowerPlus",
+  "version": "1.0.3",
+  "author": "Hungo1998520",
+  "prerequisites": [],
+  "description": "王尔德人脉解锁的店铺固定水塔；支持涡轮加速器系列（基础/高级/超科技）、20L 大水箱、电流转换器等正式版新增物品；产水算法在模组配置中切换（IMBA=0 共享空气，IMBA=1 旧版线性）/ Fixed shop water tower; supports the new official items (turbo boosters, 20L water tank, current converter); choose shared-air or legacy linear production in the mod config (IMBA=0/1).",
+  "itemCount": 2,
+  "items": [
+    {
+      "id": "watertower_plus",
+      "aliases": [],
+      "name": "水塔",
+      "mod": "watertowerplus",
+      "price": 1000,
+      "shape": [
+        6,
+        8
+      ],
+      "icon": "items/watertowerplus/WaterTowerPlus1.png",
+      "categories": [
+        "STORAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "水塔，用于蓄水，您不再需要每日从集水器中重复取水。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:WaterTowerPlus/WaterTowerPlusConfig.cs:196 (Localization/zh.csv:9)",
+        "price": "declared:WaterTowerPlus/WaterTowerWindow.cs:248",
+        "icon": "declared:WaterTowerPlus.csproj:20 (WaterTowerPlus/ModSprite.cs:98: 基础图 WaterTowerPlus.png 缺省时回退档位 1)",
+        "flavor": "declared:WaterTowerPlus/WaterTowerPlusConfig.cs:200 (Localization/zh.csv:10)",
+        "categories": "declared:WaterTowerPlus/WaterTowerWindow.cs:230",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:WaterTowerPlus/WaterTowerWindow.cs:1473"
+      }
+    },
+    {
+      "id": "watertower_plus_tank",
+      "aliases": [],
+      "name": "水塔蓄水箱（600L）",
+      "mod": "watertowerplus",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/watertowerplus/watertower_plus_tank.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:WaterTowerPlus/WaterTowerPlusConfig.cs:198 (Localization/zh.csv:12)",
+        "price": "declared:WaterTowerPlus/WaterTowerItemFactory.cs:181 (InitLiquidContainerItem 第 3 个实参)",
+        "icon": "declared:WaterTowerPlus/WaterTowerItemFactory.cs:182",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

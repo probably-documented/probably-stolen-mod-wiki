@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_041'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的军备槽; 风格 +5, 火力 +10, 备装 -3, 军备槽里火力只低于高爆枪, 占 1 空间'
+    source: '据 MsVehicleParts.cs:60 与 MsVehicleSlots.cs:19-28, 61-81; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '英里的 6 件货池含激光枪, 每次随机上 4 件; 她同时按枪械 / 近战 / 军用 / 弹药收购'
+    source: '据 MsTradePolicy.cs:32-42 与 MsCustomers.cs:522-554'
+  - type: 'limit'
+    text: '3 级违禁: 卖出会在治安记录里记一条军火走私, 成交价越高记录越重'
+    source: '据 MsContraband.cs:40-42 与 原版 SecData.cs:599-621'
+sources:
+  - source: '英里的货单'
+    detail: '英里的 SellIds 为激光枪, 火焰喷射器, 高爆枪, 双联机枪, 电击枪, 追踪火箭, 每次随机上 4 件 (据 MsTradePolicy.cs:32-42 与 MsCustomers.cs:522-554)'
+    probability: '4/6'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: '相川姐妹商店'
+    detail: '每次从 22 种配件里抽 6 件, 激光枪在池内 (据 MsSistersShop.cs:66-100 与 MsSistersShopLocation.cs:50-62)'
+    probability: '6/22 抽 6 件'
+related:
+  - 'ms_item_042'
+  - 'ms_item_054'
+  - 'ms_item_034'
+  - 'ms_item_049'
+notes: '2×2 格, 价格 200; 违禁品 3 级(高级); 军备槽配件, 火力 +10 但备装 -3 (据 MsItemCatalog.cs:39; MsVehicleParts.cs:60; MsContraband.cs:40-42)。'
+---

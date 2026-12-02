@@ -1,0 +1,30 @@
+---
+item_id: 'be_wormwood_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每株 20 卡路里'
+    source: '据 BrewingHydroponics.cs:49,236-256'
+  - type: 'craft'
+    text: '酿酒主料: 空瓶里两株苦艾草、一份酵母和 750 毫升水, 出苦艾酒(115); 与别的果实配对也各有专酒: 配黄瓜出三分钟电话墙、配柠檬出半盏酸苦、配小麦出旧布料(都 115), 配荔枝出箬叶幽香、配青提出青隙留春(180), 配虚空李出空谷苦艾(500)'
+    source: '据 BarrelWine.cs:153-156,169-172,223-224,271-274,287-290,319-322,367-370'
+  - type: 'process'
+    text: '压原浆: 四株同种苦艾草进原浆浓缩器的普通果实区, 出一份原浆, 一份 4 次用量; 装电池自动浓缩每份耗 8kJ, 点手动按钮不耗电'
+    source: '据 PulpConcentrator.cs:281-302,313-320;FruitPulp.cs:9;Localization/zh.csv:413'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:44,89,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗苦艾草种子过夜产 1 株苦艾草; 品质分按持有证书抽, 无证书为 −1／1／2 分各 30%／50%／20%, 初级证书各 10%／60%／30%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:6-16）'
+  - source: '水培收获'
+    detail: '苦艾草是第 1 档作物, 生长进度 16、单轮基础产量 4, 每轮耗水 120、养分 150(范围 75)、矿物质 50; 收获时按植株健康把份额拆成正常果与小果, 健康 ≥96 时每颗另有概率换成巨大苦艾草（据 BrewingHydroponics.cs:49,64-70,124-128,316-333）'
+related:
+  - 'be_wormwood_seed'
+  - 'be_wormwood_fruit_huge'
+  - 'be_wormwood_fruit_small'
+  - 'be_wormwood_wine'
+  - 'be_banzhan_suanku_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 30, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:44,90-95)'
+---

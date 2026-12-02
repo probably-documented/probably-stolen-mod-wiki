@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.cirrus_cola_corn_lemon'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 350, 1×2 的小瓶可乐; 品类 FOOD / BREVAGE / TREAT, IsDrink=true, Canned=false, 按原版饮品流程饮用'
+    source: '据 ItemCatalog.cs:790-798、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: 定义里 Chill=true, 机器冰箱 IsChillable 判为 false 时由补丁接手返回 true, 所以这件能放进冰箱; 本批的饮品全带这个标记'
+    source: '据 ItemCatalog.cs:797、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '康陶上门时可能带货: 康陶的 30 条名单里有这件, 每趟抽 4-6 件(其中 1-2 件是配料), 同种最多重复 2 次; 整摊买下走 8% 的批发折扣'
+    source: '据 NpcStock.cs:11-16,82-96、NpcRuntime.cs:767-799、NpcRuntime.cs:607'
+  - type: 'mod'
+    text: '换货池里也有它(Weight 8), 顾客带原版饮料来报价同样会触发替换; 音效 AudioKind=0 走纸盒, 与「气泡可乐」的外观不一致, 原因在字面量里'
+    source: '据 ItemCatalog.cs:799-801、ItemCatalog.cs:2083-2098、VendorSpawning.cs:422'
+sources:
+  - source: '康陶食品带货'
+    detail: '康陶的固定名单(30 条里 5 条是配料)含这件; 抽货先定 4-6 件, 先放 1-2 件配料, 其余按各条权重在 25 种成品里加权抽, 重复同种最多两次. 摆不上柜台的部分会被柜台容量挡掉, 所以单件不是每趟必出(据 NpcStock.cs:11-16,82-96、NpcRuntime.cs:767-799)'
+    probability: '每趟康陶最多摆 4-6 件, 单件出现率待补充'
+  - source: '食物商贩换货'
+    detail: 'Weight 8 属低权重档, 与外星虫味、合成奶咖、全息小吃同权; 顾客带单件原版 FOOD/BREVAGE 报价时按件数配平决定是否换(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Cirrus Cola Corn Lemon」刷一件到背包; 退役物品不注册这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.cirrus_cola_alien_bug'
+  - 'visual_probe_20261031_three.nicola_blue'
+  - 'visual_probe_20261031_three.nicola_sakura'
+  - 'visual_probe_20261031_three.npc_card_cheng'
+notes: '价格 19, 占 1×2 格(宽 1 × 高 2), 热量 350, 非罐头非肉类, 商贩池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:73-74. 19 元与小可可乐三款同价, 比外星虫味便宜 1 元而热量相同; 数据里没有「气泡」相关的字段, 描述里的气泡只是文案(据 ItemCatalog.cs:782-802、ItemDef.cs:5-41).'
+---

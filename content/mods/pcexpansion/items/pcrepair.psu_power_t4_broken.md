@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.psu_power_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '600 W 组：单组装进电源就够 T4，也能和别的组混装凑更高档；但它是坏组，只计额定瓦数、不计可用功率，装出的整只电源必定带破损标记。'
+    source: '据 ComponentRecipes.cs:392-424、ComponentAssembly.cs:122-141、ComponentAssembly.cs:188-191、zh.csv:311'
+  - type: 'process'
+    text: '维修要通用电子 ×8、线缆 ×8，维修费零；修好回到 720 C 的完好 T4 电容组，比 T5 组少 5 份电子零件和 5 份线缆。'
+    source: '据 PartProcessing.cs:119-124、WorkroomComponentParts.cs:289-330'
+  - type: 'process'
+    text: '回收预算按残值 144 C 的 50% 是 72 C、高效利用 75% 是 108 C；可修件不能报废，想换材料只剩回收一条路。'
+    source: '据 Recycling.cs:16-31、PartProcessing.cs:57-63、zh.csv:313'
+  - type: 'sell'
+    text: '手机装机佬只收完好件，破损组一个买家都没有；要么修，要么回收。'
+    source: '据 AssemblerTrading.cs:231-271'
+sources:
+  - source: '部件加工机次品'
+    detail: 'T4 电容配方基础良率 86%，14% 的批次出破损组；配方为通用电子 ×15、线缆 ×4，加工费 13 C，每批 4 件（据 ProductionCatalog.cs:227-231、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 14%'
+  - source: '拆破损自组电源'
+    detail: '只有自组时用过 T4 电容的电源，拆解才会退回这一件；破损整件拆出的电容按 25%／50%／75% 的损坏比例判损，电容损坏权重 2（据 ComponentAssembly.cs:193-336、ComponentRecipe.cs:79-95）。'
+related:
+  - 'pcrepair.psu_power_t4'
+  - 'pcrepair.psu_power_t5_broken'
+  - 'pcrepair.psu_power_t3_broken'
+  - 'pcrepair.psu_body'
+  - 'pcrepair.component_psu_t4_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 144 C（720÷5）、占 1×1；挂 PCREPAIR_T4 与 PCREPAIR_BROKEN，不挂 PCREPAIR_PSU。T4 与 T5 电容都用高级图标，额定功率差 400 W；修料 8+8，修好值 720 C（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:326-342、PartProcessing.cs:119-124、WorkroomComponentParts.cs:495-501）。'
+---

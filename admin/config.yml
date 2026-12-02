@@ -4,7 +4,7 @@
 # 构建时会一起复制到 dist/admin/,改完要重新构建才会生效。
 #
 # 内容按 mod 分目录:
-#   content/home.md                   主站导航页(只有这一个文件)
+#   content/home.md                   主站导航页(只有这一个文件),含置顶的安装攻略块和底部介绍
 #   content/sections/<文件名>.md      分区导航页;「把 Mod 显示成卡片」和两个概述也记在这个文件里。
 #                                     每个分区另有自动生成的物品图鉴页和机制说明页,没有对应的文件
 #   content/mods/<Mod ID>/_index.md   Mod 导航页;同一个目录下还有它的
@@ -73,6 +73,26 @@ collections:
             label: 标题
             widget: string
             preview: false
+          - name: pinned_section_title
+            label: 置顶分区标题
+            widget: string
+            preview: false
+            required: false
+            hint: '显示在首页最上方的独立内容块标题;留空时默认显示「安装攻略」。'
+          - name: pinned_section_body
+            label: 置顶分区内容
+            widget: markdown
+            required: false
+            modes:
+              - rich_text
+              - raw
+            editor_components:
+              - image
+              - table
+              - code-block
+            captioned_images: false
+            preview: false
+            hint: '在这里手动维护安装攻略子页面的链接;这个内容块固定显示在首页分区列表之前。'
           - name: body
             label: 正文
             widget: markdown
@@ -194,6 +214,58 @@ collections:
   # ---------- 侧栏分隔线 ----------
 
   - divider: true
+
+
+  - name: 模组安装攻略
+    label: 模组安装攻略
+    label_singular: 模组安装攻略
+    icon: extension
+    description: 用来线上编辑安装攻略。
+    folder: content/installation_guide
+    create: true
+    delete: true
+    nested:
+      depth: 2
+      subfolders: true
+    meta:
+      path:
+        index_file: _index
+    path: '{{slug}}/_index'
+    summary: '{{title}}'
+    slug:
+      template: '{{slug}}'
+      editable: true
+      hint: '这一项就是安装攻略的目录名。建议用小写英文加短横线;也可以用中文和中文括号;不能有空格和斜杠。留空则由标题自动生成。'
+      pattern:
+        - '^[A-Za-z0-9._\-\u4e00-\u9fff\uff08\uff09]+$'
+        - '只能用英文、数字、短横线、下划线、点、中文和中文括号,不能有空格和斜杠。'
+    media_folder: images
+    public_folder: images
+    fields:
+      - name: title
+        label: 标题
+        widget: string
+        preview: false
+        hint: 'Mod 的名字,显示在导航里。'
+      - name: summary
+        label: 简介
+        widget: text
+        required: false
+        preview: false
+        hint: '一两句话的简介,显示在首页和 Mod 页上;留空就用数据里的简介。'
+      # 正文默认必填:不设 required 的话,只填标题建不出 Mod。
+      - name: body
+        label: 正文
+        widget: markdown
+        required: false
+        modes:
+          - rich_text
+          - raw
+        editor_components:
+          - image
+          - table
+          - code-block
+        captioned_images: false
 
   # ---------- Mod:content/mods/<Mod ID>/_index.md ----------
   # 别名就是 Mod 的目录名,也就是 Mod ID。depth 为 2:新建页和编辑页都没有「父文件夹」可选,

@@ -1,0 +1,31 @@
+---
+item_id: 'gf_purifier_fish'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：90 信用点/公斤；体重 400–1200 克，单条约 36–108 信用点，实际价格还随品质浮动'
+    source: '据 Fishing.Fish.fish.json:126-139'
+  - type: 'process'
+    text: '切鱼时四个尺寸都归并为净水鱼片（热量 1400 / 600 / 300 / 200 千卡）；体重满 800 克起每 800 克额外取出一枚净水囊'
+    source: '据 Fishing.Fish.fish.json:143-164; Fishing.Fish.products.json:8,13-17; TackleShop.Mod.Items.Fish/FishCuts.cs:32-70; TackleShop.Logic.Items.Fish/FishHarvestRules.cs:59-62'
+  - type: 'process'
+    text: '可整鱼进罐装（归到盐渍配方），也可上风干架：3 天、保留 30% 重量、每公斤 200 信用点'
+    source: '据 TackleShop/FishCanRecipeRules.cs:37-44; Fishing.Items.equipment.json:122-127'
+  - type: 'story'
+    text: '威利的鱼研究电话委托会点名要 1 条净水鱼，与火山鱼、光鱼、赤尾鱼同批交付'
+    source: '据 TackleShop/StoryRuntime.cs:85,1416'
+sources:
+  - source: '简易钓鱼（单日池）'
+    detail: '双钩竿、碳纤维竿与渔网的单日池里基础权重 12，简易竿池没有它；需要开启简易钓鱼特性，每轮上鱼率固定 50%。鱼群新闻会临时改写基础权重（据 TackleShop/SimpleFishingRuntime.cs:17,384-420; Fishing.Gameplay.metadata.json:268-270,440-442,615-617）'
+    probability: '单池权重 12；同池其余鱼种与额外鱼种另计，源码没有给单件百分比'
+  - source: '鱼饵吸引'
+    detail: '鱼肉糜把净水鱼、火山鱼、独角剑鱼的权重各加 8，持久版同样加 8，强效版加 24（据 TackleShop/FishingBaitRuntime.cs:248-250）'
+  - source: '循环水养殖'
+    detail: '成体放进养殖设施后，成熟雌鱼产卵，受精卵孵化成鱼苗再养大成净水鱼；该鱼种养殖体重上限 10000 克（据 TackleShop/NativeFishFarmRuntime.cs:104-165; TackleShop/NativeFishFarmCore.cs:19）'
+related:
+  - 'gf_purifier_fish_meat'
+  - 'gf_purifier_fish_roe'
+  - 'gf_purifier_fish_fry'
+  - 'gf_purification_sac'
+notes: '价格按重量 90/公斤，体重 400–1200 克；鱼种定义占 4×2 格，数据里的占格取自鱼苗贴图 1×1（据 Fishing.Fish.sprites.json:377-381）；可入缸暂养，非机械鱼；养殖上限 10000 克；斗鱼定位为防御型，固有技能为储水回流（据 Fishing.Fish.fish.json:126-139; TackleShop/NativeFishFarmCore.cs:19; TackleShop.Logic.Items.Fish/FishDuelProfiles.cs:16; Fishing.Fish.Actions.Species.gf_purifier_fish.json:4-31）'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.cooler_thermal_t5'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '目前最高档的导热核心：机体、T5 导热模组、加强型风扇拼成 T5 整件，标准成品价 30＋652＋40＝722 C；整件 T 档只看它，风扇换成标准型也照样是 T5。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentAssembly.cs:122-151、ComponentRecipes.cs:239-241、HardwareEconomyPrices.cs:34-41'
+  - type: 'craft'
+    text: '部件加工机的高端配方：金属螺丝 ×5、电子零件 ×12、本机溶液 100 mL，加工费 9 C，单件工作量 25，每批最多 4 件，基础良率 85%；液量和工时都是全系最高。'
+    source: '据 ProductionCatalog.cs:270-274、ProductionCatalog.cs:341、ProductionRecipe.cs:80-90'
+  - type: 'learn'
+    text: 'T5 图纸第 55 天才在资料共享站开卖、980 C；扫描样品要 245 C 与 200 工作量，是全系最贵的一张图。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:57-73、zh.csv:439'
+  - type: 'limit'
+    text: 'T5 会顶到整机最高档 5，检测要求最高减最低不超过 3，所以同机其它带档位的件必须至少 T2；机箱里出现 T1 内存或 T1 显卡就会判跨档。'
+    source: '据 MachineAssessment.cs:40-49、ComponentAssembly.cs:122-141'
+sources:
+  - source: '部件加工机'
+    detail: 'T5 导热模组按图纸加工，每件扣金属螺丝 ×5、电子零件 ×12、100 mL 本机溶液；良率 85%，出货里混着破损件（据 ProductionCatalog.cs:270-274、ProductionRuntime.cs:1323-1327）。'
+  - source: '洛夕定向预订'
+    detail: '第 45 天起预订目录会追加 T5 整件型号，8 类各一款；订 T5 散热器整件拆开即可拿到完好 T5 导热模组（据 ServerOrderAdapter.cs:147-154、ServerOrderCatalog.cs:60-68、ComponentAssembly.cs:193-336）。'
+  - source: '江白治安收缴箱'
+    detail: '大型收缴箱的散件池包含 T5，但权重只有 3（T3 57、T4 40）；完好与破损同权重，抽中时按其他散件一起摊价值（据 SeizureBoxes.cs:162-190、SeizureBoxRules.cs:75-93）。'
+    probability: '大箱 1550 C，T5 散件权重最低'
+related:
+  - 'pcrepair.cooler_thermal_t5_broken'
+  - 'pcrepair.cooler_thermal_t4'
+  - 'pcrepair.cooler_fan_enhanced'
+  - 'pcrepair.cooler_body'
+  - 'pcrepair.component_cooler_t5'
+  - 'pcrepair.component_scanner'
+notes: '价值 652 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T5。它是散热器里唯一能独立把整件顶到 T5 的子件，维修要金属螺丝 ×26（据 HardwareEconomyPrices.cs:34-41、ComponentAssembly.cs:122-141、PartProcessing.cs:107-109）。'
+---

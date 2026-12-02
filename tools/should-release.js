@@ -88,13 +88,14 @@ async function collectState({ runFile, repo, now = Date.now() }) {
 
 /**
  * The decision, with the names the workflow publishes under.
+ * @param {object} args `force` skips the cooldown and the "nothing changed" check
  * @returns {Promise<{ release: boolean, reason: string, tag: string, zip: string, previousTag: string }>}
  *   `tag` and `zip` are named after the UTC calendar date of `now`; `previousTag` is the tag of
  *   the latest release, '' when there is none
  */
-async function decide({ runFile, repo, now = Date.now() }) {
+async function decide({ runFile, repo, now = Date.now(), force = false }) {
   const state = await collectState({ runFile, repo, now });
-  const { release, reason } = decideRelease(state);
+  const { release, reason } = decideRelease({ ...state, force });
   const today = new Date(now);
   return {
     release,
@@ -107,12 +108,13 @@ async function decide({ runFile, repo, now = Date.now() }) {
 
 /**
  * `decide`, printed and — when `githubOutput` is given — appended to that file.
- * @param {object} [args] `runFile` defaults to running the commands; `repo` defaults to GH_REPO
+ * @param {object} [args] `runFile` defaults to running the commands; `repo` defaults to GH_REPO;
+ *   `force` bypasses the cooldown (manual dispatch only)
  * @returns {Promise<ReturnType<typeof decide>>}
  */
-async function main({ runFile = run, repo = process.env.GH_REPO, now = Date.now(), githubOutput = null } = {}) {
+async function main({ runFile = run, repo = process.env.GH_REPO, now = Date.now(), githubOutput = null, force = false } = {}) {
   if (!repo) throw new Error('[release] GH_REPO is not set (the repository as owner/name)');
-  const result = await decide({ runFile, repo, now });
+  const result = await decide({ runFile, repo, now, force });
   if (githubOutput) {
     const lines = [
       `release=${result.release}`,
@@ -131,11 +133,12 @@ if (require.main === module) {
   const args = process.argv.slice(2);
   const at = args.indexOf('--github-output');
   const githubOutput = at === -1 ? null : args[at + 1];
+  const force = args.includes('--force');
   if (at !== -1 && !githubOutput) {
     console.error('[release] --github-output needs a file path');
     process.exitCode = 1;
   } else {
-    main({ githubOutput }).catch((err) => {
+    main({ githubOutput, force }).catch((err) => {
       console.error(`[release] fatal: ${err?.stderr || err?.message || err}`);
       process.exitCode = 1;
     });

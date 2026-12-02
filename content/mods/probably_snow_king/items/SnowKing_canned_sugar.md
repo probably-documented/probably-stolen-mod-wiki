@@ -1,0 +1,30 @@
+---
+item_id: 'SnowKing_canned_sugar'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'drag-target'
+    text: '拖到本店任何一款饮品上加糖：售价 +10¢、甜度提升一档，大桶一次耗 4 次、小杯一次耗 1 次；已经是全糖的饮品不能再加'
+    source: '据 CannedSugar.cs:301、309-368；据 FruitIntoWaterDrink.cs:763-772；据 README:130-131'
+  - type: 'drag-target'
+    text: '甜度分不加糖 / 三分糖 / 七分糖 / 全糖四档，加糖时按档位递增，杯子的描述里会写当前甜度与加糖加价'
+    source: '据 FruitIntoWaterDrink.cs:763-777、2579-2603；据 CannedSugar.cs:351-356'
+  - type: 'sell'
+    text: '满罐 20 次、价值 200¢，每用一次减 10¢；剩余次数不够本次加糖（大桶要 4 次）时会被拒绝并提示还差多少'
+    source: '据 CannedSugar.cs:13-21、87-90、342-350、301'
+  - type: 'sell'
+    text: '是爱好者订单「三分糖 / 七分糖」需求的关键：提交前要把杯子的甜度加到订单要求的档位，加过头（全糖）就满足不了三分糖'
+    source: '据 DeliveryOrder.cs:280-311；据 README:195-206'
+sources:
+  - source: '两家批发员'
+    detail: '冰城分仓库与瑞雪咖啡分仓库每次到店都固定带一罐罐装糖（据 WholesaleStock.cs:35-54、RuiXueCoffee.cs:39-47；据 README:130-132、153、155）'
+  - source: '加糖消耗'
+    detail: '加糖只对已买下的罐装糖生效，未购买的货不能加；每次加糖先扣次数再重定价，代码会校验售价确实 +10¢（据 CannedSugar.cs:318-368）'
+related:
+  - 'SnowKing_readtea_drink_blacktea_milk'
+  - 'SnowKing_brewlink_drink_jasmine_milk'
+  - 'SnowKing_order_icecity'
+  - 'SnowKing_order_ruixue'
+  - 'SnowKing_drink_machine'
+notes: '据数据分类为日用品 / 食品。甜度上限是全糖，达到后 TryApplyToDrink 直接拒绝（据 CannedSugar.cs:334-340）。加糖加成不参与萃取液公式，直接加在售价上，所以小杯加一次糖也只 +10¢（据 FruitIntoWaterDrink.cs:2524-2548）。满罐 200¢ 是 20 次 × 10¢（据 CannedSugar.cs:13、15）。'
+---

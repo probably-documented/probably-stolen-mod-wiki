@@ -1,0 +1,30 @@
+---
+item_id: 'agri_animal_fat'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '料理机里当油脂与配料用:脂煎卷绒肉、酥香穗羽拼盒、脆瓜香煎卷绒肉各要 1 份;单份 450 千卡,热量直接计进整道菜'
+    source: '据 AgriLivestockCooking.cs:18,24,26,137-149'
+  - type: 'process'
+    text: '只在宰割卷绒兽时出产,份数按 max(成年 ? 1 : 0, 体重 ÷ 500) 算,未成年但体重够也会按体重给'
+    source: '据 AgriLivestockRules.cs:105-108;AgriLivestockRuntime.cs:521-538'
+  - type: 'sell'
+    text: '可以直接出售,基础价 70'
+    source: '据 AgriLivestockItems.cs:53'
+sources:
+  - source: '屠宰副产物'
+    detail: '短角豚与穗羽鸟都不产脂,只有卷绒兽按体重与是否成年给份数;成年至少 1 份,之后每满 500 g 加 1 份（据 AgriLivestockRules.cs:105-108;AgriLivestockRuntime.cs:521-538）'
+  - source: '料理用途'
+    detail: '图鉴的三种煎制类牧场料理都要兽脂;兽脂单独计 450 千卡,成品热量由投入食材累加（据 AgriLivestockCooking.cs:18,24,26,137-149;AgriCookingProduction.cs:190-198）'
+  - source: '数据登记'
+    detail: '作为交易品登记,尺寸 1×1、基础价 70,加载时按兽脂而不是普通织物材料贴标签（据 AgriLivestockItems.cs:53,263-265,300-305）'
+related:
+  - 'agri_fleecebeast'
+  - 'agri_fleece'
+  - 'agri_dish_fat_fleecebeast'
+  - 'agri_dish_crisp_grainbird'
+  - 'agri_dish_crisp_fleece_pan'
+  - 'agri_cooking_machine'
+notes: '不堆叠;带 FOOD 与 AGRI_TYPE_COOKING_INGREDIENT 标签,打包台不把它算作肉或菜,只进料理机（据 AgriLivestockLabels.cs:102-106;AgriFoodItems.cs:51-83）。'
+---

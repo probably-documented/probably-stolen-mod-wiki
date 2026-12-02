@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_spoof_entry_strip'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍黑市掮客:已失效的编码条没有别的去处,但掮客的收购 id 清单仍列着本件,220 的货值按赠礼档 0/3/6/10% 上浮;单件价低,适合和各种违禁品一起打包清货'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼送出时只按 220 计入违禁品累计额:十四件(3080)才刚过 3000 的熟客线,四十六件(10120)才到 10000 的合作伙伴档;拿它凑关系极不划算'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-236;AuctionMerchantRules.cs:7-30,62-69'
+  - type: 'order'
+    text: '接违禁品类采购委托时一件算 1 件进度:指定 1 件一级货的单子会在违禁类 12 件一级货里点名本件;不限货号的 3 到 5 件委托也收它,因为 220 的单价高于 100¢ 的下限'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-47,52-60'
+  - type: 'limit'
+    text: '已失效,不能当钥匙卡用:itemTypes 为空,没有 ACCESS_CARD 类型;能开锁箱的是伪造通行芯片(10 次充能)与克隆服务钥匙卡,两者都走原版钥匙卡规则,本件没有对应回调'
+    source: '据 AuctionExclusiveCatalog.cs:208,248-289;AuctionNewItems.cs:29;AuctionForgedPass.cs:36-48'
+  - type: 'story'
+    text: '持有即记入藏品收集册的违禁品栏,集齐该分类领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '违禁品箱的候选货物(tier 1),三档会场都能出;220 在新手场(阈值 50/250)是第 2 档(权重 60),中级场(阈值 150/1000)也是第 2 档(60),高级场没到 500 的线,是权重 14 的第 1 档,属于最容易开出的违禁品之一(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-115)'
+related:
+  - 'xiaowo_auction_forged_pass'
+  - 'xiaowo_auction_cloned_service_card'
+  - 'xiaowo_auction_smuggling_route_drive'
+  - 'xiaowo_auction_cipher_ledger'
+  - 'xiaowo_auction_container'
+notes: '价格 220,占 2×1 格(横放);itemTypes 为空,只带 CONTRABAND_ITEM_TAG 标签,tier 1 记 CONTRABAND_LEVEL_MID(据 AuctionNewItems.cs:29;AuctionExclusiveFactory.cs:19-30,197-203);原生模板 junk,不可堆叠、单位 1(据 AuctionExclusiveFactory.cs:147-148);是全表最便宜的违禁品,只有伪造通行芯片(1300)的六分之一价。'
+---

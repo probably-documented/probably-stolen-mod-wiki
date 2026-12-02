@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_074'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '直接当 FOOD 吃: 一颗 120 热量, 1×1 格, 适合塞在柜台角落零卖'
+    source: '据 MsItemCatalog.cs:72 与 MsFoodNutritionRules.cs:23'
+  - type: 'drag-target'
+    text: '拖进鸟窝喂鸡: 一颗 120 热量, 成鸡一天 300, 三颗刚好把一天的饥饿抵掉; 鸡仔一天只要 180'
+    source: '据 MsChicken.cs:518-566 与 MsChickenRules.cs:118-124'
+  - type: 'sell'
+    text: '20 元上柜按 FOOD 卖; 获救俘虏和菲奥的可售清单里都有苹果, 俘虏那边预算 1000, 只卖货不收苹果'
+    source: '据 MsSupply.cs:28-47; MsTradePolicy.cs:52-58, 92-101'
+sources:
+  - source: '远征 METAL SLUG 2/3 战利品'
+    detail: '远征任务等级 2 与 3 共用同一个战利品池, 苹果是池里 5 类之一; 稀有判定命中时整池换成高级货 (据 MsExpedition.cs:77-79, 334-343)'
+  - source: '获救俘虏货单'
+    detail: '获救俘虏来访时从 10 类货里挑着卖, 苹果是其中之一, 预算 1000; 他收购 FOOD 与 MEDICAL, 苹果也能反手卖给他 (据 MsTradePolicy.cs:92-101)'
+  - source: '小卖部货单'
+    detail: 'CommissaryData 每天结算时给 food 类补齐一格: 初始 2 件, 上限 4 件, 每天补 1 件, 单价 20 (据 MsSupply.cs:28-47)'
+    probability: '每天 +1'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:50-74, 165-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_075'
+  - 'ms_item_066'
+  - 'ms_item_079'
+  - 'ms_item_069'
+  - 'ms_chicken'
+notes: '1×1 格, 价格 20, 热量 120; 分类 FOOD|MS, 掉落类 food; 远征 2/3 级与菲奥、俘虏的货单都指向它 (据 MsItemCatalog.cs:72; MsFoodNutritionRules.cs:23; MsExpedition.cs:338)。'
+---

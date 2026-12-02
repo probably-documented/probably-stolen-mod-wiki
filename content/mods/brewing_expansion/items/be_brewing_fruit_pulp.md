@@ -1,0 +1,30 @@
+---
+item_id: 'be_brewing_fruit_pulp'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '酿造桶的原料区只收它: 两份仍有用量的原浆进原料区, 空瓶进空瓶区、酵母进酵母区, 水按每瓶 750 毫升备足, 点开始按瓶结算; 两份原浆的果实 ID 决定成酒'
+    source: '据 BrewingBarrel.cs:136,310-320,444-448'
+  - type: 'use'
+    text: '一份原浆 4 次用量, 每瓶酒各扣两种原浆 1 次; 两份原浆用量的较小值就是一批的瓶数, 两份都满时一批正好 4 瓶, 空了的原浆会自己销毁'
+    source: '据 FruitPulp.cs:9,36-39;BrewingBarrel.cs:315,339-345,454-461'
+  - type: 'process'
+    text: '浮窗会显示原浆品质总分, 这个分数就是投料分: 两份原浆的总分相加除以 4 四舍五入, 加到这一批每瓶酒上'
+    source: '据 FruitPulp.cs:41-50;BrewingBarrel.cs:485-490'
+  - type: 'limit'
+    text: '压一份只出一种果实的原浆: 浓缩器要么收 4 颗同种果实, 要么收 1 颗巨大果; 混果或不够 4 颗都不会开工'
+    source: '据 PulpConcentrator.cs:281-300'
+sources:
+  - source: '原浆浓缩器'
+    detail: '浓缩时把 4 颗果实的品质分相加(负分只按 0 算, 巨大果按 4 倍), 原浆价值同时改写成投料果实的价值之和(巨大果就按那一颗算)（据 PulpConcentrator.cs:324-333;FruitPulp.cs:66-73）'
+  - source: '果实种类决定名字与贴图'
+    detail: '名字是「果实名 + 原浆」, 贴图跟着果实换(be_pulp_ + 果实 ID); 荧光莓那款另叫荧光莓原浆（据 FruitPulp.cs:77-89;Localization/zh.csv:66-67,77）'
+related:
+  - 'be_fruit_pulp_concentrator'
+  - 'be_large_brewing_barrel'
+  - 'be_bayberry_fruit'
+  - 'be_bayberry_wine'
+  - 'be_green_grape_fruit'
+  - 'be_liunian_ager'
+notes: '基础价 0, 占 2×2 格; 实际价值在配置时写成投料果实价值之和, 品质总分显示在浮窗。(据 FruitPulp.cs:57-60,66-73,41-50)'
+---

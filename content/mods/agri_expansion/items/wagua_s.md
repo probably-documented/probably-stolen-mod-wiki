@@ -1,0 +1,38 @@
+---
+item_id: 'wagua_s'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'food'
+    text: '可以直接食用,热量为4000×规格系数,小型倭瓜是2000;也计入食品打包台的菜类原料,可做素菜、肉菜、鱼菜、什锦餐包,涉及菜类的配方要求菜类原料占格合计至少6格'
+    source: '据 AgriItems.cs:217-228;AgriFoodItems.cs:16-20;AgriFoodRules.cs:24-32,141-147'
+  - type: 'feed'
+    text: '拖到活着的动物身上喂食:按卡路里补充饥饿,并让动物获得+50%成长速度,持续3天,重复喂食会刷新时限;打成饲料后仍有效,自动喂食器会把倭瓜热量单列'
+    source: '据 AgriItems.cs:32,452-476;AgriGrowthBoost.cs:11-24;AgriFeedSupport.cs:15,22-29'
+  - type: 'cook'
+    text: '在料理机里做倭瓜谷物饭、倭瓜杂粮饼、豆香肉烩、倭瓜什锦饭、四蔬焖锅;也能做赤汁卷绒焖瓜'
+    source: '据 AgriCookingRules.cs:19,27,32,35,36;AgriLivestockCooking.cs:22'
+  - type: 'perfume'
+    text: '在润化机里做成倭瓜油膏,或进萃取机做成倭瓜精华;小型作物按5点计入,凑够100出一份'
+    source: '据 AgriPerfumeCatalog.cs:24-25;AgriPerfumeManualText.cs:40;AgriPerfumeItems.cs:256-269'
+sources:
+  - source: '种植收获(据 AgriPlants.cs:40-44,86-89)'
+    detail: '用倭瓜种子在农场水培槽种出,收获时由游戏按植株健康度分出小、普通、大、巨大四种规格;高能基因会提高卡路里并强化饲喂效果'
+  - source: '种子来源(据 AgriItems.cs:117-126;AgriLootPatch.cs:18)'
+    detail: '解锁水培后,退休农夫会出售倭瓜种子;水培掉落表也以权重10加入该种子'
+  - source: '基因加成(据 AgriTraits.cs:39-43)'
+    detail: '高能基因按等级提高倭瓜卡路里,同时加速动物成长'
+related:
+  - 'wagua'
+  - 'wagua_l'
+  - 'wagua_xl'
+  - 'wagua_seed'
+  - 'agri_scent_wagua_paste'
+  - 'agri_scent_wagua_essence'
+  - 'agri_food_meal_vegetable'
+  - 'agri_food_meal_mixed'
+  - 'agri_dish_gourd_rice'
+  - 'agri_dish_gourd_cake'
+  - 'agri_dish_bean_meat_gourd'
+notes: '本件为小型规格,热量减半。同一作物的四种规格只有名称前缀、占格、价格与折算系数不同(据 AgriCropRules.cs:16-45);源码未给出各规格在收获中的具体概率。'
+---

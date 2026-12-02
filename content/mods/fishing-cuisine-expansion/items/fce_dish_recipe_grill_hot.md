@@ -1,0 +1,31 @@
+---
+item_id: 'fce_dish_recipe_grill_hot'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架加中火或大火，主材用火山鱼整条，调料只放火爆辣椒；这是这道配方唯一的必需辅料，多放酱油、料酒会让它匹配不上，落到别的菜或难吃的饭'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:241；CookingRecipeRules.cs:20-39'
+  - type: 'craft'
+    text: '目标分 90，火山鱼碳烤适性 +7，标准份 97 分；火山鱼耐高温，碳烤是它适性最高的一档，煮和蒸都会倒扣'
+    source: '据 CookingScoringRules.cs:453-464；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '一份火爆辣椒只到正常辣，和描述里的重辣不是一回事；订单点名要重辣时必须再补一份辣椒把辣度推到 2 档，两份辣椒也只算一种调料'
+    source: '据 CookingIngredientRules.cs:24-27；CookingSelectionRules.cs:17-22'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁进订单池；端给点了烈椒烤鱼的食客时菜名、做法都要对，盐度和辣度再按订单要求逐项比'
+    source: '据 OrderService.cs:66-72,435；OrderRules.cs:89-135'
+  - type: 'eat'
+    text: '是食物，详情会标出主材火山鱼、特性耐高温适合烤炸、做法碳烤与当前调味，辣度只在调味一行体现'
+    source: '据 CookingService.cs:89,110；CookingScoringRules.cs:699-702'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤整条火山鱼，只配火爆辣椒；鱼与辣椒都整件消耗，不需要鱼油.(据 Runtime.cs:241；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里是碳烤烈椒烤鱼、主材火山鱼、辅料火爆辣椒，只有一行辅料.(据 厨师菜谱.txt:12；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_dish_recipe_grill_sugar'
+  - 'fce_dish_recipe_grill_plain'
+  - 'fce_dish_recipe_grill_crab_curtain'
+notes: '价格 1（模板价）；无品类；占 4×3 格；带 dish 附件，评分随火山鱼份量在 95 到 100 之间浮动.(据 FishingCuisineExpansion.content.items.json:553-569；CookingOutcomeCore.cs:9-21)'
+---

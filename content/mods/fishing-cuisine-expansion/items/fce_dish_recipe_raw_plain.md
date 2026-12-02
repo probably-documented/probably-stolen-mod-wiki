@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_raw_plain'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '厨具区留空、火力无火就是鱼生；主材大黄鱼鱼肉，酱油和白醋两样调料都要，少一样就匹配不上，鱼生不耗电；手册写的是鲜鱼片配酱油与白醋蘸汁'
+    source: '据 CookingMethodRules.cs:7-14；Runtime.cs:247；CookingService.cs:60-68；ManualSession.cs:328'
+  - type: 'craft'
+    text: '初始配方，目标分 80，大黄鱼鱼肉鱼生适性 +6，标准份 86；轻食 84、大份 88、盛宴 89，是四条鱼生里目标分最低的一道'
+    source: '据 CookingScoringRules.cs:555-566；CookingOutcomeCore.cs:9-21；Runtime.cs:1457'
+  - type: 'limit'
+    text: '酱油和白醋占两个调料位，还剩一个，只有盐和两类辣椒能补；不放盐辣时是少盐、不要辣，换别的调料就失配'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:20-39'
+  - type: 'order'
+    text: '初始配方，开局就在订单池里、不用解锁；交付按菜名、做法、盐辣、份量、食材价值与最低评分评星，星级倍率从 0.1 到 1.1'
+    source: '据 CuisineProgressStore.cs:43-49；OrderService.cs:64-72,435-446；OrderRules.cs:42-45'
+  - type: 'eat'
+    text: '详情开头写鱼片薄而整齐、只吃鲜鱼本味，主材大黄鱼鱼肉，特性鲜嫩宜简单调理'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:731-734'
+sources:
+  - source: '料理台'
+    detail: '无厨具无火出鱼生，大黄鱼鱼肉配酱油、白醋；两瓶调料各扣 1 次使用次数，不动电池.(据 Runtime.cs:247；CookingService.cs:147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 18 行：鱼生清鲜鱼生、主材大黄鱼鱼肉、辅料酱油与白醋.(据 厨师菜谱.txt:18)'
+related:
+  - 'fce_dish_recipe_raw_crystal'
+  - 'fce_dish_recipe_raw_berry'
+  - 'fce_light_soy'
+  - 'fce_vinegar'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件；初始配方之一，同组鱼生的目标分比另外三条低 10 到 15.(据 FishingCuisineExpansion.content.items.json:400-415；Runtime.cs:247,1457)'
+---

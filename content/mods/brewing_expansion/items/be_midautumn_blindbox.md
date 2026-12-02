@@ -1,0 +1,30 @@
+---
+item_id: 'be_midautumn_blindbox'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '双击开盒, 按权重抽一件中秋限定: 月团礼盒 30%、月华桂 25%、折扇／宫灯／玉兔／云月灯各 10%、玉兔怀袖 5%; 每盒只出一件'
+    source: '据 RemainingConsumables.cs:176;RemainingItems.cs:93'
+  - type: 'limit'
+    text: '盒子得先放进自己的容器里才开得动; 开出的东西没有空位时本次不生效, 盒子不消耗, 已经生成的那件会收回'
+    source: '据 RemainingConsumables.cs:202-207,226-304'
+  - type: 'limit'
+    text: '商店货架每 5 天补一盒: 从买走那天算起, 第 5 天回到架上, 同一天买不到第二盒'
+    source: '据 FormalShop.cs:248-263,287'
+  - type: 'sell'
+    text: '不开盒也能按基础价 925 当奢侈品卖掉, 在盲盒里排在酒类(1600)、余晖(1200)、容器(1000)之后'
+    source: '据 RemainingItems.cs:88-93,152,261-263'
+sources:
+  - source: '四十七的酿酒商店'
+    detail: '夜晚去酿酒商店, 货架坐标(8,11)上摆一盒, 基础价 925; 买走时记下当天日期, 满 5 天才重新上架（据 FormalShopLayout.cs:66;FormalShop.cs:248-263,287;RemainingItems.cs:93）'
+related:
+  - 'be_midautumn_mooncake_box'
+  - 'be_midautumn_moon_osmanthus'
+  - 'be_midautumn_moon_fan'
+  - 'be_midautumn_lantern'
+  - 'be_midautumn_jade_rabbit'
+  - 'be_midautumn_moon_lamp'
+  - 'be_midautumn_bag'
+  - 'be_midautumn_osmanthus_wine'
+notes: '价格 925, 占 2×2 格; 七件奖品权重合计 100: 四件装饰共 40%, 月华桂 25%, 月团礼盒 30%, 玉兔怀袖 5%。(据 RemainingItems.cs:93;RemainingConsumables.cs:176)'
+---

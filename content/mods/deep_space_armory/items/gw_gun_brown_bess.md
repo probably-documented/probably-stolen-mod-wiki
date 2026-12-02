@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_brown_bess'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者收奢侈品与磁带，这把 .45 古董算 LUXURY_ITEM，预算 350 + 天数×15，整把卖给他比拆件划算。'
+    source: '据 Suppliers.cs:789-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '放在展示柜里给入侵者 +10 个百分点到访概率（6% 到 16%）；展柜判定只看标签，同柜再放其他奢侈品也只加一次。'
+    source: '据 NaturalVisits.cs:155-189、NaturalVisits.cs:60、NaturalVisits.cs:22'
+  - type: 'limit'
+    text: '走收集品分支，没有改装窗口、弹匣槽与配方，不能当现代枪用；违禁等级 0，不需要枪证。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:166-179'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件，按原价 190 上架（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '35% 概率追加一件古董，按 1.6 倍标价，这把要 304（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '池内 18 把可用枪，布朗·贝斯权重 1.5、权重合计 88.3；抽枪时幸运高会多抽并取最贵的一把（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.5/88.3，约 1.7%'
+related:
+  - 'gw_gun_baker'
+  - 'gw_gun_charleville'
+  - 'gw_gun_blunderbuss'
+  - 'gw_crate_black_small'
+notes: '价格 190、占 8×2；.45 口径，威力 66、风格 56、可靠性 40、后坐 56、人机 44、精度 54、维修 40；LOWTECH、违禁等级 0（据 EarlyGunsContent.cs:164-182）。'
+---

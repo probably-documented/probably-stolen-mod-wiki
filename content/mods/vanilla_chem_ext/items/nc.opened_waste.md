@@ -1,0 +1,31 @@
+---
+item_id: 'nc.opened_waste'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'process'
+    text: '用撬棍对密封的核废料桶使用即可撬开:原桶被替换成这只打开的核废料,里面的 500 毫升乏燃料原样保留;放不下时整只退回去,桶仍保持密封。'
+    source: '据 CrowbarPatch.cs:26-69;Barrel.cs:47-82'
+  - type: 'process'
+    text: '溶解:桶里同时有乏燃料和酸时才启动,且酸必须占到桶内非放射性液体总量的 98% 以上。每个结算消耗 min(乏燃料量, 酸量, 乏燃料的 5% 与 1 毫升取大),每消耗 1 毫升乏燃料生成约 0.004 毫升钚与 0.1 毫升裂变产物。'
+    source: '据 Barrel.cs:160-188;zh.csv:112(nc_notes_2)'
+  - type: 'process'
+    text: '往外倒时只放行钚萃取物和非放射性的易挥发液体(水、酒精、乙酸乙酯等),放射性物质、酸和其他杂质都留在桶里,所以倒出的是粗钚液而不是废料。'
+    source: '据 Barrel.cs:84-91,127-138;BarrelPourPatch.cs:8-20'
+  - type: 'process'
+    text: '温度随内容物变化:没有放射性液体时 26°C;还有乏燃料,或非放射性易挥发液体超过 100 微升时 70°C;两者都没有时升到 320°C。桶温到 300°C 以上且注入了水玻璃(或硅胶)时开始玻璃固化,每轮吃掉放射性总量的 10%(至少 1 毫升);放射性清零后所有液体被清空,整桶变成玻璃固化体。'
+    source: '据 Barrel.cs:140-158,190-227;zh.csv:117(nc_notes_7)'
+  - type: 'limit'
+    text: '只能放在主物品栏、展示柜和里/外柜台,其他货架和容器都收不进去。只要桶里还有放射性,每天夜里患辐射病 +5%(上限 25%),并按该百分比扣售价;处理完之前别和它过夜。'
+    source: '据 Barrel.cs:68;Radiation.cs:10-12,27-45,64-82;zh.csv:119(nc_notes_9)'
+sources:
+  - source: '废料商人'
+    detail: '第 7 天起每隔 7 天来一次,带 1-3 桶密封核废料,每桶 50 信用点,放在摊位上直接卖。(据 WasteMerchant.cs:10-50)'
+  - source: '撬棍'
+    detail: '任意撬棍都能撬开核废料桶;撬开后原桶消失,打开的桶优先放进原位置,其次主物品栏、展示柜、里/外柜台。(据 CrowbarPatch.cs:35-93)'
+related:
+  - 'nc.vitrified_waste'
+  - 'nc.pu_ampoule'
+  - 'nc.reprocessing_notes'
+  - 'vce_pu_battery'
+notes: '容量 3000 毫升,初始装 500 毫升乏燃料;无价格、无品类,占地 3x4。玻璃固化后不再扣辐射,也不再有液体容器的交互。(据 Barrel.cs:12,14,56,69,107-125,190-227)'
+---

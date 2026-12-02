@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_psu_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能装机：配置里只要有破损件，整机检测就停在内部坏件，不再往下查缺件与档位，这台电源 400 W 的额定值也用不上。'
+    source: '据 MachineAssessment.cs:27-30、zh.csv:517'
+  - type: 'process'
+    text: '整件不能直接修，先拆成电源通用机体与 2 组 T2 电容；机体坏要废金属 ×1，每组坏 T2 电容要通用电子 ×3 加线缆 ×3，比修 T1 组贵一截。'
+    source: '据 PartProcessing.cs:95-124、ComponentAssembly.cs:193-336、ComponentRecipes.cs:186-190、zh.csv:1718'
+  - type: 'process'
+    text: '送回收：按 99 C 的 50% 预算折材料，只出整份、余值不返还；还能换出材料时报废会被拒。'
+    source: '据 Recycling.cs:45-60、PartProcessing.cs:57-63、PartProcessing.cs:171-174'
+  - type: 'sell'
+    text: '破损散件两家装机佬都不收；先拆修再卖完好件，或直接回收更省事。'
+    source: '据 AssemblerCommerceRules.cs:77-89'
+sources:
+  - source: '物资箱拆卸'
+    detail: '物资箱的电源槽可能直接掉出破损 T3 电源，T3/T5 箱都会出，同格也可能空手（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-331）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '下层装机佬的坏件货架'
+    detail: '下层装机佬每逢第 5、12、19…天（逢 7 余 5）上门，坏件货架在 T1–T3 里挑不同种类的破损整件，破损 T3 电源是其中最高档的一种（据 AssemblerCommerceRules.cs:30-36、AssemblerCommerceRules.cs:90-119、NpcCommerceRuntime.cs:324-364）。'
+  - source: '用坏电容组装配'
+    detail: '自己装配时任意一组 T2 电容破损，整台电源就判破损；拆开时这组坏电容会按 T2 组的要求收料修复（据 ComponentAssembly.cs:376-378、PartProcessing.cs:119-124）。'
+related:
+  - 'pcrepair.component_psu_t3'
+  - 'pcrepair.component_psu_t2_broken'
+  - 'pcrepair.component_psu_t4_broken'
+  - 'pcrepair.psu_power_t2_broken'
+  - 'pcrepair.psu_body_broken'
+notes: '价值 99 C（495 C 的 20%，四舍五入）、占 2×2；PCREPAIR_BROKEN；拆件预算按完好价 495 C 折算，修好的子件合计仍值 495 C（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:23-26、ComponentAssembly.cs:193-215）。'
+---

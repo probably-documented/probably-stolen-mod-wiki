@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_07'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量写 0, 1×3 的高瓶红茶; 品类 FOOD / BREVAGE / TREAT, 建物品时调用 FoodItemHelper.InitFoodItem 直接收这个 0, 所以喝下去不补饱食'
+    source: '据 ItemCatalog.cs:1635-1643、ItemCatalog.cs:2064-2071'
+  - type: 'use'
+    text: '冷藏: Chill=true, 补丁在原版 IsChillable 判 false 后返回 true; 同类的高瓶龙井(drink_13)也是 1×3, 走同一条冷藏判定'
+    source: '据 ItemCatalog.cs:1642、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '顾玉京上门时可能带货: 饮冰室的常用饮名单里有它, 但 Weight 只有 6, 比罐装茶饮(8)难抽到; 48 元在基础饮品里排第三, 仅次于 80 元的西湖龙井与 63 元的奶昔'
+    source: '据 NpcStock.cs:18、ItemCatalog.cs:1644、ItemCatalog.cs:938-939'
+  - type: 'use'
+    text: '音效是这批里唯一的玻璃瓶: AudioKind=1 走 InitGlass, 拿起放下比罐装茶饮沉一点; 「种植舱编号」「溯源标签」只是描述, ItemDef 没有产地字段'
+    source: '据 ItemCatalog.cs:1646、ItemCatalog.cs:2083-2098、ItemDef.cs:5-41'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '饮冰室常用饮的 10 种之一, 抽取范围是 8 种酒、10 种常用饮、27 种扩展饮(不含 drink_28); 每次到访 2-7 件, 无酒精上限 4 件. 它的权重低于多数茶饮; 扩展饮品那边要先过 1% 的判定才会进池, 这件不参与那层判定(据 NpcStock.cs:18-26,43-75、NpcOptions.cs:25、NpcRuntime.cs:767-799)'
+    probability: '每趟饮冰室 2-7 件, 单件出现率待补充'
+  - source: '食物商贩换货'
+    detail: 'Weight 6 是池里的低档(甜品袋、可颂为 8, 速食切片为 12); 顾客带单件原版 FOOD/BREVAGE 报价时按配平决定换不换, 换到哪件再按权重抽(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Firmament Select Whole-Leaf Black Tea」刷一件; 未退役才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_13'
+  - 'visual_probe_20261031_three.drink_04'
+  - 'visual_probe_20261031_three.drink_ext_17'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 48, 占 1×3 格(宽 1 × 高 3), 热量 0, 非罐头非肉类, 商贩池权重 6; Chill=true, IsDrink=true, AudioKind=1(玻璃瓶). 名称与描述来自 zh.csv:153-154. 它是基础饮品里唯一 0 卡又卖到 48 元的, 价位只低于西湖龙井(80)与金牌鲜奶奶昔(63); 同样 1×3 的龙井比它贵 32 元(据 ItemCatalog.cs:1627-1647、ItemCatalog.cs:1670-1690、ItemDef.cs:43-53).'
+---

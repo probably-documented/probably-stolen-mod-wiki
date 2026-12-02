@@ -1,0 +1,32 @@
+---
+item_id: 'gf_sardine'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：35 信用点/公斤；体重只有 50–150 克，单条约 1–5 信用点，品质倍率再按 1/1.1/1.25/1.5/2.0 结算'
+    source: '据 Fishing.Fish.fish.json:85-98; TackleShop/FishingQualityRuntime.cs:31; TackleShop.Mod.Items.Fish/FishPrices.cs:168-192'
+  - type: 'process'
+    text: '整鱼最适合油浸罐装：鱼种不在盐渍和辣味名单里，按默认油浸计适性；上风干架晒 1 天保留 80% 重量、干重按 55 信用点/公斤；剖开只出沙丁鱼鱼片，没有额外副产品'
+    source: '据 TackleShop/FishCanRecipeRules.cs:22-58; TackleShop.assets.fish_processing.json:73-80; TackleShop/NativeFishDryingRuntime.cs:39; Fishing.Fish.products.json:4'
+  - type: 'use'
+    text: '可入缸暂养和循环水养殖：繁殖率 44%、养殖上限 10000 克；成年活鱼能报名斗鱼赛，敏捷型，四维体力 34、爆发 56、灵敏 79、韧性 40，天生技能「碎影急散」'
+    source: '据 Fishing.Fish.profiles.json:179-237; TackleShop/NativeFishFarmCore.cs:18; TackleShop/FishDuelProfiles.cs:15; Fishing.Fish.Actions.Species.gf_sardine.json:1-30'
+  - type: 'story'
+    text: '鱼群新闻把沙丁鱼列进偶数日的固定名单；被抽中当天，它在鱼池里的权重乘 3，反向新闻则除以 3'
+    source: '据 TackleShop/FishSchoolNewsRuntime.cs:30-38,82-93'
+sources:
+  - source: '随身拾荒（双日池）'
+    detail: '简易钓鱼开启后只在偶数日进池；简易竿权重 50（池和 320）、双钩竿 40（348）、碳纤维竿与渔网 20（332），每轮上鱼率固定 50%'
+    probability: '上鱼后约 50/320、40/348、20/332；鱼群新闻当天把该鱼种权重乘 3 或除以 3（据 Fishing.Gameplay.metadata.json:112,256,428,603; TackleShop/SimpleFishingRuntime.cs:17-19,382-420; TackleShop/FishSchoolNewsRuntime.cs:82-93）'
+  - source: '出海远征（普通鱼群）'
+    detail: '沙丁鱼和小黄鱼是仅有的两种基础鱼：地图生成每个普通鱼点时会先固定塞一条（二选一），其余鱼种再按权重补进池；离港口超过 5 格权重 ×0.6，超过 10 格 ×0.3'
+    probability: '按鱼点权重抽取，距离只改倍率不改鱼种（据 TackleShop/TidalExpeditionRuntime.cs:9031,9041-9065,9629-9670）'
+  - source: '循环水养殖'
+    detail: '成体放进养殖设施后，成熟雌鱼隔夜产卵，受精卵孵成鱼苗再养回成体；六阶段体重门槛 1/2/10/28/125/150 克，上限 10000 克（据 TackleShop/NativeFishFarmRuntime.cs:104-165; Fishing.Fish.profiles.json:179-237; TackleShop/NativeFishFarmCore.cs:18）'
+related:
+  - 'gf_sardine_fillet'
+  - 'gf_sardine_roe'
+  - 'gf_sardine_fry'
+  - 'gf_oil_packed_fish'
+notes: '价格按重量 35/公斤，体重 50–150 克；鱼种定义占 2×1 格，数据里的占格取自鱼苗贴图 1×1；可入缸、非机械鱼；养殖上限 10000 克、老年 26 日（据 Fishing.Fish.fish.json:85-124; Fishing.Fish.sprites.json:412-414; TackleShop/NativeFishFarmCore.cs:18）'
+---

@@ -1,0 +1,4357 @@
+{
+  "id": "visual_probe_20261031_three",
+  "name": "Vanilla Food Expansion",
+  "version": "0.3.10",
+  "author": "",
+  "prerequisites": [],
+  "description": "",
+  "itemCount": 125,
+  "items": [
+    {
+      "id": "visual_probe_20261031_three.buck_a_slice",
+      "aliases": [],
+      "name": "Buck-A-Slice（袋装速食披萨）",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/buck_a_slice.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "袋装即食披萨，厚饼底盖着芝士酱与合成肉粒。是最廉价的速食",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:24 + Localization/zh.csv:1",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:28 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:22 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:25 + Localization/zh.csv:2",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:32 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:30 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.kang_tao_mapo_tofu",
+      "aliases": [],
+      "name": "康陶麻婆豆腐",
+      "mod": "visual_probe_20261031_three",
+      "price": 47,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/kang_tao_mapo_tofu.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "嫩豆腐浸在麻辣红油里，撒上合成肉末。中华康陶食堂的熟悉配方，现在整盒出售。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:45 + Localization/zh.csv:3",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:49 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:43 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:46 + Localization/zh.csv:4",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:53 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:51 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.01_all_foods_meat_delight",
+      "aliases": [],
+      "name": "全食品肉食天地合成肉",
+      "mod": "visual_probe_20261031_three",
+      "price": 28,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/visual_probe_20261031_three/01_all_foods_meat_delight.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "全食品出品的调味合成肉，纤维紧实、油脂充足。流水线上的每一份都同样鲜美。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:67 + Localization/zh.csv:5",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:71 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:64 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:68 + Localization/zh.csv:6",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:75 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:65 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:73 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.02_all_foods_veggie_delight",
+      "aliases": [],
+      "name": "全食品蔬食天地",
+      "mod": "visual_probe_20261031_three",
+      "price": 33,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/visual_probe_20261031_three/02_all_foods_veggie_delight.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "多种植物原料加工成的即食蔬食餐。田园风味，全年统一供应。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:89 + Localization/zh.csv:7",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:93 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:86 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:90 + Localization/zh.csv:8",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:97 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:87 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:95 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.03_eezybeef",
+      "aliases": [],
+      "name": "轻松牛肉合成牛肉",
+      "mod": "visual_probe_20261031_three",
+      "price": 39,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/03_eezybeef.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "易烹调的牛肉风味合成肉，煎炒皆宜。省去牧场，也省去牧场的价格",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:111 + Localization/zh.csv:9",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:115 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:108 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:112 + Localization/zh.csv:10",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:119 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:109 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:117 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.04_soy_paste",
+      "aliases": [],
+      "name": "即食豆面营养糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/04_soy_paste.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "豆粉调制的即食营养糊，口感细滑，饱腹实惠。撕开包装，午餐问题就解决了。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:132 + Localization/zh.csv:11",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:136 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:130 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:133 + Localization/zh.csv:12",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:140 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:138 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.06_curry_tofu_bar",
+      "aliases": [],
+      "name": "咖喱豆腐条",
+      "mod": "visual_probe_20261031_three",
+      "price": 23,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/06_curry_tofu_bar.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "压制豆腐裹上浓厚咖喱调味，切成方便入口的条状。便宜的蛋白，也可以有点脾气。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:153 + Localization/zh.csv:13",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:157 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:151 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:154 + Localization/zh.csv:14",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:161 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:159 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.08_rammmmen",
+      "aliases": [],
+      "name": "拉拉拉面",
+      "mod": "visual_probe_20261031_three",
+      "price": 22,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/08_rammmmen.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "卷曲面条配浓缩咸鲜汤底，热水冲开即可食用。拉长的是面条，缩短的是午休。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:174 + Localization/zh.csv:15",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:178 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:172 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:175 + Localization/zh.csv:16",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:182 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:180 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.09_militech_mre_expired",
+      "aliases": [],
+      "name": "军用科技过期即食口粮",
+      "mod": "visual_probe_20261031_three",
+      "price": 98,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/09_militech_mre_expired.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "军用科技制式即食口粮，包装上的食用期限已经过去。军需库存流入街头后的折价商品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:195 + Localization/zh.csv:17",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:199 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:193 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:196 + Localization/zh.csv:18",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:203 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:201 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.10_orgiatic_omniflave",
+      "aliases": [],
+      "name": "“有”机食品五味全营养糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/10_orgiatic_omniflave.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "五种调味合为一袋的复合营养糊。每一口都很丰富，至于分别是什么味道，各有说法。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:216 + Localization/zh.csv:19",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:220 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:214 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:217 + Localization/zh.csv:20",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:224 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:222 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.11_orgiatic_salsa_agave",
+      "aliases": [],
+      "name": "“有”机食品龙舌兰莎莎风味营养糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 26,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/11_orgiatic_salsa_agave.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "龙舌兰甜香与莎莎酱风味调成的营养糊。拧开吸嘴，在空间站上享用一小袋假日风情。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:237 + Localization/zh.csv:21",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:241 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:235 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:238 + Localization/zh.csv:22",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:245 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:243 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.12_orgiatic_vinegar_chili",
+      "aliases": [],
+      "name": "“有”机食品醋辣椒风味营养糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 26,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/12_orgiatic_vinegar_chili.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "酸醋与辣椒调味的即食营养糊，入口酸辣浓烈。基础配给，也有重口味版本。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:259 + Localization/zh.csv:23",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:263 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:256 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:260 + Localization/zh.csv:24",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:267 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:257 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:265 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.13_locust_pepperoni_pizza",
+      "aliases": [],
+      "name": "蝗虫辣肠披萨",
+      "mod": "visual_probe_20261031_three",
+      "price": 28,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/13_locust_pepperoni_pizza.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "蝗虫蛋白辣肠铺满面饼，搭配融化的芝士酱。肉香浓郁，是肉食盛宴的不二之选",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:280 + Localization/zh.csv:25",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:284 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:278 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:281 + Localization/zh.csv:26",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:288 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:286 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.14_artichoke_avocado_pizza",
+      "aliases": [],
+      "name": "朝鲜蓟牛油果披萨",
+      "mod": "visual_probe_20261031_three",
+      "price": 30,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/14_artichoke_avocado_pizza.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "朝鲜蓟与牛油果风味的蔬食披萨，口感绵密清香。由一名叫V的公司高管创作",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:301 + Localization/zh.csv:27",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:305 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:299 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:302 + Localization/zh.csv:28",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:309 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:307 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.15_kangtao_synth_sausage",
+      "aliases": [],
+      "name": "康陶合成香肠",
+      "mod": "visual_probe_20261031_three",
+      "price": 29,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/15_kangtao_synth_sausage.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "康陶配方合成香肠，咸香紧实，适合煎烤。标准化出品，从食堂到街边摊都吃得到。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:322 + Localization/zh.csv:29",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:326 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:320 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:323 + Localization/zh.csv:30",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:330 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:328 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.01_allfoods_meatworld",
+      "aliases": [],
+      "name": "全食品「肉食天地」合成肉泥罐头",
+      "mod": "visual_probe_20261031_three",
+      "price": 32,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/01_allfoods_meatworld.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "细磨合成肉泥封装入罐，咸香浓厚，开罐即食。全食品为每一个预算准备了肉食享受。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:343 + Localization/zh.csv:31",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:347 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:341 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:344 + Localization/zh.csv:32",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:351 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:349 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.02_eezybeef_classic",
+      "aliases": [],
+      "name": "轻松牛肉经典合成肉糜罐头",
+      "mod": "visual_probe_20261031_three",
+      "price": 31,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/02_eezybeef_classic.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "经典调味合成肉糜，适合拌饭、夹面包或直接吃。轻松牛肉，让月底也有肉香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:365 + Localization/zh.csv:33",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:369 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:362 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:366 + Localization/zh.csv:34",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:373 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:363 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:371 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.03_eezybeef_real",
+      "aliases": [],
+      "name": "轻松牛肉「真牛风味」蛋白肉块罐头",
+      "mod": "visual_probe_20261031_three",
+      "price": 34,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/03_eezybeef_real.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "带有肉纤维口感的蛋白块，浸在浓郁牛肉风味汁中。“真牛风味”印在罐身最醒目的位置。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:386 + Localization/zh.csv:35",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:390 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:384 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:387 + Localization/zh.csv:36",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:394 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:392 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.04_kangtao_curry",
+      "aliases": [],
+      "name": "康陶「活力配给」咖喱蛋白餐罐头",
+      "mod": "visual_probe_20261031_three",
+      "price": 33,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/04_kangtao_curry.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "咖喱酱包裹蛋白块与谷物，开罐就是一餐。康陶活力配给，为下一班工作补足热量。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:407 + Localization/zh.csv:37",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:411 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:405 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:408 + Localization/zh.csv:38",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:415 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:413 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.05_allfoods_corn",
+      "aliases": [],
+      "name": "全食品「田园鲜味」玉米风味营养浓汤罐头",
+      "mod": "visual_probe_20261031_three",
+      "price": 23,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/05_allfoods_corn.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "玉米风味营养浓汤，质地顺滑，带有柔和甜香。整片田园，被装进一只标准罐头。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:428 + Localization/zh.csv:39",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:432 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:426 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:429 + Localization/zh.csv:40",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:436 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:434 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.06_holobites_peach",
+      "aliases": [],
+      "name": "全息小吃桃子派甜品糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/06_holobites_peach.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "桃子派风味甜品糊，带着果香与烘烤甜香。省去了酥皮和餐盘，留下方便吸食的甜蜜。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:449 + Localization/zh.csv:41",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:453 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:447 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:450 + Localization/zh.csv:42",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:457 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:455 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.07_holobites_grape",
+      "aliases": [],
+      "name": "全息小吃葡萄派甜品糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/07_holobites_grape.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "葡萄风味甜品糊，酸甜浓郁，口感细腻。全息小吃，把甜品柜装进随身口袋。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:470 + Localization/zh.csv:43",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:474 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:468 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:471 + Localization/zh.csv:44",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:478 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:476 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.08_holobites_mint",
+      "aliases": [],
+      "name": "全息小吃薄荷派甜品",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/08_holobites_mint.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "清凉薄荷风味的即食甜品，甜润柔滑。适合在拥挤闷热的街头享用片刻清新。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:491 + Localization/zh.csv:45",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:495 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:489 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:492 + Localization/zh.csv:46",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:499 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:497 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.10_pierre_croissant",
+      "aliases": [],
+      "name": "皮埃尔可颂",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/10_pierre_croissant.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "层层酥皮烘成金黄弯月，带着浓郁油脂香。皮埃尔式早餐，也在通勤站的货架上供应。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:512 + Localization/zh.csv:47",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:516 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:510 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:513 + Localization/zh.csv:48",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:520 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:518 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.11_leelou_lemon",
+      "aliases": [],
+      "name": "麦丽豆中国柠檬味",
+      "mod": "visual_probe_20261031_three",
+      "price": 38,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/11_leelou_lemon.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "柠檬风味的麦丽豆，酸甜外层包着香脆内芯。小小一颗，带来包装所称的中国风味。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:533 + Localization/zh.csv:49",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:537 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:531 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:534 + Localization/zh.csv:50",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:541 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:539 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.12_leelou_tropical",
+      "aliases": [],
+      "name": "麦丽豆热带风情",
+      "mod": "visual_probe_20261031_three",
+      "price": 37,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/12_leelou_tropical.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "热带水果风味的麦丽豆，果香浓烈，内芯香脆。拆开一袋，给通勤路添一点度假气氛。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:554 + Localization/zh.csv:51",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:558 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:552 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:555 + Localization/zh.csv:52",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:562 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:560 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.13_allfoods_strawberry",
+      "aliases": [],
+      "name": "全食品合成草莓奶油杯",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/13_allfoods_strawberry.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "轻盈合成奶油搭配草莓风味甜酱，独立杯装。鲜艳、香甜，每批产品都保持同样的颜色。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:575 + Localization/zh.csv:53",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:579 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:573 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:576 + Localization/zh.csv:54",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:583 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:581 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.14_allfoods_peach",
+      "aliases": [],
+      "name": "全食品蜜桃风味奶油布丁",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/14_allfoods_peach.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "蜜桃风味的奶油布丁，甜润细滑。全食品冷柜里的小份享受，价格比真正的蜜桃亲切。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:596 + Localization/zh.csv:55",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:600 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:594 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:597 + Localization/zh.csv:56",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:604 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:602 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.15_organic_strawberry",
+      "aliases": [],
+      "name": "“有”机食品草莓芝士蛋糕风味甜品糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 55,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/15_organic_strawberry.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "草莓、奶酪与饼底风味融合成的甜品糊。一袋享用整块蛋糕的味道，无须切片。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:617 + Localization/zh.csv:57",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:621 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:615 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:618 + Localization/zh.csv:58",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:625 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:623 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.16_organic_caramel",
+      "aliases": [],
+      "name": "“有”机食品香草焦糖风味甜品糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 68,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/16_organic_caramel.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "香草甜香与焦糖风味调成的细滑甜品糊。随身软包装，让甜点时间不受工位限制。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:638 + Localization/zh.csv:59",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:642 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:636 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:639 + Localization/zh.csv:60",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:646 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:644 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.17_kangtao_lychee",
+      "aliases": [],
+      "name": "康陶荔枝风味合成奶冻",
+      "mod": "visual_probe_20261031_three",
+      "price": 65,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/17_kangtao_lychee.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "荔枝风味融入合成奶冻，清甜柔软。康陶独立杯装甜品，为配给餐添一点精致。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:659 + Localization/zh.csv:61",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:663 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:657 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:660 + Localization/zh.csv:62",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:667 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:665 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.18_kangtao_matcha",
+      "aliases": [],
+      "name": "康陶抹茶风味豆乳布丁",
+      "mod": "visual_probe_20261031_three",
+      "price": 70,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/18_kangtao_matcha.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "豆乳布丁配上微苦抹茶风味，口感细腻。清雅的绿色，是康陶餐后甜点的一部分。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:680 + Localization/zh.csv:63",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:684 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:678 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:681 + Localization/zh.csv:64",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:688 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:686 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.spunky_monkey",
+      "aliases": [],
+      "name": "笨笨猴原味",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/spunky_monkey.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "甜味浓烈的廉价饮料，开盖便是熟悉的工业香气。笨笨猴，把热闹装进随手可买的一罐。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:701 + Localization/zh.csv:65",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:705 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:699 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:702 + Localization/zh.csv:66",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:709 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:707 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.spunky_monkey_mint",
+      "aliases": [],
+      "name": "笨笨猴薄荷味",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/spunky_monkey_mint.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "笨笨猴的薄荷口味，空间站最廉价的饮料",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:722 + Localization/zh.csv:67",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:726 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:720 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:723 + Localization/zh.csv:68",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:730 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:728 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.real_water_still",
+      "aliases": [],
+      "name": "真水（无气）",
+      "mod": "visual_probe_20261031_three",
+      "price": 15,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/real_water_still.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "口感清淡的无气饮用水，密封装罐。只卖水，也足以成为一个卖点。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:744 + Localization/zh.csv:69",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:748 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:741 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:745 + Localization/zh.csv:70",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:752 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:742 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:750 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.real_water_sparkling",
+      "aliases": [],
+      "name": "气泡真水",
+      "mod": "visual_probe_20261031_three",
+      "price": 18,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/real_water_sparkling.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "注入气泡的罐装饮用水，入口清爽。为平凡的补水需求，多提供一点上等顾客的气氛。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:765 + Localization/zh.csv:71",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:769 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:763 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:766 + Localization/zh.csv:72",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:773 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:771 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.cirrus_cola_corn_lemon",
+      "aliases": [],
+      "name": "席瑞斯可乐玉米柠檬味",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/cirrus_cola_corn_lemon.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "玉米甜香与柠檬酸味混合的可乐，气泡充足。熟悉的工业甜味，配上不太熟悉的组合。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:786 + Localization/zh.csv:73",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:790 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:784 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:787 + Localization/zh.csv:74",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:794 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:792 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.cirrus_cola_alien_bug",
+      "aliases": [],
+      "name": "席瑞斯可乐外星虫味",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/cirrus_cola_alien_bug.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "添加了外星虫提取物的猎奇可乐，甜味后带着古怪余韵。没人知道外星虫会不会同意。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:807 + Localization/zh.csv:75",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:811 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:805 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:808 + Localization/zh.csv:76",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:815 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:813 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.nicola_original",
+      "aliases": [],
+      "name": "小可可乐原味",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/nicola_original.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "经典原味碳酸饮料，甜味浓烈，气泡刺激。自动贩卖机里随处可见的熟面孔。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:829 + Localization/zh.csv:77",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:833 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:826 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:830 + Localization/zh.csv:78",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:837 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:827 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:835 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.nicola_blue",
+      "aliases": [],
+      "name": "小可可乐蓝色装",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/nicola_blue.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "蓝色包装的小可可乐，甜味与气泡装进醒目的罐身。和整条街的霓虹一样容易认出。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:850 + Localization/zh.csv:79",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:854 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:848 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:851 + Localization/zh.csv:80",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:858 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:856 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.nicola_fire",
+      "aliases": [],
+      "name": "小可可乐火焰装",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/nicola_fire.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "火焰主题包装的小可可乐，甜爽气泡配上张扬外观。货架上最先抢走目光的那一罐。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:871 + Localization/zh.csv:81",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:875 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:869 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:872 + Localization/zh.csv:82",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:879 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:877 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.nicola_sakura",
+      "aliases": [],
+      "name": "小可可乐樱花装",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/nicola_sakura.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "樱花主题包装的小可可乐，甜爽易饮。城市里不必有樱花，货架上照样迎来花季。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:892 + Localization/zh.csv:83",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:896 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:890 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:893 + Localization/zh.csv:84",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:900 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:898 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.coffee_syn_milk",
+      "aliases": [],
+      "name": "合成奶咖",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/coffee_syn_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "咖啡与合成乳饮调配而成，苦香中带着奶味。早班、夜班，都有同样熟悉的一杯。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:913 + Localization/zh.csv:85",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:917 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:911 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:914 + Localization/zh.csv:86",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:921 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:919 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.dairing_dairy_milkshake",
+      "aliases": [],
+      "name": "金牌鲜奶奶昔",
+      "mod": "visual_probe_20261031_three",
+      "price": 63,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/dairing_dairy_milkshake.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "浓稠香甜的奶昔，奶香充足。金牌包装与“鲜奶”字样，是少见的供应品",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:934 + Localization/zh.csv:87",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:938 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:932 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:935 + Localization/zh.csv:88",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:942 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:940 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.true_juice_orange_pouch",
+      "aliases": [],
+      "name": "“真”果汁橙子味",
+      "mod": "visual_probe_20261031_three",
+      "price": 18,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/true_juice_orange_pouch.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "橙子风味软袋饮料，酸甜鲜明，挤开即饮。阳光与果园都画在包装上。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:955 + Localization/zh.csv:89",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:959 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:953 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:956 + Localization/zh.csv:90",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:963 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:961 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.true_juice_lemon_pouch",
+      "aliases": [],
+      "name": "“真”果汁柠檬味",
+      "mod": "visual_probe_20261031_three",
+      "price": 18,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/true_juice_lemon_pouch.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "柠檬风味软袋饮料，酸味明快，甜味充足。便携包装，适合塞进工作服口袋。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:976 + Localization/zh.csv:91",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:980 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:974 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:977 + Localization/zh.csv:92",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:984 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:982 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.true_juice_grape_pouch",
+      "aliases": [],
+      "name": "“真”果汁葡萄味",
+      "mod": "visual_probe_20261031_three",
+      "price": 18,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/true_juice_grape_pouch.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "葡萄风味软袋饮料，果香浓烈，色泽饱满。“真”果汁，为日常补水增添一点想象。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:997 + Localization/zh.csv:93",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1001 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:995 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:998 + Localization/zh.csv:94",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1005 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1003 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.true_juice_strawberry_pouch",
+      "aliases": [],
+      "name": "“真”果汁草莓味",
+      "mod": "visual_probe_20261031_three",
+      "price": 18,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/true_juice_strawberry_pouch.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "草莓风味软袋饮料，甜香柔和。包装上饱满的草莓，每一批都处在最佳成熟期。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1018 + Localization/zh.csv:95",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1022 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1016 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1019 + Localization/zh.csv:96",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1026 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1024 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_08",
+      "aliases": [],
+      "name": "菌丝培根",
+      "mod": "visual_probe_20261031_three",
+      "price": 35,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_08.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "将食用菌丝压成薄片，浸入烟熏调味液；煎熟后边缘焦脆，带有近似培根的油脂香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1039 + Localization/zh.csv:97",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1043 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1037 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1040 + Localization/zh.csv:98",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1047 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1045 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_09",
+      "aliases": [],
+      "name": "昆虫蛋白香肠",
+      "mod": "visual_probe_20261031_three",
+      "price": 29,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_09.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "昆虫蛋白、植物油脂与香辛料灌制而成，口味浓重，是廉价肉食的常见替代品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1060 + Localization/zh.csv:99",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1064 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1058 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1061 + Localization/zh.csv:100",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1068 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1066 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_13",
+      "aliases": [],
+      "name": "蟋蟀蛋白肉丸",
+      "mod": "visual_probe_20261031_three",
+      "price": 29,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_13.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "蟋蟀蛋白与谷物混合制成的弹性肉丸，适合煮汤或串烤，带有淡淡坚果香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1081 + Localization/zh.csv:101",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1085 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1079 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1082 + Localization/zh.csv:102",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1089 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1087 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_27",
+      "aliases": [],
+      "name": "红烧合成牛肉拉面",
+      "mod": "visual_probe_20261031_three",
+      "price": 46,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_27.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "卷曲面条配上红烧风味汤底与合成牛肉块，热水冲泡后便是一顿浓香饱腹的快餐。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1102 + Localization/zh.csv:103",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1106 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1100 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1103 + Localization/zh.csv:104",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1110 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1108 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_37",
+      "aliases": [],
+      "name": "菌菇蒸包",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_37.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "松软面皮包裹切碎的培育菌菇，内馅拌有浓稠酱汁，是殖民地早餐摊的常见食品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1123 + Localization/zh.csv:105",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1127 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1121 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1124 + Localization/zh.csv:106",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1131 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1129 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_41",
+      "aliases": [],
+      "name": "标准营养膏",
+      "mod": "visual_probe_20261031_three",
+      "price": 19,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_41.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "将谷物与蛋白原料加工成均匀膏体，能够提供基础营养，味道寡淡，口感始终如一。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1144 + Localization/zh.csv:107",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1148 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1142 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1145 + Localization/zh.csv:108",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1152 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1150 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_42",
+      "aliases": [],
+      "name": "烤肉味营养膏",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_42.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "在标准营养膏中加入烟熏香料与焦香油脂，闻起来像烤肉，吃起来依旧是膏。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1165 + Localization/zh.csv:109",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1169 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1163 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1166 + Localization/zh.csv:110",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1173 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1171 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_43",
+      "aliases": [],
+      "name": "菌菇浓汤营养膏",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_43.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "以食用菌和谷物为基础制成的咸味营养膏，加热后散发菌菇浓汤的香气。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1187 + Localization/zh.csv:111",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1191 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1184 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1188 + Localization/zh.csv:112",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1195 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:1185 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1193 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_45",
+      "aliases": [],
+      "name": "辣咖喱营养糊",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_45.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "加入复合咖喱香料的浓稠营养糊，辛辣厚重的味道有效掩盖了原料本身的气味。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1208 + Localization/zh.csv:113",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1212 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1206 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1209 + Localization/zh.csv:114",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1216 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1214 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_48",
+      "aliases": [],
+      "name": "谷物蛋白方砖",
+      "mod": "visual_probe_20261031_three",
+      "price": 23,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_48.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "谷物粉与蛋白原料高压制成的坚硬方砖，耐储存、耐运输，最好配水慢慢食用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1229 + Localization/zh.csv:115",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1233 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1227 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1230 + Localization/zh.csv:116",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1237 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1235 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_50",
+      "aliases": [],
+      "name": "咸味昆虫蛋白棒",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_50.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "昆虫蛋白粉、谷物和种子烘压而成，质地紧实，带有烘烤香与轻微咸味。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1250 + Localization/zh.csv:117",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1254 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1248 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1251 + Localization/zh.csv:118",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1258 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1256 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_51",
+      "aliases": [],
+      "name": "藻蛋白螺旋饼",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_51.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "藻类蛋白与淀粉压成的深绿色饼干，表面带有螺旋纹路，略带海藻咸香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1271 + Localization/zh.csv:119",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1275 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1269 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1272 + Localization/zh.csv:120",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1279 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1277 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_52",
+      "aliases": [],
+      "name": "合成脂肪能量块",
+      "mod": "visual_probe_20261031_three",
+      "price": 28,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_52.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "稳定化合成脂肪制成的小型能量块，入口缓慢软化，常配发给寒区工人与远征人员。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1292 + Localization/zh.csv:121",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1296 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1290 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1293 + Localization/zh.csv:122",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1300 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1298 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_53",
+      "aliases": [],
+      "name": "电解质补给冻",
+      "mod": "visual_probe_20261031_three",
+      "price": 38,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_53.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "含糖分与电解质的软质果冻，可挤出食用，是高温车间和矿区常见的补给品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1313 + Localization/zh.csv:123",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1317 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1311 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1314 + Localization/zh.csv:124",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1321 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1319 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_54",
+      "aliases": [],
+      "name": "长途运输口粮包",
+      "mod": "visual_probe_20261031_three",
+      "price": 68,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_54.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "将压缩饼、蛋白干与果味代餐泥分袋封装，方便货运人员在漫长航程中按份食用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1334 + Localization/zh.csv:125",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1338 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1332 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1335 + Localization/zh.csv:126",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1342 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1340 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_55",
+      "aliases": [],
+      "name": "矿工自热炖菜包",
+      "mod": "visual_probe_20261031_three",
+      "price": 35,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_55.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "土豆、菌肉与浓厚咸汤装入自热餐包，分量扎实，专为长时间井下作业准备。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1355 + Localization/zh.csv:127",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1359 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1353 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1356 + Localization/zh.csv:128",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1363 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1361 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_56",
+      "aliases": [],
+      "name": "殖民者应急餐罐",
+      "mod": "visual_probe_20261031_three",
+      "price": 36,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_56.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "谷物、脱水蔬菜与培养肉混合封罐，适合长期储备，开罐即可食用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1377 + Localization/zh.csv:129",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1381 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1374 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1378 + Localization/zh.csv:130",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1385 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:1375 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1383 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_57",
+      "aliases": [],
+      "name": "真空冷食餐块",
+      "mod": "visual_probe_20261031_three",
+      "price": 26,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_57.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "谷物与蛋白原料制成的软质咸味餐块，无须加热、不易掉屑，适合在狭窄船舱中食用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1398 + Localization/zh.csv:131",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1402 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1396 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1399 + Localization/zh.csv:132",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1406 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1404 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_58",
+      "aliases": [],
+      "name": "冻干米粥袋",
+      "mod": "visual_probe_20261031_three",
+      "price": 30,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_58.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "米粥连同菌菇碎与人造蛋粒一起冻干，加入热水后即可恢复成柔软温热的粥。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1419 + Localization/zh.csv:133",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1423 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1417 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1420 + Localization/zh.csv:134",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1427 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1425 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_59",
+      "aliases": [],
+      "name": "医疗流质营养餐",
+      "mod": "visual_probe_20261031_three",
+      "price": 58,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_59.png",
+      "categories": [
+        "FOOD",
+        "PROCESSED_FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "质地均匀细腻的配方流食，味道温和，常见于殖民地医院、疗养舱与病员补给箱。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1440 + Localization/zh.csv:135",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1444 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1438 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1441 + Localization/zh.csv:136",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1448 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1446 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_60",
+      "aliases": [],
+      "name": "军用脱水果干块",
+      "mod": "visual_probe_20261031_three",
+      "price": 55,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/new_60.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "多种脱水果干切碎压制成块，酸甜紧实、便于携带，是军用口粮中的水果补充食品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1461 + Localization/zh.csv:137",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1465 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1459 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1462 + Localization/zh.csv:138",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1469 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1467 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_73",
+      "aliases": [],
+      "name": "营养膏夹心甜甜圈",
+      "mod": "visual_probe_20261031_three",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/new_73.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "油炸面圈内填入甜味营养膏，表面撒糖或淋糖霜，将普通配给原料做成廉价甜点。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1482 + Localization/zh.csv:139",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1486 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1480 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1483 + Localization/zh.csv:140",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1490 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1488 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_80",
+      "aliases": [],
+      "name": "咖啡因可可豆",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_80.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "仿可可豆形状的小颗糖果，巧克力外壳包裹含咖啡因的糖芯，常见于夜班人员的口袋。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1504 + Localization/zh.csv:141",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1508 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1501 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1505 + Localization/zh.csv:142",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1512 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:1502 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1510 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_101",
+      "aliases": [],
+      "name": "香辣味蚯蚓干",
+      "mod": "visual_probe_20261031_three",
+      "price": 21,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_101.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "养殖蚯蚓经清洗、熟制与烘干后拌入辣椒香料，咸辣耐嚼，是地下居民熟悉的蛋白零食。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1525 + Localization/zh.csv:143",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1529 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1523 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1526 + Localization/zh.csv:144",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1533 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1531 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_102",
+      "aliases": [],
+      "name": "榴莲味蚯蚓干",
+      "mod": "visual_probe_20261031_three",
+      "price": 23,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_102.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "烘干蚯蚓裹上榴莲风味调料，甜咸交织、气味浓烈，是让消费者评价两极分化的特殊口味。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1546 + Localization/zh.csv:145",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1550 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1544 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1547 + Localization/zh.csv:146",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1554 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1552 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.new_103",
+      "aliases": [],
+      "name": "原味蚯蚓干",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/new_103.png",
+      "categories": [
+        "FOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "养殖蚯蚓经清洗、熟制后低温烘干，仅以少量盐调味，保留朴素直接的蛋白风味。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1567 + Localization/zh.csv:147",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1571 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1565 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1568 + Localization/zh.csv:148",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1575 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1573 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_02",
+      "aliases": [],
+      "name": "脉冲强化提神茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_02.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "浓缩茶液加入额外咖啡因，入口清苦。罐身标注标准刺激剂量。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1589 + Localization/zh.csv:149",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1593 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1586 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1590 + Localization/zh.csv:150",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1597 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:1587 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1595 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_04",
+      "aliases": [],
+      "name": "超频柑橘浓冰茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 23,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_04.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "高浓度茶液混合柑橘酸味，冰凉利口。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1610 + Localization/zh.csv:151",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1614 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1608 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1611 + Localization/zh.csv:152",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1618 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1616 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_07",
+      "aliases": [],
+      "name": "天穹特选原叶红茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 48,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_07.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "轨道温室原叶低温萃取，茶香细腻。每瓶附有种植舱编号与溯源标签，天然原料按瓶计价。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1631 + Localization/zh.csv:153",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1635 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1629 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1632 + Localization/zh.csv:154",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1639 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1637 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_10",
+      "aliases": [],
+      "name": "基准型合成茶饮",
+      "mod": "visual_probe_20261031_three",
+      "price": 15,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_10.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "茶提取物、仿茶香料与净化水调配，微苦回甜。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": "测试版本里已退役: 仍注册在物品目录中, 但刷出权重为 0, 也不进调试物品菜单.",
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1653 + Localization/zh.csv:155",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1657 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1650 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1654 + Localization/zh.csv:156",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1661 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "notes": "declared:ProbableFoodPack/ItemCatalog.cs:1651 + ProbableFoodPack/ItemDef.cs:43-53 (Retired 的 SpawnWeight 为 0)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1659 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_12",
+      "aliases": [],
+      "name": "永昼缓释提神茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 28,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_12.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "茶液配合微胶囊咖啡因制成，口感柔和微甜。厂商宣称清醒体验更持久，是连续轮班补给中的热门商品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1674 + Localization/zh.csv:157",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1678 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1672 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1675 + Localization/zh.csv:158",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1682 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1680 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_13",
+      "aliases": [],
+      "name": "西湖龙井原产珍藏茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 80,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_13.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "地球西湖产区鲜叶冲泡，清香甘醇，以保鲜瓶封装运抵轨道居住区。每瓶附有产地认证与采摘批次，是上层居民会客时才舍得开封的茶饮。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1695 + Localization/zh.csv:159",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1699 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1693 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1696 + Localization/zh.csv:160",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1703 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1701 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_14",
+      "aliases": [],
+      "name": "菌萃焙香即饮茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 25,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_14.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "培养菌丝经焙烤后浸泡萃取，带着微苦的谷物香，再以仿茶香料调味。无需茶园，不受季节影响，低价补给装全年供应。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1716 + Localization/zh.csv:161",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1720 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1714 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1717 + Localization/zh.csv:162",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1724 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1722 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_17",
+      "aliases": [],
+      "name": "赤炉红星二锅头",
+      "mod": "visual_probe_20261031_three",
+      "price": 128,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_17.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "小瓶装烈性白酒，辣喉，回口微甜。船坞工人习惯在领薪日买上一瓶，瓶盖还能兑换下一瓶的折扣。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1737 + Localization/zh.csv:163",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1741 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1735 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1738 + Localization/zh.csv:164",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1745 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1743 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_18",
+      "aliases": [],
+      "name": "高地轨道单麦威士忌",
+      "mod": "visual_probe_20261031_three",
+      "price": 188,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_18.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "带着泥煤烟香的琥珀色麦芽酒，在真正的橡木桶中陈放。酒标上的地球高地属于私人保护区，参观资格不包含在售价里。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1758 + Localization/zh.csv:165",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1762 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1756 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1759 + Localization/zh.csv:166",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1766 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1764 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_23",
+      "aliases": [],
+      "name": "联邦玉米桶陈波本",
+      "mod": "visual_probe_20261031_three",
+      "price": 158,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_23.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "玉米甜香混着焦糖与焦木气息，殖民港酒吧的常备烈酒。广告里的拓荒者拥有自己的土地，喝它的人多数还在偿还船票。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1779 + Localization/zh.csv:167",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1783 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1777 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1780 + Localization/zh.csv:168",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1787 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1785 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_24",
+      "aliases": [],
+      "name": "赤道糖蜜深色朗姆",
+      "mod": "visual_probe_20261031_three",
+      "price": 138,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_24.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "深色糖蜜蒸馏酒，甜香厚重，带一点辛辣。廉价版本装进货船补给桶，珍藏版本装进礼盒，两条灌装线隔着一堵墙。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1800 + Localization/zh.csv:169",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1804 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1798 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1801 + Localization/zh.csv:170",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1808 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1806 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_25",
+      "aliases": [],
+      "name": "杰克·威尔斯纪念款瓶装鸡尾酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 99,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_25.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "伏特加、青柠与姜汁啤酒调成，带着辛甜气泡，最后添上一点爱。瓶颈印着一句小字：“敬真正的大人物。”",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1821 + Localization/zh.csv:171",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1825 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1819 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1822 + Localization/zh.csv:172",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1829 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1827 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_26",
+      "aliases": [],
+      "name": "强尼·银手特调瓶装鸡尾酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 119,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_26.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "龙舌兰、啤酒与辣椒调成的烈性鸡尾酒，瓶口附带烟熏盐包。反企业的传奇，如今也有了量产条码。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1842 + Localization/zh.csv:173",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1846 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1840 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1843 + Localization/zh.csv:174",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1850 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1848 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_27",
+      "aliases": [],
+      "name": "“V”夜之城特调鸡尾酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 188,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_27.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "波本混合浓缩咖啡与苦橙，入口微甜，收尾苦烈。瓶身只印着一个V，背标留着一行空白：“你的故事尚未结束。”",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1863 + Localization/zh.csv:175",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1867 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1861 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1864 + Localization/zh.csv:176",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1871 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1869 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_28",
+      "aliases": [],
+      "name": "强尼·手银瓶装鸡尾酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 55,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_28.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "廉价食用酒精兑上龙舌兰香精与辣椒调味液，入口呛辣。包装几乎照搬畅销款，名字和售价都差了一点。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1884 + Localization/zh.csv:177",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1888 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1882 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1885 + Localization/zh.csv:178",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1892 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1890 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_29",
+      "aliases": [],
+      "name": "Givi私人特调瓶装鸡尾酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 288,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_29.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "冷萃龙井搭配草本金酒与白葡萄汁，添入少许青柠，曾经是一位叫Givi的传奇调酒师的私人配方，如今从地球发货，装瓶出售。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1905 + Localization/zh.csv:179",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1909 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1903 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1906 + Localization/zh.csv:180",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1913 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1911 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.ingredient_nutrifruit_flour",
+      "aliases": [],
+      "name": "营养果面粉",
+      "mod": "visual_probe_20261031_three",
+      "price": 45,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/ingredient_nutrifruit_flour.png",
+      "categories": [
+        "FOOD",
+        "HOUSEHOLD_GOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "营养果经干燥、研磨后制成的浅色粉末，带有淡淡果香。可以用来制作面饼和烘焙食品，是果农处理多余收成的常见方式。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1926 + Localization/zh.csv:181",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1930 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1924 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1927 + Localization/zh.csv:182",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1934 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1932 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.ingredient_beta_wheat_flour",
+      "aliases": [],
+      "name": "转基因β-小麦粉",
+      "mod": "visual_probe_20261031_three",
+      "price": 52,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/ingredient_beta_wheat_flour.png",
+      "categories": [
+        "FOOD",
+        "HOUSEHOLD_GOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "经改良的β-小麦研磨而成，粉质细腻，小袋包装便于存放，是空间站厨房常备的基础食材。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1943 + Localization/zh.csv:183",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1947 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1941 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1944 + Localization/zh.csv:184",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1951 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1949 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.ingredient_allfoods_margarine",
+      "aliases": [],
+      "name": "全食品人造黄油块",
+      "mod": "visual_probe_20261031_three",
+      "price": 38,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/ingredient_allfoods_margarine.png",
+      "categories": [
+        "FOOD",
+        "HOUSEHOLD_GOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "以氢化植物油脂制成的金黄色油脂块，加入奶油香精与盐。可以用于煎烤或涂抹，让每一顿合成餐都多一点黄油的味道",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1960 + Localization/zh.csv:185",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1964 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1958 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1961 + Localization/zh.csv:186",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1968 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1966 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.ingredient_orbital_seasoning",
+      "aliases": [],
+      "name": "轨道厨房综合调味粉",
+      "mod": "visual_probe_20261031_three",
+      "price": 75,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/ingredient_orbital_seasoning.png",
+      "categories": [
+        "FOOD",
+        "HOUSEHOLD_GOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "多种干燥香草与香辛料混合研磨而成，带有温和的草本香气。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1977 + Localization/zh.csv:187",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1981 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1975 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1978 + Localization/zh.csv:188",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:1985 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:1983 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.ingredient_mala_seasoning",
+      "aliases": [],
+      "name": "综合麻辣调味粉",
+      "mod": "visual_probe_20261031_three",
+      "price": 80,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/ingredient_mala_seasoning.png",
+      "categories": [
+        "FOOD",
+        "HOUSEHOLD_GOOD",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "辣椒粉、花椒风味香料与盐混合而成的复合调味料，是居民不可缺乏的日用品。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/ItemCatalog.cs:1994 + Localization/zh.csv:189",
+        "price": "declared:ProbableFoodPack/ItemCatalog.cs:1998 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/ItemCatalog.cs:1992 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/ItemCatalog.cs:1995 + Localization/zh.csv:190",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/ItemCatalog.cs:2002 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/ItemCatalog.cs:2000 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_01",
+      "aliases": [],
+      "name": "金陵桂花酿",
+      "mod": "visual_probe_20261031_three",
+      "price": 258,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_01.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "地球有机的桂花浸制的淡金色甜酒",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:11 + Localization/zh.csv:191",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:16 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:9 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:12 + Localization/zh.csv:192",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:15 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:18 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_02",
+      "aliases": [],
+      "name": "轨道柚子清酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 138,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_02.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "清酒调入柚子风味，酸甜清爽",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:33 + Localization/zh.csv:193",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:38 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:31 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:34 + Localization/zh.csv:194",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:37 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:40 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_03",
+      "aliases": [],
+      "name": "赤炉陈年黄酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 168,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_03.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "装在青白陶瓶中的陈年黄酒",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:55 + Localization/zh.csv:195",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:60 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:53 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:56 + Localization/zh.csv:196",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:59 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:62 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_04",
+      "aliases": [],
+      "name": "黑樱桃利口酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 148,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_04.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "深红色樱桃利口酒，真樱桃",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:77 + Localization/zh.csv:197",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:82 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:75 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:78 + Localization/zh.csv:198",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:81 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:84 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_05",
+      "aliases": [],
+      "name": "联邦玉米桶陈波本·礼盒版",
+      "mod": "visual_probe_20261031_three",
+      "price": 500,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_05.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "带着玉米甜香和焦木气息的波本，装在精致礼盒里。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:99 + Localization/zh.csv:199",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:104 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:97 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:100 + Localization/zh.csv:200",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:103 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:106 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_06",
+      "aliases": [],
+      "name": "月港干邑珍藏",
+      "mod": "visual_probe_20261031_three",
+      "price": 380,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_06.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "带有干果与橡木香气的干邑，装在封印完好的厚玻璃瓶中。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:121 + Localization/zh.csv:201",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:126 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:119 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:122 + Localization/zh.csv:202",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:125 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:128 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_07",
+      "aliases": [],
+      "name": "殖民地黑啤",
+      "mod": "visual_probe_20261031_three",
+      "price": 95,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_07.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "殖民港酒吧常见的深色啤酒，带烘焙麦芽的焦香和微苦。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:143 + Localization/zh.csv:203",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:148 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:141 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:144 + Localization/zh.csv:204",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:147 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:150 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_08",
+      "aliases": [],
+      "name": "赤道椰香朗姆",
+      "mod": "visual_probe_20261031_three",
+      "price": 138,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_08.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "加入椰子风味的朗姆酒，甜香顺口，标签上印着热带海滩。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:165 + Localization/zh.csv:205",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:170 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:163 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:166 + Localization/zh.csv:206",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:169 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:172 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_09",
+      "aliases": [],
+      "name": "联邦枫糖波本",
+      "mod": "visual_probe_20261031_three",
+      "price": 178,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_09.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "桶陈波本加入枫糖风味，入口甜润，尾调带焦木香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:187 + Localization/zh.csv:207",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:192 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:185 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:188 + Localization/zh.csv:208",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:191 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:194 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_10",
+      "aliases": [],
+      "name": "轨道香草波本",
+      "mod": "visual_probe_20261031_three",
+      "price": 168,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_10.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "带着香草甜味的波本，酒体温润，散发淡淡焦香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:209 + Localization/zh.csv:209",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:214 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:207 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:210 + Localization/zh.csv:210",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:213 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:216 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_11",
+      "aliases": [],
+      "name": "高地蜂蜜威士忌",
+      "mod": "visual_probe_20261031_three",
+      "price": 188,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_11.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "蜂蜜风味的威士忌，入口微甜，带有麦芽与木桶香气。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:231 + Localization/zh.csv:211",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:236 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:229 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:232 + Localization/zh.csv:212",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:235 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:238 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_12",
+      "aliases": [],
+      "name": "星环苦橙开胃酒",
+      "mod": "visual_probe_20261031_three",
+      "price": 128,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_12.png",
+      "categories": [
+        "ALCOHOL",
+        "SUBSTANCE",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "苦橙与草本香料调制的开胃酒，甜味之后带一点清苦。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:253 + Localization/zh.csv:213",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:258 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:251 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:254 + Localization/zh.csv:214",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:257 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:260 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_14",
+      "aliases": [],
+      "name": "β-谷物奶茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 38,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_14.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "以改良谷物和茶液调制的即饮奶茶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:275 + Localization/zh.csv:215",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:280 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:273 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:276 + Localization/zh.csv:216",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:279 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:282 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_15",
+      "aliases": [],
+      "name": "夜班柚子提神饮",
+      "mod": "visual_probe_20261031_three",
+      "price": 45,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_15.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "加入咖啡因的柚子风味饮料，适合轮班时饮用。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:297 + Localization/zh.csv:217",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:302 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:295 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:298 + Localization/zh.csv:218",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:301 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:304 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_16",
+      "aliases": [],
+      "name": "轨道冰镇酸梅汤",
+      "mod": "visual_probe_20261031_three",
+      "price": 42,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_16.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "酸甜开胃的酸梅风味饮料",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:319 + Localization/zh.csv:219",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:324 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:317 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:320 + Localization/zh.csv:220",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:323 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:326 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_17",
+      "aliases": [],
+      "name": "天穹特选茉莉银针",
+      "mod": "visual_probe_20261031_three",
+      "price": 128,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_17.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "茶叶与茉莉窨制后冷萃装瓶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:341 + Localization/zh.csv:221",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:346 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:339 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:342 + Localization/zh.csv:222",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:345 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:348 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_18",
+      "aliases": [],
+      "name": "轨道伯爵红茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 58,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_18.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "带有佛手柑香气的瓶装红茶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:363 + Localization/zh.csv:223",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:368 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:361 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:364 + Localization/zh.csv:224",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:367 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:370 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_19",
+      "aliases": [],
+      "name": "殖民地蜜桃冰茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 48,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_19.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "红茶与蜜桃风味调成的冰茶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:385 + Localization/zh.csv:225",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:390 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:383 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:386 + Localization/zh.csv:226",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:389 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:392 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_20",
+      "aliases": [],
+      "name": "天穹洋甘菊舒缓茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 78,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_20.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "不含咖啡因的洋甘菊花草茶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:407 + Localization/zh.csv:227",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:412 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:405 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:408 + Localization/zh.csv:228",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:411 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:414 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_21",
+      "aliases": [],
+      "name": "午夜浆果冷萃茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 68,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_21.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "莓果风味与红茶冷萃而成",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:429 + Localization/zh.csv:229",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:434 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:427 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:430 + Localization/zh.csv:230",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:433 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:436 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_22",
+      "aliases": [],
+      "name": "合成香草奶油汽水",
+      "mod": "visual_probe_20261031_three",
+      "price": 35,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_22.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "香草与奶油风味的浅金色汽水，甜香绵软，配方里却没有奶油。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:451 + Localization/zh.csv:231",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:456 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:449 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:452 + Localization/zh.csv:232",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:455 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:458 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_23",
+      "aliases": [],
+      "name": "真咖美式",
+      "mod": "visual_probe_20261031_three",
+      "price": 48,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_23.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "罐装美式咖啡，苦味直接，带一点烘焙香。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:473 + Localization/zh.csv:233",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:478 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:471 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:474 + Localization/zh.csv:234",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:477 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:480 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_24",
+      "aliases": [],
+      "name": "β-薰衣草真牛奶茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 88,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_24.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "真牛奶调制的薰衣草奶茶，奶香柔和，花香清淡。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:495 + Localization/zh.csv:235",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:500 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:493 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:496 + Localization/zh.csv:236",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:499 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:502 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_25",
+      "aliases": [],
+      "name": "白色星期天香草奶昔",
+      "mod": "visual_probe_20261031_three",
+      "price": 68,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_25.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "密封瓶装的香草奶昔，口感浓稠，冷藏后更好喝。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:517 + Localization/zh.csv:237",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:522 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:515 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:518 + Localization/zh.csv:238",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:521 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:524 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_26",
+      "aliases": [],
+      "name": "轨道焦糖博士茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 68,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_26.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "南非博士茶搭配焦糖风味，不含咖啡因。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:539 + Localization/zh.csv:239",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:544 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:537 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:540 + Localization/zh.csv:240",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:543 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:546 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_27",
+      "aliases": [],
+      "name": "白昼薄荷花草茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 58,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_27.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "薄荷与花草浸泡成的清淡茶饮，入口清凉",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:561 + Localization/zh.csv:241",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:566 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:559 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:562 + Localization/zh.csv:242",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:565 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:568 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.drink_ext_28",
+      "aliases": [],
+      "name": "午夜伯爵奶茶",
+      "mod": "visual_probe_20261031_three",
+      "price": 75,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/visual_probe_20261031_three/drink_ext_28.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "TREAT"
+      ],
+      "tags": [],
+      "description": "伯爵红茶与纯奶调成的即饮奶茶",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:583 + Localization/zh.csv:243",
+        "price": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:588 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:581 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:584 + Localization/zh.csv:244",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:587 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/AdditionalDrinkCatalog.cs:590 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.jiangnan_osmanthus_cake",
+      "aliases": [],
+      "name": "真空江南桂花糕",
+      "mod": "visual_probe_20261031_three",
+      "price": 519,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/jiangnan_osmanthus_cake.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "亚洲江南产区制作的桂花糕，真空保鲜，是空间站亚太富裕居民偏爱的点心。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/CakeItemDefinition.cs:12 + Localization/zh.csv:245",
+        "price": "declared:ProbableFoodPack/CakeItemDefinition.cs:16 + ProbableFoodPack/ItemCatalog.cs:2058 (val.unitValue = d.Value)",
+        "icon": "declared:ProbableFoodPack/CakeItemDefinition.cs:10 + ProbableFoodPack/ItemCatalog.cs:2076 (SetSpriteAndShapeFromMod 的键就是 d.Key)",
+        "description": "declared:ProbableFoodPack/CakeItemDefinition.cs:13 + Localization/zh.csv:246",
+        "flavor": "declared:ProbableFoodPack/ItemCatalog.cs:2057 (val.flavorText = \"\")",
+        "categories": "declared:ProbableFoodPack/CakeItemDefinition.cs:20 + ProbableFoodPack/ItemCatalog.cs:2059-2063 (SetGameItemType 逐项)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/CakeItemDefinition.cs:18 + ProbableFoodPack/ItemCatalog.cs:2082 (SetShape 按 d.Width x d.Height)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.npc_card_yin",
+      "aliases": [],
+      "name": "饮冰室",
+      "mod": "visual_probe_20261031_three",
+      "price": null,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/npc_card_yin.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/NpcCardItems.cs:44 + ProbableFoodPack/NpcRuntime.cs:61 (Shop 的中文串)",
+        "icon": "declared:ProbableFoodPack/NpcCardItems.cs:55 (SetSpriteAndShapeFromMod(..., Key(id)))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/NpcCardItems.cs:55 + Textures/Items/npc_card_yin.png (32x16 像素, 每格 16px)"
+      }
+    },
+    {
+      "id": "visual_probe_20261031_three.npc_card_cheng",
+      "aliases": [],
+      "name": "康陶食品",
+      "mod": "visual_probe_20261031_three",
+      "price": null,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/visual_probe_20261031_three/npc_card_cheng.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbableFoodPack/NpcCardItems.cs:44 + ProbableFoodPack/NpcRuntime.cs:59 (Shop 的中文串)",
+        "icon": "declared:ProbableFoodPack/NpcCardItems.cs:55 (SetSpriteAndShapeFromMod(..., Key(id)))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbableFoodPack/NpcCardItems.cs:55 + Textures/Items/npc_card_cheng.png (32x16 像素, 每格 16px)"
+      }
+    }
+  ]
+}

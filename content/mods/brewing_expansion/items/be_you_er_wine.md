@@ -1,0 +1,32 @@
+---
+item_id: 'be_you_er_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '珍妮莫罗配星尘莓: 一颗远来档、一颗遗光档, 两颗果实加酵母与 750 毫升水发酵, 出右耳; 换成虚空李就是左耳, 两瓶都定 521'
+    source: '据 BarrelWine.cs:83-84,201-208;Localization/zh.csv:653'
+  - type: 'process'
+    text: '这瓶只能空瓶发酵: 珍妮莫罗不在可浓缩名单里, 原浆浓缩器不收, 酿造桶那条批量路线也就压不出它的原料'
+    source: '据 BrewingFruits.cs:58-59,72-83;PulpConcentrator.cs:281-288'
+  - type: 'sell'
+    text: '基础价 521, 与左耳并列配方酒里唯一的两个 521; 右耳绑星尘莓、左耳绑虚空李, 配方只差那一颗'
+    source: '据 BarrelWine.cs:83-84;NiniCertificates.cs:16-24'
+  - type: 'limit'
+    text: '珍妮莫罗每天在四十七的货架上只有一件, 当天买过就不再补; 想连酿两瓶得隔天再来, 星尘莓则要遗光档的种子或盲盒'
+    source: '据 FormalShopLayout.cs:50;FormalShop.cs:171,255-258,266-324;RemainingConsumables.cs:172'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '收在《酿酒手册》遗光残页, 是该章 13 条里的第 11 条, 前一条是珍妮莫罗+虚空李(左耳), 后一条是星尘莓+茉莉花（据 BrewingManualRecipes.cs:252-267）'
+  - source: '四十七的酿酒商店'
+    detail: '珍妮莫罗摆在一排花的末尾(12,7), 每天一件; 遗光盲盒(基础价 1200)开出两颗种子, 在虚空李与星尘莓之间等概率（据 FormalShopLayout.cs:50,65;FormalShop.cs:266-324;RemainingConsumables.cs:172;RemainingItems.cs:88）'
+    probability: '遗光盲盒里星尘莓种子 50%'
+related:
+  - 'be_jeanne_moreau_fruit'
+  - 'be_stardust_berry_fruit'
+  - 'be_stardust_berry_seed'
+  - 'be_zuo_er_wine'
+  - 'be_yexiang_chenji_wine'
+  - 'be_desperate_dove_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 521, 成品占 1×4 格; 珍妮莫罗不可浓缩, 酿造桶做不出这一瓶; 陈化每晚 +3。(据 BrewingFruits.cs:58;BarrelWine.cs:84,442;LiunianWineAge.cs:33,43)'
+---

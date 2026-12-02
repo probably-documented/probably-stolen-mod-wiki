@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_hdd_t3_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '拆件时按 25%、50% 或 75% 判损：一块坏盘的 2 组 512GB 闪存很可能只留下一组，拆前先估一下还够不够拼回 1TB。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentAssembly.cs:376-378'
+  - type: 'process'
+    text: '可修的只有固态通用机体（打印耗材 ×1）；主控 T3 与 512GB 闪存组没有维修配方，缺哪件补哪件，机体修好、主控与两组闪存齐了重新装配才恢复完好。'
+    source: '据 PartProcessing.cs:82-101、PartProcessing.cs:138-160、ComponentAssembly.cs:338-378'
+  - type: 'sell'
+    text: '回收按 103 C 乘比例（默认 50%）折材料；如果拆出的主控完好，留着配新闪存通常比整盘回收值钱。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:42-55、ComponentCatalog.cs:141-149'
+  - type: 'limit'
+    text: '不能装机：破损存储会让整机检测停在内部坏件；维修界面也不会把整盘列为目标，只会列出拆出来的破损子件。'
+    source: '据 MachineAssessment.cs:27-30、PartProcessing.cs:9-14、PartProcessing.cs:35-37'
+sources:
+  - source: '物资箱拆卸'
+    detail: 'T3 整盘可以从 T2–T4 箱里开出，破损件占出件的 40%；T3 箱命中 T3 的概率 45%，T4 箱 34%，T2 箱只有 1%（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-326、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '破损子件装配'
+    detail: '拿判损的主控或闪存组去装配，整盘直接判破损，价值按子件现值相加，不会按完好盘报价（据 ComponentAssembly.cs:376-378）。'
+related:
+  - 'pcrepair.component_hdd_t3'
+  - 'pcrepair.component_hdd_t2_broken'
+  - 'pcrepair.ssd_body_broken'
+  - 'pcrepair.ssd_controller_t3_broken'
+  - 'pcrepair.ssd_flash_512gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 103 C、占 3×1；破损价按 513 C 的 20% 取整（102.6 → 103）、最低 1 C；名称仍标 T3 与 1TB（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:285-311）。'
+---

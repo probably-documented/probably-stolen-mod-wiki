@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.real_water_sparkling'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 0, 1×2 的一罐; 品类 FOOD / BREVAGE / TREAT, 非罐头非肉类, FoodItemHelper 按 0 卡初始化, 所以它补水但不补热量'
+    source: '据 ItemCatalog.cs:768-779、ItemCatalog.cs:2070'
+  - type: 'sell'
+    text: '上柜零售: 标价取 d.Value = 18, 比无气的真水贵 3 元, 与四款真汁袋同价; 1×2 只占两格'
+    source: '据 ItemCatalog.cs:769-772、ItemCatalog.cs:2058-2063'
+  - type: 'use'
+    text: 'Chill=true: 冰箱原版判定不可冷藏时, 补丁把定义里的 Chill 当结果, 所以这罐能进机器冰箱; AudioKind=0 走纸盒音效, 描述里的「罐装」在音效上不成立'
+    source: '据 ItemCatalog.cs:776-780、ChillablePatch.cs:5-11、ItemCatalog.cs:2083-2098'
+  - type: 'mod'
+    text: '饮冰室的常备饮品: 顾玉京的饮品名单 YinDrinks 里有它, 每趟到访在非酒精饮品里最多摆 4 件, 所以它是上门商贩货单上的固定候选'
+    source: '据 NpcStock.cs:18、NpcStock.cs:43-75、NpcRuntime.cs:767-799'
+sources:
+  - source: '饮冰室带货'
+    detail: '顾玉京到访时 PickYinWithTier 从 45 个候选里等权抽(10 条饮品 + 8 款酒 + 27 条 drink_ext_, 其中一半算酒), 件数 60% 抽 2-4 件、40% 抽 5-7 件, 非酒精最多 4 件、酒最多 3 件, 抽中后还要肉眼柜台能摆下(据 NpcStock.cs:43-75、NpcStock.cs:28-31、NpcRuntime.cs:767-799)'
+    probability: '单抽 1/45, 每趟 2-7 件时的整趟出现率随件数和上限浮动, 待补充'
+  - source: '食物商贩换货'
+    detail: '它同时留在普通换货池里(权重 8): 顾客带原版单件 FOOD/BREVAGE 报价时可能被换成这罐, 与上门带货互不影响(据 VendorSpawning.cs:401-480、NpcOrdinaryPool.cs:10-19)'
+    probability: '每件原版食物报价约 50% 触发换货(mod 与原版数量持平时), 换货时按 8/724 抽中这件'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Real Water Sparkling」刷一件到背包; 无气那款已退役, 没有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.real_water_still'
+  - 'visual_probe_20261031_three.dairing_dairy_milkshake'
+  - 'visual_probe_20261031_three.true_juice_orange_pouch'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 18, 占 1×2 格(宽 1 × 高 2), 热量 0, 非罐头非肉类; 商贩池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:71-72. 描述里「上等顾客的气氛」没有对应字段, 数据上它与四款真汁袋同价, 与无气款同为 0 卡; 0 卡让它成了纯粹补水的一件, 与无气款的差别只剩 3 元与气泡文案(据 ItemCatalog.cs:761-781、ItemDef.cs:5-41).'
+---

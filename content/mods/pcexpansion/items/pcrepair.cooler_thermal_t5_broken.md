@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.cooler_thermal_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '在配件工作台切「维修」只能修这一件子件：T5 导热模组要金属螺丝 ×26，材料从工作间库存与储物箱取，修好后价值从 130 C 回到 652 C、留在目标格；整只散热器不能直接修，要先拆成子件。'
+    source: '据 PartProcessing.cs:107-110、WorkroomComponentParts.cs:289-330、zh.csv:1709、zh.csv:1753'
+  - type: 'craft'
+    text: '和散热器通用机体、加强型散热器风扇一起在配件工作台装配：机体放底板框、导热模组与风扇各占一槽，档位取导热模组的 T5，成品是完好 T5 水冷，价值 30 + 652 + 40 = 722 C。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentRecipes.cs:239-241、ComponentAssembly.cs:110-141、HardwareEconomyPrices.cs:61-77'
+  - type: 'process'
+    text: '它本身是从破损 T5 水冷里拆出来的：拆件预算按记下的完好价 722 C 而不是 130 C 分摊，再按损坏种子把 3 件子件中的 1～3 件判损，所以同一只破水冷拆出的导热模组可能完好也可能带伤。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentAssembly.cs:216-335、BatchServiceConversion.cs:54-72'
+  - type: 'sell'
+    text: '完好件只有手机装机佬收，下层装机佬连完好子件都不收；破损件谁也不收，缺料时可在「回收材料」按残值预算换回某一种材料。'
+    source: '据 AssemblerTrading.cs:23-45、AssemblerTrading.cs:265-270、AssemblerCommerceRules.cs:77-88、Recycling.cs:16-31'
+sources:
+  - source: '拆解破损的 T5 水冷'
+    detail: '破损 T5 水冷来自破损机箱的散热器槽或电脑零件小偷，在配件工作台「拆成部件」或在批量拆修机上拆解时按损坏种子产出这件的完好或破损版本（据 CaseContents.cs:5-9、CrateLootPlanner.cs:312-334、NpcSupplyPlan.cs:64-78、ComponentAssembly.cs:193-215）。'
+    probability: '盲盒每格 65% 出件、出件中 40% 破损；小偷从第二件起各半概率给破损件'
+  - source: '部件加工机自制'
+    detail: '学会 T5 导热模组图纸后，部件加工机按金属螺丝 ×5、电子零件 ×12、工作量 25、单批上限 4、基础良率 85% 加工，加工费 9 C、需 100 mL 溶液；良率没中时出的破损件按成本线另计价（据 ProductionCatalog.cs:270-274、ProductionRecipe.cs:84-96、Recycling.cs:57-60、zh.csv:452、zh.csv:700）。'
+    probability: '基础良率 85%'
+related:
+  - 'pcrepair.cooler_thermal_t5'
+  - 'pcrepair.component_cooler_t5_broken'
+  - 'pcrepair.cooler_body_broken'
+  - 'pcrepair.cooler_fan_enhanced_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 130 C（652 C 的 1/5，向下取整）、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，带 PCREPAIR_T5 与 PCREPAIR_BROKEN；T4 起导热模组换用高级贴图。生产失败出的破损件按向上取整且受「成本 3/4」上限约束，可能是 131 C（据 WorkroomComponentParts.cs:73-76、WorkroomComponentParts.cs:494-496、ComponentItemDefinitions.cs:326-344、Recycling.cs:57-60）。'
+---

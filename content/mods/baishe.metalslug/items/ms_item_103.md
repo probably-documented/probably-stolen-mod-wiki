@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_103'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'limit'
+    text: '没有改装面板: 载具五维表里查不到它, 拖配件装不上, 五维与空间标签也不会生成'
+    source: '据 MsVehicleStats.cs:60-77, 102-124'
+  - type: 'sell'
+    text: '整台卖给小队: 马可的收购标签含 VEHICLE, 预算 2400-3600; 塔马固定 6000, 收购价另带 +15 修正'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'showcase'
+    text: '摆进展柜就是 base vehicle: 单件 350 已过 145 判定线, 展柜类型压成 VEHICLE, 60% 概率把当天来客换成载具池里的人, 还可能追加一张载具订单'
+    source: '据 MsVisits.cs:512-543, 631-647; MsVisits.cs:152-163'
+  - type: 'order'
+    text: '交不了载具订单: 四条单子都按 MS_VEHICLE_TIER 判档, 它没有档位, 找车时被直接跳过'
+    source: '据 MsVehicleOrders.cs:115-121, 183-198, 488-495'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'material 类统一挂 materialTable; 它没有档位, 按 0.35 权重进表 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+  - source: '相川姐妹商店'
+    detail: '第 8 天起的夜间外出点, 每次进店从无档位的 9 台车里抽 1 台, GAR 在池内 (据 MsSistersShop.cs:79-90, 98; MsSistersShopLocation.cs:50-62)'
+    probability: '9 台里抽 1 台'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '开箱抽 2 台, 按运气分档; 倍率 1 时 25% 落第 0 档, 再在这 9 台里随机 (据 MsBoxes.cs:314-373; MsCrateLuck.cs:7-27)'
+    probability: '每次 25% 进第 0 档'
+related:
+  - 'ms_item_104'
+  - 'ms_item_105'
+  - 'ms_item_107'
+  - 'ms_item_102'
+notes: '价格 350, 占 4×3; 类型 VEHICLE|MS, 没有 MS_VEHICLE_TIER 也没有五维, 登记成材料货走材料表 (据 MsItemCatalog.cs:97; MsVehicleStats.cs:60-77)。'
+---

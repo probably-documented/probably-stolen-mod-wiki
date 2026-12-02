@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_fan_t4'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱风扇槽；T4 机箱 3 个风扇位、T5 机箱 4 个，T4 是每日配件目录能给到的最高风扇，T5 风扇要走第 45 天起的指名预订。'
+    source: '据 MachineLayout.cs:178-198、ServerOrderCatalog.cs:95-112、ServerOrderAdapter.cs:147-154'
+  - type: 'use'
+    text: '散热容量 180；T4 CPU 95 + 显卡 160，T4 散热器 120 单独只有 0.47，加一只 T4 风扇后 (120+180)/255 到 1.18，冷却项封顶到 1。'
+    source: '据 BenchmarkOperatingModel.cs:11-19、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'limit'
+    text: 'T4 把整机档压到 4；接 T5 采购客单时整机必须正好 T5，T4 风扇会把档位卡在 4，只能换 T5 风扇。'
+    source: '据 MachineAssessment.cs:88-91、BenchmarkVisitorClients.cs:149-153、zh.csv:593'
+  - type: 'sell'
+    text: 'T4 不挂高端配件加价（高端只认 T5 全品类和 T4 的 CPU/显卡），卖价按 272 C 原值；拆出的 T4 转子单独就值 252 C。'
+    source: '据 ComponentCatalog.cs:151-166、ProductionCatalog.cs:111、ProductionCatalog.cs:242、HighEndPricing.cs:44-48'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '每日目录从 32 个 T1–T4 型号抽 10 个，T4 风扇是其中最高档；T5 风扇不进每日目录，只能在第 45 天后指名订（据 ServerOrderCatalog.cs:17-18、ServerOrderCatalog.cs:95-112、ServerOrderAdapter.cs:147-154）。'
+  - source: '破损机箱（盲盒）拆卸'
+    detail: 'T4 及以上物资箱才容易开出 T4 风扇，拆出完好件可直接装机；破损件要先拆件修复，修复料按档位跳涨（据 CaseContents.cs:5-9、CaseUnboxing.cs:81-97、CrateLootPlanner.cs:318-329）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '散件组装'
+    detail: '通用机体仍只要 3D打印耗材 ×1，T4 转子在部件加工机用线缆 ×4、电子零件 ×3 加工，再装配成整件（据 ProductionCatalog.cs:111、ProductionCatalog.cs:242、zh.csv:1645）。'
+related:
+  - 'pcrepair.component_fan_t3'
+  - 'pcrepair.component_fan_t5'
+  - 'pcrepair.fan_body'
+  - 'pcrepair.fan_rotor_t4'
+  - 'pcrepair.component_cooler_t4'
+notes: '价值 272 C、占 2×2；档位 T4、散热容量 180；破损件 54 C（按 54.4 C 四舍五入）；T5 风扇整件 361 C，比 T4 贵 89 C（据 ComponentCatalog.cs:95、ComponentCatalog.cs:141-149、HardwareEconomyPrices.cs:61-76）。'
+---

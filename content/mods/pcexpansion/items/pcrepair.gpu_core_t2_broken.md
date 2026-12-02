@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.gpu_core_t2_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '工作间「回收材料」按残值 63 C 的 50% 得 32 C 预算，正好换 2 份线缆（16 C×2）；开局 perk「高效利用」把比例提到 75%（48 C，3 份线缆），零头不退。'
+    source: '据 Recycling.cs:42-47、BatchRecyclingAdapter.cs:150-157、ProductionCatalog.cs:18'
+  - type: 'learn'
+    text: '当扫描样品研究 T2 封装图纸：扫描费 120 C、80 点工作量，破损样品要求扫描仪品质加成至少 24；扫完样品退回储存箱，不会被消耗。'
+    source: '据 ProductionRecipe.cs:58-78、ProductionRuntime.cs:1295-1303'
+  - type: 'limit'
+    text: '核心没有维修配方：可修清单里只有机体、风扇转子、导热模组、散热风扇和电源模块，CPU、显卡芯片与容量颗粒一律换件或回收。'
+    source: '据 PartProcessing.cs:75-126、zh.csv:306'
+  - type: 'limit'
+    text: '拼进整卡会把整张卡判成破损：机体 + 破损核心 + 显存装出来的成品带 PCREPAIR_BROKEN，装机检测直接拦下，三家收购方都不收。'
+    source: '据 ComponentAssembly.cs:360-378、MachineAssessment.cs:43-58'
+sources:
+  - source: '芯片封装机'
+    detail: 'T2 核心基础良率 88%，每件单独判定，约 12% 以破损状态入库，残值按 316 C 的 1/5 计（据 ProductionCatalog.cs:159-164、ProductionRuntime.cs:1321-1330、ComponentAssembly.cs:28-35）。'
+    probability: '约 12% 产出为破损件'
+  - source: '拆解破损 T2 整卡'
+    detail: '破损机箱的显卡槽与下层装机佬的破损货单都给整卡，拆开时按损坏种子判损 25/50/75% 的子件，核心权重 3 最高，破损 T2 核心多半出自这里（据 ComponentAssembly.cs:216-333、ComponentRecipe.cs:79-95、AssemblerCommerceRules.cs:97-119）。'
+  - source: '拾荒（垃圾堆）'
+    detail: '拾荒表只登记 T1/T2 的破损整件，捡到破损 T2 显卡后还得拆开才得到核心；核心本身不会直接掉落（据 ScavengingIntegration.cs:219-232、ComponentAssembly.cs:338-362）。'
+related:
+  - 'pcrepair.gpu_core_t2'
+  - 'pcrepair.gpu_core_t1_broken'
+  - 'pcrepair.gpu_core_t3_broken'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.component_gpu_t2_broken'
+  - 'pcrepair.component_scanner'
+notes: '价值 63 C（完好 316 C 的 1/5 向下取整）、占 1×1；挂 PCREPAIR_GPU_PART／PCREPAIR_GPU_PART_CORE／PCREPAIR_T2／PCREPAIR_BROKEN。回收预算 32 C 刚好是 2 份线缆，是几档破损核心里少见的整数对齐（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-342、Recycling.cs:42-55）。'
+---

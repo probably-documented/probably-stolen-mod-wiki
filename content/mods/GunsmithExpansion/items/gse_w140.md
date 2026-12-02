@@ -1,0 +1,37 @@
+---
+item_id: 'gse_w140'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二级管制霰弹枪：没有 II 级武器许可证时按中级违禁品加价 +70%，有证时按 II 级管制品加价 +35%；II 级许可证摆进展示柜后，每天 40% 的基础概率招来雇佣兵买枪顾客。成交后顾客可能接着问要不要 12 号弹药。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:120-121'
+  - type: 'order'
+    text: '雇佣兵守仓库单要火力 79、可靠性 64，它 80 与 76 过线；上层区收藏单要风格 50，它 81 过线。12 号「同类最佳」六项合计 376，不到雇佣兵的 395；治安部霰弹合同要可靠性 92，它 76 差 16 点。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678、Books/gse_manual_zh.json:611'
+  - type: 'craft'
+    text: '二级空白芯片配便携式 X 射线扫描仪测绘，芯片价值 1294；占 14×3 共 42 格，打印工作量 65，用 3 个金属锭，要金属打印模组与计算机数控模组，只装这两个时 4 晚打完。'
+    source: '据 Books/gse_manual_zh.json:334、Books/gse_manual_zh.json:362、Books/gse_manual_zh.json:367、Books/gse_manual_zh.json:371'
+  - type: 'mod'
+    text: '只开导轨一个标准槽和三个特殊槽；目录允许 1 至 10 号配件，没有枪管、下挂、枪托与弹匣槽。'
+    source: '据 Fittings.cs:1011、Items.cs:64-68、Books/gse_catalog_zh.json:315'
+  - type: 'repair'
+    text: '可修复度 40：用枪械零件翻新第一次成功率 40%，失败两次后到 100%；维修证书 2、3、4 级另加 5、10、15 个百分点。带故障时可修表面与内部六类故障；拆解可得 4 个枪械零件。'
+    source: '据 Catalog.cs:134、Books/gse_manual_zh.json:234-236、Repair.cs:112-117'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.1 起上架二档枪，要 II 级武器许可证；每天每种 1 把，Lv.1 的到店成色为良好，价格按难度为价值的 100% 至 145%（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定霰弹枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 470 信用点，轻松 409、困难 531、赤字连连 593（据 Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: '上层区公民来卖枪时带一档与二档枪，每个二档型号占 1.2%；帮派成员只带二档枪，每个型号占 2.1%，但只在「下层区帮派战争」期间出现（据 Books/gse_manual_zh.json:130、Books/gse_manual_zh.json:711）。'
+    probability: '每个二档型号：上层区 1.2%，帮派成员 2.1%'
+related:
+  - 'gse_w009'
+  - 'gse_w044'
+  - 'gse_w119'
+  - 'gse_w134'
+  - 'gse_ammo_12'
+notes: '六项属性依次为火力 80、风格 81、可靠性 76、后坐力控制 76、人机工效 18、精准度 45（据 ModOrders.cs:19、Catalog.cs:134）。六项较均衡，没有明显短板也没有高分项；占 14×3 格，归大枪柜（据 Cabinets.cs:187-196）。'
+---

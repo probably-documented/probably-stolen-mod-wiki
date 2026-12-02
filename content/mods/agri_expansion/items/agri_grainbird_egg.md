@@ -1,0 +1,30 @@
+---
+item_id: 'agri_grainbird_egg'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '料理机里认「鸟蛋」的配方都收它:奶蒸鸟蛋(鸟蛋＋奶)、金穗豚肉蛋饭(豚肉＋黄金穗＋鸟蛋)、酥香穗羽拼盒(鸟肉＋鸟蛋＋兽脂＋厚荚豆),每格投 1 枚;单枚 75 千卡'
+    source: '据 AgriLivestockCooking.cs:19,21,24,137-146'
+  - type: 'sell'
+    text: '商人按枚收购,基础价 70'
+    source: '据 AgriLivestockItems.cs:218,241'
+  - type: 'process'
+    text: '未受精的蛋孵不出幼鸟;受精蛋用的是同一个物品 ID,只多一个受精标签,放进动物笼 3 夜孵出一只幼鸟,收进仓库或离开笼子就暂停孵化'
+    source: '据 AgriLivestockItems.cs:216-247;AgriLivestockRules.cs:9,173-180;AgriLivestockRuntime.cs:216-243'
+sources:
+  - source: '夜间产蛋'
+    detail: '成年雌鸟每个有效夜晚下 1 枚;同区有未绝育且有效的同类雄性时,这枚记作受精蛋,否则是普通蛋（据 AgriLivestockRuntime.cs:300-352）'
+  - source: '笼内收取'
+    detail: '下蛋后直接落进笼子的网格,笼满时留在母鸟身上等待;集成农场养殖Ⅲ级可开自动采集,蛋能选全收或留 1、2 枚孵化（据 AgriLivestockRuntime.cs:342-352;AgriFarm.cs:3932,4064-4101）'
+  - source: '版本出处'
+    detail: '2.0.12 的 12 道牧场料理与 2 款奶饮以鸟蛋、三种兽肉、兽脂与封装奶为料（据 README.txt:4）'
+related:
+  - 'agri_grainbird'
+  - 'agri_grainbird_feather'
+  - 'agri_dish_milk_egg'
+  - 'agri_dish_shorthog_egg_rice'
+  - 'agri_dish_crisp_grainbird'
+  - 'agri_livestock_milk'
+notes: '不堆叠;数据里的名称、描述与价格都是未受精蛋的,受精蛋同名同价,只靠 AGRI_LIVESTOCK_EGG_FERTILE 标签区分（据 AgriLivestockItems.cs:216-247）。'
+---

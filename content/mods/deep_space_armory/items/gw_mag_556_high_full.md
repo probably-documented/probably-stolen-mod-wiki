@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_556_high_full'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切普通弹，把 [[gw_mag_556_high]] 放进料格：加长匣要两盒普通弹料，共金属锭 2 + 废金属 2，装填工作量 40，产出这只满匣；机器按盒数放大材料，不加价也不加随机。'
+    source: '据 MagContent.cs:109-112、MagContent.cs:145、MagContent.cs:245-253、MachineController.cs:708-757'
+  - type: 'use'
+    text: '装 5.56 枪：火力 +20、后坐力 -4、可靠性 +3；同一只加长匣在空匣状态只压 -2 后坐，灌满后压到 -4，火力也从 0 升到 20。'
+    source: '据 MagItems.cs:83-92、MagItems.cs:93-105'
+  - type: 'sell'
+    text: '柜台按 220 出售；代理人按 AMMUNITION 收购，预算 800 + 天数×20，加长满匣一匣顶两只标准匣的价。'
+    source: '据 MagContent.cs:216、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 1，与标准满匣同档：没枪证算违禁品，持枪证 I 后自动转 RESTRICTED_1。'
+    source: '据 MagContent.cs:214-218、MagItems.cs:67-70、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机灌装'
+    detail: '空匣自己造、弹药自己灌：加长空匣在配件机上要打印机塑料 3 与工作量 30，灌装再加两盒料与工作量 40，整条链没有商人参与（据 MagContent.cs:189-203、MachineController.cs:681-757）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '加长空匣与加长满匣都不在任何商人货单和垃圾场表里，只能配件机加灌装机（据 Suppliers.cs:200-284、LootTables/armory_loot.json:8-13）。'
+related:
+  - 'gw_mag_556_high'
+  - 'gw_mag_556_high_ap'
+  - 'gw_mag_556_full'
+  - 'gw_gun_m16a4'
+  - 'gw_machine_ammo'
+notes: '价格 220 = 空匣 40 + 每盒 90 × 2 盒，占 2×3，不堆叠（据 MagContent.cs:172-174、MagContent.cs:216、MagItems.cs:21-28）。描述写「2 盒（30 发）」，实际弹数是 60（据 MagContent.cs:145、MagContent.cs:189-195）。'
+---

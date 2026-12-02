@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.server_case_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '上架到机房空机位：T3 箱要等机房扩建完成 2 个阶段、开放 4 个机位并允许上 T3 之后才能放；一个机位一台，不能把两台塞进同一格。'
+    source: '据 ServerRoomState.cs:406-429、ServerRoomRackRules.cs:117-136、zh.csv:1240'
+  - type: 'use'
+    text: 'T3 箱 2 个 CPU 位、6 个内存位；每颗 T3 CPU 要 32GB，两颗就是 64GB，6 个内存位全插 16GB 有 96GB，够吃满双 CPU 的算力。'
+    source: '据 ServerRoomMachineCatalog.cs:63-75、ServerRoomCapacity.cs:181-193、ServerRoomCapacity.cs:249-256'
+  - type: 'use'
+    text: '租约毛租金是有效算力 ×2.5× 天数，三／五／七日分别加成 0%／3%／5%，签约日预扣电费。双 T3 CPU 加 6 根 16GB 内存约 239 W，电价系数 1 时约 11 C/日；无藏品加成时三日毛租 375 C、净到账约 342 C。'
+    source: '据 ServerRoomLeaseContract.cs:9-33、ServerRoomCapacity.cs:187-193、ServerRoomMiningModel.cs:292-299、ServerRoomEconomy.cs:112-120'
+  - type: 'limit'
+    text: '功耗为 25 W 机体加配件：T3 CPU 95 W、每根 16GB 内存 4 W（32GB 条 5 W）；扩建时要注意机房供电与散热是分开买的，容量不够时这台会排在后面甚至今晚不排。'
+    source: '据 ServerRoomCapacity.cs:187-193、ServerRoomEconomy.cs:320-325、ServerRoomState.cs:447-478'
+  - type: 'sell'
+    text: '洛夕收购时要求整机完好且报价等于机体 530 C 加各配件价值；它比 T2 贵 350 C，多出的价值集中在双 CPU 位与 6 个内存位上。'
+    source: '据 AssemblerTrading.cs:146-166、AssemblerTrading.cs:168-186、HardwareEconomyPrices.cs:14-16'
+sources:
+  - source: '洛夕机箱预订'
+    detail: '机箱目录里的 T3 服务器箱基价 530 C；订下不预付，次日洛夕专程送到柜台，按原版加价和议价付款，柜台满时次日重带。完成洛夕剧情解锁后机体按 9 折显示（据 ServerRoomView.cs:2445-2494、ServerOrderAdapter.cs:83、zh.csv:1113）。'
+    probability: '目录固定含 T3 服务器箱'
+related:
+  - 'pcrepair.server_case_t2'
+  - 'pcrepair.server_case_t4'
+  - 'pcrepair.mining_case_t3'
+  - 'pcrepair.component_cpu_t3'
+  - 'pcrepair.component_ram_t3'
+notes: '价值 530 C、占 5×3；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCEXPANSION_SERVER_HARDWARE 与 PCEXPANSION_SERVER_BODY；2 CPU 位、6 内存位、机体 25 W（据 HardwareItemDefinitions.cs:188-228、ServerRoomMachineCatalog.cs:63-75、HardwareEconomyPrices.cs:14-16）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_boil_soy'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅大火白灼，主材换成大黄鱼鱼肉；调料区放酱油和白醋各一份，两样都是必需，缺一样就匹配不到这道配方，再添糖、料酒等配方外调料同样落空'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:231；CookingRecipeRules.cs:20-39'
+  - type: 'craft'
+    text: '首选大黄鱼鱼肉白灼适性 +3，目标分 90，标准份 93 分；鱼肉总重落进 501 到 1500 克升大份再加 2，超过 1500 克加 3'
+    source: '据 CookingScoringRules.cs:555-566；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '不属于初始配方，第一次做出来才记进已解锁配方，之后订单才可能点到它；交付时菜名、做法、盐辣、份量、食材价值与最低评分逐项评星，5 星按 1.1 倍结算'
+    source: '据 OrderService.cs:66-72,435-446；CuisineProgressStore.cs:43-59'
+  - type: 'limit'
+    text: '只用酱油和白醋时调味是少盐、不要辣；两种调料已经占掉三个调料位里的两个，还剩一个，但除了盐和两类辣椒，再补任何配方外调料都会让这条配方失效'
+    source: '据 CookingSelectionRules.cs:17-22；CookingRecipeRules.cs:24-33'
+  - type: 'eat'
+    text: '可以直接吃，详情里酱油与白醋只写成调味档位，不会逐瓶列出；热量按鱼肉与调料投入累加，调料按 1/20 计'
+    source: '据 CookingService.cs:84,110；CookingIngredientRules.cs:42-51'
+sources:
+  - source: '料理台'
+    detail: '煮锅白灼大黄鱼鱼肉，配酱油、白醋；鱼肉整份消耗，两瓶调料各扣 1 次使用次数.(据 Runtime.cs:231；CookingService.cs:147-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里写成白灼酱淋鱼片、主材大黄鱼鱼肉、辅料酱油与白醋，照着配就能稳定出菜.(据 厨师菜谱.txt:2；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_light_soy'
+  - 'fce_vinegar'
+  - 'fce_dish_recipe_boil_clear'
+  - 'fce_dish_recipe_raw_plain'
+notes: '价格 1（模板价）；无品类；占 4×2 格；带 dish 附件，出餐时 unitValue 与评分一起重算，模板里的 150 千卡只是占位.(据 FishingCuisineExpansion.content.items.json:281-297；CookingOutcomeCore.cs:22)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gw_machine_parts'
+mod: 'deep_space_armory'
+usage:
+  - type: 'use'
+    text: '插芯片、点「选择配方」，再在控制区选 1 批、2 批或 3 批后开始：工作量、每种材料与产出数量都乘批数，每个夜晚推进一个周期。'
+    source: '据 MachineController.cs:181-186、MachineController.cs:599-601、MachineController.cs:619-622、MachineController.cs:644'
+  - type: 'craft'
+    text: '按芯片系列出挂件：全套 12 条配方里民用 5 条（拼装红点、玩具激光、改良弹簧、.22 与 10mm 弹匣）、安全系 6 条（红点、消音器、.22/10mm 的加长与高容量弹匣）、革命军 1 条（激光），单次工作量 20 到 60、产出 1 到 4 件；另有一条固定配方：金属锭 1 造枪械零件 3 个，工作量 40。'
+    source: '据 AttachmentRecipes.cs:20-140、MachineRecipes.cs:64-106、MachineController.cs:599-601'
+  - type: 'limit'
+    text: '它不造枪：配方表里只有配件与枪械零件，枪械升阶必须换机床；也没有模组槽（只有机床走 SetupModuleBay），装不了性能模组。'
+    source: '据 MachineRecipes.cs:64-106、MachineController.cs:181-186、MachineController.cs:234-237'
+  - type: 'limit'
+    text: '芯片格也收原版打印芯片，塞进去会多出一条原版配方，产出目标与材料照芯片上的标签走；本 mod 芯片则按系列过滤，黑市芯片同时吃民用配件。'
+    source: '据 MachineController.cs:264-268、MachineRecipes.cs:72-92'
+sources:
+  - source: '铁血工造前哨站货架'
+    detail: '前哨站固定货架 8 项里就有配件制造机，按物品价值 400 出售，钱当场扣、放得下才成交（据 IronbloodOutpostLocation.cs:15、IronbloodOutpostLocation.cs:76-100、IronbloodOutpostLocation.cs:346-429）。'
+  - source: '铁血通讯终端（铁血采购）'
+    detail: '终端采购页可以下单前哨站货架上的配件制造机，钱当场扣，次日由配送的猎手送到；这是不开地图跑前哨站时的替代路线（据 TerminalUI.cs:1117-1128、TerminalUI.cs:1440-1500、ProcurementOrders.cs:92-100、Suppliers.cs:1304-1312）。'
+related:
+  - 'gw_machine_cnc'
+  - 'gw_machine_ammo'
+  - 'gw_chip_civil'
+  - 'gw_part_rebel'
+  - 'gw_part_precision'
+  - 'gw_ironblood_note'
+notes: '价格 400、占 4×4；PowerDraw 10、速度 60，质量比例 3（按三份摊模组质量，但它自己没模组槽）；带 CONTAINER_TAG、manufacture、STANDARD_MACHINE_TAG 与 Metal Printing Module、CNC Module 标签，没有 PRINTER_TAG（据 MachinesContent.cs:23-32、MachineController.cs:203-236）。'
+---

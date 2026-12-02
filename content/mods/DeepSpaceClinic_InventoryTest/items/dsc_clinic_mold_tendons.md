@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_tendons'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚塞进加工炉原胚槽，放入口投导线×2、打印塑料×1，装上电池点锻造；出货口要留 2×2，原胚锻造后仍在槽里。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-85'
+  - type: 'use'
+    text: '成品强化肌腱装在腿部：手术是肌腱连接，先把公头与母头按接口形状配对，错配一次扣 15 秒；每接上一对，张力指针开始摆动，要在中心左右 0.11 的窗口内按空格／回车校正，再连下一对。'
+    source: '据 TestMod.cs:12508-12531、SurgerySession.cs:471-474、685-725、TendonConnection.cs:78-130、160-260'
+  - type: 'limit'
+    text: '对数随成色增加：简单 3 对、困难 4 对、专家 5 对，指针速度 0.5／0.8／1.6；整台手术固定 60 秒，器械是肌腱钳和张力计。'
+    source: '据 TendonConnection.cs:63-76、160-180、SurgerySession.cs:479-494、InstrumentProfiles.cs:27-30'
+  - type: 'process'
+    text: '无助焊剂只有「路边捡的」（纯度 40）；高级助焊剂多数出「标准」、少量掉回「勉强能用」，黑市级多数出「精良」、少量掉回「标准」，这两档都只把手术算成简单或困难。只有军用级那一档才会出现专家难度和违禁品成品。'
+    source: '据 BasicForge.cs:126-186、209-220、227-246、ClinicPricing.cs:47-54'
+  - type: 'order'
+    text: '和皮下护甲、弹道协处理器同属入门档，医疗声望 0 即可在维克托货架买，300 C；收徒后货架才补上原胚。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:73、74-79、TestMod.cs:15398-15410'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所的「义体原胚」档，300 C 一枚，售出即补回货架。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:54-58、TestMod.cs:17242-17289)'
+related:
+  - 'dsc_test_implant_tendons'
+  - 'dsc_clinic_manual_tendons'
+  - 'dsc_clinic_mold_hands'
+  - 'dsc_clinic_forge_book'
+  - 'dsc_clinic_flux_military'
+notes: '300 C、占 2×2；材料便宜、成品是腿部义体，手术不吃截肢那套 90% 麻醉门槛（据 BasicForge.cs:54-58、TestMod.cs:6662-6666、18430-18440）。'
+---

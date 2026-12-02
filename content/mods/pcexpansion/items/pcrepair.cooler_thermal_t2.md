@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.cooler_thermal_t2'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '和散热器通用机体、风扇模组拼成整件散热器，整件 T 档跟着这件走到 T2；机体和风扇的规格不影响档位，成品价值为三件实价之和（标准配置 30＋139＋20＝189 C）。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentAssembly.cs:122-141、ComponentAssembly.cs:148-151、HardwareEconomyPrices.cs:34-41'
+  - type: 'craft'
+    text: '部件加工机配方：金属螺丝 ×1、电子零件 ×2、本机溶液 40 mL，加工费 9 C，单件工作量 7，每批最多 8 件，基础良率 88%；产量比 T1 低，单件更贵也更慢。'
+    source: '据 ProductionCatalog.cs:255-259、ProductionCatalog.cs:341、ProductionRecipe.cs:80-90'
+  - type: 'learn'
+    text: 'T2 图纸第 12 天在资料共享站开卖、210 C；也可以扫描样品（53 C、80 工作量）提前拿到，扫描只认能对上这张配方的样品。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:57-73、zh.csv:439'
+  - type: 'sell'
+    text: '完好件可以卖给手机装机佬洛夕；下层装机佬的柜台不收散件，破损件她也不收。'
+    source: '据 AssemblerTrading.cs:228-247、AssemblerClients.cs:315-343'
+sources:
+  - source: '部件加工机'
+    detail: '图纸排产时每件扣金属螺丝 ×1、电子零件 ×2 和 40 mL 本机溶液，进度按单件工作量 7 累计；良率 88%，成批出货里会混着破损件（据 ProductionCatalog.cs:255-259、ProductionRecipe.cs:80-90、ProductionRuntime.cs:1323-1327）。'
+  - source: '洛夕硬件预订'
+    detail: '每日 10 个整件型号里有 T2 散热器；整件完好时拆出的 T2 导热模组也是完好件，这是不排队加工也能拿到指定档位的路子（据 ServerOrderCatalog.cs:26、ServerOrderCatalog.cs:79-101、ComponentAssembly.cs:193-336）。'
+    probability: '单个整件型号约 31%/天'
+  - source: '破损机箱（盲盒）'
+    detail: 'T2 机箱的散热器槽按档位权抽出整件；完整整件拆开给完好子件，破损整件拆开才可能给出破损 T2 导热模组（据 CaseContents.cs:5-9、CrateLootPlanner.cs:90-100、CrateLootPlanner.cs:314-320、ComponentAssembly.cs:193-336）。'
+    probability: '每格 65% 出件，出件中 40% 为破损整件'
+related:
+  - 'pcrepair.cooler_thermal_t2_broken'
+  - 'pcrepair.cooler_thermal_t1'
+  - 'pcrepair.cooler_thermal_t3'
+  - 'pcrepair.cooler_body'
+  - 'pcrepair.component_cooler_t2'
+notes: '价值 139 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T2。整机检测不卡它：T2 与 T1–T5 的其它件同机，极值差最多 3，正好在允许范围内（据 HardwareEconomyPrices.cs:34-41、MachineAssessment.cs:40-49）。'
+---

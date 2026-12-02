@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.component_hdd_t1_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '在配件工作台拆开：破损整盘拆出的子件按 25%、50% 或 75% 的比例判损，拆完先看主控和闪存组还剩几件完好，再决定修还是回收。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentAssembly.cs:376-378'
+  - type: 'process'
+    text: '子件里只有固态通用机体能修（打印耗材 ×1）；固态主控与闪存组都没有维修配方，只能换新件，机体加完好主控、闪存组凑齐后重新装配才回到完好盘。'
+    source: '据 PartProcessing.cs:82-101、PartProcessing.cs:138-160、zh.csv:306'
+  - type: 'sell'
+    text: '送回收：破损整盘按 28 C 乘回收比例（默认 50%）折成材料，只出整份、余值不返还。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:42-71、ComponentCatalog.cs:141-149'
+  - type: 'limit'
+    text: '不能直接装机，也不能直接修整盘：破损件在整机检测里先判内部坏件，维修入口要求先拆成子件。'
+    source: '据 MachineAssessment.cs:27-30、PartProcessing.cs:35-37'
+sources:
+  - source: '物资箱拆卸'
+    detail: '物资箱的 2 个存储槽位都可能掉出破损固态；T1 箱的存储槽 99% 只出 T1 件，破损率仍是固定的 40%，所以同一只箱子也可能同时给出两块坏盘（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-326、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '破损子件装配'
+    detail: '用破损的机体、主控或闪存组装配，整盘就判破损，价值按子件现值相加（据 ComponentAssembly.cs:376-378）。'
+related:
+  - 'pcrepair.component_hdd_t1'
+  - 'pcrepair.ssd_body_broken'
+  - 'pcrepair.ssd_controller_t1_broken'
+  - 'pcrepair.ssd_flash_256gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 28 C、占 3×1；破损价按 140 C 的 20% 取整、最低 1 C；名称仍标 T1 与 256GB，但容量只作拆解预算的基准（据 ComponentCatalog.cs:141-149、ComponentItemDefinitions.cs:285-311）。'
+---

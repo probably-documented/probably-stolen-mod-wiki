@@ -1,0 +1,30 @@
+---
+item_id: 'be_neon_dream_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'use'
+    text: '唯一来路是收藏酒盲盒: 在四十七酿酒商店买盒(基础价 1600)后激活开盒, 12 款收藏酒等概率出 1 瓶, 这一瓶是池子里唯一的 999 档'
+    source: '据 RemainingConsumables.cs:14-16,173;RemainingItems.cs:73,89'
+  - type: 'process'
+    text: '当成品酒进流年酒柜: 收藏酒只要没被打上假酒标签就有陈化资格, 每个有效夜晚按 1 加 整数部分(质量÷125) 加龄, 每加 1 天价值 +3'
+    source: '据 FormalCollectorAgeEligibility.cs:8-18;LiunianWineAge.cs:20-43;LiunianCabinet.cs:444-461'
+  - type: 'sell'
+    text: '基础价 999, 比其余 11 款收藏酒都高(9 款 666, 2 款 521); 带 ALCOHOL 类型, 卖给客人按基础价值累计酿酒证书进度, 泥泥上门收烟酒时也吃这一瓶'
+    source: '据 RemainingItems.cs:73-84,241-249;CertificateCustomerSale.cs:8-14;FormalVisitors.cs:256-264'
+  - type: 'limit'
+    text: '酿不出来: 74 款配方酒表里没有它, 空瓶发酵和酿造桶都出不了; 它也不走配方酒那套品质评分, 只有 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三个类型和酒液化学数据'
+    source: '据 BarrelWine.cs:22-98,410-419;RemainingItems.cs:241-249,304-307'
+sources:
+  - source: '收藏酒盲盒'
+    detail: '夜晚去四十七酿酒商店, 盲盒摆在货架坐标 (0,13), 每次进店补一次货; 开盒只出 1 瓶, 池子是 RemainingItems 里 Kind 为 Collector 的 12 款（据 FormalShopLayout.cs:67;RemainingConsumables.cs:14-16,173;RemainingItems.cs:89;Localization/zh.csv:350-351）'
+    probability: '约 8.3%'
+  - source: '收藏酒池的价位'
+    detail: '12 款按标价算术平均约 670, 低于盲盒的 1600; 池里 999 只有霓虹残梦, 521 只有猫又又与遗忘的小窝（据 RemainingItems.cs:73-84）'
+related:
+  - 'be_neon_illusion_wine'
+  - 'be_wine_blindbox'
+  - 'be_liunian_ager'
+  - 'be_magic_pig_wine'
+  - 'be_cat_yoyou_wine'
+notes: '价格 999, 成品占 1×4 格; 载入时按收藏酒挂上酒液化学数据, 并抹掉自定义名字。(据 RemainingItems.cs:73,241-249,304-307;BrewingWineText.cs:34-53)'
+---

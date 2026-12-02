@@ -1,0 +1,30 @@
+---
+item_id: 'ms_cabbage'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '直接当 FOOD 吃: 一份 200 热量'
+    source: '据 MsFoodNutritionRules.cs:17'
+  - type: 'drag-target'
+    text: '窝里缺专用饲料时白菜也能喂鸡: 鸡只吃窝内的食物, 鸡蛋, 臭鸡蛋与辣椒弹的热量被临时屏蔽, 白菜不在屏蔽名单里'
+    source: '据 MsChicken.cs:518-566'
+  - type: 'sell'
+    text: '30 元上柜按蔬菜卖; 小卖部货单每天补 1 件, 初始 2 件, 上限 4 件'
+    source: '据 MsItemCatalog.cs:66 与 MsSupply.cs:18-47'
+  - type: 'mod'
+    text: 'food 类挂到原版包装食品掉落表 packedFoodTable, 权重 0.8'
+    source: '据 MsSupply.cs:63-72, 208'
+sources:
+  - source: '小卖部货单'
+    detail: 'CommissaryData 每天结算时给所有 food 类补齐一格: 初始 2 件, 上限 4 件, 每天补 1 件, 单价 30 (据 MsSupply.cs:18-47; MsItemCatalog.cs:66)'
+    probability: '每天 +1'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:63-72, 165-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_chicken_feed'
+  - 'ms_chicken'
+  - 'ms_item_069'
+  - 'ms_item_072'
+notes: '2×2 格, 价格 30, 热量 200; 分类只有 FOOD 与 MS (据 MsItemCatalog.cs:66; MsFoodNutritionRules.cs:17)。'
+---

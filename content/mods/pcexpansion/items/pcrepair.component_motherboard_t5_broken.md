@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_motherboard_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '不能装机：主板本身破损会让整机检测先判机体破损，配件再全也过不了；也不能拿去交洛夕的采购单。'
+    source: '据 MachineAssessment.cs:20-26、zh.csv:514'
+  - type: 'limit'
+    text: '修不了：机体维修配方只对 T1–T3 主板开放，T4/T5 主板整件没有维修档（T4/T5 只有机箱能靠洛夕工具箱解锁）；主板也没有子件可拆，配件工作台不会给拆解选项。'
+    source: '据 MachineRepair.cs:63-79、ComponentRecipes.cs:167-202、zh.csv:1737'
+  - type: 'process'
+    text: '送回收：按 173 C 的 50% 预算折材料，只出整份、余值不返还；只要还能换出任意一种材料，报废就会被拒，所以它基本只有回收这一条路。'
+    source: '据 Recycling.cs:45-60、PartProcessing.cs:57-63、PartProcessing.cs:171-174、ItemSnapshotFacts.cs:355-372'
+  - type: 'sell'
+    text: '两家装机佬都不收破损整件；想回本只能走回收，或等生产、开箱再出一块完好的。'
+    source: '据 AssemblerCommerceRules.cs:77-89、AssemblerTrading.cs:290-315'
+sources:
+  - source: '生产失败的次品'
+    detail: '部件加工机做 T5 主板的基础良率 85%，未中的那批按破损件产出，价值取完好价五分之一与材料加工费合计 75% 中较低者（据 ProductionRuntime.cs:1323-1326、Recycling.cs:57-60、ProductionCatalog.cs:329-334）。'
+    probability: '基础良率 85%，约 15% 出破损'
+  - source: '物资箱拆卸'
+    detail: 'T5 物资箱的主板槽可能直接掉出破损 T5 主板；同槽也可能什么都不出，单靠开箱凑一件往往要拆多只箱子（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-331）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+related:
+  - 'pcrepair.component_motherboard_t5'
+  - 'pcrepair.component_motherboard_t4_broken'
+  - 'pcrepair.component_motherboard_t3_broken'
+  - 'pcrepair.parts_mill'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 173 C、占 4×4；按完好价 867 C 的 20% 四舍五入；T1–T3 坏主板还能用通用电子、线缆、金属螺丝各按档位修好，T4/T5 没有这条配方（据 ComponentCatalog.cs:141-149、MachineRepair.cs:81-105、ItemSnapshotFacts.cs:355-372）。'
+---

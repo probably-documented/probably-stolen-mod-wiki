@@ -1,0 +1,31 @@
+---
+item_id: 'agri_scent_broadleaf_essence'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'process'
+    text: '放进萃取机(agri_scent_extractor)的原料区,投入阔叶菜任意规格,按每件小／标准／大／巨大分别累计 5／10／20／30 点进度,满 100 点产出 1 份精华;即时处理、不耗电,残余进度留着。原料区只收能产出阔叶菜精华的作物。普通工艺不消耗液体'
+    source: '据 AgriPerfumeProcessor.cs:94-137,192,260,294-342、AgriPerfumeRules.cs:102-105、AgriPerfumeMachines.cs:224-228'
+  - type: 'refine'
+    text: '打开「工艺:精加工」后会扣溶剂:每份精华消耗 10 mL 酸液,并指定一种香气把它整条去掉(去完不能一条不剩),用来削掉不需要的味道。溶剂不足 10 mL 时处理暂停,作物和进度原地保留'
+    source: '据 AgriPerfumeProcessor.cs:66-76,242-265,304-316,260、AgriPerfumeRules.cs:242-265'
+  - type: 'blend'
+    text: '拿到香水制作机(agri_scent_blender)混香:一排三个槽各一份原料,启动后出一瓶,每轮耗电 16。精华是形态 2,与另一份精华同排会「冲突」,整瓶腐烂、价值减半;与粉末多为「衬托」,与油膏则会「融合」'
+    source: '据 AgriPerfumeMachines.cs:104-117,125-219、AgriPerfumeRules.cs:107-127,195-197,267-288'
+  - type: 'stack'
+    text: '属于 MATERIAL,占 2×2 格,基准价 30;同名、香气配比相同、精加工状态一致的才能叠放,改过配比的精华会单独占一格'
+    source: '据 AgriPerfumeItems.cs:72-79,93-101,110-118'
+sources:
+  - source: '萃取机加工'
+    detail: '由阔叶菜在萃取机里处理而成,每 100 点进度产 1 份;精加工模式每份另耗 10 mL 酸液(据 AgriPerfumeCatalog.cs:10、AgriPerfumeRules.cs:102-105,242-265、AgriPerfumeProcessor.cs:294-316)'
+  - source: '售价'
+    detail: '所有香水原料统一 30,精加工不改变基准价(据 AgriPerfumeItems.cs:77)'
+related:
+  - 'broadleaf'
+  - 'broadleaf_s'
+  - 'broadleaf_l'
+  - 'agri_scent_broadleaf_powder'
+  - 'agri_scent_extractor'
+  - 'agri_scent_blender'
+notes: '香气是花朵 1、青草 3;游戏内说明写「香水工艺原料。精华C」。阔叶菜没有油膏形态,所以想让它的配比变干净只能走萃取机的精加工(据 AgriPerfumeCatalog.cs:9-10、AgriPerfumeItems.cs:107)。'
+---

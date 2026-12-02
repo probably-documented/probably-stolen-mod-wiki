@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_gpu_t1_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '拆成显卡机体、T1 核心与 2 条 4 GB 显存，拆件预算按完好价 220 C 分摊；核心与显存的判损权重都是 3、机体只有 1，所以拆出来的坏件更可能是核心或显存。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentRecipe.cs:60-73、ComponentItemDefinitions.cs:20-25'
+  - type: 'process'
+    text: '机体坏了能用废金属 ×1 + 3D打印耗材 ×1 修回；核心与显存没有维修配方，拆出来只能报废换材料，默认回收比例 50%，只出整份。'
+    source: '据 PartProcessing.cs:83-89、PartProcessing.cs:162-174、Recycling.cs:42-55'
+  - type: 'limit'
+    text: '不能装机也不能上矿机：整机检测先判内部坏件，矿机遇到坏卡直接不计算力，也不计该卡电费。'
+    source: '据 MachineAssessment.cs:27-34、ServerRoomMiningModel.cs:195-201、zh.csv:361'
+  - type: 'sell'
+    text: '下层装机佬与手机装机佬都不收破损散件；旧件回收也不收显卡整件，只能拆件、修好可修的子件后再按完好件卖。'
+    source: '据 AssemblerCommerceRules.cs:77-88、ItemSnapshotFacts.cs:355-372'
+sources:
+  - source: '拾荒（垃圾场）'
+    detail: 'mod 往垃圾场的 junkTable 组里插入了一张破损电脑件表，新表权重是原垃圾表权重的 10%，原表相应降到 90%；表内只收 T1/T2 的非机箱破损件与 T1 破损机箱，T1 权重 1、T2 权重 0.5，显卡整件也在表里（据 ScavengingIntegration.cs:219-244）。'
+  - source: '下层装机佬货单'
+    detail: '来访时除 1 只破损机箱和 1 只完好机箱外，还会带 3–4 件破损散件，档位限 T1–T3、种类互不相同，CPU 与机箱除外，显卡可以出现在其中（据 AssemblerCommerceRules.cs:90-119）。'
+    probability: '每次 3–4 件破损散件'
+  - source: '破损机箱（盲盒）'
+    detail: '显卡槽按 40% 权重出破损整件，T1 箱子也可能直接掉出这件；同格也可能空手（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-316）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+related:
+  - 'pcrepair.component_gpu_t1'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.gpu_core_t1_broken'
+  - 'pcrepair.gpu_memory_4gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 44 C（完好 220 C 的 20%）、占 2×4；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，挂 PCREPAIR_GPU、PCREPAIR_T1 与 PCREPAIR_BROKEN。拆件预算按完好价 220 C 而不是 44 C，所以子件完好值合计仍是 220 C，被判损的子件再按各自 20% 计价（据 ComponentCatalog.cs:94、ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_26'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 0, 无酒精, 按普通食品初始化; 描述强调「不含咖啡因」, 但物品定义里没有咖啡因字段, 喝了不会改变任何状态'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:544-548 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true 由冰箱补丁按定义放行, AudioKind=1 玻璃瓶音; 「轨道」与「南非博士茶」都只是文案, 没有产地系统'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:546-552 + ProbableFoodPack/ItemCatalog.cs:2083-2086 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 无酒精软饮单趟最多 4 件; 它是 68 元三兄弟之一, 与午夜浆果冷萃茶、白色星期天香草奶昔共享同一价位却没有独占名额'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 46-59'
+  - type: 'sell'
+    text: '商贩替换: 只在扩展饮 1% 分支里出现, 与 27 款扩展饮权重全为 1; 想稳定拿到只能等顾玉京上门'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮池成员, 单趟无酒精上限 4 件, 总件数按档位 2-4 或 5-7; 买入修正 -9, 送过桂花糕后 -18, 整摊再走 8% 批发(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78 + ProbableFoodPack/NpcWholesale.cs:165-172)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '顾客带来的必须是单件、未装袋的原版 FOOD/BREVAGE, 件数配平通过后还有 1% 判定, 落到扩展饮池后 27 款等权(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / Orbital Caramel Rooibos」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_21'
+  - 'visual_probe_20261031_three.drink_ext_20'
+  - 'visual_probe_20261031_three.drink_ext_18'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 68, 占 1x2 格, 热量 0, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=1(玻璃); 定义 Retired=false. 名称与描述来自 zh.csv:239-240. 零热量软饮里它和午夜浆果冷萃茶同价 68, 上面是 78 元的天穹洋甘菊舒缓茶, 下面是 58 元的轨道伯爵红茶与白昼薄荷花草茶; 最贵的零热量软饮仍是 128 元的茉莉银针(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:535-556).'
+---

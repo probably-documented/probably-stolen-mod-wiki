@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_steam_fallen_red'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅中火清蒸整条落芙鳞，荧光莓、白醋、糖三样调料都要；要通电，电池槽至少 5 点；手册的做法是把荧光莓打成果泥，混白醋和糖后和鱼一起蒸'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:226；CookingService.cs:60-67；ManualSession.cs:307'
+  - type: 'craft'
+    text: '目标分 95，落芙鳞清蒸适性 +20，合计 115 压到 100；轻食也还有 113，评分恒满，份量只改售价和食材价值'
+    source: '据 CookingScoringRules.cs:376-386；CookingOutcomeCore.cs:10-22'
+  - type: 'limit'
+    text: '荧光莓、白醋、糖正好占满三个调料位，再补盐、辣椒或任何第四种调料都会超过上限，被料理台拒绝、食材不消耗'
+    source: '据 CookingSelectionRules.cs:17-22；CookingIngredientRules.cs:29-40；CookingService.cs:44-49'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁；满分对最低评分最稳，但菜名或做法错了照扣两星，评分补不回来'
+    source: '据 OrderService.cs:64-72；OrderRules.cs:89-128'
+  - type: 'eat'
+    text: '详情开头写莓汁顺鳞片淌下、尾部摆成花，主材落芙鳞，特性鳞纱珍贵、肉质细嫩、料理宜清蒸；它油炸 -14、碳烤 -12'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:675-678,383-384'
+sources:
+  - source: '料理台'
+    detail: '煮锅中火清蒸整条落芙鳞，配荧光莓、白醋、糖；三瓶调料各扣 1 次使用次数，通电制作.(据 Runtime.cs:226；CookingService.cs:60-67,147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 22 行：清蒸落红、主材落芙鳞、辅料荧光莓白醋糖.(据 厨师菜谱.txt:22)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_dish_recipe_steam_berry'
+  - 'fce_dish_recipe_steam_plain'
+  - 'fce_vinegar'
+  - 'fce_sugar'
+notes: '价格 1（模板价）；无品类；占 2×2 格；带 dish 附件；清蒸 +20 是落芙鳞最高的一档，白灼只有 +5.(据 FishingCuisineExpansion.content.items.json:162-177；CookingScoringRules.cs:376-386)'
+---

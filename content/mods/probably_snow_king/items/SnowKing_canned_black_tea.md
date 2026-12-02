@@ -1,0 +1,32 @@
+---
+item_id: 'SnowKing_canned_black_tea'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'process'
+    text: '拖到装有水的水罐上，再用柠檬锤萃取一次：红茶算一份萃取物、按 60¢ 计入原料价值，并扣掉这罐 1 次使用次数；同一个水罐只能放一罐红茶，重复投放会被拒绝'
+    source: '据 CannedBlackTea.cs:17-19、261；据 FruitIntoWater.cs:576、2357-2362、2596-2612；据 README:217-218'
+  - type: 'process'
+    text: '是红茶基底奶茶的茶底：绵绵轻乳、摇摇蜜甜、鲜搅莓香、糯糯果糊、撞撞浓醇、拌拌莓乳六款都要它；另外甘蔗柠檬茶、青瓜葡萄茶、茉香轻乳奶茶三款联动饮品也用它'
+    source: '据 FruitIntoWaterDrink.cs:839-844、870-872；据 README:101-106、124-129'
+  - type: 'process'
+    text: '也能直接放进饮品机的输入区，一份罐装红茶当一份茶底，启动时扣 1 次使用次数；次数归零后这罐用完就没了'
+    source: '据 DrinkMachine.cs:1084-1147；据 CannedBlackTea.cs:13、67-90'
+  - type: 'sell'
+    text: '满罐 10 次、价值 400¢，每用一次减 40¢；剩余次数越少越不值钱'
+    source: '据 CannedBlackTea.cs:13、17、231-246、261；据数据'
+sources:
+  - source: '冰城分仓库'
+    detail: '深空冰城专线的冰城分仓库每次到店固定带一罐罐装红茶，与罐装糖、柠檬片、水罐一起上架（据 WholesaleStock.cs:35-54；据 README:129、152-153）'
+  - source: '萃取消耗'
+    detail: '每萃取一次只扣 1 次使用次数，不计整罐价值；水罐里已有一罐红茶或已萃取过红茶时不能再加（据 FruitIntoWater.cs:2357-2362、2596-2612；据 CannedBlackTea.cs:67-90）'
+  - source: '使用拦截'
+    detail: '反编译里双击 / 右键使用罐装红茶会被拦下并提示「罐装红茶是萃取原料」，只能投水罐，不能像盒装奶那样拆出一份原版原料（据 CannedBlackTeaUsePatch.cs:20-24）'
+related:
+  - 'SnowKing_readtea_drink_blacktea_milk'
+  - 'SnowKing_readtea_drink_blacktea_milk_sugar'
+  - 'SnowKing_brewlink_drink_jasmine_milk'
+  - 'SnowKing_boxed_milk'
+  - 'SnowKing_canned_sugar'
+notes: '据数据分类为奢侈品 / 日用品 / 食物。README 的「操作速查」写罐装红茶双击可拆出一份原版红茶（据 README:55-57），但反编译的 CannedBlackTeaUsePatch 明确拦下了直接使用、只提示投水罐萃取，两处不一致，以源码为准。满次价值 400¢ 是 10 次 × 40¢（据 CannedBlackTea.cs:13、17）。'
+---

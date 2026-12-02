@@ -1,0 +1,3069 @@
+{
+  "id": "probably_snow_king",
+  "name": "奶茶拓展：深空冰城",
+  "version": "3.0.53",
+  "author": "xxy",
+  "prerequisites": [],
+  "description": "深空冰城奶茶拓展：果实萃取、饮品调配、配方手册、两家批发商、爱好者顾客、饮品订单与上层区剧情。",
+  "itemCount": 95,
+  "items": [
+    {
+      "id": "SnowKing_drink_cheese",
+      "aliases": [],
+      "name": "大桶芝士乳香奶盖",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_cheese.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "绵密芝士奶盖，醇厚代乳基底，奶香悠长",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:825,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:40",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:825",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:40"
+      }
+    },
+    {
+      "id": "SnowKing_drink_cheese_small",
+      "aliases": [],
+      "name": "芝士乳香奶盖",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_cheese_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "绵密芝士奶盖，醇厚代乳基底，奶香悠长",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:825,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:50",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:825",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:50"
+      }
+    },
+    {
+      "id": "SnowKing_drink_cheese_milk",
+      "aliases": [],
+      "name": "大桶芝士摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_cheese_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "摇匀再品，芝士与代乳碰撞，丝滑浓郁",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:826,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:41",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:826",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:41"
+      }
+    },
+    {
+      "id": "SnowKing_drink_cheese_milk_small",
+      "aliases": [],
+      "name": "芝士摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_cheese_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "摇匀再品，芝士与代乳碰撞，丝滑浓郁",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:826,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:51",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:826",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:51"
+      }
+    },
+    {
+      "id": "SnowKing_drink_juice_milk",
+      "aliases": [],
+      "name": "大桶鲜橙摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_juice_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "鲜橙果香融入乳昔，清爽酸甜一口迸发",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:827,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:42",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:827",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:42"
+      }
+    },
+    {
+      "id": "SnowKing_drink_juice_milk_small",
+      "aliases": [],
+      "name": "鲜橙摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_juice_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "鲜橙果香融入乳昔，清爽酸甜一口迸发",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:827,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:52",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:827",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:52"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_juice",
+      "aliases": [],
+      "name": "大桶紫莓鲜果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_berry_juice.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "荧光莓鲜果现萃，紫色果香清新透亮",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:828,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:43",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:828",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:43"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_juice_small",
+      "aliases": [],
+      "name": "紫莓鲜果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_berry_juice_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "荧光莓鲜果现萃，紫色果香清新透亮",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:828,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:53",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:828",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:53"
+      }
+    },
+    {
+      "id": "SnowKing_drink_juice_soda",
+      "aliases": [],
+      "name": "大桶鲜橙气泡果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_juice_soda.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "橙香裹挟气泡，爽口解腻活力满杯",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:829,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:45",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:829",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:45"
+      }
+    },
+    {
+      "id": "SnowKing_drink_juice_soda_small",
+      "aliases": [],
+      "name": "鲜橙气泡果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_juice_soda_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "橙香裹挟气泡，爽口解腻活力满杯",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:829,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:55",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:829",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:55"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_berry",
+      "aliases": [],
+      "name": "大桶紫莓星果糊",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_paste_berry.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "繁星果糊搭配紫莓，绵稠果香醇厚软糯",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:830,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:46",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:830",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:46"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_berry_small",
+      "aliases": [],
+      "name": "紫莓星果糊",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_paste_berry_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "繁星果糊搭配紫莓，绵稠果香醇厚软糯",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:830,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:56",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:830",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:56"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_cheese",
+      "aliases": [],
+      "name": "大桶芝士星果糊",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_paste_cheese.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "星糊混着芝士碎，绵密质地奶香十足",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:831,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:47",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:831",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:47"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_cheese_small",
+      "aliases": [],
+      "name": "芝士星果糊",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_paste_cheese_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "星糊混着芝士碎，绵密质地奶香十足",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:831,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:57",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:831",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:57"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_milk",
+      "aliases": [],
+      "name": "大桶星糊撞乳",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_paste_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "果糊撞入代乳，层次丰富，果香乳香交融",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:832,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:48",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:832",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:48"
+      }
+    },
+    {
+      "id": "SnowKing_drink_paste_milk_small",
+      "aliases": [],
+      "name": "星糊撞乳",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_paste_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "果糊撞入代乳，层次丰富，果香乳香交融",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:832,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:58",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:832",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:58"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_cheese",
+      "aliases": [],
+      "name": "大桶芝士紫莓果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_berry_cheese.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "紫莓鲜果茶底，搭配芝士碎，酸甜带咸香",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:833,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:44",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:833",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:44"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_cheese_small",
+      "aliases": [],
+      "name": "芝士紫莓果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_berry_cheese_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "紫莓鲜果茶底，搭配芝士碎，酸甜带咸香",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:833,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:54",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:833",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:54"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_milk",
+      "aliases": [],
+      "name": "大桶紫莓摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_berry_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "大块紫莓果肉，摇匀享用，果香奶感饱满",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:834,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:49",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:834",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:49"
+      }
+    },
+    {
+      "id": "SnowKing_drink_berry_milk_small",
+      "aliases": [],
+      "name": "紫莓摇摇乳昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_berry_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "大块紫莓果肉，摇匀享用，果香奶感饱满",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:834,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:59",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:834",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:59"
+      }
+    },
+    {
+      "id": "SnowKing_drink_ice_lemon",
+      "aliases": [],
+      "name": "大桶冰鲜柠檬水",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_ice_lemon.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "一片柠檬压出整杯的酸，冰水把香气锁住，下层区最便宜的清醒",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:835,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:111",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:835",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:111"
+      }
+    },
+    {
+      "id": "SnowKing_drink_ice_lemon_small",
+      "aliases": [],
+      "name": "冰鲜柠檬水",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_ice_lemon_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "一片柠檬压出整杯的酸，冰水把香气锁住，下层区最便宜的清醒",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:835,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:118",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:835",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:118"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk",
+      "aliases": [],
+      "name": "大桶绵绵轻乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。红茶底遇上轻乳，绵柔顺滑，奶香不抢茶韵",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:839,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:60",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:839",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:60"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk_small",
+      "aliases": [],
+      "name": "绵绵轻乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。红茶底遇上轻乳，绵柔顺滑，奶香不抢茶韵",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:839,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:66",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:839",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:66"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_sugar",
+      "aliases": [],
+      "name": "大桶摇摇蜜甜奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_sugar.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。纯红茶调入代糖果汁，清甜不腻，回甘爽利",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:840,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:61",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:840",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:61"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_sugar_small",
+      "aliases": [],
+      "name": "摇摇蜜甜奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_sugar_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。纯红茶调入代糖果汁，清甜不腻，回甘爽利",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:840,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:67",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:840",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:67"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_berry",
+      "aliases": [],
+      "name": "大桶鲜搅莓香奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_berry.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。红茶裹挟荧光莓果香，鲜亮酸甜",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:841,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:62",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:841",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:62"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_berry_small",
+      "aliases": [],
+      "name": "鲜搅莓香奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_berry_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。红茶裹挟荧光莓果香，鲜亮酸甜",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:841,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:68",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:841",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:68"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_paste",
+      "aliases": [],
+      "name": "大桶糯糯果糊奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_paste.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。果糊融入红茶，软糯稠滑，口感饱满",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:842,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:63",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:842",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:63"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_paste_small",
+      "aliases": [],
+      "name": "糯糯果糊奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_paste_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。果糊融入红茶，软糯稠滑，口感饱满",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:842,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:69",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:842",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:69"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk_sugar",
+      "aliases": [],
+      "name": "大桶撞撞浓醇奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk_sugar.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。代乳与代糖果汁在红茶里撞出浓醇，层次丰富",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:843,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:64",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:843",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:64"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk_sugar_small",
+      "aliases": [],
+      "name": "撞撞浓醇奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk_sugar_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。代乳与代糖果汁在红茶里撞出浓醇，层次丰富",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:843,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:70",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:843",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:70"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk_berry",
+      "aliases": [],
+      "name": "大桶拌拌莓乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk_berry.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。莓果、乳香与红茶拌匀，果味奶味交织",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:844,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:65",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:844",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:65"
+      }
+    },
+    {
+      "id": "SnowKing_readtea_drink_blacktea_milk_berry_small",
+      "aliases": [],
+      "name": "拌拌莓乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_readtea_blacktea_milk_berry_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰城第二代红茶基底奶茶，使用全新包装和原料。莓果、乳香与红茶拌匀，果味奶味交织",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:844,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:71",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:844",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993,2003",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:71"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_berry_americano_cold",
+      "aliases": [],
+      "name": "大桶荧光莓C美式",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_berry_americano.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区唯一能吃到的水果压汁兑进冰美式，酸甜果香压住焦苦，杯壁在暗处还会泛一层淡荧光",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:848,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:72",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:848",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:72"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_berry_americano_cold_small",
+      "aliases": [],
+      "name": "荧光莓C美式",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_berry_americano_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区唯一能吃到的水果压汁兑进冰美式，酸甜果香压住焦苦，杯壁在暗处还会泛一层淡荧光",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:848,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:80",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:848",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:80"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nudka_latte_cold",
+      "aliases": [],
+      "name": "大桶努特酱香拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_nudka_latte.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用空间站自产的烈酒替掉茅台，浓烈酒香压着咖啡焦苦，尾韵留一丝挥之不去的溶剂味",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:849,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:73",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:849",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:73"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nudka_latte_cold_small",
+      "aliases": [],
+      "name": "努特酱香拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_nudka_latte_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用空间站自产的烈酒替掉茅台，浓烈酒香压着咖啡焦苦，尾韵留一丝挥之不去的溶剂味",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:849,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:81",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:849",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:81"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nutrifruit_latte_cold",
+      "aliases": [],
+      "name": "大桶营养果厚乳拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_nutrifruit_latte.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "空间站没有椰浆，就把高产块茎营养果打成果泥调进代乳，浓稠度堪比厚乳，一杯顶一顿",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:850,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:74",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:850",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:74"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nutrifruit_latte_cold_small",
+      "aliases": [],
+      "name": "营养果厚乳拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_nutrifruit_latte_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "空间站没有椰浆，就把高产块茎营养果打成果泥调进代乳，浓稠度堪比厚乳，一杯顶一顿",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:850,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:82",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:850",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:82"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_catchoc_mocha_cold",
+      "aliases": [],
+      "name": "大桶猫巧威化摩卡",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_catchoc_mocha.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "整根巧克力威化棒打碎融进代乳咖啡，巧克力出甜，威化碎沉底出脆",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:851,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:75",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:851",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:75"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_catchoc_mocha_cold_small",
+      "aliases": [],
+      "name": "猫巧威化摩卡",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_catchoc_mocha_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "整根巧克力威化棒打碎融进代乳咖啡，巧克力出甜，威化碎沉底出脆",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:851,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:83",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:851",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:83"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_snowtop_latte_cold",
+      "aliases": [],
+      "name": "大桶不融雪顶生椰拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_snowtop_latte.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "代乳兑果泥调出浓稠的椰香底，整球永不融化的香草冰淇淋浮在顶上，撑到你喝完最后一口都不塌",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:852,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:76",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:852",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:76"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_snowtop_latte_cold_small",
+      "aliases": [],
+      "name": "不融雪顶生椰拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_snowtop_latte_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "代乳兑果泥调出浓稠的椰香底，整球永不融化的香草冰淇淋浮在顶上，撑到你喝完最后一口都不塌",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:852,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:84",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:852",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:84"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_tiramisu_latte_cold",
+      "aliases": [],
+      "name": "大桶提拉米苏脆脆拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_tiramisu_latte.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰淇淋打发铺底当奶酪层，威化棒碾碎撒面当可可粉，甜苦脆三层叠在一起",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:853,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:77",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:853",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:77"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_tiramisu_latte_cold_small",
+      "aliases": [],
+      "name": "提拉米苏脆脆拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_tiramisu_latte_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰淇淋打发铺底当奶酪层，威化棒碾碎撒面当可可粉，甜苦脆三层叠在一起",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:853,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:85",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:853",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:85"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_meteor_latte_cold",
+      "aliases": [],
+      "name": "大桶椒麻陨石拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_meteor_latte.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用捏碎的红烧牛肉面和碾成砾石的能量棒替掉黑糖脆脆，咸麻辣甜在嘴里一起炸开，越嚼越上头",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:854,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:78",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:854",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:78"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_meteor_latte_cold_small",
+      "aliases": [],
+      "name": "椒麻陨石拿铁",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_meteor_latte_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用捏碎的红烧牛肉面和碾成砾石的能量棒替掉黑糖脆脆，咸麻辣甜在嘴里一起炸开，越嚼越上头",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:854,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:86",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:854",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:86"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_redimp_sparkling_cold",
+      "aliases": [],
+      "name": "大桶红魔鬼气泡冰美式",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_redimp_sparkling.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区最畅销的廉价啤酒兑进冰美式，再拿汽水把气泡顶满，酒气先冲上来，咽下去才是咖啡",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:855,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:79",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:855",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:79"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_redimp_sparkling_cold_small",
+      "aliases": [],
+      "name": "红魔鬼气泡冰美式",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_redimp_sparkling_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区最畅销的廉价啤酒兑进冰美式，再拿汽水把气泡顶满，酒气先冲上来，咽下去才是咖啡",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:855,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:87",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:855",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:87"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_berry_americano_hot",
+      "aliases": [],
+      "name": "大桶荧光莓C美式（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区唯一能吃到的水果压汁兑进热美式，酸甜果香压住焦苦，杯口的热气在暗处泛一层淡荧光",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:859,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:859",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_berry_americano_hot_small",
+      "aliases": [],
+      "name": "荧光莓C美式（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区唯一能吃到的水果压汁兑进热美式，酸甜果香压住焦苦，杯口的热气在暗处泛一层淡荧光",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:859,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:859",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nudka_latte_hot",
+      "aliases": [],
+      "name": "大桶努特酱香拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用空间站自产的烈酒替掉茅台，浓烈酒香压着咖啡焦苦，热气把尾韵里那丝溶剂味烘得更久",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:860,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:860",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nudka_latte_hot_small",
+      "aliases": [],
+      "name": "努特酱香拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用空间站自产的烈酒替掉茅台，浓烈酒香压着咖啡焦苦，热气把尾韵里那丝溶剂味烘得更久",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:860,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:860",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nutrifruit_latte_hot",
+      "aliases": [],
+      "name": "大桶营养果厚乳拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "空间站没有椰浆，就把高产块茎营养果打成果泥调进温热的代乳，浓稠度堪比厚乳，一杯顶一顿",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:861,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:861",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_nutrifruit_latte_hot_small",
+      "aliases": [],
+      "name": "营养果厚乳拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "空间站没有椰浆，就把高产块茎营养果打成果泥调进温热的代乳，浓稠度堪比厚乳，一杯顶一顿",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:861,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:861",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_catchoc_mocha_hot",
+      "aliases": [],
+      "name": "大桶猫巧威化摩卡（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "整根巧克力威化棒打碎融进热代乳咖啡，巧克力化得更快，威化碎泡软了也照样沉底出甜",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:862,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:862",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_catchoc_mocha_hot_small",
+      "aliases": [],
+      "name": "猫巧威化摩卡（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "整根巧克力威化棒打碎融进热代乳咖啡，巧克力化得更快，威化碎泡软了也照样沉底出甜",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:862,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:862",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_snowtop_latte_hot",
+      "aliases": [],
+      "name": "大桶不融雪顶生椰拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "代乳兑果泥调出浓稠的椰香底，整球永不融化的香草冰淇淋浮在热气上，撑到你喝完最后一口都不塌",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:863,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:863",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_snowtop_latte_hot_small",
+      "aliases": [],
+      "name": "不融雪顶生椰拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "代乳兑果泥调出浓稠的椰香底，整球永不融化的香草冰淇淋浮在热气上，撑到你喝完最后一口都不塌",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:863,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:863",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_tiramisu_latte_hot",
+      "aliases": [],
+      "name": "大桶提拉米苏脆脆拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰淇淋在热咖啡里化成奶盖铺底，威化棒碾碎撒面当可可粉，甜苦脆三层叠在一起",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:864,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:864",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_tiramisu_latte_hot_small",
+      "aliases": [],
+      "name": "提拉米苏脆脆拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "冰淇淋在热咖啡里化成奶盖铺底，威化棒碾碎撒面当可可粉，甜苦脆三层叠在一起",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:864,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:864",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_meteor_latte_hot",
+      "aliases": [],
+      "name": "大桶椒麻陨石拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用捏碎的红烧牛肉面和碾成砾石的能量棒替掉黑糖脆脆，热汤气把咸麻辣顶上来，越嚼越上头",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:865,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:865",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_meteor_latte_hot_small",
+      "aliases": [],
+      "name": "椒麻陨石拿铁（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "用捏碎的红烧牛肉面和碾成砾石的能量棒替掉黑糖脆脆，热汤气把咸麻辣顶上来，越嚼越上头",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:865,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:865",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_redimp_sparkling_hot",
+      "aliases": [],
+      "name": "大桶红魔鬼气泡美式（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区最畅销的廉价啤酒兑进热美式，再拿汽水把气泡顶满，酒气先冲上来，咽下去才是咖啡",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:866,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:88",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:866",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:88"
+      }
+    },
+    {
+      "id": "SnowKing_coffee_drink_redimp_sparkling_hot_small",
+      "aliases": [],
+      "name": "红魔鬼气泡美式（热）",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_coffee_hot_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "下层区最畅销的廉价啤酒兑进热美式，再拿汽水把气泡顶满，酒气先冲上来，咽下去才是咖啡",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:866,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:89",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:866",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:89"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_sugarcane_lemon",
+      "aliases": [],
+      "name": "大桶甘蔗柠檬茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_sugarcane_lemon.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "柠檬压出酸、甘蔗在底下垫一层甜，红茶把两头收住。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:870,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:112",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:870",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:112"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_sugarcane_lemon_small",
+      "aliases": [],
+      "name": "甘蔗柠檬茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_sugarcane_lemon_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "柠檬压出酸、甘蔗在底下垫一层甜，红茶把两头收住。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:870,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:119",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:870",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:119"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_grape_cucumber",
+      "aliases": [],
+      "name": "大桶青瓜葡萄茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_grape_cucumber.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "黄葡萄出甜、黄瓜出一股青气，凉得像通风管壁上的水珠。下层区没有空调，午后全靠这一杯撑过去。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:871,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:113",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:871",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:113"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_grape_cucumber_small",
+      "aliases": [],
+      "name": "青瓜葡萄茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_grape_cucumber_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "黄葡萄出甜、黄瓜出一股青气，凉得像通风管壁上的水珠。下层区没有空调，午后全靠这一杯撑过去。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:871,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:120",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:871",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:120"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_jasmine_milk",
+      "aliases": [],
+      "name": "大桶茉香轻乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_jasmine_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "茉莉花瓣直接萃进代乳，香得像有人在货舱角落开了间花房。冰城从不用鲜奶——也没人喝得出来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:872,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:114",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:872",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:114"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_jasmine_milk_small",
+      "aliases": [],
+      "name": "茉香轻乳奶茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_jasmine_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "茉莉花瓣直接萃进代乳，香得像有人在货舱角落开了间花房。冰城从不用鲜奶——也没人喝得出来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:872,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:121",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:872",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:121"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_bayberry_milk",
+      "aliases": [],
+      "name": "大桶杨梅摇摇奶昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_bayberry_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "杨梅压碎了和代乳摇匀，果肉沉底、颜色暗红。摇够三十下才算数，摇少了它赖在杯底不肯上来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:873,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:115",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:873",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:115"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_bayberry_milk_small",
+      "aliases": [],
+      "name": "杨梅摇摇奶昔",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_bayberry_milk_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "杨梅压碎了和代乳摇匀，果肉沉底、颜色暗红。摇够三十下才算数，摇少了它赖在杯底不肯上来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:873,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:122",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:873",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:122"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_stardust_paste",
+      "aliases": [],
+      "name": "大桶星尘莓厚乳",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_stardust_paste.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "星尘莓压进果糊里，稠得挂得住勺子。喝到见底，杯壁上还剩一层没熄尽的余光。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:874,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:116",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:874",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:116"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_stardust_paste_small",
+      "aliases": [],
+      "name": "星尘莓厚乳",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_stardust_paste_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "星尘莓压进果糊里，稠得挂得住勺子。喝到见底，杯壁上还剩一层没熄尽的余光。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:874,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:123",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:874",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:123"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_void_plum_soda",
+      "aliases": [],
+      "name": "大桶坠羽气泡果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_void_plum_soda.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "虚空李的冷香被汽水顶上来，气泡一路炸到喉咙。这杯只做冰的——热了，那点香就散了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:875,47 (BigName = \"大桶\" + name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:117",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:875",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:117"
+      }
+    },
+    {
+      "id": "SnowKing_brewlink_drink_void_plum_soda_small",
+      "aliases": [],
+      "name": "坠羽气泡果茶",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/drink_brewlink_void_plum_soda_small.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "虚空李的冷香被汽水顶上来，气泡一路炸到喉咙。这杯只做冰的——热了，那点香就散了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:875,48 (SmallName = name)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:124",
+        "flavor": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:875",
+        "categories": "declared:ProbablySnowKing/FruitIntoWaterDrink.cs:1985,1993",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:124"
+      }
+    },
+    {
+      "id": "SnowKing_canned_black_tea",
+      "aliases": [],
+      "name": "罐装红茶",
+      "mod": "probably_snow_king",
+      "price": 400,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/canned_black_tea.png",
+      "categories": [
+        "LUXURY_ITEM",
+        "HOUSEHOLD_GOOD",
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "来自遥远神秘蓝星东方国度的奢侈品，流转多方来到空间站，在上层区也是不可多得的宝物。这罐红茶外壳破旧，好在貌似没开封过，要省着使用哦。",
+      "flavor": "深空冰城的航线特产，下层区见不到的罐装货。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/CannedBlackTea.cs:9",
+        "price": "declared:ProbablySnowKing/CannedBlackTea.cs:13,17 (新物品是满次数, 满罐价 = TeaMaxUses × TeaValuePerUse)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:98 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/CannedBlackTea.cs:253",
+        "flavor": "declared:ProbablySnowKing/CannedBlackTea.cs:128",
+        "categories": "declared:ProbablySnowKing/CannedBlackTea.cs:164,172,180",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:98"
+      }
+    },
+    {
+      "id": "SnowKing_boxed_milk",
+      "aliases": [],
+      "name": "盒装奶",
+      "mod": "probably_snow_king",
+      "price": 140,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/boxed_milk.png",
+      "categories": [
+        "FOOD",
+        "BREVAGE"
+      ],
+      "tags": [],
+      "description": "一盒顶十份【碳酸代乳】的浓缩奶：双击就拆出一份碳酸代乳，也能直接投进水罐或饮品机当一份代乳用。",
+      "flavor": "纸盒上印着一头从未在空间站出现过的动物。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/BoxedMilk.cs:9",
+        "price": "declared:ProbablySnowKing/BoxedMilk.cs:13,15 (新物品是满次数, 满罐价 = MaxUses × ValuePerUse)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:100 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/BoxedMilk.cs:289",
+        "flavor": "declared:ProbablySnowKing/BoxedMilk.cs:169",
+        "categories": "declared:ProbablySnowKing/BoxedMilk.cs:207,215",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:100"
+      }
+    },
+    {
+      "id": "SnowKing_canned_coffee_bean",
+      "aliases": [],
+      "name": "罐装咖啡豆",
+      "mod": "probably_snow_king",
+      "price": 260,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/canned_coffee_bean.png",
+      "categories": [
+        "SEED",
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一罐顶十份【咖啡豆】的浓缩烘焙豆：双击就拆出一份咖啡豆，也能直接投进水罐或饮品机当一份咖啡豆用。",
+      "flavor": "铁罐密封的深空烘焙豆，开罐那股焦香能飘半个空间站。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/CannedCoffeeBean.cs:9",
+        "price": "declared:ProbablySnowKing/CannedCoffeeBean.cs:13,15 (新物品是满次数, 满罐价 = MaxUses × ValuePerUse)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:102 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/CannedCoffeeBean.cs:285",
+        "flavor": "declared:ProbablySnowKing/CannedCoffeeBean.cs:157",
+        "categories": "declared:ProbablySnowKing/CannedCoffeeBean.cs:195,211",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:102"
+      }
+    },
+    {
+      "id": "SnowKing_canned_sugar",
+      "aliases": [],
+      "name": "罐装糖",
+      "mod": "probably_snow_king",
+      "price": 200,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/probably_snow_king/canned_sugar.png",
+      "categories": [
+        "HOUSEHOLD_GOOD",
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "深空冰城从未知生产地运来的一大罐糖，虽然算不上上乘但起码不是空间站随处可见的劣质代糖",
+      "flavor": "甜得老实，苦得不含糊。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/CannedSugar.cs:9",
+        "price": "declared:ProbablySnowKing/CannedSugar.cs:13,15 (新物品是满次数, 满罐价 = MaxUses × MoneyPerUse)",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:101 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/CannedSugar.cs:293",
+        "flavor": "declared:ProbablySnowKing/CannedSugar.cs:173",
+        "categories": "declared:ProbablySnowKing/CannedSugar.cs:211,219",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:101"
+      }
+    },
+    {
+      "id": "SnowKing_lemon",
+      "aliases": [],
+      "name": "柠檬片",
+      "mod": "probably_snow_king",
+      "price": 15,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/lemon_slice.png",
+      "categories": [
+        "FOOD"
+      ],
+      "tags": [],
+      "description": "几片切好的柠檬片叠在一起。投进水罐萃取，或直接调一杯冰鲜柠檬水。",
+      "flavor": "切好了，叠着放。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/BrewLinkFruit.cs:10",
+        "price": "declared:ProbablySnowKing/BrewLinkFruit.cs:16",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:103 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/BrewLinkFruit.cs:162",
+        "flavor": "declared:ProbablySnowKing/BrewLinkFruit.cs:164",
+        "categories": "declared:ProbablySnowKing/BrewLinkFruit.cs:203",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:103"
+      }
+    },
+    {
+      "id": "SnowKing_drink_machine",
+      "aliases": [],
+      "name": "饮品机",
+      "mod": "probably_snow_king",
+      "price": 200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/probably_snow_king/drink_machine.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "深空冰城的自动饮品机。",
+      "flavor": "按下按钮就在杯子里变出饮料，原理写在说明书背面，而说明书丢了。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/DrinkMachine.cs:35",
+        "price": "declared:ProbablySnowKing/DrinkMachine.cs:39",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:99 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/DrinkMachine.cs:178",
+        "flavor": "declared:ProbablySnowKing/DrinkMachine.cs:177",
+        "categories": "declared:ProbablySnowKing/DrinkMachine.cs:222",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:99"
+      }
+    },
+    {
+      "id": "SnowKing_lemon_hammer",
+      "aliases": [],
+      "name": "柠檬锤",
+      "mod": "probably_snow_king",
+      "price": 15,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/probably_snow_king/lemon_hammer.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "深空冰城的萃取工具：对着装了果实的水罐可萃取，对着营养果可制成繁星果糊。",
+      "flavor": "一锤一挤，果香入水。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/LemonHammer.cs:13",
+        "price": "declared:ProbablySnowKing/LemonHammer.cs:64",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:90 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/LemonHammer.cs:58",
+        "flavor": "declared:ProbablySnowKing/LemonHammer.cs:60",
+        "categories": "declared:ProbablySnowKing/LemonHammer.cs:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:90"
+      }
+    },
+    {
+      "id": "SnowKing_recipe_book",
+      "aliases": [],
+      "name": "饮品配方手册",
+      "mod": "probably_snow_king",
+      "price": 25,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/probably_snow_king/recipe_book.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "深空冰城的饮品配方合集：使用后打开配方窗口。",
+      "flavor": "深空冰城全部饮品的调配方法都在这里。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/RecipeBook.cs:264",
+        "price": "declared:ProbablySnowKing/RecipeBook.cs:271",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:96 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/RecipeBook.cs:265",
+        "flavor": "declared:ProbablySnowKing/RecipeBook.cs:267",
+        "categories": "declared:ProbablySnowKing/RecipeBook.cs:323",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:96"
+      }
+    },
+    {
+      "id": "SnowKing_phone_card",
+      "aliases": [],
+      "name": "名片（深空冰城）",
+      "mod": "probably_snow_king",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/probably_snow_king/phone_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "深空冰城的名片，上面写着号码 2006。",
+      "flavor": "雪一样的甜，冰一样的快。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/DeepIceCity.cs:521",
+        "price": "declared:ProbablySnowKing/DeepIceCity.cs:528",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:97 (Specs 的 FileName)",
+        "description": "declared:ProbablySnowKing/DeepIceCity.cs:522 (号码来自 :9 Number = 2006L)",
+        "flavor": "declared:ProbablySnowKing/DeepIceCity.cs:524",
+        "categories": "declared:ProbablySnowKing/DeepIceCity.cs:569",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:97"
+      }
+    },
+    {
+      "id": "SnowKing_recruit_note",
+      "aliases": [],
+      "name": "便签（深空冰城）",
+      "mod": "probably_snow_king",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/probably_snow_king/handnote.png",
+      "categories": [],
+      "tags": [],
+      "description": "来自蓝星的深空冰城在招商（试着打电话给王德尔咨询吧）",
+      "flavor": "雪一样的甜，冰一样的快。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/RecruitNote.cs:99",
+        "price": "declared:ProbablySnowKing/RecruitNote.cs:106",
+        "icon": "declared:ProbablySnowKing/RecruitNote.cs:undefined (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
+        "description": "declared:ProbablySnowKing/RecruitNote.cs:100",
+        "flavor": "declared:ProbablySnowKing/RecruitNote.cs:102",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "SnowKing_topping_pearl",
+      "aliases": [],
+      "name": "珍珠",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/topping_pearl.png",
+      "categories": [
+        "FOOD",
+        "SNOWKING_TOPPING"
+      ],
+      "tags": [],
+      "description": "深空冰城的小料：拖到本店的饮品上就能加进杯里（每杯至多 3 种、同种只加一次），大桶每加一种 +8（耗 4 次），小杯 +2（耗 1 次）。",
+      "flavor": "嚼得到的快乐。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/Topping.cs:118",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:91",
+        "description": "declared:ProbablySnowKing/Topping.cs:386-388 (文案骨架 + MaxKindsPerDrink/MoneyPerKindBig/UsesPerBig/MoneyPerKindSmall/UsesPerSmall)",
+        "flavor": "declared:ProbablySnowKing/Topping.cs:239",
+        "categories": "declared:ProbablySnowKing/Topping.cs:276,284",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:91"
+      }
+    },
+    {
+      "id": "SnowKing_topping_taro",
+      "aliases": [],
+      "name": "芋圆",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/topping_taro.png",
+      "categories": [
+        "FOOD",
+        "SNOWKING_TOPPING"
+      ],
+      "tags": [],
+      "description": "深空冰城的小料：拖到本店的饮品上就能加进杯里（每杯至多 3 种、同种只加一次），大桶每加一种 +8（耗 4 次），小杯 +2（耗 1 次）。",
+      "flavor": "嚼得到的快乐。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/Topping.cs:119",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:92",
+        "description": "declared:ProbablySnowKing/Topping.cs:386-388 (文案骨架 + MaxKindsPerDrink/MoneyPerKindBig/UsesPerBig/MoneyPerKindSmall/UsesPerSmall)",
+        "flavor": "declared:ProbablySnowKing/Topping.cs:239",
+        "categories": "declared:ProbablySnowKing/Topping.cs:276,284",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:92"
+      }
+    },
+    {
+      "id": "SnowKing_topping_bobo",
+      "aliases": [],
+      "name": "啵啵",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/topping_bobo.png",
+      "categories": [
+        "FOOD",
+        "SNOWKING_TOPPING"
+      ],
+      "tags": [],
+      "description": "深空冰城的小料：拖到本店的饮品上就能加进杯里（每杯至多 3 种、同种只加一次），大桶每加一种 +8（耗 4 次），小杯 +2（耗 1 次）。",
+      "flavor": "嚼得到的快乐。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/Topping.cs:120",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:93",
+        "description": "declared:ProbablySnowKing/Topping.cs:386-388 (文案骨架 + MaxKindsPerDrink/MoneyPerKindBig/UsesPerBig/MoneyPerKindSmall/UsesPerSmall)",
+        "flavor": "declared:ProbablySnowKing/Topping.cs:239",
+        "categories": "declared:ProbablySnowKing/Topping.cs:276,284",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:93"
+      }
+    },
+    {
+      "id": "SnowKing_topping_grass_jelly",
+      "aliases": [],
+      "name": "烧仙草",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/topping_grassjelly.png",
+      "categories": [
+        "FOOD",
+        "SNOWKING_TOPPING"
+      ],
+      "tags": [],
+      "description": "深空冰城的小料：拖到本店的饮品上就能加进杯里（每杯至多 3 种、同种只加一次），大桶每加一种 +8（耗 4 次），小杯 +2（耗 1 次）。",
+      "flavor": "嚼得到的快乐。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/Topping.cs:121",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:94",
+        "description": "declared:ProbablySnowKing/Topping.cs:386-388 (文案骨架 + MaxKindsPerDrink/MoneyPerKindBig/UsesPerBig/MoneyPerKindSmall/UsesPerSmall)",
+        "flavor": "declared:ProbablySnowKing/Topping.cs:239",
+        "categories": "declared:ProbablySnowKing/Topping.cs:276,284",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:94"
+      }
+    },
+    {
+      "id": "SnowKing_topping_red_bean",
+      "aliases": [],
+      "name": "红豆",
+      "mod": "probably_snow_king",
+      "price": null,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/probably_snow_king/topping_redbean.png",
+      "categories": [
+        "FOOD",
+        "SNOWKING_TOPPING"
+      ],
+      "tags": [],
+      "description": "深空冰城的小料：拖到本店的饮品上就能加进杯里（每杯至多 3 种、同种只加一次），大桶每加一种 +8（耗 4 次），小杯 +2（耗 1 次）。",
+      "flavor": "嚼得到的快乐。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/Topping.cs:122",
+        "icon": "declared:ProbablySnowKing/SpriteAssets.cs:95",
+        "description": "declared:ProbablySnowKing/Topping.cs:386-388 (文案骨架 + MaxKindsPerDrink/MoneyPerKindBig/UsesPerBig/MoneyPerKindSmall/UsesPerSmall)",
+        "flavor": "declared:ProbablySnowKing/Topping.cs:239",
+        "categories": "declared:ProbablySnowKing/Topping.cs:276,284",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ProbablySnowKing/SpriteAssets.cs:95"
+      }
+    },
+    {
+      "id": "SnowKing_order_icecity",
+      "aliases": [],
+      "name": "冰城1号订单",
+      "mod": "probably_snow_king",
+      "price": 5,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/probably_snow_king/handnote.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/DeliveryOrderDirectoryPatch.cs:14 + ProbablySnowKing/DeliveryOrder.cs:142-146,537",
+        "price": "declared:ProbablySnowKing/DeliveryOrder.cs:66,518",
+        "icon": "declared:ProbablySnowKing/DeliveryOrder.cs:440 (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "SnowKing_order_ruixue",
+      "aliases": [],
+      "name": "瑞雪1号订单",
+      "mod": "probably_snow_king",
+      "price": 5,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/probably_snow_king/handnote.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:ProbablySnowKing/DeliveryOrderDirectoryPatch.cs:15 + ProbablySnowKing/DeliveryOrder.cs:142-146,537",
+        "price": "declared:ProbablySnowKing/DeliveryOrder.cs:66,518",
+        "icon": "declared:ProbablySnowKing/DeliveryOrder.cs:440 (DirectoryMaster.Item(\"handnote\", true), 沿用原版图集)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    }
+  ]
+}

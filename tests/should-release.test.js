@@ -88,6 +88,14 @@ test('decide: nothing changed since the last release → skip, and the previous 
   assert.equal(result.previousTag, 'offline-2026-11-26');
 });
 
+test('decide: force on a manual run bypasses the cooldown', async () => {
+  const { runFile } = fakeRun({ git: { ...GIT, 'rev-parse HEAD': 'tagsha\n' } });
+  const result = await decide({ runFile, repo: 'o/r', now: Date.UTC(2026, 10, 26, 12), force: true });
+  assert.equal(result.release, true);
+  assert.match(result.reason, /manual force/);
+  assert.equal(result.tag, 'offline-2026-11-26');
+});
+
 test('main: the decision is appended to the GitHub output file, one key per line', async (t) => {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'should-release-'));
   t.after(() => fs.rm(dir, { recursive: true, force: true }));

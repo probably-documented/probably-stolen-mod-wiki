@@ -1,0 +1,32 @@
+---
+item_id: 'gf_small_yellow_croaker'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'sell'
+    text: '按重量计价：30 信用点/公斤；体重只有 50–200 克，单条基础价 1–6 信用点，再乘品质倍率 1.0/1.1/1.25/1.5/2.0，属于走量的小鱼'
+    source: '据 Fishing.Fish.fish.json:2-42; TackleShop.Mod.Items.Fish/FishPrices.cs:83-110; TackleShop/FishingQualityRuntime.cs:31'
+  - type: 'process'
+    text: '整鱼处理：四个尺寸的原版切块片下来都会归并成同一件小黄鱼鱼片；罐装时鱼种不在辣味、盐腌名单里，按默认油浸适性计分；加工台还能拿 3 条整鱼做 1 个鱼肉糜'
+    source: '据 TackleShop.Mod.Items.Fish/FishCuts.cs:30-71; TackleShop/FishCanRecipeRules.cs:22-58; Fishing.Items.station.json:677-688'
+  - type: 'use'
+    text: '养殖：非机械鱼可以入缸，成长门槛 1/3/12/30/125/200 克，成体后继续长到 20000 克上限；成熟雌鱼产卵，和成熟雄鱼同缸受精后孵出鱼苗'
+    source: '据 Fishing.Fish.fish.json:2-42; Fishing.Fish.profiles.json:61-119; TackleShop/NativeFishFarmCore.cs:13-17,40-43'
+  - type: 'story'
+    text: '鱼群新闻抽中小黄鱼时，当天鱼池里它的权重 ×3；抽到反向新闻则 ÷3，最低保留 1'
+    source: '据 TackleShop/FishSchoolNewsRuntime.cs:11-28,82-93'
+sources:
+  - source: '远洋出海（普通鱼池）'
+    detail: '四种渔具的鱼池都带它：简易鱼竿权重 50、双钩 40、碳纤维鱼竿 20、渔网 20；同池权重合计分别是 320、348、332、332'
+    probability: '按池内权重抽，鱼群新闻会把当日鱼种 ×3 或 ÷3（据 Fishing.Gameplay.metadata.json:105-113,249-257,421-429,596-604; TackleShop/FishSchoolNewsRuntime.cs:82-93）'
+  - source: '随身拾荒钓鱼（简易钓鱼特性）'
+    detail: '开了简易钓鱼后每轮固定 50% 上鱼，小黄鱼只在单日池；失败就执行原版拾荒，权重仍用鱼竿那份表'
+    probability: '上鱼判定 50%，再按池内权重抽鱼种（据 TackleShop/SimpleFishingRuntime.cs:17,384-392,465-470）'
+  - source: '循环水养殖'
+    detail: '鱼苗或成体入缸后按阶段长大，成熟后产卵，受精卵孵成小黄鱼鱼苗；养殖体重上限 20000 克，BreedChance 40（据 TackleShop/NativeFishFarmRuntime.cs:104-165; Fishing.Fish.profiles.json:61-119; TackleShop/NativeFishFarmCore.cs:16）'
+related:
+  - 'gf_small_yellow_croaker_fry'
+  - 'gf_small_yellow_croaker_roe'
+  - 'gf_small_yellow_croaker_fillet'
+  - 'gf_large_yellow_croaker'
+notes: '价格按重量 30/公斤，体重 50–200 克；定义占 2×1 格，数据里的图标取鱼苗贴图 1×1；可入缸、非机械鱼，养殖上限 20000 克（据 Fishing.Fish.fish.json:2-42; Fishing.Fish.sprites.json:423-431; TackleShop/NativeFishFarmCore.cs:16）'
+---

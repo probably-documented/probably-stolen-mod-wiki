@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.component_gpu_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '在配件工作台拆开：破损整件拆出的子件按 25%、50% 或 75% 的比例判损，拆前先算一算剩下的完好子件是否够装回一张卡。'
+    source: '据 ComponentAssembly.cs:193-336、ComponentAssembly.cs:376-378'
+  - type: 'process'
+    text: '拆出的子件里只有显卡通用机体能修（废金属 ×1、打印耗材 ×1）；图形核心 T5 与显存组没有维修配方，坏一件只能换新件，凑齐完好的机体、核心与 4 组显存后重新装配才回到完好卡。'
+    source: '据 PartProcessing.cs:82-101、PartProcessing.cs:138-160、zh.csv:306'
+  - type: 'sell'
+    text: '送回收：破损整件按 318 C 乘回收比例（默认 50%）折成材料，只出整份、余值不返还；先拆件修好再卖通常比直接回收划算。'
+    source: '据 Recycling.cs:16-31、Recycling.cs:42-71、ComponentCatalog.cs:141-149'
+  - type: 'limit'
+    text: '不能直接装机：配置里只要有一件破损，整机检测先判内部坏件，既不进入缺件与档位判定，也不能上架；破损整件也不能直接修，必须先拆。'
+    source: '据 MachineAssessment.cs:27-30、PartProcessing.cs:35-37'
+sources:
+  - source: '物资箱拆卸'
+    detail: '物资箱的显卡槽可能直接掉出破损整件；以 T5 箱计，每格约 4.7% 出完好 T5 卡、3.1% 出破损 T5 卡，同箱其余槽位与它互不影响（据 CaseContents.cs:5-9、CrateLootPlanner.cs:314-326、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '破损子件装配'
+    detail: '自己装配时，投入的机体、核心或显存组只要有一件破损，装出来的整卡就判破损，价值也按子件现值相加（据 ComponentAssembly.cs:376-378）。'
+related:
+  - 'pcrepair.component_gpu_t5'
+  - 'pcrepair.gpu_body_broken'
+  - 'pcrepair.gpu_core_t5_broken'
+  - 'pcrepair.gpu_memory_8gb_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 318 C、占 2×4；破损价按 1589 C 的 20% 取整、最低 1 C，档位标签仍是 T5；拆解预算按破损价折算，子件总价低于完好卡（据 ComponentCatalog.cs:141-149、ComponentAssembly.cs:193-215、ComponentItemDefinitions.cs:403-410）。'
+---

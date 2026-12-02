@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_hdd_t4'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进主板的固态位：T4 主板起有两个固态位，一块 2TB、两块叠起来 4TB；容量按两块盘的实际容量相加，不按档位估算。'
+    source: '据 MachineLayout.cs:184-192、ComponentAssembly.cs:143-146、ProductionContractMatchAdapter.cs:490'
+  - type: 'craft'
+    text: '主控 T4 的封装料是固态主控裸片 ×1、金属锭 ×4、通用电子 ×8；再配固态通用机体与 4 组闪存组 · 512GB，档位仍只看主控。'
+    source: '据 ProductionCatalog.cs:109、ProductionCatalog.cs:141、ProductionCatalog.cs:200-205、ComponentAssembly.cs:122-141'
+  - type: 'use'
+    text: '接单按 2048GB 判定：T4 固态订单要 2048GB，T4 工作站与图形整机同样按 2048GB 起算；容量不足时合同不认。'
+    source: '据 ProductionContractRules.cs:161-164、ProductionContractRules.cs:200-206、ProductionContractRules.cs:256-282'
+  - type: 'limit'
+    text: 'T4 固态没有高端加价：T4 档只有显卡和 CPU 算高端件，固态要等到 T5 才会带高端标记。'
+    source: '据 ComponentCatalog.cs:151-166、HighEndPricing.cs:58-86'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '每日 T1–T4 目录里 T4 固态是最贵的一档，每型号限订一件，到货后按当日行情议价（据 ServerOrderCatalog.cs:95-114、ServerOrdersRuntime.cs:402、zh.csv:1244）。'
+  - source: '物资箱拆卸'
+    detail: '存储槽位有 2 个；T4 箱命中 T4 的概率 45%，T5 箱降一档也有 43%，所以高箱也会掉 T4 盘（据 CaseContents.cs:5-9、CrateLootPlanner.cs:326-334、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '4 组闪存组 · 512GB 共需存储裸片 ×8 封装，主控 T4 另需金属锭 ×4、通用电子 ×8，整盘成本主要压在闪存与主控两头（据 ProductionCatalog.cs:141、ProductionCatalog.cs:200-205）。'
+related:
+  - 'pcrepair.component_hdd_t4_broken'
+  - 'pcrepair.component_hdd_t3'
+  - 'pcrepair.ssd_controller_t4'
+  - 'pcrepair.ssd_flash_512gb'
+  - 'pcrepair.component_motherboard_t4'
+notes: '价值 762 C、占 3×1；额定容量 2048GB（4 组 512GB）；子件 30 + 612 + 4×30 正好合计 762（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:426-431）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_fry_plain'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅大火加鱼油出油炸；食材区放大黄鱼鱼肉，调料区放鱼油和料酒，鱼油既是必需辅料又是油炸的油量来源，少了它连做法都判定不成立'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:245'
+  - type: 'craft'
+    text: '初始配方，目标分 80；首选大黄鱼鱼肉油炸适性 +2，标准份 82 分；换成别的鱼片会按两个鱼种的适性差扣 6 到 40 分，成品改成鱼盒饭'
+    source: '据 CookingScoringRules.cs:74-87,555-566；CookingService.cs:72-74,81'
+  - type: 'order'
+    text: '三个初始配方之一，开局就能被订单点到；交付按菜名、做法、盐辣、份量、食材价值和最低评分评星，五档倍率从 0.1 到 1.1'
+    source: '据 OrderService.cs:66-72,435-446；CuisineProgressStore.cs:43-49'
+  - type: 'limit'
+    text: '配方外只接受盐和两类辣椒，其余调料一律让配方失败；不放盐、不放辣椒时是少盐、不要辣，调味档位不影响配方成立，只影响订单评分'
+    source: '据 CookingRecipeRules.cs:24-33；CookingIngredientRules.cs:19-27'
+  - type: 'eat'
+    text: '可以直接吃，详情开头是外壳酥、鱼肉嫩的简介，后面接主材、特性、做法、调味、份量、评分、食材价值与总热量'
+    source: '据 CookingService.cs:102-113；Runtime.cs:735-746'
+sources:
+  - source: '料理台'
+    detail: '煎锅大火油炸大黄鱼鱼肉，鱼油与料酒同放；鱼肉整份消耗，料酒扣 1 次使用次数.(据 Runtime.cs:245；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里是油炸金酥鱼片、主材大黄鱼鱼肉、辅料鱼油与料酒；鱼油本身要放调料区，不能当普通辅料.(据 厨师菜谱.txt:16；IngredientReader.cs:31；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_cooking_wine'
+  - 'fce_dish_recipe_fry_oilpacked'
+  - 'fce_dish_recipe_raw_plain'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件，出餐时按食材价值和评分重算售价.(据 FishingCuisineExpansion.content.items.json:315-331；CookingOutcomeCore.cs:22)'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.security_seizure_small'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '买下后双击开封：密封标记一掉，盒价立即变成 0，内容物进盒内容器；未付款的盒会被拦下并提示先买再拆。'
+    source: '据 SeizureBoxHooks.cs:14-54、zh.csv:786、NpcItemDefinitions.cs:286'
+  - type: 'use'
+    text: '小盒只有 1 件完好整件加 1 件叶子散件：整件从 CPU、显卡、内存、硬盘、电源、风扇、散热器里抽，机箱与主板不会出现；档位只有 T3／T4（权重 80／20），散件也只从 T3–T4 部件里抽，完好与破损各半。'
+    source: '据 SeizureBoxes.cs:152-158、SeizureBoxes.cs:160-196、SeizureBoxRules.cs:75-93、SeizureBoxRules.cs:99'
+  - type: 'limit'
+    text: '内容价值同样按三段校准：50%–80%（25%）、90%–120%（67.5%）、120%–150%（7.5%）；小盒便宜 400 C，但抽不到 T5 整件，期望仍约为盒价的 97%。'
+    source: '据 SeizureBoxRules.cs:61-93、SeizureBoxRules.cs:95-133'
+  - type: 'limit'
+    text: '密封时内容与子件价值都隐藏，盒内每件按被窃物品初始化；开盒前没有预览，也不能只挑其中一件。'
+    source: '据 SeizureBoxHooks.cs:57-91、SeizureBoxes.cs:198-227'
+  - type: 'sell'
+    text: '开封后空盒价值归零，转手卖不回盒价；收益只能从盒内的整件与散件回收。'
+    source: '据 SeizureBoxHooks.cs:43-53、NpcItemDefinitions.cs:286'
+sources:
+  - source: '江白每周带货'
+    detail: '江白没被剧情占住时每周四排到来客队首（第 11 天起，天数 %7==4），一次带大小盒各 1 个；小盒 1150 C，买走后当次不再上货（据 NpcCommerceRuntime.cs:861-887、NpcCommerceRuntime.cs:900-970、JiangbaiStoryRules.cs:150-155、SeizureBoxes.cs:38-40）。'
+    probability: '每次到访 1 个'
+related:
+  - 'pcrepair.security_seizure_large'
+  - 'pcrepair.component_gpu_t4'
+  - 'pcrepair.component_cpu_t3'
+  - 'pcrepair.component_ram_t4'
+  - 'pcrepair.collection.jiang_bai_hat'
+  - 'pcrepair.contact_card_27571'
+notes: '价值 1150 C、占 5×3（15 格）；STORAGE。整件最大 2×4、散件 1×1，1 整件加 1 散件最多占 9 格；因为只收 1 件散件，期望件数比大盒少一件（据 NpcItemDefinitions.cs:281-291、SeizureContainerAttachment.cs:12-16、SeizureBoxRules.cs:95-133、ComponentCatalog.cs:89-97）。'
+---

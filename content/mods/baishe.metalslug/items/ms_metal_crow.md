@@ -1,0 +1,30 @@
+---
+item_id: 'ms_metal_crow'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: 'T3 载具: 风格 70, 火力 70, 备装 40, 强化 40, 机动 85, 空间 4; 有 5 个槽位(武器 1, 装备 2, 军备 2), 但空间只允许装 4 件配件, 装拆都会重算五维'
+    source: '据 MsVehicleStats.cs:73,102-166; MsVehicleSlots.cs:8-56'
+  - type: 'sell'
+    text: '黑市收车人专收整车, 预算 1200 + 0~400 + 天数×6, 不接受零售加价; 托勒密也按 CONTRABAND 收; T3 载具订单(相川圆 1500, 塔马 2000)要求火力 80 以上, 基础 70 必须靠配件补'
+    source: '据 MsVanillaBuyers.cs:58-75,156-186; MsTradePolicy.cs:160-170; MsVehicleOrders.cs:115-121,200-207'
+  - type: 'mod'
+    text: 'vehicle+material 类进原版材料掉落表, T3 权重只有 0.01; 另一条路是相川姐妹商店, 5% 的概率从 T3 载具池抽 1 台'
+    source: '据 MsSupply.cs:185-211; MsSistersShop.cs:66-100'
+  - type: 'limit'
+    text: '按违禁品初始化为 3 级, 比大多数军械都高; 代码没有给它单独的驾驶或战斗数值, 载具价值全在五维与槽位'
+    source: '据 MsContraband.cs:5-11,162-165'
+sources:
+  - source: '原版材料掉落表'
+    detail: 'vehicle 类挂 materialTable, 权重按载具档位: T3 为 0.01 (据 MsSupply.cs:169,185-211; MsVehicleStats.cs:93-100)'
+    probability: '权重 0.01'
+  - source: '相川姐妹商店'
+    detail: '每次进店先抽 1 台 T1, 2 台 T2, 再按 60/35/5 的分布补 1 台 (5% 才轮到 T3 池), 金属乌鸦在池内; 上架价 ±15% (据 MsSistersShop.cs:66-100,152-160)'
+    probability: '5% 抽 T3 池 1 台'
+related:
+  - 'ms_item_098'
+  - 'ms_item_100'
+  - 'ms_ostrich'
+  - 'ms_vehicle_machine_gun'
+notes: '5×4 格, 价格 1200; VEHICLE|CONTRABAND|MS; T3, 机动 85 在 T3 里只低于蛞蝓战斗机的 95, 空间 4 (据 MsItemCatalog.cs:89; MsVehicleStats.cs:73,75)。'
+---

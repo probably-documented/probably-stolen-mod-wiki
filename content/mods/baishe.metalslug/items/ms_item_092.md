@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_092'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '车身有五个槽: 武器 1, 装备 2, 军备 2, 但空间只有 3, 最多同时装三件; 基础五维是风格 30, 火力 10, 备装 5, 强化 5, 机动 95, 装卸配件后按基础值加减并夹在 0-100'
+    source: '据 MsVehicleSlots.cs:16-20,61-81; MsVehicleStats.cs:62,126-166'
+  - type: 'order'
+    text: '第 9 天起(相框剧情已开)的获救俘虏单只要 T1 车: 火力 25-35, 备装 15-25, 强化 15-25, 机动 25-35, 达标付 300 信用点; 摩托的机动 95 天生够, 但火力 10, 备装 5, 强化 5 要在三个格子里同时补三项, 实际上交不了这一单'
+    source: '据 MsVehicleOrders.cs:117,200-207,293-309; MsItemCatalog.cs:84'
+  - type: 'sell'
+    text: '马可(预算 3000)和塔马(预算 6000)的收购标签里都有 VEHICLE, 300 的估值对两人的预算都不算什么, 是目前最便宜的载具'
+    source: '据 MsTradePolicy.cs:11-31'
+  - type: 'limit'
+    text: '摆进展示柜只按 MS 类型计值, 改装载具被排除在 VEHICLE 类型之外, 所以柜里放摩托不会把来客引导成载具订单客户'
+    source: '据 MsVisits.cs:584-622,631-647'
+sources:
+  - source: '原版材料掉落表'
+    detail: '以 0.2 权重登记进 materialTable, 和载具阶位挂钩, T1 是权重最高的一档 (据 MsSupply.cs:49-73,185-211)'
+  - source: '相川姐妹商店'
+    detail: '第 8 天起的夜间外出地点, 每次进店先从 T1 载具池抽 2 台(同一店内不重复), 再按 60/35/5 的概率补抽 1 台 T1/T2/T3; 姐妹团聚或失踪会让价格 -15% 或 +15% (据 MsSistersShop.cs:66-100,152-160; MsSistersShopLocation.cs:50-62,140-152)'
+    probability: '每次进店 T1 池抽 2 次, 池内 5 台等概率'
+  - source: 'S.V.W 蛞蝓载具箱'
+    detail: '箱内两次载具抽选, 基础幸运下每次 50% 落在 T1, 再在 5 台 T1 里等概率取一台 (据 MsBoxes.cs:317-374; MsCrateLuck.cs:7-27)'
+    probability: '每次抽选约 1/10 命中本车'
+related:
+  - 'ms_item_095'
+  - 'ms_item_096'
+  - 'ms_camel'
+  - 'ms_ostrich'
+  - 'ms_twin_machine_gun'
+notes: '价格 300, 占 4×2; 类型 VEHICLE|MS, 不带 CONTRABAND; 载具阶位 T1, 空间 3, 五个槽位最多用满三个 (据 MsItemCatalog.cs:84; MsVehicleStats.cs:62)。'
+---

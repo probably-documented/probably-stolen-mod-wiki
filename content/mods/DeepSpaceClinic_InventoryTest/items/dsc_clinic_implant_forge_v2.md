@@ -1,0 +1,32 @@
+---
+item_id: 'dsc_clinic_implant_forge_v2'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '双击开机器：原胚槽放对应原胚（加密芯片原胚不收），放入口放材料，助熔剂槽放助焊剂（可以空着），电池槽放能源，通用模组槽装通用模组，点「锻造」；成品进 9×6 出货口，原胚始终保留。'
+    source: '据 TestMod.cs:7442-7458、7484-7530、7561'
+  - type: 'craft'
+    text: '九种常规配方（材料名见界面）：皮下护甲＝废金属 2＋杂物 1；弹道协处理器＝导线 2＋普通电子元件 1；强化肌腱＝导线 2＋打印塑料 1；义眼＝普通电子元件 2＋废金属 1；大猩猩手臂＝金属锭 2＋枪械零件 1；螳螂刀＝金属锭 2＋废金属 3；突触加速器＝金属锭 2＋报废模组 1；克伦齐科夫＝金属锭 2＋稀有电子元件 1；斯安威斯坦＝金属锭 3＋稀有电子元件 1。'
+    source: '据 BasicForge.cs:61-124、TestMod.cs:7646'
+  - type: 'process'
+    text: '耗电与成色：单次基础 8 kJ，性能与效率模组降低耗电，品质加成也来自模组；助焊剂决定纯度，普通 70%、高级 95%、黑市 98%、军用 99%、外星 100%，不放助焊剂只出纯度 40% 的「路边捡的」。成色默认 80% 命中该档、20% 掉一档，模组加成提高前者。'
+    source: '据 TestMod.cs:7440、7501-7517、7648-7649、BasicForge.cs:126-207'
+  - type: 'craft'
+    text: '义体金刚总成走另一套料：12 块金属锭、4 块稀有矿石、3 份稀有电子元件、1 份超科技电子元件，助熔剂槽必须是外星科技助焊剂；五种助焊剂里只有外星这一种不消耗，不出这套料时状态行直接提示缺外星助焊剂。'
+    source: '据 AdamFinale.cs:23-29、TestMod.cs:7644-7652、BasicForge.cs:209-225'
+  - type: 'limit'
+    text: '出货口要有 2×2 空位：产物进不去就整套回滚，材料、电量、助焊剂都不扣；手术进行中「锻造」按钮会被禁用，原胚槽和出货口都按前缀白名单过滤。'
+    source: '据 TestMod.cs:6809-6813、6842-6846、7526-7530、7653-7656'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '开展医疗业务并被维克托收徒后，在维克托货架「医疗器械」档用 500 C 买；买走约半秒补回货架，等同不限量。(据 TestMod.cs:15398-15410、17242-17288、ViktorShopCatalog.cs:59-61、87)'
+  - source: '旧版义体加工炉升级'
+    detail: '把旧版 dsc_clinic_implant_forge 留在物品里，读档或轮询时自动迁移成这台，旧炉内的东西全部进放入口。(据 TestMod.cs:7671-7715、7767-7781)'
+related:
+  - 'dsc_clinic_implant_forge'
+  - 'dsc_clinic_forge_book'
+  - 'dsc_clinic_mold_neural'
+  - 'dsc_clinic_flux_alien'
+  - 'dsc_clinic_material_box'
+notes: '500 C、占 2×2、品类 MEDICAL 加 MACHINE；机器标签为 8 kJ、品质比例 1、性能降耗已开；模组槽只收 MODULE_TYPE_UNIVERSAL，原胚槽拒收加密芯片原胚（那台是芯片破解器），出货口只认 dsc_test_implant_ 与 dsc_clinic_titan_ 前缀（据 TestMod.cs:7498-7530、ViktorShopCatalog.cs:87）。'
+---

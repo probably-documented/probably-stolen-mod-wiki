@@ -1,0 +1,36 @@
+---
+item_id: 'gse_w131'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '三级管制精确步枪：没有 III 级武器许可证时按高级违禁品加价 +100%，有证时按 III 级管制品加价 +50%；III 级许可证摆进展示柜后，每天 35% 的基础概率招来上层区买枪顾客。成交后顾客可能接着问要不要 7.62 弹药。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:120-121'
+  - type: 'order'
+    text: '特级佣兵精确单要精准度 87、火力 91，它 89 与 100 过线；特警要合法、可靠性 66，它 76 过线。全威力「同类最佳」六项合计 412，差雇佣兵的 419 七点。'
+    source: '据 Books/gse_manual_zh.json:665、Books/gse_manual_zh.json:678'
+  - type: 'craft'
+    text: '三级空白芯片配便携式 X 射线扫描仪测绘，芯片价值 2353；占 11×3 共 33 格，打印工作量 80，用 4 个高纯度以上金属锭，要金属打印模组、计算机数控模组与一个质量模组，只装必要模组时 5 晚打完。'
+    source: '据 Books/gse_manual_zh.json:334、Books/gse_manual_zh.json:362、Books/gse_manual_zh.json:368、Books/gse_manual_zh.json:371'
+  - type: 'mod'
+    text: '开枪托、导轨、枪管、下挂四个标准槽和三个特殊槽，没有弹匣槽；目录允许 13 至 19、23、25 至 27、29、31、33、42 至 51、53、55 至 57、69、70、72 号配件，可换枪托与瞄准镜。'
+    source: '据 Fittings.cs:987、Items.cs:64-68、Books/gse_catalog_zh.json:351'
+  - type: 'contract'
+    text: '长期合同没有精确步枪这一档：治安部要三级中间威力步枪或二级霰弹枪，革命军要三级中间威力步枪、全威力步枪或机枪，它交不了。'
+    source: '据 Books/gse_manual_zh.json:611'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.2 起上架三档枪，要 III 级武器许可证；每天每种 1 把，Lv.2 的到店成色为良好与极佳各半，价格按难度为价值的 100% 至 145%（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定精确步枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 860 信用点，轻松 748、困难 972、赤字连连 1084（据 Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: 'III 级许可证摆进展示柜时，来卖枪的雇佣兵有 9.4% 是特级佣兵、9.4% 是特警，只带三档枪，每个三档型号占 2.4%（据 Books/gse_manual_zh.json:130、Books/gse_manual_zh.json:711）。'
+    probability: '每个三档型号 2.4%'
+related:
+  - 'gse_w126'
+  - 'gse_w127'
+  - 'gse_w017'
+  - 'gse_ammo_762'
+notes: '六项属性依次为火力 100、风格 76、可靠性 76、后坐力控制 41、人机工效 30、精准度 89（据 ModOrders.cs:19、Catalog.cs:127）。人机工效 30 在精确步枪里算高，后坐控制只有 41；用螺丝刀拆解可得 7 个枪械零件（据 Repair.cs:112-117）。'
+---

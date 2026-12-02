@@ -1,0 +1,33 @@
+---
+item_id: 'gw_gun_tavor21'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片里的 MDR→Tavor-21 升阶项：旧枪格放 MDR，材料治安部武器零件 1、高精组件 1、集成电路 1，工作量 130；与 MDR 一样要先卸空旧枪配件，开工会销毁旧枪。'
+    source: '据 GunsContent.cs:688-710、MachineRecipes.cs:39-46、MachineController.cs:603-637'
+  - type: 'mod'
+    text: '7×3；5.56 标准匣与加长匣都收；导轨能装 RDS（44,4），下挂激光有锚点（70,-16，步枪版贴图），枪口按 106,18 定位；治安部线的无托枪里只有它导轨与下挂都有锚点。'
+    source: '据 GunItems.cs:133、GunItems.cs:161-177、MagContent.cs:145、VanillaAttachmentCompat.cs:119-123、VanillaAttachmentCompat.cs:103-106、VanillaAttachmentCompat.cs:256-257'
+  - type: 'sell'
+    text: '建好即可摆柜台；830 的标价高于代理人 800 的起步预算，要等他多来几天攒够。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:543-554、Suppliers.cs:532'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第三档，报酬下限为市场价 85%。'
+    source: '据 OrderTierCompatPatch.cs:15-20、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '黑市大武器箱'
+    detail: '池内只有 8 把枪、权重合计 96.6，Tavor-21 权重 15，与 M4A1、M16A4 并列第二高；箱子由黑市军火贩子上架（据 CratesContent.cs:60-70、Suppliers.cs:252-282）。'
+    probability: '单次权重 15/96.6，约 15.5%'
+  - source: '治安部武器盲盒'
+    detail: '池内 12 把枪、权重合计 102.9，Tavor-21 只有权重 1，是该箱最稀的几档之一；没有枪证时治安部军需官不上架（据 CratesContent.cs:110-124、Suppliers.cs:200-212）。'
+    probability: '单次权重 1/102.9，约 1.0%'
+  - source: '数控机床'
+    detail: '治安部芯片清单里的 MDR→Tavor-21 升阶项，底枪固定 MDR（据 MachineRecipes.cs:39-44、GunsContent.cs:703）。'
+related:
+  - 'gw_gun_mdr'
+  - 'gw_gun_aug'
+  - 'gw_mag_556'
+  - 'gw_chip_security'
+  - 'gw_part_ic'
+notes: '价格 830、占 7×3；HIGHEND 系数 1.25，源码基础值威力 70、风格 62、可靠性 60、后坐 31、人机 60、精度 50、维修 50；违禁等级 3，治安部系不免受限（据 GunsContent.cs:688-710、GunItems.cs:144-157）。'
+---

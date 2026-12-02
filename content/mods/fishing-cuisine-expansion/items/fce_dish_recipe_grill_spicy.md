@@ -1,0 +1,31 @@
+---
+item_id: 'fce_dish_recipe_grill_spicy'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架中火或大火，主材放辣味成品鱼罐头（大小均可）或旧辣味鱼肉，整份烤；配方没有必需辅料，只放主材就出鱼肉串'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:244'
+  - type: 'craft'
+    text: '目标分 90，辣味鱼肉碳烤适性 +6，标准份 96 分；想再往上只能靠份量，整批重量过 500 克升大份 +2，过 1500 克升盛宴 +3'
+    source: '据 CookingScoringRules.cs:628-629；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '辣味已经腌在鱼肉里，不计入调味档位：不放辣椒时详情仍写不要辣，订单要正常辣或重辣得另外加辣椒，加盐同理'
+    source: '据 CookingIngredientRules.cs:24-27,67-80；CookingRecipeRules.cs:24-33'
+  - type: 'order'
+    text: '非初始配方，做过一次才进订单池；加工鱼肉只认辣味这一种身份，端菜时菜名和做法要对，盐辣再按订单要求比'
+    source: '据 OrderService.cs:66-72,435；CookingRecipeRules.cs:20'
+  - type: 'eat'
+    text: '可以直接吃，简介写的是辣味鱼肉烤到滋响；实际热量按鱼肉与额外调料累加，模板 150 千卡不参与结算'
+    source: '据 CookingService.cs:84,102；CookingIngredientRules.cs:42-51'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤整份辣味鱼罐头或辣味鱼肉，不放辅料；主材整份消耗，无需鱼油.(据 Runtime.cs:244；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里主材写成辣味成品鱼罐头（大小均可）或旧辣味鱼肉，辅料栏是破折号.(据 厨师菜谱.txt:15；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_dish_recipe_grill_salted'
+  - 'fce_dish_recipe_grill_hot'
+  - 'fce_dish_recipe_fry_oilpacked'
+notes: '价格 1（模板价）；无品类；占 4×1 格；带 dish 附件，配方零辅料，罐头大小只改变份量与食材价值.(据 FishingCuisineExpansion.content.items.json:349-365；CookingOutcomeCore.cs:9-22)'
+---

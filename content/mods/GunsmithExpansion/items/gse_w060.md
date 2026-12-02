@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w060'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '一档枪是低级违禁品：没有 I 级武器许可证时加价 +35%，有证时按 I 级管制品加价 +17%。280 信用点的小口径步枪适合走量，成交后顾客可能接着问要不要 .22 弹药。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '下层区公民说要防身只要可靠性 40，它 54 过线；雇佣兵说在外环打猎要精准度 59，它 63 也过线。它还能凑下层区 .22 的「同类最佳」：六项合计正好 336，达到该口径的门槛。'
+    source: '据 Books/gse_manual_zh.json:661、Books/gse_manual_zh.json:678'
+  - type: 'mod'
+    text: '只开导轨一个标准槽和三个特殊槽；特殊槽可装目录里 1 至 4、6、10 号配件，可选的配件不多。'
+    source: '据 Fittings.cs:787、Items.cs:68、Books/gse_catalog_zh.json 第 3 章'
+  - type: 'craft'
+    text: '可以测绘后打印：一级空白芯片配放大镜测绘，打印工作量 50，占 12×3 共 36 格要用 5 份 3D 打印耗材，不要打印模组，不装模组时 3 晚打完。'
+    source: '据 Production.cs:84-91、Books/gse_manual_zh.json:366、Books/gse_manual_zh.json:373'
+  - type: 'repair'
+    text: '可修复度 85%：枪械零件翻新第一次成功率 85%，失败一次即到 100%，几乎必定能升一级成色。带故障时可修螺丝、线路、锈蚀、零件磨损、焊点与枪管六类故障。'
+    source: '据 Catalog.cs:59、Books/gse_catalog_zh.json 第 2 章、Books/gse_manual_zh.json:235'
+sources:
+  - source: '林肯军火行'
+    detail: '一级常规货，好感度 Lv.0 起就有，要 I 级武器许可证；每天每种 1 把，基础价值 280 按难度乘 100% 至 145%，Lv.0、Lv.1 成色都是良好（据 Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479-480、Books/gse_manual_zh.json:487）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定小口径步枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 250 信用点，轻松 217、困难 283、赤字连连 315（据 Books/gse_manual_zh.json:426、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '来卖枪的人'
+    detail: '枪械霓虹灯牌摆在展示柜里时有 40% 招来卖枪的人；下层区公民与雇佣兵按 100 比 90 出现，都只带第 1 级的枪，每个型号等概率（据 Books/gse_manual_zh.json:129、Books/gse_manual_zh.json:711）。'
+    probability: '每个一档型号 2.6%'
+related:
+  - 'gse_w030'
+  - 'gse_w101'
+  - 'gse_w023'
+notes: '六项属性依次为火力 46、风格 65、可靠性 54、后坐力控制 100、人机工效 8、精准度 63（据 ModOrders.cs:19、Catalog.cs:59）。人机工效只有 8，后坐控制却是满分，是典型的小口径长枪；用螺丝刀拆解可得 2 个枪械零件（据 Repair.cs:112-139）。'
+---

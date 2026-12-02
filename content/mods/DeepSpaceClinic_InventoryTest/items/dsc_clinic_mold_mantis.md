@@ -1,0 +1,30 @@
+---
+item_id: 'dsc_clinic_mold_mantis'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'craft'
+    text: '原胚进加工炉原胚槽，放入口投金属锭×3、废金属×1，电池装好点锻造；出货口要 2×2，材料和助焊剂会被扣掉，原胚本身保留。'
+    source: '据 TestMod.cs:6737-6801、6809-6813、6866、BasicForge.cs:69-98'
+  - type: 'use'
+    text: '成品螳螂刀和机械臂同一套流程：只能装在肩关节／整臂，可选左臂、右臂或双臂；开台前要有真实纯度 ≥90% 的麻醉品，切开用手术电锯，装填时把刀体贴进肩部切面。'
+    source: '据 ArmReplacementRules.cs:10-31、TestMod.cs:12488-12504、18430-18440、SurgerySession.cs:496-501'
+  - type: 'limit'
+    text: '切开时沿肩部锯开，装填时先把刀体贴合切面，再做三组电压接线；接线时碰方向键会扯断一根已接好的线。手术限时随成色收紧：简单 60 秒、困难 50 秒、专家 40 秒。'
+    source: '据 SurgerySession.cs:479-495、584-620、VoltageConnection.cs:40-225'
+  - type: 'process'
+    text: '助焊剂决定成色：留空是「路边捡的」、成品纯度 40；各档助焊剂标称纯度 70／95／98／99／100，成色再决定手术难度（简单／困难／专家）。'
+    source: '据 BasicForge.cs:126-186、262-273、ClinicPricing.cs:47-54'
+  - type: 'order'
+    text: '与大猩猩手臂同为声望 40 档，1000 C；原胚只在收徒后的夜间货架出现。'
+    source: '据 MedicalLedger.cs:91-111、ViktorShopCatalog.cs:72、74-79、TestMod.cs:17194-17205'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '维克托夜间诊所原胚货架，1000 C，医疗声望 40 解锁，属「义体原胚」档；售出即补货。(据 ViktorShopCatalog.cs:19、74-79、BasicForge.cs:49-51、TestMod.cs:17202-17205、17242-17289)'
+related:
+  - 'dsc_test_implant_mantis'
+  - 'dsc_clinic_manual_mantis'
+  - 'dsc_clinic_mold_gorilla'
+  - 'dsc_clinic_forge_book'
+  - 'dsc_clinic_flux_blackmarket'
+notes: '1000 C、占 2×2；部位可选左臂、右臂或双臂，和机械臂一样要过截肢重建的 90% 真实纯度麻醉门槛；军用级成品算违禁品（据 TestMod.cs:12488-12504、18434-18437、6662-6666、BasicForge.cs:227-246）。'
+---

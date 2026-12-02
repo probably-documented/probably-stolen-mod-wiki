@@ -1,0 +1,1279 @@
+{
+  "id": "fishing-cuisine-expansion",
+  "name": "Fishing Cuisine Expansion",
+  "version": "2.1.1",
+  "author": "ALR",
+  "prerequisites": [
+    "ps-fishing-gameplay"
+  ],
+  "description": "在钓鱼玩法之上加入料理台、三种锅具与 26 道鱼料理，向预约食客出餐赚取信用点。",
+  "summaryNote": "manifest 的简介是一句英文（Cooking station, cookware and 26 fish recipes.），这里改写成中文梗概；原文见 manifestDescription。",
+  "manifestDescription": "Cooking station, cookware and 26 fish recipes.",
+  "itemCount": 40,
+  "items": [
+    {
+      "id": "fce_fishing_kitchen",
+      "aliases": [],
+      "name": "料理台",
+      "mod": "fishing-cuisine-expansion",
+      "price": 500,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_fishing_kitchen.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "将食材、调料与厨具放入对应区域，选择火候制作料理。",
+      "flavor": "专门服务挑剔食客的便携厨房。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:4 (ChineseName, Localization/zh.csv:375)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:8 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:3 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_fishing_kitchen.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:6 (Description, Localization/zh.csv:259)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:7 (Flavor, Localization/zh.csv:60)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:12 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:9/10 (GridShapeBuilder; Textures/Items/fce_fishing_kitchen.png 48x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_cookware_pan",
+      "aliases": [],
+      "name": "煎锅",
+      "mod": "fishing-cuisine-expansion",
+      "price": 35,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_cookware_pan.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "中火煎制，大火加鱼油可油炸。",
+      "flavor": "放进料理台左侧厨具槽后生效。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:22 (ChineseName, Localization/zh.csv:335)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:26 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:21 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_cookware_pan.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:24 (Description, Localization/zh.csv:139)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:25 (Flavor, Localization/zh.csv:565)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:30 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:27/28 (GridShapeBuilder; Textures/Items/fce_cookware_pan.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_cookware_pot",
+      "aliases": [],
+      "name": "煮锅",
+      "mod": "fishing-cuisine-expansion",
+      "price": 35,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_cookware_pot.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "小火炖煮，中火清蒸，大火白灼。",
+      "flavor": "放进料理台左侧厨具槽后生效。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:40 (ChineseName, Localization/zh.csv:160)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:44 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:39 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_cookware_pot.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:42 (Description, Localization/zh.csv:284)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:43 (Flavor, Localization/zh.csv:565)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:48 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:45/46 (GridShapeBuilder; Textures/Items/fce_cookware_pot.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_cookware_grill",
+      "aliases": [],
+      "name": "烧烤架",
+      "mod": "fishing-cuisine-expansion",
+      "price": 35,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_cookware_grill.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "中火或大火可碳烤鱼料理。",
+      "flavor": "放进料理台左侧厨具槽后生效。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:58 (ChineseName, Localization/zh.csv:39)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:62 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:57 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_cookware_grill.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:60 (Description, Localization/zh.csv:237)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:61 (Flavor, Localization/zh.csv:565)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:66 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:63/64 (GridShapeBuilder; Textures/Items/fce_cookware_grill.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_cuisine_certificate",
+      "aliases": [],
+      "name": "料理经营证书",
+      "mod": "fishing-cuisine-expansion",
+      "price": 500,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/fishing-cuisine-expansion/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "厨师协会签发的纪念证书，记录当前店铺口碑；无需持有或展示即可预约食客。",
+      "flavor": "记录店铺口碑的纪念证书；是否持有或展示都不影响预约。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:76 (ChineseName, Localization/zh.csv:405)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:80 (Value -> unitValue)",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1479, 沿用原版图集 vanilla:handnote)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:78 (Description, Localization/zh.csv:664)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:79 (Flavor, Localization/zh.csv:665)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:84 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1479 CreateCuisinePaper), 形状随原版便签/教程纸"
+      }
+    },
+    {
+      "id": "fce_cuisine_manual",
+      "aliases": [],
+      "name": "厨师协会料理手册",
+      "mod": "fishing-cuisine-expansion",
+      "price": 80,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/fishing-cuisine-expansion/tutorial_page.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "记录料理台做法、招牌菜与口味要求的料理手册。",
+      "flavor": "放在手中使用，左右翻页，上下切换分类。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:94 (ChineseName, Localization/zh.csv:84)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:98 (Value -> unitValue)",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489, 沿用原版图集 vanilla:tutorial_page)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:96 (Description, Localization/zh.csv:214)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:97 (Flavor, Localization/zh.csv:425)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:102 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489 CreateCuisinePaper), 形状随原版便签/教程纸"
+      }
+    },
+    {
+      "id": "fce_chef_cookbook",
+      "aliases": [],
+      "name": "厨师菜谱",
+      "mod": "fishing-cuisine-expansion",
+      "price": 2000,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/fishing-cuisine-expansion/tutorial_page.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "列出二十六道料理的做法、主材和所需辅料。",
+      "flavor": "在威利的渔具铺买到的完整菜谱，打开后左右翻页。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:112 (ChineseName, Localization/zh.csv:83)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:116 (Value -> unitValue)",
+        "icon": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489, 沿用原版图集 vanilla:tutorial_page)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:114 (Description, Localization/zh.csv:303)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:115 (Flavor, Localization/zh.csv:367)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:120 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:运行时克隆原版 (FishingCuisineExpansion/Runtime.cs:1489 CreateCuisinePaper), 形状随原版便签/教程纸"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_pan_great_maw",
+      "aliases": [],
+      "name": "大裂口",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_pan_great_maw.png",
+      "categories": [],
+      "tags": [],
+      "description": "张开的巨口被煎得焦香，酸甜酱汁裹住厚实的头肉，端上桌时似乎还想咬人。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:130 (ChineseName, Localization/zh.csv:564)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:134 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:129 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_pan_great_maw.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:132 (Description, Localization/zh.csv:195)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:133 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:138 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:135/136 (GridShapeBuilder; Textures/Items/fce_dish_recipe_pan_great_maw.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_pan_jade",
+      "aliases": [],
+      "name": "翠玉龙飨",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_pan_jade.png",
+      "categories": [],
+      "tags": [],
+      "description": "无支祁煎至表面焦香，在厨师高超的技术下仿佛一条小龙在桌上嬉戏。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:147 (ChineseName, Localization/zh.csv:363)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:151 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:146 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_pan_jade.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:149 (Description, Localization/zh.csv:254)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:150 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:155 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:152/153 (GridShapeBuilder; Textures/Items/fce_dish_recipe_pan_jade.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_steam_fallen_red",
+      "aliases": [],
+      "name": "落红",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_steam_fallen_red.png",
+      "categories": [],
+      "tags": [],
+      "description": "莓汁顺着鳞片缓缓淌下，漂亮的尾部被摆成了花的模样，只要揭开花瓣就可以看到下面被果味浸透的鱼肉。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:164 (ChineseName, Localization/zh.csv:502)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:168 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:163 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_steam_fallen_red.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:166 (Description, Localization/zh.csv:329)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:167 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:172 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:169/170 (GridShapeBuilder; Textures/Items/fce_dish_recipe_steam_fallen_red.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_stew_mold_pudding",
+      "aliases": [],
+      "name": "霉裹布丁",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_stew_mold_pudding.png",
+      "categories": [],
+      "tags": [],
+      "description": "一次意外促成了这道菜品，据说当时厨师家里只有奶酪和鱼，将鱼泥与奶酪融合制成的软糯小甜品。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:181 (ChineseName, Localization/zh.csv:398)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:185 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:180 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_stew_mold_pudding.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:183 (Description, Localization/zh.csv:540)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:184 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:189 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:186/187 (GridShapeBuilder; Textures/Items/fce_dish_recipe_stew_mold_pudding.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_raw_dream_sail",
+      "aliases": [],
+      "name": "梦帆",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_raw_dream_sail.png",
+      "categories": [],
+      "tags": [],
+      "description": "巨大的尾鳍被制作成船帆的模样，配上少许奶酪与糖，入口微凉，柔嫩的鱼肉间散发着淡淡的奶香。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:198 (ChineseName, Localization/zh.csv:553)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:202 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:197 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_raw_dream_sail.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:200 (Description, Localization/zh.csv:359)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:201 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:206 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:203/204 (GridShapeBuilder; Textures/Items/fce_dish_recipe_raw_dream_sail.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_crab_curtain",
+      "aliases": [],
+      "name": "盛大蟹幕",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_crab_curtain.png",
+      "categories": [],
+      "tags": [],
+      "description": "蟹肉被处理好放在背壳中，在热油与辣椒的烤制下香味扑面而来，一口下去满满的蟹肉，一个人可吃不完这一份。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:215 (ChineseName, Localization/zh.csv:528)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:219 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:214 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_crab_curtain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:217 (Description, Localization/zh.csv:337)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:218 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:223 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:220/221 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_crab_curtain.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_bad_meal",
+      "aliases": [],
+      "name": "难吃的饭",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_bad_meal.png",
+      "categories": [],
+      "tags": [],
+      "description": "一份现做的鱼料理。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:232 (ChineseName, Localization/zh.csv:204)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:236 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:231 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_bad_meal.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:234 (Description, Localization/zh.csv:558)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:235 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:240 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:237/238 (GridShapeBuilder; Textures/Items/fce_dish_bad_meal.png 32x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_fish_box_meal",
+      "aliases": [],
+      "name": "鱼盒饭",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_fish_box_meal.png",
+      "categories": [],
+      "tags": [],
+      "description": "似乎有哪里不对，或许有更适合的主材",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:249 (ChineseName, Localization/zh.csv:250)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:253 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:248 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_fish_box_meal.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:251 (Description, Localization/zh.csv:547)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:252 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:257 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:254/255 (GridShapeBuilder; Textures/Items/fce_dish_fish_box_meal.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_sugar",
+      "aliases": [],
+      "name": "琥珀烤鱼干",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_sugar.png",
+      "categories": [],
+      "tags": [],
+      "description": "甜咸酱汁在炭火上烤成一层琥珀色薄壳，鱼干越嚼越香，很适合慢慢磨嘴。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:266 (ChineseName, Localization/zh.csv:149)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:270 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:265 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_sugar.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:268 (Description, Localization/zh.csv:116)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:269 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:274 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:271/272 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_sugar.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_boil_soy",
+      "aliases": [],
+      "name": "酱淋鱼片",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_boil_soy.png",
+      "categories": [],
+      "tags": [],
+      "description": "鱼片软嫩挂汁，味道不张扬，却很耐吃，适合没胃口的时候来上一盘。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:283 (ChineseName, Localization/zh.csv:190)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:287 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:282 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_boil_soy.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:285 (Description, Localization/zh.csv:413)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:286 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:291 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:288/289 (GridShapeBuilder; Textures/Items/fce_dish_recipe_boil_soy.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_stew_star",
+      "aliases": [],
+      "name": "星空煎肉",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_stew_star.png",
+      "categories": [],
+      "tags": [],
+      "description": "原来使用繁星果制作，现在只能用果糊凑合，将果糊调配好后浇在煎好的鱼排上，喜欢新鲜搭配的人大概会觉得有趣。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:300 (ChineseName, Localization/zh.csv:241)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:304 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:299 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_stew_star.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:302 (Description, Localization/zh.csv:30)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:303 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:308 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:305/306 (GridShapeBuilder; Textures/Items/fce_dish_recipe_stew_star.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_fry_plain",
+      "aliases": [],
+      "name": "金酥鱼片",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_fry_plain.png",
+      "categories": [],
+      "tags": [],
+      "description": "外壳炸得金黄酥脆，咬开之后鱼肉却还保持着柔嫩。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:317 (ChineseName, Localization/zh.csv:62)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:321 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:316 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_fry_plain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:319 (Description, Localization/zh.csv:570)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:320 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:325 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:322/323 (GridShapeBuilder; Textures/Items/fce_dish_recipe_fry_plain.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_raw_crystal",
+      "aliases": [],
+      "name": "晶透鱼生",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_raw_crystal.png",
+      "categories": [],
+      "tags": [],
+      "description": "蓝晶鱼片透着冷冽光泽，口感清脆，少许酱油便足够提鲜。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:334 (ChineseName, Localization/zh.csv:530)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:338 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:333 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_raw_crystal.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:336 (Description, Localization/zh.csv:341)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:337 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:342 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:339/340 (GridShapeBuilder; Textures/Items/fce_dish_recipe_raw_crystal.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_spicy",
+      "aliases": [],
+      "name": "鱼肉串",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_spicy.png",
+      "categories": [],
+      "tags": [],
+      "description": "辣味成品罐头或旧辣味鱼肉烤得滋响，鲜辣味一口接一口。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:351 (ChineseName, Localization/zh.csv:532)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:355 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:350 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_spicy.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:353 (Description, Localization/zh.csv:645)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:354 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:359 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:356/357 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_spicy.png 64x16px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_raw_berry",
+      "aliases": [],
+      "name": "莓光鱼生",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_raw_berry.png",
+      "categories": [],
+      "tags": [],
+      "description": "金色鱼片与荧光莓拼成一盘，光卖相就已经很抢眼，酸甜让整体显得更加轻盈。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:368 (ChineseName, Localization/zh.csv:487)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:372 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:367 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_raw_berry.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:370 (Description, Localization/zh.csv:426)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:371 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:376 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:373/374 (GridShapeBuilder; Textures/Items/fce_dish_recipe_raw_berry.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_stew_plain",
+      "aliases": [],
+      "name": "清炖鱼汤",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_stew_plain.png",
+      "categories": [],
+      "tags": [],
+      "description": "鱼肉久炖不散，汤色也没被搅浑，光这一点就很讨喜，入口温和，鲜味慢慢往外冒。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:385 (ChineseName, Localization/zh.csv:495)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:389 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:384 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_stew_plain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:387 (Description, Localization/zh.csv:182)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:388 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:393 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:390/391 (GridShapeBuilder; Textures/Items/fce_dish_recipe_stew_plain.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_raw_plain",
+      "aliases": [],
+      "name": "清鲜鱼生",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_raw_plain.png",
+      "categories": [],
+      "tags": [],
+      "description": "鱼片切得薄而整齐，吃的就是鲜鱼本身，入口干净，没有多余调味打扰。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:402 (ChineseName, Localization/zh.csv:229)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:406 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:401 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_raw_plain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:404 (Description, Localization/zh.csv:308)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:405 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:410 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:407/408 (GridShapeBuilder; Textures/Items/fce_dish_recipe_raw_plain.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_steam_plain",
+      "aliases": [],
+      "name": "清蒸鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_steam_plain.png",
+      "categories": [],
+      "tags": [],
+      "description": "大黄鱼蒸得细嫩，酱油只负责提鲜，鱼本身的鲜味被完整留了下来。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:419 (ChineseName, Localization/zh.csv:152)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:423 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:418 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_steam_plain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:421 (Description, Localization/zh.csv:141)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:422 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:427 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:424/425 (GridShapeBuilder; Textures/Items/fce_dish_recipe_steam_plain.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_salted",
+      "aliases": [],
+      "name": "盐渍炭烤鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_salted.png",
+      "categories": [],
+      "tags": [],
+      "description": "盐腌成品罐头或旧腌制鱼肉上炭火，咸香扎实，边缘烤得焦脆。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:436 (ChineseName, Localization/zh.csv:444)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:440 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:435 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_salted.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:438 (Description, Localization/zh.csv:644)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:439 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:444 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:441/442 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_salted.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_boil_clear",
+      "aliases": [],
+      "name": "一尾清汤",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_boil_clear.png",
+      "categories": [],
+      "tags": [],
+      "description": "第一口可能会让人怀疑是不是忘了放盐，小黄鱼肉嫩，汤色清透，重口党大概会嫌它寡淡。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:453 (ChineseName, Localization/zh.csv:56)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:457 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:452 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_boil_clear.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:455 (Description, Localization/zh.csv:345)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:456 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:461 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:458/459 (GridShapeBuilder; Textures/Items/fce_dish_recipe_boil_clear.png 64x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_fry_oilpacked",
+      "aliases": [],
+      "name": "油封脆鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_fry_oilpacked.png",
+      "categories": [],
+      "tags": [],
+      "description": "油浸成品罐头或旧油浸鱼肉炸得酥脆，白醋协调了浓郁油香。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:470 (ChineseName, Localization/zh.csv:109)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:474 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:469 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_fry_oilpacked.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:472 (Description, Localization/zh.csv:646)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:473 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:478 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:475/476 (GridShapeBuilder; Textures/Items/fce_dish_recipe_fry_oilpacked.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_stew_dark",
+      "aliases": [],
+      "name": "仰望星空煲",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_stew_dark.png",
+      "categories": [],
+      "tags": [],
+      "description": "似乎参考了其他名菜，深色浓汁裹住独角剑鱼，咸香里藏着一点微甜，奇怪的配色确实有点夜空的味道。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:487 (ChineseName, Localization/zh.csv:496)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:491 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:486 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_stew_dark.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:489 (Description, Localization/zh.csv:136)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:490 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:495 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:492/493 (GridShapeBuilder; Textures/Items/fce_dish_recipe_stew_dark.png 48x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_stew_nutri",
+      "aliases": [],
+      "name": "营养果焖鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_stew_nutri.png",
+      "categories": [],
+      "tags": [],
+      "description": "炖煮后完美结合起来，净水鱼本身清爽，吸足果香后多了一层柔和的甜润。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:504 (ChineseName, Localization/zh.csv:548)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:508 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:503 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_stew_nutri.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:506 (Description, Localization/zh.csv:414)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:507 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:512 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:509/510 (GridShapeBuilder; Textures/Items/fce_dish_recipe_stew_nutri.png 48x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_steam_berry",
+      "aliases": [],
+      "name": "荧光莓蒸鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_steam_berry.png",
+      "categories": [],
+      "tags": [],
+      "description": "莓果香随着蒸汽一点点渗进鱼肉，增加了独特的味道，适合拿来尝鲜，只想吃原味的人可能得适应一下。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:521 (ChineseName, Localization/zh.csv:476)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:525 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:520 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_steam_berry.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:523 (Description, Localization/zh.csv:263)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:524 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:529 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:526/527 (GridShapeBuilder; Textures/Items/fce_dish_recipe_steam_berry.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_plain",
+      "aliases": [],
+      "name": "把把鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_plain.png",
+      "categories": [],
+      "tags": [],
+      "description": "炭火气很足，表皮带着微焦，酱香和烟火味混在一起，一把一把吃特别过瘾。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:538 (ChineseName, Localization/zh.csv:424)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:542 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:537 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_plain.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:540 (Description, Localization/zh.csv:21)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:541 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:546 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:543/544 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_plain.png 64x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_grill_hot",
+      "aliases": [],
+      "name": "烈椒烤鱼",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_grill_hot.png",
+      "categories": [],
+      "tags": [],
+      "description": "炭香裹着辛辣一起冲出来，入口热烈，后劲很足，爱辣的人会很喜欢，不能吃辣的最好别尝试。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:555 (ChineseName, Localization/zh.csv:210)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:559 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:554 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_grill_hot.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:557 (Description, Localization/zh.csv:43)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:558 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:563 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:560/561 (GridShapeBuilder; Textures/Items/fce_dish_recipe_grill_hot.png 64x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_pan_juice",
+      "aliases": [],
+      "name": "代糖亮汁鱼排",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_pan_juice.png",
+      "categories": [],
+      "tags": [],
+      "description": "亮晶晶的酸甜汁裹着鱼排，外层微脆，里面仍旧带着弹性，没有传统糖醋鱼排的厚重。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:572 (ChineseName, Localization/zh.csv:338)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:576 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:571 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_pan_juice.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:574 (Description, Localization/zh.csv:364)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:575 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:580 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:577/578 (GridShapeBuilder; Textures/Items/fce_dish_recipe_pan_juice.png 48x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dish_recipe_pan_cheese",
+      "aliases": [],
+      "name": "奶酪煎鱼排",
+      "mod": "fishing-cuisine-expansion",
+      "price": 1,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dish_recipe_pan_cheese.png",
+      "categories": [],
+      "tags": [],
+      "description": "电鳗片煎得紧实弹牙，再盖上一层热奶酪，香气几乎有点横冲直撞，就是吃到后面难免有点腻。",
+      "flavor": "趁热交给正在等候的食客。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:589 (ChineseName, Localization/zh.csv:289)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:593 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:588 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dish_recipe_pan_cheese.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:591 (Description, Localization/zh.csv:526)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:592 (Flavor, Localization/zh.csv:71)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:597 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:594/595 (GridShapeBuilder; Textures/Items/fce_dish_recipe_pan_cheese.png 64x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_vinegar",
+      "aliases": [],
+      "name": "白醋",
+      "mod": "fishing-cuisine-expansion",
+      "price": 40,
+      "shape": [
+        1,
+        4
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_vinegar.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "料理调料，剩余 20 次。",
+      "flavor": "放入料理台的调料区，成功出菜时消耗一次。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:606 (ChineseName, Localization/zh.csv:318)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:610 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:605 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_vinegar.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:608 (Description, Localization/zh.csv:287)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:609 (Flavor, Localization/zh.csv:384)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:614 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:611/612 (GridShapeBuilder; Textures/Items/fce_vinegar.png 16x64px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_light_soy",
+      "aliases": [],
+      "name": "酱油",
+      "mod": "fishing-cuisine-expansion",
+      "price": 40,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_light_soy.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "料理调料，剩余 20 次。",
+      "flavor": "放入料理台的调料区，成功出菜时消耗一次。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:625 (ChineseName, Localization/zh.csv:32)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:629 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:624 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_light_soy.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:627 (Description, Localization/zh.csv:287)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:628 (Flavor, Localization/zh.csv:384)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:633 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:630/631 (GridShapeBuilder; Textures/Items/fce_light_soy.png 16x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_dark_soy",
+      "aliases": [],
+      "name": "老抽",
+      "mod": "fishing-cuisine-expansion",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_dark_soy.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "料理调料，剩余 20 次。",
+      "flavor": "放入料理台的调料区，成功出菜时消耗一次。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:644 (ChineseName, Localization/zh.csv:551)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:648 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:643 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_dark_soy.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:646 (Description, Localization/zh.csv:287)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:647 (Flavor, Localization/zh.csv:384)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:652 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:649/650 (GridShapeBuilder; Textures/Items/fce_dark_soy.png 32x48px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_cooking_wine",
+      "aliases": [],
+      "name": "料酒",
+      "mod": "fishing-cuisine-expansion",
+      "price": 40,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_cooking_wine.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "料理调料，剩余 20 次。",
+      "flavor": "放入料理台的调料区，成功出菜时消耗一次。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:663 (ChineseName, Localization/zh.csv:128)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:667 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:662 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_cooking_wine.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:665 (Description, Localization/zh.csv:287)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:666 (Flavor, Localization/zh.csv:384)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:671 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:668/669 (GridShapeBuilder; Textures/Items/fce_cooking_wine.png 16x32px, 每格 16px)"
+      }
+    },
+    {
+      "id": "fce_sugar",
+      "aliases": [],
+      "name": "糖罐",
+      "mod": "fishing-cuisine-expansion",
+      "price": 40,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/fishing-cuisine-expansion/fce_sugar.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "料理调料，剩余 20 次。",
+      "flavor": "放入料理台的调料区，成功出菜时消耗一次。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:FishingCuisineExpansion.content.items.json:682 (ChineseName, Localization/zh.csv:177)",
+        "price": "declared:FishingCuisineExpansion.content.items.json:686 (Value -> unitValue)",
+        "icon": "declared:FishingCuisineExpansion.content.items.json:681 (ApplySprite 用 Id 作 sprite 键; Textures/Items/fce_sugar.png)",
+        "description": "declared:FishingCuisineExpansion.content.items.json:684 (Description, Localization/zh.csv:287)",
+        "flavor": "declared:FishingCuisineExpansion.content.items.json:685 (Flavor, Localization/zh.csv:384)",
+        "categories": "declared:FishingCuisineExpansion.content.items.json:690 (Types 逐项 SetGameItemType)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:FishingCuisineExpansion.content.items.json:687/688 (GridShapeBuilder; Textures/Items/fce_sugar.png 16x32px, 每格 16px)"
+      }
+    }
+  ]
+}

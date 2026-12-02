@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.ram_memory_16gb_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '装进内存条仍计入总容量：它能把整条推到对应档位（1 组 T2、2 组 T3、3 组 T4、4 组 T5），但整条带破损标记，装进主板后整机检测先报内部坏件。'
+    source: '据 ComponentAssembly.cs:143-146、ComponentAssembly.cs:122-141、MachineAssessment.cs:20-30'
+  - type: 'process'
+    text: '没有维修配方：内存颗粒属于不可修芯片，只能换件或回收；修机体不会顺带修好里面的颗粒。'
+    source: '据 PartProcessing.cs:75-126、zh.csv:306、zh.csv:432'
+  - type: 'process'
+    text: '回收预算按残值 64 C 的 50% 是 32 C、高效利用 75% 是 48 C，只出整份材料；其余值不累计。'
+    source: '据 Recycling.cs:16-31、zh.csv:313'
+  - type: 'sell'
+    text: '破损颗粒组没有买家：手机装机佬只收完好件，装成整条也是破损内存，收购商不收坏件。'
+    source: '据 AssemblerTrading.cs:231-271、MachineAssessment.cs:20-30'
+sources:
+  - source: '芯片封装机次品'
+    detail: 'T3 内存颗粒配方基础良率 86%，14% 出破损组；材料与加工费照扣，裸片 ×4、线缆 ×1、通用电子 ×6、加工费 6 C（据 ProductionCatalog.cs:134-139、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 14%'
+  - source: '拆破损内存条'
+    detail: '拆破损内存时颗粒损坏权重为 3，是内存族最高的一档，坏内存里最容易先坏颗粒；拆 T5 破损内存时 4 组颗粒可能全部判损（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:216-334）。'
+related:
+  - 'pcrepair.ram_memory_16gb'
+  - 'pcrepair.ram_memory_8gb_broken'
+  - 'pcrepair.ram_memory_4gb_broken'
+  - 'pcrepair.ram_body_broken'
+  - 'pcrepair.component_ram_t5_broken'
+  - 'pcrepair.chip_packager'
+notes: '价值 64 C（320÷5）、占 1×1；不可修，只能回收或换件；损坏权重 3，与显卡显存、固态闪存同档（据 ComponentAssembly.cs:28-35、ComponentRecipe.cs:79-95、PartProcessing.cs:75-126）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_stew_mold_pudding'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅小火炖煮，主材是拉恩的噩梦鱼肉（鱼片），不是整鱼；料酒放调料区、合成奶酪放食材区，两样都要；手册的写法是鱼片在料酒中炖煮成肉泥，再和奶酪做成小甜品'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:227；ManualSession.cs:308'
+  - type: 'craft'
+    text: '非初始配方目标分 95，拉恩的噩梦鱼片炖煮适性 +20，标准份 115 分被夹到 100；轻食也有 98，大份与盛宴都是 100，份量几乎不再影响评分'
+    source: '据 Runtime.cs:227,1455-1463；CookingScoringRules.cs:365-375；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '非初始配方，第一次做出来才进已解锁列表；满分让它对多数最低评分要求都稳，但菜名或做法写错照扣两星，评分补不回那两星'
+    source: '据 CookingService.cs:181-184；CuisineProgressStore.cs:43-61；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '主材必须是鱼片形态，拿整条拉恩的噩梦鱼不能直接下锅，要先取肉；料酒之外补盐和辣椒最多凑到三种调料，补其它瓶装调料或配方外辅料都会失配'
+    source: '据 CookingRecipeRules.cs:20-39；CookingSelectionRules.cs:17-22；IngredientReader.cs:44-58'
+  - type: 'eat'
+    text: '详情开头写一次意外促成的甜品、鱼泥与奶酪融合；主材特性是气味浓重、宜充分炖煮、不宜鱼生，这也解释了为什么炖煮能给到 +20、鱼生却是 -25'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:365-375,673'
+sources:
+  - source: '料理台'
+    detail: '煮锅小火炖拉恩的噩梦鱼片，配合成奶酪与料酒；奶酪整块消耗、料酒扣 1 次使用次数，热菜抽 5 点电.(据 Runtime.cs:227；CookingService.cs:60-68,142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 23 行：炖煮霉裹布丁、主材拉恩的噩梦鱼肉、辅料合成奶酪料酒；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:23；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_fishing_kitchen'
+  - 'fce_dish_recipe_stew_dark'
+  - 'fce_dish_recipe_pan_cheese'
+  - 'fce_cooking_wine'
+notes: '价格 1（模板价）；无品类；占 2×2 格；带 dish 附件；物品模板 150 kcal，成品实际热量按投入材料累加；命中配方后 unitValue = 食材价值×0.7×(1＋评分/100)，四舍五入且至少 1.(据 FishingCuisineExpansion.content.items.json:180-198；CookingOutcomeCore.cs:22)'
+---

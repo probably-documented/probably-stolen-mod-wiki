@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.psu_power_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '仍能装进电源并计入额定功率：装它和装完好组一样把整只电源推到 T5，但电源面板的可用功率只数完好组，这一组实际供不出 1000 W；装出的整只电源带破损标记，装进机箱后整机检测先报内部坏件。'
+    source: '据 ComponentAssembly.cs:122-141、ComponentAssembly.cs:188-191、WorkroomComponentParts.cs:229-235、MachineAssessment.cs:20-30、zh.csv:311'
+  - type: 'process'
+    text: '维修是主要出路：通用电子 ×13、线缆 ×13，维修费零，修好后回到完好的 1200 C 电容组；批量拆修机的维修模式走同一配方，材料先扣工作间、不足再从储存箱补。'
+    source: '据 PartProcessing.cs:119-124、WorkroomComponentParts.cs:289-330、zh.csv:312、zh.csv:430'
+  - type: 'process'
+    text: '不修就只能回收：残值 240 C，预算按 50% 是 120 C、高效利用 75% 是 180 C，只出整份材料；电容组属于可修件，报废模式不收。'
+    source: '据 Recycling.cs:16-31、PartProcessing.cs:57-63、zh.csv:313'
+  - type: 'sell'
+    text: '没有买家：手机装机佬只收完好部件，下层与上层装机佬收整件不收裸件，按 240 C 挂着等收购只会白占格子。'
+    source: '据 AssemblerTrading.cs:231-271'
+sources:
+  - source: '部件加工机次品'
+    detail: 'T5 电容配方基础良率 85%，失败的 15% 直接出这只破损组；加工费 21 C 照收，通用电子 ×26 与线缆 ×5 照扣（据 ProductionCatalog.cs:232-236、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 15%'
+  - source: '拆破损自组电源'
+    detail: '破损电源拆件时按拆解种子把 25%、50% 或 75% 的子件判损，电容的损坏权重是 2（机体 1，颗粒与芯片 3）；只有原本装着 T5 电容的自组电源才可能拆出这一件（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:216-334）。'
+related:
+  - 'pcrepair.psu_power_t5'
+  - 'pcrepair.psu_power_t4_broken'
+  - 'pcrepair.psu_body'
+  - 'pcrepair.component_psu_t5_broken'
+  - 'pcrepair.batch_service_tool'
+  - 'pcrepair.parts_mill'
+notes: '价值 240 C（1200÷5）、占 1×1；挂 PCREPAIR_T5 与 PCREPAIR_BROKEN，不挂 PCREPAIR_PSU。拆解损坏权重 2；修料 13+13，修好值 1200 C，远高于 50% 回收的 120 C（据 ComponentAssembly.cs:28-35、ComponentRecipe.cs:79-95、PartProcessing.cs:119-124、ComponentItemDefinitions.cs:326-342）。'
+---

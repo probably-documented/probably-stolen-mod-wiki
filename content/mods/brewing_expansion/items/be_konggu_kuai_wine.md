@@ -1,0 +1,30 @@
+---
+item_id: 'be_konggu_kuai_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗虚空李配一棵苦艾草塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是空谷苦艾; 虚空李是遗光档、苦艾草是凡间档, 两颗先后不影响配方'
+    source: '据 BarrelWine.cs:367-370;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 虚空李原浆与苦艾草原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 500, 与沉渊米酿、星落麦田、冷星入盏同为 500 一档; 同章的坠羽晨雾、余光未冷是 880, 夜香沉寂、星坠青藤是 560, 星尘挽歌 1200'
+    source: '据 BarrelWine.cs:38-39,61-67,450-451'
+  - type: 'limit'
+    text: '遗光档果实配错就落到余烬(基础价 460), 比如虚空李配柠檬、配青提都没有专有配方; 虚空李×2 是坠羽晨雾(880), 不是这一瓶'
+    source: '据 BarrelWine.cs:245-248,363-390,410-418'
+sources:
+  - source: '空瓶发酵'
+    detail: '虚空李配苦艾草是遗光残页 13 条里的第 4 条; 虚空李还配水稻、茉莉、星尘莓、珍妮莫罗, 各自出沉渊米酿、夜香沉寂、星尘挽歌、左耳（据 BrewingManualRecipes.cs:252-267;BarrelWine.cs:363-390）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 原水里的毒性和快感会原样留进成酒, 两条线都停不下来（据 BrewingBarrel.cs:444-449;zh.csv `be_large_brewing_barrel_guide_body`）'
+related:
+  - 'be_void_plum_fruit'
+  - 'be_wormwood_fruit'
+  - 'be_void_plum_wine'
+  - 'be_wormwood_wine'
+  - 'be_chenyuan_miniang_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 500, 成品占 1×4 格; 配方在《酿酒手册》的遗光残页一章, 是该章 13 条里的第 4 条。(据 BarrelWine.cs:62,442;BrewingManualRecipes.cs:252-267)'
+---

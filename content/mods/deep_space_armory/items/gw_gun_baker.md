@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_baker'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者（自然到访 6%）只收奢侈品与磁带；这把古董算 LUXURY_ITEM，可以整把卖给他，预算 350 + 天数×15。'
+    source: '据 Suppliers.cs:789-798、IntruderBuyPatch.cs:9-14、NaturalVisits.cs:60'
+  - type: 'showcase'
+    text: '摆进展示柜能吃到 +10 个百分点的到访加成：入侵者的展柜标签是 CASSETTE_TAG 与 LUXURY_ITEM，展柜里有它时当天概率从 6% 提到 16%。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '走收集品分支，不建枪械改装窗口、没有弹匣槽，也没有任何芯片配方；违禁等级 0，不需要枪证。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:232-243'
+sources:
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价摆上柜台，贝克是否在列不固定（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '对话结束后 35% 概率塞一件古董，按 1.6 倍标价，贝克要 344；另外 15% 概率塞一个黑市武器箱（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+  - source: '黑市武器箱'
+    detail: '池子里 19 把枪（THUNDER 被隐藏名单过滤后 18 把可用），贝克权重 1.5、池内权重合计 88.3；幸运值会多抽几次取价值最高的一把，古董往往被现代高价枪挤掉（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.5/88.3，约 1.7%'
+related:
+  - 'gw_gun_brown_bess'
+  - 'gw_gun_charleville'
+  - 'gw_gun_blunderbuss'
+  - 'gw_crate_black_small'
+notes: '价格 215、占 8×3；四把燧发/线膛古董里精准度最高（基础 66），威力 64、风格 58、可靠性 44、后坐 50、人机 50、维修 44；LOWTECH、违禁等级 0（据 EarlyGunsContent.cs:230-248）。'
+---

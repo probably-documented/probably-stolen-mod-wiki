@@ -1,0 +1,33 @@
+---
+item_id: 'gf_rat_dung_bait'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'use'
+    text: '出海用：双击把实体转进出航装备库，记录剩余耐久 15；只对血色鱼影生效，成功率提高 25 个百分点，普通鱼点和巨型鱼影都吃不到这个加成；温泉排口每竿再多扣 1 点耐久'
+    source: '据 TackleShop/FishingBaitRuntime.cs:103-128,146-166; TackleShop.Logic.Items/BaitRules.cs:23-50; TackleShop/TidalExpeditionRuntime.cs:4387'
+  - type: 'use'
+    text: '拾荒用：拖进随身鱼竿的鱼饵槽，把大黄鱼、鼠鱼在该钓点里的权重各加 16，每轮消耗 1 点耐久，上鱼率固定 50%'
+    source: '据 TackleShop/FishingBaitRuntime.cs:241-290; TackleShop/SimpleFishingRuntime.cs:17-22,465-471'
+  - type: 'craft'
+    text: '在加工台合成：小份粪便×5 换 1 个鼠屎球，即时完成，输入重量 100% 保留'
+    source: '据 Fishing.Items.station.json:665-676; Fishing.Gameplay.metadata.json:2111-2133'
+  - type: 'craft'
+    text: '能改造成持久鼠屎球（鼠屎球×1 + 小份粪便×5）或强效鼠屎球（鼠屎球×1 + 盐×3）；这两条属于威利改良鱼饵委托的报酬，委托没做完时加工台不列'
+    source: '据 Fishing.Items.station.json:862-895; TackleShop/AdvancedBaitRecipeRuntime.cs:9-68; TackleShop/StoryRuntime.cs:1846-1866'
+  - type: 'story'
+    text: '威利的四种基础鱼饵交付点名要它：四种基础鱼饵各交 1 个，交齐后他隔一天整理出改良配方'
+    source: '据 TackleShop/StoryRuntime.cs:83,327-337,1846-1866'
+sources:
+  - source: '威利渔具铺的简易鱼饵货架'
+    detail: '货架按基础鱼饵补货，鼠屎球每次补 3 件，售价按物品价值 60 结算（据 TackleShop/SimpleFishingRuntime.cs:474-490; TackleShop/Runtime.cs:98-120）'
+    probability: '每次补货 3 件'
+  - source: '远洋出航港口装备'
+    detail: '出航整备的港口装备商店直接卖 60 信用点，买下后加入出航装备库，占的是鱼饵位（据 TackleShop/TidalExpeditionRuntime.cs:22212）'
+related:
+  - 'gf_durable_rat_dung_bait'
+  - 'gf_strong_rat_dung_bait'
+  - 'gf_ratfish'
+  - 'gf_fish_mince_bait'
+  - 'gf_processing_station'
+notes: '价格 60，占 1×1 格，类型 FOOD，带 FISHING_BAIT；耐久 15，血色鱼影 +25 个百分点；拾荒把大黄鱼与鼠鱼的权重各 +16；简易钓鱼与出海各记各的耐久（据 Fishing.Items.bait.json:3-26; TackleShop/FishingBaitRuntime.cs:241-290）'
+---

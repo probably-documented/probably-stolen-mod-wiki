@@ -1,0 +1,31 @@
+---
+item_id: 'agri_grainbird_feather'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'harvest'
+    text: '穗羽鸟每 3 个饱食的夜晚长出 1 束穗羽,雌雄都长;用采集剪点它收取,产物落进鸟所在的物品栏,攒着不收的会在宰杀时一并掉出'
+    source: '据 AgriLivestockRules.cs:158-171;AgriLivestockRuntime.cs:191-209,521-538;AgriLivestockInteraction.cs:7-30'
+  - type: 'tailor'
+    text: '缝纫机的装配工序要拿它做衬料:畜牧者制服 2 束、园艺师制服 2 束、采购经理制服 2 束'
+    source: '据 AgriTailoringRules.cs:216-240'
+  - type: 'sell'
+    text: '商人按束收购,基础价 75'
+    source: '据 AgriLivestockItems.cs:50'
+sources:
+  - source: '剪羽产出'
+    detail: '长羽进度只对成年、体型到第 3 档且饱食健康的鸟累计,满 3 夜得 1 束;身上未收的份额在自动屠宰时按份补掉（据 AgriLivestockRules.cs:158-171;AgriLivestockRuntime.cs:191-209,521-538）'
+  - source: '制衣材料'
+    detail: '2.0.12 把羊毛、羽毛、兽皮按职业用途并入九套制服的装配材料,穗羽只进畜牧者、园艺师与采购经理三套（据 README.txt:4;AgriTailoringRules.cs:216-240）'
+  - source: '数据登记'
+    detail: '作为交易品登记,尺寸 1×2、基础价 75,带 AGRI_LIVESTOCK_TRADE 标记（据 AgriLivestockItems.cs:50,249-269）'
+related:
+  - 'agri_grainbird'
+  - 'agri_fleece'
+  - 'agri_shorthog_hide'
+  - 'agri_uniform_breeder'
+  - 'agri_uniform_gardener'
+  - 'agri_uniform_buyer'
+  - 'agri_harvest_shears'
+notes: '不堆叠;属于制衣材料一类的交易品,不是食材,料理与打包台都不收（据 AgriLivestockItems.cs:50,263-265;AgriLivestockLabels.cs:114-118）。'
+---

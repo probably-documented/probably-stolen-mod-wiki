@@ -1,0 +1,33 @@
+---
+item_id: 'visual_probe_20261031_three.true_juice_grape_pouch'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 450, 占 2×3 格, 品类 FOOD / BREVAGE / PROCESSED_FOOD / TREAT; AlcoholLevel=0, 不触发酒精初始化, 走 FoodItemHelper 的普通食物路径'
+    source: '据 ItemCatalog.cs:1001-1012、ItemCatalog.cs:2064-2071'
+  - type: 'use'
+    text: '冷藏: Chill=true 让原版冰箱接住它; 软袋没有专门音效, AudioKind=0 且 Canned=false, 结果是纸盒音效'
+    source: '据 ItemCatalog.cs:1008-1012、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '饮冰室上架: 这一款也在顾玉京的 10 种常用饮里; 每趟 2-7 件里最多 4 件无酒精饮品, 四款果汁加气泡水、奶昔、四款茶饮共同争这 4 个位置'
+    source: '据 NpcStock.cs:18,51-59、NpcRuntime.cs:767-799、NpcOptions.cs:25'
+  - type: 'mod'
+    text: '食物商贩换货: 权重 8; 与它同池的葡萄味全息小吃也是 8, 但那是 21 元 250 卡的甜品, 这袋 18 元 450 卡, 同权重下抽到哪件只看随机数'
+    source: '据 ItemCatalog.cs:1010、ItemCatalog.cs:474-483、NpcOrdinaryPool.cs:10-19、VendorSpawning.cs:467-479'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: 'YinDrinks 的 10 条含这件; 抽取按档位定 2-7 件, 每轮从尚未选中的条目里排除已满额的类别(无酒精 4 件、酒 3 件), 所以一趟里不会出现两袋同味果汁(据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcOptions.cs:25)'
+    probability: '每趟 2-7 件, 无酒精单品出现率待补充'
+  - source: '食物商贩换货'
+    detail: '未退役且 SpawnWeight=8, 会进普通换货池; 带 mod 前缀或带冒号的物品不会被当成原版报价, 反过来 mod 也不会被替换成原版(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时), 抽中本件的比例待补充'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / “Real” Juice Grape Flavor」刷一件; 入口只在未退役条目上注册(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.true_juice_orange_pouch'
+  - 'visual_probe_20261031_three.true_juice_lemon_pouch'
+  - 'visual_probe_20261031_three.true_juice_strawberry_pouch'
+  - 'visual_probe_20261031_three.07_holobites_grape'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 18, 占 2×3 格(宽 2 × 高 3), 热量 450, 非罐头非肉类, 换货池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:93-94. 描述里的「果香浓烈、色泽饱满」没有对应字段, ItemDef 只有热量、罐头、肉类三项会写进物品; 四款果汁的数值完全相同, 挑哪款只影响名称、描述和贴图(据 ItemCatalog.cs:993-1013).'
+---

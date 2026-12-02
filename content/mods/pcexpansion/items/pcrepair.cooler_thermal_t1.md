@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.cooler_thermal_t1'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进散热器通用机体的导热槽：机体、导热模组、风扇模组各一件拼成完整散热器，整件档位取导热模组的 T1；机体与风扇不参与配置 T 判定，成品实价按三件相加（标准配置 30＋50＋20＝100 C）。'
+    source: '据 ComponentRecipes.cs:196-201、ComponentAssembly.cs:122-141、ComponentAssembly.cs:148-151、HardwareEconomyPrices.cs:34-41'
+  - type: 'craft'
+    text: '部件加工机按图纸加工：每件金属螺丝 ×1、本机金属溶液 20 mL，加工费 15 C，单件工作量 4，每批最多 24 件，基础良率 90%；良率没命中的产出是破损件，基础良率不等于必出完好件。'
+    source: '据 ProductionCatalog.cs:254、ProductionCatalog.cs:341、ProductionRecipe.cs:80-90、ProductionRuntime.cs:1323-1327'
+  - type: 'learn'
+    text: '图纸在资料共享站按难度开卖，T1 从第 6 天起售、80 C；也可以把一件样品放进蓝图扫描仪研究（20 C、50 工作量），学成后两条途径共用同一张图纸。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRecipe.cs:57-73、zh.csv:439'
+  - type: 'limit'
+    text: 'T1 把整机最低档压到 1；检测要求最高档减最低档不超过 3，所以带它的整机最高只能到 T4，配 T5 显卡或内存会直接判跨档。'
+    source: '据 MachineAssessment.cs:40-49、MachineLayout.cs:175-197'
+sources:
+  - source: '部件加工机'
+    detail: '选 T1 导热模组图纸后按件排队，每件吃金属螺丝 ×1、本机溶液 20 mL，成品直接进工作间储存箱；溶液不能从别台机器借（据 ProductionCatalog.cs:254、ProductionRecipe.cs:80-90、zh.csv:446）。'
+  - source: '洛夕硬件预订'
+    detail: '每日配件目录从 8 类 × T1–T4 共 32 个整件型号里抽 10 个，T1 散热器整件在列；订到后拆成三件，完好整件的子件都是完好的（据 ServerOrderCatalog.cs:26、ServerOrderCatalog.cs:79-101、ComponentAssembly.cs:193-336）。'
+    probability: '单个整件型号约 31%/天'
+  - source: '破损机箱（盲盒）'
+    detail: 'T1 机箱的散热器槽给的是整件，拆开才见子件；完整整件拆出的 T1 导热模组保持完好，破损整件才会在拆件时判损（据 CaseContents.cs:5-9、CrateLootPlanner.cs:90-100、ComponentAssembly.cs:193-336）。'
+    probability: '每格 65% 出件，出件中 40% 为破损整件'
+related:
+  - 'pcrepair.cooler_thermal_t1_broken'
+  - 'pcrepair.cooler_thermal_t2'
+  - 'pcrepair.cooler_body'
+  - 'pcrepair.cooler_fan_standard'
+  - 'pcrepair.component_cooler_t1'
+notes: '价值 50 C、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T1。整件散热器的 T 档由它决定，破损后维修要金属螺丝 ×2（据 HardwareEconomyPrices.cs:34-41、ComponentAssembly.cs:122-141、PartProcessing.cs:107-109）。'
+---

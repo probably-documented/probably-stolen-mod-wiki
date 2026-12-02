@@ -1,0 +1,30 @@
+---
+item_id: 'be_xingzhui_qingteng_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗星尘莓配一颗青提, 再加一份酵母和 750 毫升水在空酒瓶里发酵, 出来就是星坠青藤, 两颗不分先后; 两种果实各压成原浆走酿造桶, 出的是同一款'
+    source: '据 BarrelWine.cs:66,383-386;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '陈化放进流年酒柜: 每个有效夜晚按 1 加 整数部分(质量÷125) 天加龄, 每加 1 天价值 +3, 并附上冰镇; 空仓或供不上电的夜晚不算'
+    source: '据 LiunianWineAge.cs:33,43;LiunianExtendedDailyAge.cs:18;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 560, 与夜香沉寂、梦见电子羊同价; 卖给任何客人(买走数量大于 0)都按基础价值累计酿酒证书进度, 泥泥的烟酒收购预算更高'
+    source: '据 BarrelWine.cs:65-66,450-451;CertificateCustomerSale.cs:9-13;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '主料是遗光档的星尘莓, 配方收在《酿酒手册》遗光残页, 是该章 13 条里的第 8 条; 空瓶发酵时两颗 2 分果得 4 分、用了两颗果实再 +1, 加酵母和优质水可到 7 分, 6 分升琼浆玉液(+75%)、7 分升云液玉髓(+100%); 走酿造桶则把两份原浆的果实分相加除以 4 四舍五入'
+    source: '据 BrewingManualRecipes.cs:252-267;Localization/zh.csv:644,415;BrewingBarrel.cs:486-490'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '星尘莓配青提是遗光残页里的这一条; 星尘莓配小麦是星落麦田(500)、配柠檬是冷星入盏(500)、配茉莉是梦见电子羊(560)、配虚空李是星尘挽歌(1200), 两份星尘莓则是余光未冷（据 Localization/zh.csv:384;BarrelWine.cs:149-152,247-248,371-390）'
+  - source: '酿造桶批量'
+    detail: '星尘莓与青提各压一份原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 一批最多 4 瓶（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_stardust_berry_fruit'
+  - 'be_stardust_berry_seed'
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_seed'
+  - 'be_xingluo_maitian_wine'
+  - 'be_lengxing_ruzhan_wine'
+notes: '价格 560, 成品占 1×4 格; 同时属于 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三类; 6 分以下按原价结算。(据 BarrelWine.cs:66,442,455-457)'
+---

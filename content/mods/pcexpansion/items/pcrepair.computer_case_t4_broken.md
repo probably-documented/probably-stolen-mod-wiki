@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.computer_case_t4_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '送进工作间机箱面板拆卸开封：12 个槽位固定为风扇、电源、主板、CPU、散热器、4 条内存、显卡、2 个存储，每格 65% 出件，出件中 40% 破损；内容在生成时就已固定，重复拆装不会换一批。T4 箱的配件档位是 20% T2、34% T3、45% T4、1% T5。'
+    source: '据 CaseContents.cs:5-9、CrateLootPlanner.cs:83-101、CrateLootPlanner.cs:314-331、CrateLootPlanner.cs:350-364、CaseUnboxing.cs:46-56'
+  - type: 'use'
+    text: '开封前先把抽到的配件一次性放进工作间库存，空间不够就保持未开封；12 个槽位的固定内容基础估值落在箱价的三成到两倍之间，T4 箱对应 600–4000 C。'
+    source: '据 MachineAssemblyAdapter.cs:114-129、CrateLootPlanner.cs:83-84、zh.csv:1927'
+  - type: 'process'
+    text: '开完剩空壳，价值归 0；在同一面板做本体材料维修，T4 要废金属 ×2、金属锭 ×2、3D打印耗材 ×1、金属螺丝 ×1，并先陈列「洛夕的工具包」，修好恢复成完好 T4 机箱、价值 544 C，内部配件不会一起修好。'
+    source: '据 MachineSnapshot.cs:44-65、MachineRepair.cs:63-105、zh.csv:302-305'
+  - type: 'process'
+    text: '空壳不修可当熔炼料：机体成型机收内部清空且未上锁的破损机箱，T4 折 240 mL 溶液；封箱按 2000 C 计价，开封后 0 C，值钱的是箱里那批固定配件。'
+    source: '据 ProductionRuntime.cs:888-915、CaseEconomy.cs:46-49、CaseEconomy.cs:80-110'
+sources:
+  - source: '上层区电脑收购商的货架'
+    detail: '上层区电脑收购商每次来访固定摆 1 台破损 T4 或 T5 机箱，两档各一半；这是 T4 封箱的常规货架，售价按未开封箱价 2000 C 计（据 UpperBuyerRules.cs:74-77、NpcCommerceRuntime.cs:1654-1668、ComponentItemDefinitions.cs:368-373）。'
+    probability: '每次来访 1 台，二分之一为 T4'
+  - source: '机体成型机失败品'
+    detail: 'T4 机箱基础良率 87%，失败时出破损空壳，没有盲盒内容，残值只有 109 C；它是同一个物品 id 的空壳形态，不是封箱（据 ProductionCatalog.cs:338、ProductionOutput.cs:16-49、Recycling.cs:57-60）。'
+    probability: '基础良率 87%，失败率一成多'
+related:
+  - 'pcrepair.computer_case_t4'
+  - 'pcrepair.computer_case_t5_broken'
+  - 'pcrepair.case_former'
+  - 'pcrepair.collection.luoxi_toolbox'
+  - 'pcrepair.batch_service_tool'
+notes: '封箱价值 2000 C、占 4×4；开封后空壳 0 C，T4 本体维修要废金属 ×2、金属锭 ×2、3D打印耗材 ×1、金属螺丝 ×1，修回 544 C；自制失败的空壳残值 109 C，且从不带盲盒（据 HardwareEconomyPrices.cs:17-18、CaseEconomy.cs:46-49、MachineRepair.cs:81-105、Recycling.cs:57-60）。'
+---

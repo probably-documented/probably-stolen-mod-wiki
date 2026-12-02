@@ -1,0 +1,30 @@
+---
+item_id: 'be_lava_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗辣椒配一颗柠檬塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是熔岩; 辣椒×2 本是辣椒酒、柠檬×2 本是柠檬酒, 两味合酿才换这一瓶, 先后顺序不影响'
+    source: '据 BarrelWine.cs:173-176,217-218,227-228;FormalRecipeFermentation.cs:26-45;zh.csv `be_manual_flow_3`'
+  - type: 'process'
+    text: '大批量走酿造桶: 辣椒原浆与柠檬原浆各一份进原料区, 空瓶与酵母按瓶数补齐, 每瓶扣两份原浆各 1 次用量和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与辣椒酒、柠檬酒、爵士同处全书最低一档; 靠陈化抬价, 流年酒柜每晚 +3, 质量越高每晚能多陈几天'
+    source: '据 BarrelWine.cs:24-29,89,93,450-451;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '凡间双穗里没有的搭配按杂酿(基础价 80)算: 辣椒配花椒是赤麻渡、配杨梅是灼泪衔丹, 柠檬配甘蔗是酸甜半盏、配苦艾是半盏酸苦、配黄瓜是酸黄瓜'
+    source: '据 BarrelWine.cs:193-196,255-274,355-358,410-418'
+sources:
+  - source: '空瓶发酵'
+    detail: '辣椒配柠檬是凡间双穗 14 条里的第 13 条, 这一章全是两种凡间果实的合酿（据 BrewingManualRecipes.cs:195-211;BarrelWine.cs:173-176）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分 ÷4 四舍五入, 作为每瓶酒的果实加分（据 BrewingBarrel.cs:444-449,485-490）'
+related:
+  - 'be_chili_fruit'
+  - 'be_lemon_fruit'
+  - 'be_chili_wine'
+  - 'be_lemon_wine'
+  - 'be_jazz_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在《酿酒手册》的凡间双穗一章, 是该章 14 条里的第 13 条。(据 BarrelWine.cs:93,442;BrewingManualRecipes.cs:195-211)'
+---

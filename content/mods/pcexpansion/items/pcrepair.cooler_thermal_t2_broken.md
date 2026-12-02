@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.cooler_thermal_t2_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '配件处理里按 T2 规格修：金属螺丝 ×5 一次扣齐；修好后回到完好 T2，价值从 27 C 恢复为 139 C。'
+    source: '据 PartProcessing.cs:98-118、WorkroomComponentParts.cs:289-330'
+  - type: 'process'
+    text: '嫌一件件修麻烦可以交给批量拆修机：它认导热模组这类有维修配方的子件，材料同样是金属螺丝 ×5，另外要占用机器电力。'
+    source: '据 BatchServiceConversion.cs:164-180、BatchServiceOperation.cs:306-320'
+  - type: 'use'
+    text: '装进散热器后整件直接判破损；装进整机的部件检测按内部破损拦下，没修好之前这台机器不能上架。'
+    source: '据 ComponentAssembly.cs:360-378、MachineAssessment.cs:24-27'
+  - type: 'sell'
+    text: '破损件没有收购方：洛夕只收完好配件，下层装机佬不收散件；只有修成完好件才回到可卖状态。'
+    source: '据 AssemblerTrading.cs:228-247、AssemblerTrading.cs:255-283'
+sources:
+  - source: '部件加工机的次品'
+    detail: 'T2 导热模组基础良率 88%，每件单独判定；没命中良率的那件以破损状态入库，价值按材料加加工费封顶，最高只有完好价的 20%（据 ProductionCatalog.cs:255-259、ProductionRuntime.cs:1323-1327、Recycling.cs:57-60）。'
+    probability: '约 12% 产出为破损件'
+  - source: '拆解破损 T2 散热器整件'
+    detail: '破损机箱的散热器槽给 T2 整件时，40% 权重是破损整件；拆件按种子判损，导热模组权重 2（机体、风扇各 1），判损后带 PCREPAIR_BROKEN（据 CaseContents.cs:5-9、ComponentAssembly.cs:193-336、ComponentRecipe.cs:79-90）。'
+    probability: '拆开时 25/50/75% 的子件判损'
+related:
+  - 'pcrepair.cooler_thermal_t2'
+  - 'pcrepair.cooler_thermal_t1_broken'
+  - 'pcrepair.cooler_body_broken'
+  - 'pcrepair.component_cooler_t2_broken'
+  - 'pcrepair.cooler_fan_standard'
+notes: '价值 27 C（完好价 139 C 的 20%，向下取整）、占 1×1；MATERIAL／PCREPAIR_COMPUTER_SUPPLIES，档位 T2 并带 PCREPAIR_BROKEN（据 WorkroomComponentParts.cs:73-76、ComponentItemDefinitions.cs:326-336）。'
+---

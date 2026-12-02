@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.cirrus_cola_alien_bug'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 350, 1×2 的猎奇口味可乐; 品类 FOOD / BREVAGE / TREAT, IsDrink=true, 直接饮用, 不需要调配或加热'
+    source: '据 ItemCatalog.cs:811-819、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: Chill=true, 原版 IsChillable 返回 false 时补丁把它改判为可冷藏, 与玉米柠檬味走同一条判定'
+    source: '据 ItemCatalog.cs:818、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '康陶上门时可能带货: 也在康陶的 30 条名单里, 抽法与同系列的玉米柠檬味相同(每趟 4-6 件, 同种最多两次); 整摊买下同样享 8% 批发折扣'
+    source: '据 NpcStock.cs:11-16,82-96、NpcRuntime.cs:767-799、NpcRuntime.cs:607'
+  - type: 'mod'
+    text: '「外星虫提取物」只是名称与描述里的说法: ItemDef 没有素材或效果字段, 建物品时只按热量、罐头、肉类三项初始化, 喝下去不会附加任何状态'
+    source: '据 ItemDef.cs:5-41、ItemCatalog.cs:2051-2071'
+sources:
+  - source: '康陶食品带货'
+    detail: '康陶名单里的两款席瑞斯可乐之一; 抽货先放 1-2 件配料再按权重补足 4-6 件成品, 权重与玉米柠檬味同为 8, 所以两款在康陶柜台上的出现机会相当(据 NpcStock.cs:11-16,82-96、NpcRuntime.cs:767-799)'
+    probability: '每趟康陶最多摆 4-6 件, 单件出现率待补充'
+  - source: '食物商贩换货'
+    detail: 'Weight 8, 与同批的低权重档(全息小吃、可颂、麦丽豆)一致; 只换顾客带来的单件、未装袋的原版 FOOD/BREVAGE, 换不换看配平(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、NpcOrdinaryPool.cs:10-19、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Cirrus Cola Alien Bug Flavor」刷一件; 未退役才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.cirrus_cola_corn_lemon'
+  - 'visual_probe_20261031_three.nicola_fire'
+  - 'visual_probe_20261031_three.nicola_original'
+  - 'visual_probe_20261031_three.npc_card_cheng'
+notes: '价格 20, 占 1×2 格(宽 1 × 高 2), 热量 350, 非罐头非肉类, 商贩池权重 8; Chill=true, IsDrink=true, AudioKind=0. 名称与描述来自 zh.csv:75-76. 这是本批唯一卖 20 元的可乐, 小可可乐三款都标 19, 玉米柠檬味也标 19; 20 元同时也是基础饮品里居中的一档(据 ItemCatalog.cs:803-823、ItemDef.cs:43-53).'
+---

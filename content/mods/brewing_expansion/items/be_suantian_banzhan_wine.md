@@ -1,0 +1,30 @@
+---
+item_id: 'be_suantian_banzhan_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '柠檬配甘蔗: 两种果实各一颗放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是酸甜半盏(基础价 115); 两颗甘蔗是朗姆酒, 两颗柠檬是柠檬酒, 配对不分先后'
+    source: '据 BarrelWine.cs:227-228,231-232,263-266;FormalRecipeFermentation.cs:16-30'
+  - type: 'process'
+    text: '批量酿: 柠檬原浆与甘蔗原浆各一份进酿造桶原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 每瓶 750 毫升水; 两份原浆各 4 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与朗姆酒、柠檬酒同价; 卖给任何客人都按基础价值累计证书进度, 进流年酒柜每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:28,32,42,445-451;NiniCertificates.cs:15-34;LiunianWineAge.cs:15,33'
+  - type: 'limit'
+    text: '品质只看果实与辅料: 两颗 2 分果实得 4 分, 用了两颗再加 1 分, 酵母与优质水各加 1 分; 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%)'
+    source: '据 zh.csv `be_manual_quality_rules`;BrewingWineQuality.cs:10,110-121'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '柠檬与甘蔗是它唯一的主配方; 名字只差一个字的半盏酸苦是苦艾配柠檬, 两瓶都是 115 的凡间档（据 BarrelWine.cs:44,263-266,271-274;Localization/zh.csv:96,98）'
+  - source: '酿造桶批量'
+    detail: '甘蔗可压原浆, 一份要四根; 两份原浆进桶后按果实 id 结算配方, 与单瓶发酵出同一款, 每份原浆 4 次用量（据 PulpConcentrator.cs:281-300;BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_lemon_fruit'
+  - 'be_sugarcane_fruit'
+  - 'be_sugarcane_wine'
+  - 'be_lemon_wine'
+  - 'be_banzhan_suanku_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 与半盏酸苦同价只差一字, 那瓶是苦艾加柠檬。(据 BarrelWine.cs:42,44,442;Localization/zh.csv:96,98)'
+---

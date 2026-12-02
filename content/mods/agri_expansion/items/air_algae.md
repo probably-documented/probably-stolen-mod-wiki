@@ -1,0 +1,37 @@
+---
+item_id: 'air_algae'
+mod: agri_expansion
+title: ''
+usage:
+  - type: 'purify'
+    text: '拖到液体容器上吸收其中的化学污染物;吸收量由深度净化等级与藻团大小决定,只清化学污染物,不去除重金属;真正吸到污染物时才会消耗'
+    source: '据 AgriItems.cs:364-390;AgriCropHandbook.cs:39'
+  - type: 'fiber'
+    text: '纤维加工机做高级布料要空气藻×3,另需韧棉纤维×5;普通规格不给布料额外的品质加成'
+    source: '据 AgriFiberRules.cs:15-22,42,56-63;AgriFiberItems.cs:57-68'
+  - type: 'chemistry'
+    text: '搅拌成空气藻糊;与等量电浆草糊混合并加热到120℃以上,生成还原剂与植物质'
+    source: '据 AgriChemistry.cs:10,41-58;AgriChemRules.cs:15-23;AgriChemRecipeNote.cs:18'
+  - type: 'perfume'
+    text: '在干燥机里做成空气藻粉末,或进萃取机做成空气藻精华;普通作物按10点计入,凑够100出一份;教程里的「温室花露香水」就以前者为主料'
+    source: '据 AgriPerfumeCatalog.cs:19-20;AgriPerfumeManualText.cs:40-42;AgriPerfumeItems.cs:256-269'
+  - type: 'tailor'
+    text: '第二档制服(园艺师、厨师、安保人员)的缝合步骤各要空气藻×6;畜牧者制服的装配步骤还要空气藻×4'
+    source: '据 AgriTailoringRules.cs:12,16,113,154'
+sources:
+  - source: '种植收获(据 AgriPlants.cs:31-35,76-79)'
+    detail: '用空气藻孢子在水培槽种出,收获时由游戏按植株健康度分出小、普通、大、巨大四种规格;深度净化基因会把净化量写进藻团'
+  - source: '种子来源(据 AgriItems.cs:117-126;AgriLootPatch.cs:16)'
+    detail: '解锁水培后,退休农夫会出售空气藻孢子;水培掉落表也以权重10加入该种子'
+  - source: '基因加成(据 AgriTraits.cs:29-33)'
+    detail: '深度净化基因决定藻团能吸收的化学污染物量,可通过育种提高等级'
+related:
+  - 'air_algae_s'
+  - 'air_algae_l'
+  - 'air_algae_xl'
+  - 'air_algae_seed'
+  - 'agri_fabric_advanced'
+  - 'agri_scent_air_algae_powder'
+  - 'agri_scent_air_algae_essence'
+notes: '本件为普通规格。同一作物的四种规格只有名称前缀、占格、价格与折算系数不同(据 AgriCropRules.cs:16-45);源码未给出各规格在收获中的具体概率,也未给出每次净化的准确毫升数。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'be_mijin_wanzhao_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '黄葡萄与甘蔗各一颗放进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是蜜金晚照; 两味顺序随意, 配错任意一味就落到别的酒款'
+    source: '据 BarrelWine.cs:79,339-342;Localization/zh.csv:653'
+  - type: 'process'
+    text: '批量酿时把黄葡萄、甘蔗各压一份原浆进原料区, 空瓶进空瓶区、酵母进酵母区; 瓶数取两份原浆剩余用量的较小值, 每瓶再扣 1 个空瓶、1 份酵母和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-461;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与米酒、啤酒、辣椒酒等单酿同价, 是双果酒里的最低一档; 卖给任何客人(买走数量大于 0)都按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:24-32,79,450-451;CertificateCustomerSale.cs:10-12'
+  - type: 'limit'
+    text: '品质 6 分升琼浆玉液(+75%), 7 分升云液玉髓(+100%); 瓶酿路线两颗 2 分果实得 4 分, 用了两颗再加 1 分, 酵母与优质水各 1 分, 封顶正好 7 分'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:114-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '黄葡萄与甘蔗的种子各 20, 是凡间档最便宜的两味; 黄葡萄配黄瓜是碧珀流光、配水稻是稻珀双甘, 配甘蔗才轮到蜜金晚照 (据 BrewingSeeds.cs:36-37;BarrelWine.cs:267-282,339-342)'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区、空瓶与酵母各就位, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水, 果实品质总分除以 4 四舍五入后算进每瓶 (据 BrewingBarrel.cs:310-320,444-461,485-490)'
+related:
+  - 'be_yellow_grape_fruit'
+  - 'be_yellow_grape_seed'
+  - 'be_sugarcane_fruit'
+  - 'be_sugarcane_seed'
+  - 'be_bipo_liuguang_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在手册凡间双穗一章, 是该章 14 条里的第 8 条. (据 BarrelWine.cs:79,442;BrewingManualRecipes.cs:204)'
+---

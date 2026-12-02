@@ -1,0 +1,30 @@
+---
+item_id: 'ms_striped_underwear'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'mod'
+    text: 'household 类统一挂进原版日用品掉落表, 与臭鞋、公文包同池, 每件权重 0.8'
+    source: '据 MsSupply.cs:165-183,185-211'
+  - type: 'sell'
+    text: '获救俘虏的 10 件出售清单里就有它, 每次到访随机上 4 件; 25 的单价在那份清单里只比苹果(20)贵'
+    source: '据 MsTradePolicy.cs:92-100,349-357; MsCustomers.cs:522-554'
+  - type: 'sell'
+    text: '本 mod 的日用品收货单写的是 HOUSEHOLD_GOOD(马可、上班族俘虏、阿马迪斯防化士兵), 这件只带 HOUSEHOLD, 对不上; 只有火星人挂 ALL_TYPE 什么都收, 而他要黑市声望 20 以上才进池'
+    source: '据 MsItemCatalog.cs:118; MsTradePolicy.cs:7-43,101-144; MsVisitPolicy.cs:25-39,60-67'
+  - type: 'limit'
+    text: '摆进展示柜也不引导来客: 展示柜导向表里只有 HOUSEHOLD_GOOD, 没有 HOUSEHOLD 这一类'
+    source: '据 MsVisits.cs:649-685'
+sources:
+  - source: '原版日用品掉落表'
+    detail: 'household 类登记进 householdTable, 从住户容器与拾荒里开出, 每件权重 0.8 (据 MsSupply.cs:165-183,185-211)'
+    probability: '权重 0.8'
+  - source: '获救俘虏的货单'
+    detail: '他的出售清单 10 件里抽 4 件上柜, 蓝白条纹在池内 (据 MsTradePolicy.cs:96,349-357; MsCustomers.cs:522-554)'
+    probability: '10 件里随机 4 件'
+related:
+  - 'ms_item_016'
+  - 'ms_briefcase'
+  - 'ms_item_007'
+  - 'ms_item_012'
+notes: '2×1 格, 价格 25; HOUSEHOLD|MS; 名称里的（雾）与描述都是原文, 没有额外来源说明 (据 MsItemCatalog.cs:118; MsCatalogAdditions.cs:124-127)。'
+---

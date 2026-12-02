@@ -25,7 +25,7 @@ const { sitePagesWithNavLabel } = require('./mechanics.js');
 const { resolveItemId } = require('./item-ids.js');
 const { splitFrontmatter } = require('../extract/frontmatter.js');
 const {
-  layout, infobox, itemCard, itemInline, renderWikiTable, aboutNavItem, homeSearchRow, sectionEntries, sectionBlock, modBar, modCard,
+  layout, infobox, itemCard, itemInline, renderWikiTable, aboutNavItem, homeSearchRow, homePinnedBlock, sectionEntries, sectionBlock, modBar, modCard,
 } = require('./templates.js');
 
 const MISSING = '<i class="missing">待补充</i>';
@@ -171,10 +171,11 @@ function buildSiteModel(data, nav = null, about = null) {
   return { mods, modsById, items, lookup, aboutNav, nameOf };
 }
 
-/** 首页通知条:数据基线 = 各 mod 版本列表(mods 顺序)。 */
+/** 首页通知条:数据基线 = 各 mod 版本列表(mods 顺序)。默认一行,展开看全量。 */
 function baselineNotice(data) {
   const parts = (data.mods ?? []).map((m) => `${m.id} ${m.version ?? ''}`.trim());
-  return `<span class="news-title">全站通知:</span><span>当前数据基线:${esc(parts.join(' · '))}</span>`;
+  const line = `当前数据基线:${esc(parts.join(' · '))}`;
+  return `<summary><span class="news-title">全站通知:</span><span class="top-news__line">${line}</span></summary><div class="top-news__body">${line}</div>`;
 }
 
 /** 版本有效值(null/undefined/'' 均视为未提供,不渲染尾随分隔符)。 */
@@ -202,7 +203,7 @@ function navBars(mods, slug, hrefOf) {
 }
 
 /**
- * 主站导航页(index.html),阶段 3。从上到下:搜索栏和「限定范围」;每个分区一个可折叠的方框,
+ * 主站导航页(index.html):搜索栏和「限定范围」;置顶的安装攻略块;每个分区一个可折叠的方框,
  * 框里是只放名字的 mod 条;不属于任何分区的 mod 单独一块;底部是 home.md 的正文和三个入口
  * (离线包下载、关于本站、更新日志)。全站通知条保留。搜索在浏览器里做(assets-src/js/nav-home.js),
  * 数据是构建写出的 nav-search.js。
@@ -221,9 +222,30 @@ async function renderHomePage(data, model, content, nav) {
     blocks.push(sectionBlock({ title: '不属于任何分区的 mod', slug: NO_SECTION, intro: '' }, loose, { relRoot: '', linked: false }));
   }
 
+  let homeFm = {};
   let intro = '';
   const raw = content?.home == null ? null : await readOptional(content.home);
-  if (raw != null) intro = mdToHtml(splitFrontmatter(raw).body, model.lookup, (it) => itemCard(it, '')).html;
+  if (raw != null) {
+    const parsed = splitFrontmatter(raw);
+    homeFm = parsed.fm;
+    intro = mdToHtml(parsed.body, model.lookup, (it) => itemCard(it, '')).html;
+  }
+  const pinnedTitle = typeof homeFm.pinned_section_title === 'string' && homeFm.pinned_section_title !== ''
+    ? homeFm.pinned_section_title
+    : '安装攻略';
+  const pinnedBody = typeof homeFm.pinned_section_body === 'string' ? homeFm.pinned_section_body : '';
+  const pinnedHtml = mdToHtml(pinnedBody, model.lookup, (it) => itemCard(it, '')).html;
+  const installationGuideLinks = [];
+  for (const page of content?.installationGuides ?? []) {
+    const guideRaw = page.file == null ? null : await readOptional(page.file);
+    const { fm } = splitFrontmatter(guideRaw ?? '');
+    const title = typeof fm.title === 'string' && fm.title.trim() !== '' ? fm.title.trim() : page.slug.split('/').at(-1);
+    const href = `installation_guide/${page.slug.split('/').map(encodeURIComponent).join('/')}/index.html`;
+    installationGuideLinks.push(`<li><a href="${esc(href)}">${esc(title)}</a></li>`);
+  }
+  const pinnedWithGuides = installationGuideLinks.length === 0
+    ? pinnedHtml
+    : `${pinnedHtml}\n<ul>${installationGuideLinks.join('')}</ul>`;
 
   const entries = [
     ['离线包下载', RELEASES_URL],
@@ -232,6 +254,7 @@ async function renderHomePage(data, model, content, nav) {
   ].map(([label, href]) => `<a href="${esc(href)}">${esc(label)}</a>`).join('');
 
   const body = `${homeSearchRow(sections)}
+${homePinnedBlock(pinnedTitle, pinnedWithGuides)}
 ${blocks.join('\n')}
 <div class="home-foot">
 ${intro === '' ? '' : `<h2 class="sec">关于本站</h2>
@@ -469,6 +492,28 @@ async function renderSitePage(data, model, page, about) {
     title,
     relRoot,
     activeNav: ownNav ? ownNav.key : null,
+    breadcrumb: [
+      { text: '首页', href: `${relRoot}index.html` },
+      { text: title },
+    ],
+    bodyHtml: `<h1 class="page-title">${esc(title)}</h1>
+${html}`,
+    aboutNav: model.aboutNav,
+  });
+}
+
+async function renderInstallationGuidePage(data, model, page) {
+  const depth = page.slug.split('/').length + 1;
+  const relRoot = '../'.repeat(depth);
+  const raw = page.file == null ? null : await readOptional(page.file);
+  const { fm, body } = splitFrontmatter(raw ?? '');
+  const title = typeof fm.title === 'string' && fm.title.trim() !== '' ? fm.title.trim() : page.slug.split('/').at(-1);
+  const { html } = mdToHtml(body, model.lookup, (it) => itemCard(it, relRoot));
+
+  return layout({
+    title,
+    relRoot,
+    activeNav: null,
     breadcrumb: [
       { text: '首页', href: `${relRoot}index.html` },
       { text: title },
@@ -856,6 +901,10 @@ async function renderSite(data, options = {}) {
   // One page per site page — 关于本站 among them.
   for (const page of layout?.site ?? []) {
     out.set(`site/${page.slug}.html`, await renderSitePage(data, model, page, about));
+  }
+
+  for (const page of layout?.installationGuides ?? []) {
+    out.set(`installation_guide/${page.slug}/index.html`, await renderInstallationGuidePage(data, model, page));
   }
 
   // Every item entry of every mod, by the item it names. A file name that

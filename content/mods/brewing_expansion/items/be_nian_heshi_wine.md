@@ -1,0 +1,30 @@
+---
+item_id: 'be_nian_heshi_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '只要瓶里放了 hentai 酵母, 发酵结果就被固定成这一瓶: 空酒瓶里加酵母与 750 毫升水, 放哪种果实、放不放果实都一样, 出来都是念何事'
+    source: '据 FormalRecipeFermentation.cs:32-58;RemainingItems.cs:237-240'
+  - type: 'process'
+    text: '在酿造桶里也一样: 用 hentai 酵母批量出瓶时发酵剩余时间被写成 4, 而普通成品只写 1, 这一瓶要多走几轮才出酒'
+    source: '据 BrewingBarrel.cs:476-489'
+  - type: 'sell'
+    text: '基础价 250, 与桂信迟酸、绛痕沉蔗、灼泪衔丹同为 250 一档; 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:57-59,73,450-451;CertificateCustomerSale.cs:8-14'
+  - type: 'limit'
+    text: '不进泥泥的年酒窖收藏: 交满 71 款配方酒换多年生改造时, 念何事与玉兔衔桂、100k 订阅纪念酒一起被排除在收集表外'
+    source: '据 NiniCellarDelivery.cs:42-45,59-108'
+sources:
+  - source: 'hentai酵母'
+    detail: '四十七酿酒商店货架 (3,9) 有卖, 基础价 233; 它是一次性酵母, 生成时就被摘掉可重复使用的标签（据 FormalShopLayout.cs:54;RemainingItems.cs:65,237-239）'
+  - source: '空酒瓶发酵'
+    detail: '同一瓶里放两颗果实再加 hentai 酵母也不会落到那两颗果实的专属配方; 酒表里有它(250), 但没有果实组合能配出它, 《酿酒手册》八章的配方表里也没有, 结果完全靠酵母标签指定（据 FormalRecipeFermentation.cs:41;BarrelWine.cs:22-98;BrewingManualRecipes.cs:180-265）'
+related:
+  - 'be_wine_yeast_hentai'
+  - 'be_gui_lili_wine'
+  - 'be_osmanthus_fruit'
+  - 'be_lychee_fruit'
+  - 'be_large_brewing_barrel'
+  - 'be_brewing_manual'
+notes: '价格 250, 成品占 1×4 格; 描述末句的"桂花加荔枝酿出来了荔枝酒"指桂荔荔, 而 hentai 酵母会把任意组合都压成这一瓶; 它是 1.0 版本留下的彩蛋酒。(据 Localization/zh.csv:195,756;FormalRecipeFermentation.cs:41)'
+---

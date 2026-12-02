@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.psu_power_t2_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '到配件工作台→处理→维修，交通用电子 ×3 加线缆 ×3 就修回 240 C 的完好组；维修不收现金，材料先扣工作间、不足再扣储物箱。'
+    source: '据 PartProcessing.cs:43-63、PartProcessing.cs:119-124、WorkroomComponentParts.cs:289-330、zh.csv:1749-1752'
+  - type: 'limit'
+    text: '装进电源时仍按 200 W 计入总功率，整台会被判破损；单这一组坏了就得修，因为整台电源只要有一组坏件就不能装进机箱。'
+    source: '据 ComponentAssembly.cs:122-127、ComponentAssembly.cs:338-378、MachineAssessment.cs:20-31'
+  - type: 'process'
+    text: '回收预算为 48 C 的一半即 24 C；可修件不能报废，换出的材料按当天单价折算，凑不满一份就保留原件。'
+    source: '据 Recycling.cs:32-48、Recycling.cs:94-115、PartProcessing.cs:57-63'
+  - type: 'sell'
+    text: '破损组没有买家；手机装机佬只收完好散件，下层装机佬与洛夕只收整台电源。'
+    source: '据 AssemblerTrading.cs:231-273、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '部件加工机良率失败'
+    detail: 'T2 电容组基础良率 88%，约一成二出破损组；配方通用电子 ×5、线缆 ×1、加工费 9 C（据 ProductionCatalog.cs:217-221、ProductionOutput.cs:14-50、ProductionRuntime.cs:1323-1324）。'
+    probability: '每件 12%'
+  - source: '拆破损的高档电源'
+    detail: 'T3–T5 破损电源拆出来的默认电容组就是 T2 组，损坏权重 2 让它比机体更常带伤；自装时用了这组、拆回来也是它（据 ComponentRecipes.cs:283-290、ComponentAssembly.cs:216-335、ComponentRecipe.cs:79-95）。'
+related:
+  - 'pcrepair.psu_power_t2'
+  - 'pcrepair.psu_power_t1_broken'
+  - 'pcrepair.psu_power_t3_broken'
+  - 'pcrepair.psu_body_broken'
+  - 'pcrepair.component_psu_t3_broken'
+notes: '价值 48 C＝240÷5、占 1×1；仍挂 PCREPAIR_T2；修料通用电子 ×3 加线缆 ×3（约 147 C 按供货价）远高于回收预算 24 C（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:119-124、ProductionCatalog.cs:14-16）。'
+---

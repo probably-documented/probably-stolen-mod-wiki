@@ -1,0 +1,30 @@
+---
+item_id: 'be_stardust_berry_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '两颗星尘莓一起放进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是余光未冷; 星尘莓配虚空李才是 1200 的星尘挽歌, 两瓶不能混着算'
+    source: '据 BarrelWine.cs:245-248,387-390;FormalRecipeFermentation.cs:16-30'
+  - type: 'process'
+    text: '批量酿: 星尘莓原浆两份放进酿造桶原料区, 空瓶区放原版空酒瓶, 酵母区放酵母, 桶里备足水; 每瓶耗 750 毫升水与两份原浆各 1 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 880, 与虚空李酒同价, 是配方酒里仅次于星尘挽歌(1200)的一档; 卖给任何客人都按基础价值累计证书进度, 进流年酒柜每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:38-39,445-451;NiniCertificates.cs:15-34;LiunianWineAge.cs:15,33'
+  - type: 'limit'
+    text: '瓶酿的品质分 = 两颗星尘莓的得分 + 两颗果再加 1 + 酵母 1 + 水质分; 两颗 2 分的莓配好酵母好水才到 7 分云液玉髓(+100%), 6 分是琼浆玉液(+75%); 走酿造桶时果实加分按两份原浆总分除以 4 四舍五入, 最高只到 4 分量产(+25%)'
+    source: '据 zh.csv `be_manual_quality_rules`;BrewingWineQuality.cs:8,113-118;BrewingBarrel.cs:485-489'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '星尘莓配星尘莓是它唯一的主配方, 两颗谁先放都一样; 星尘莓与茉莉、小麦、柠檬、青提、杨梅、虚空李各有一款组合酒, 名字都不是这一瓶（据 BarrelWine.cs:149-152,189-192,205-208,371-390）'
+  - source: '酿造桶批量'
+    detail: '星尘莓压成原浆后两份进桶, 一份原浆 4 次用量; 两份原浆的果实 id 决定成酒, 与单瓶发酵出同一款, 不用逐瓶点（据 PulpConcentrator.cs:281-300;BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_stardust_berry_fruit'
+  - 'be_stardust_berry_seed'
+  - 'be_void_plum_wine'
+  - 'be_xingchen_wange_wine'
+  - 'be_desperate_dove_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 880, 成品占 1×4 格; 载入时补齐容量、价格与 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三个类型。(据 BarrelWine.cs:39,442-457)'
+---

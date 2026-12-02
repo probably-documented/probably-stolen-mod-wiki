@@ -1,0 +1,35 @@
+---
+item_id: 'gse_ammo_12'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'caliber'
+    text: '口径是 12 号：本 mod 里吃这种弹的枪有 19 把，除 gse_w100 转轮左轮卡宾枪外全是霰弹枪，例如 gse_w008、gse_w010、gse_w106、gse_w140。每把枪只用一种口径的弹药，枪的说明框在属性前有一行「口径」；每份弹药占 1 格。'
+    source: '据 Catalog.cs:15、Catalog.cs:17、Catalog.cs:97、Catalog.cs:103、Catalog.cs:134、gse_manual_zh.json 第 9 章 p041'
+  - type: 'sale'
+    text: '批量买弹药的顾客会点名一族弹药买 6 至 12 份，预算 = 弹药价值 × 份数 × 120% 再加系统加成，违禁品也收；店里有 II 级或更高的武器许可证，霓虹灯牌才会招来这类顾客。12 号只由下层区公民开口，雇佣兵不要这一族。'
+    source: '据 Ammo.cs:238-264、Ammo.cs:278-283、Ammo.cs:229-236、gse_manual_zh.json 第 9 章 p044'
+  - type: 'follow-up'
+    text: '顾客买下枪、成交之后有 50% 的概率追问这把枪口径的弹药；超出店里最高许可证的口径会被跳过，所以 II 级以下的店不会被追问 12 号以外的更高等级弹药。'
+    source: '据 AmmoFollowUpPatch.cs:9-37、Ammo.cs:223-227、gse_manual_zh.json 第 9 章 p044'
+  - type: 'reload'
+    text: '有对应的复装模具：复装机芯片槽放模具、输入栏放 1 个金属锭与 1 罐发射药，一晚做完一批，产量按金属锭与发射药纯度 1 至 6 份。'
+    source: '据 Reloader.cs:92-96、Reloader.cs:177-178、gse_manual_zh.json 第 9 章 p042'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.0 起就有，要 I 级武器许可证，每天 6 份，到店与电话 3955 共用当日库存。价值 46，违禁等级 1（据 LincolnGoods.cs:59、LincolnGoods.cs:186-190、Catalog.cs:218）。'
+  - source: '下层区枪匠'
+    detail: '每来一位有 50% 的概率带一种常规弹药，2 至 4 份；重型弹与 40 毫米榴弹不在此列，带哪一种在符合许可证的族里随机（据 Ammo.cs:165-182）。'
+    probability: '50%（带时 2 至 4 份）'
+  - source: '治安部物资箱'
+    detail: '每个物资箱有 15% 的概率装 2 份同一种弹药，物资箱只取违禁 2 级及以下的族，12 号在其中（据 Ammo.cs:205-221、SecurityCratePatch.cs:9-12）。'
+    probability: '15%（装 2 份）'
+related:
+  - 'gse_w008'
+  - 'gse_w009'
+  - 'gse_w100'
+  - 'gse_ammo_556'
+  - 'gse_ammo_762'
+  - 'gse_ammo_45'
+notes: '六族里与 762、45 同为 1 级违禁、林肯 Lv.0 起售，但只有 12 号只被下层区公民点名；雇佣兵那一侧要的是 12 号以外的族，所以这批弹的买家面在六族里较窄（据 Ammo.cs:238-248、gse_manual_zh.json 第 9 章 p044）。'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'dsc_test_implant_brain'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '放入准备区后开台，术区必须选后颈／枕骨接口；流程是点击术区显露旧接口、再点一次放入新芯片，然后走神经信号与双通道同步，最后缝合。'
+    source: '据 TestMod.cs:18378-18386、SurgerySession.cs:130-160'
+  - type: 'use'
+    text: '最终同步是硬校准：光标在波形上循环，按空格或回车时相位必须落在 0.5±0.12，超出即判定脑损毁；之前还要把神经信号送过多块信号板。'
+    source: '据 SurgerySession.cs:279-292、870-873、5658-5663'
+  - type: 'limit'
+    text: '只能给提出脑机接口需求、且级别正好是基础接口的患者；要先由维克托引入脑机业务；器械为碘伏、洞巾、柳叶刀、神经接线笔、针线、纱布、神经探针。'
+    source: '据 TestMod.cs:18363-18386、11826-11846、InstrumentProfiles.cs:15-18'
+  - type: 'story'
+    text: '术后神经承受余量取原值与 70 的较小值；每次操作失误让术后风险 +12%（上限 95），脑损毁会记事故。'
+    source: '据 BrainInterfaceCourse.cs:21-32、2884-2900'
+  - type: 'process'
+    text: '来源是加密芯片原胚：放进芯片破解器，基础速度 25/天，进度满 100 后出货口得到一枚芯片，级别按医疗声望权重抽。'
+    source: '据 TestMod.cs:2510-2600、BrainChipAcquisition.cs:19-34、55-66'
+sources:
+  - source: '芯片破解器（加密原胚）'
+    detail: '医疗声望 ≥80 且脑机业务引入后，维克托卖加密芯片原胚（2000 C）与破解器（500 C）；原胚放进破解器按天推进，声望 <100 时结果必是基础接口。(据 ViktorShopCatalog.cs:62-64、17194-17200、TestMod.cs:2510-2600、BrainChipAcquisition.cs:19-34)'
+  - source: '测试领取（放入义体样品）'
+    detail: '非实习生的「深空诊所 · 游戏内测试」窗口有「放入义体样品」，把 10 件成品义体各发一件到原库存，包括本件；只影响测试存档。(据 TestMod.cs:19905-19926、20097-20102)'
+related:
+  - 'dsc_clinic_chip_coprocessor'
+  - 'dsc_clinic_chip_military'
+  - 'dsc_clinic_chip_relic'
+  - 'dsc_clinic_mold_brain'
+  - 'dsc_clinic_chip_decoder'
+  - 'dsc_clinic_manual_brain'
+notes: '2050 C（材料 2000 + 50）、占 2×2、品质 2（标准）、纯度 80%；基础接口不算违禁品，军用与 Relic 级别才按违禁品处理；标准品质下难度 1、限时 60 秒（据 TestMod.cs:2615-2650、8449-8454、BasicForge.cs:175-186、SurgerySession.cs:479-494）。'
+---

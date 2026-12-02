@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.computer_case_t5'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装成整机时吃 1 块主板和 1 个电源；T5 机箱有 4 个风扇位，是五档里最多的，T4 有 3 个、T3 只有 2 个。固态、内存、CPU、散热器和显卡都装在主板上，机箱只负责外框和风扇。'
+    source: '据 MachineLayout.cs:165-199、zh.csv:524'
+  - type: 'use'
+    text: '整机检测要求主板、CPU、散热器、显卡、内存、存储、电源、风扇八类齐全，内存条档位必须一致，最高与最低配件相差不能超过 3 档；机箱本体档位不计入整机档位，整机档位取内部配件的最低档，所以 T5 机箱本身不会把整机顶到 T5。'
+    source: '据 MachineAssessment.cs:20-50、MachineAssessment.cs:88-91、WorkroomMachineAssembly.cs:320-324'
+  - type: 'sell'
+    text: '空机箱没有装机佬收，装成整机并通过检测后才有人买。下层装机佬与手机装机佬都把机箱档位卡在 T1–T3，T5 机箱整机只剩上层区电脑收购商收；它要求所有配件至少 T3、全部完好，机型是整机、性价比机器或刀把机都行。'
+    source: '据 AssemblerCommerceRules.cs:47-75、AssemblerTrading.cs:298-343、UpperBuyerRules.cs:44-63'
+  - type: 'craft'
+    text: '在机体成型机按蓝图造：金属螺丝 ×5、熔炼仓 936 mL 溶液，200 点工作量，每批 2 件，基础良率 86%；图纸 1090 C，第 55 天起在蓝图站开卖。失败出的是不带盲盒内容的破损空壳，残值 145 C。'
+    source: '据 ProductionCatalog.cs:339、ProductionCatalog.cs:68-78、ProductionRecipe.cs:58-78、ProductionOutput.cs:16-49、Recycling.cs:57-60'
+sources:
+  - source: '手机装机佬的现货'
+    detail: '电话 0504 的货架固定 3 件：前两件是破损 T1–T3 机箱，第三件是完好 T1–T5 机箱，T5 占五分之一；这是不开机体成型机就能拿到完好 T5 机箱的唯一货架（据 AssemblerCommerceRules.cs:121-129、NpcCommerceRuntime.cs:461）。'
+    probability: '五分之一为 T5'
+  - source: '机体成型机生产'
+    detail: 'T5 机箱图纸 1090 C、第 55 天开卖；材料 5 颗金属螺丝加 936 mL 溶液，成品值 722 C。机箱不能扫描，图纸只能到蓝图站买（据 ProductionCatalog.cs:339、ProductionCatalog.cs:68-78、ProductionRecipe.cs:46-56）。'
+related:
+  - 'pcrepair.computer_case_t4'
+  - 'pcrepair.computer_case_t5_broken'
+  - 'pcrepair.case_former'
+  - 'pcrepair.component_motherboard_t5'
+  - 'pcrepair.component_fan_t5'
+notes: '价值 722 C、占 4×4；MACHINE／PCREPAIR_COMPUTER_SUPPLIES，挂 PCREPAIR_CASE 与 T5 标签；空壳无商人收购，装成整机才进入收购判定。破损封箱价 2800 C，开封空壳 0 C，本体维修要废金属 ×3、金属锭 ×3、3D打印耗材 ×2、金属螺丝 ×2、电子零件 ×2，并先陈列「洛夕的工具包」，修回 722 C（据 HardwareEconomyPrices.cs:18、MachineRepair.cs:81-105、ComponentCatalog.cs:89）。'
+---

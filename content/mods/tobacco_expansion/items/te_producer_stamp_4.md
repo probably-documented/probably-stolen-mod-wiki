@@ -1,0 +1,31 @@
+---
+item_id: 'te_producer_stamp_4'
+mod: 'tobacco_expansion'
+usage:
+  - type: 'drag-target'
+    text: '四枚里的最后一枚：激活后把印章机拖到自制香烟上，公司变成「xuxu外环公司」，整包按 80% 的加成重算。'
+    source: '据 StampMachine.cs:150-204;ProducerLabels.cs:133,136'
+  - type: 'sell'
+    text: '加成 80% 是这套印章的上限：基础烟 100 → 180；想让一包烟按最高公司价出手，就只能盖这一枚。'
+    source: '据 GameplaySettings.cs:29;ProducerLabels.cs:65'
+  - type: 'order'
+    text: '特殊委托要 5 支遗光档香烟，是全套里最难的一档；交完这单 HighestStamp 记到 4，印章线到此结束。'
+    source: '据 SpecialCommissions.cs:74-93;OrderRewards.cs:128-129'
+  - type: 'limit'
+    text: '收齐四枚后委托机出现无期限的第五单：基础烟与 16 种风味烟各 1 包，共 17 包，必须全是真品、无瑕疵，而且都要用这枚章盖成 xuxu 外环公司。'
+    source: '据 SpecialCommissions.cs:43-58;OrderLine.cs:26,38;TobaccoOrder.cs:68'
+  - type: 'learn'
+    text: '第五单交齐后解锁烟草种子的多年生基因；在那之前，多年生性状在烟草种子上是锁着的。'
+    source: '据 SpecialCommissions.cs:21-37;TobaccoGeneGate.cs:13-32'
+sources:
+  - source: 'xuxu 的特殊委托'
+    detail: '最高一档：5 支遗光档香烟，接单后 3 天交货；交货后印章进后仓，HighestStamp 记为 4，特殊委托线关闭并改成开放多年生试验单。(据 SpecialCommissions.cs:43-93;GameplaySettings.cs:65;OrderRewards.cs:116-131)'
+related:
+  - 'te_producer_stamp_1'
+  - 'te_producer_stamp_2'
+  - 'te_producer_stamp_3'
+  - 'te_producer_stamp_machine'
+  - 'te_disposable_producer_label_4'
+  - 'te_tobacco_seed'
+notes: '价格 0，占 2×2 格；+80% 换算到基础烟是 100 → 180；多年生试验不限时，奖励是解锁多年生基因而不是信用点。(据 GameplaySettings.cs:29;SpecialCommissions.cs:43-58;zh.csv te_hydro_trial_reward)'
+---

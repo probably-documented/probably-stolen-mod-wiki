@@ -1,0 +1,31 @@
+---
+item_id: 'ms_item_066'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'eat'
+    text: '直接当 FOOD 吃: 一份 900 热量, 够顶大半天'
+    source: '据 MsItemCatalog.cs:64 与 MsFoodNutritionRules.cs:14-15'
+  - type: 'drag-target'
+    text: '扔进鸟窝就是现成的口粮: 900 热量按成鸡每天 300 的消耗算, 抵得上 3 天; 窝里的鸡蛋、臭鸡蛋和辣椒弹热量会被临时屏蔽, 果篮不受影响'
+    source: '据 MsChicken.cs:518-566 与 MsChickenRules.cs:118-124'
+  - type: 'sell'
+    text: '180 元上柜按 FOOD 卖; 菲奥的周五货单里带 1 套, 她单笔收购预算 1400'
+    source: '据 MsSupply.cs:28-47; MsTradePolicy.cs:49-63; MsFioWeekly.cs:14-26'
+sources:
+  - source: '小卖部货单'
+    detail: 'CommissaryData 每天结算时给 food 类补齐: 初始 2 套, 上限 4 套, 每天补 1 套, 单价 180 (据 MsSupply.cs:28-47; MsItemCatalog.cs:64)'
+    probability: '每天 +1'
+  - source: '菲奥周五货单'
+    detail: '周五固定货单里果篮套装 1 套, 需要第 9 天以后且当天还没接待过菲奥 (据 MsFioWeekly.cs:14-26, 41-103)'
+    probability: '每单 1 套'
+  - source: '原版包装食品掉落表'
+    detail: 'packedFoodTable 权重 0.8 (据 MsSupply.cs:50-74, 165-211)'
+    probability: '权重 0.8'
+related:
+  - 'ms_item_074'
+  - 'ms_item_075'
+  - 'ms_item_067'
+  - 'ms_item_079'
+  - 'ms_chicken'
+notes: '2×2 格, 价格 180, 热量 900; 分类 FOOD|MS, 掉落类 food, 登记在 packedFoodTable (据 MsItemCatalog.cs:64; MsFoodNutritionRules.cs:15; MsSupply.cs:165-183)。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_pan_great_maw'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煎锅中火煎鲨鱼头，厨具区只放煎锅、不加鱼油；鲨鱼头是配方表里唯一的鱼部位主材，料酒、白醋、糖三样调料必须同时在场，手册的做法是鱼头先用料酒处理再煎香收汁'
+    source: '据 CookingMethodRules.cs:29-39；Runtime.cs:224；CookingRecipeRules.cs:20-39；ManualSession.cs:305'
+  - type: 'craft'
+    text: '目标分 95，鲨鱼头煎制适性 0，标准份 95 分；轻食 93、大份 97、盛宴 98；它鱼生适性 -25，是这条鱼最不适合的做法'
+    source: '据 CookingScoringRules.cs:291-299；CookingOutcomeCore.cs:9-21'
+  - type: 'limit'
+    text: '料酒、白醋、糖正好占满三个调料位，再补盐、辣椒或任何第四种调料都会超过上限，被料理台直接拒绝、食材不消耗'
+    source: '据 CookingSelectionRules.cs:17-22；CookingIngredientRules.cs:29-40；CookingService.cs:44-49'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁；鱼部位只认鲨鱼头，订单点到大裂口时换成别的鱼头肉或鱼片都不算这道菜，多半只能落成难吃的饭'
+    source: '据 OrderService.cs:64-72；CuisineProgressStore.cs:43-61；CookingService.cs:70-74'
+  - type: 'eat'
+    text: '详情开头写张开的巨口煎得焦香、酸甜酱汁裹住头肉，特性一栏是头肉厚实、宜煎制不宜鱼生'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:643-646'
+sources:
+  - source: '料理台'
+    detail: '煎锅中火煎整颗鲨鱼头，配料酒、白醋、糖；鱼头整件消耗，三瓶调料各扣 1 次使用次数.(据 Runtime.cs:224；CookingService.cs:147-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱末行：煎制大裂口、主材鲨鱼头、辅料料酒白醋糖.(据 厨师菜谱.txt:26)'
+related:
+  - 'fce_cookware_pan'
+  - 'fce_cooking_wine'
+  - 'fce_vinegar'
+  - 'fce_sugar'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 3×2 格；带 dish 附件；是唯一以鱼部位为主材的配方，鲨鱼头煎制不加分也不倒扣.(据 FishingCuisineExpansion.content.items.json:128-143；CookingScoringRules.cs:291-299)'
+---

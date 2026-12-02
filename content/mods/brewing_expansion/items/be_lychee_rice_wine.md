@@ -1,0 +1,30 @@
+---
+item_id: 'be_lychee_rice_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗荔枝配一颗水稻塞进空酒瓶, 加酵母和 750 毫升水发酵, 出来就是荔枝糯米冰酿; 荔枝远来档、水稻凡间档, 两颗谁先谁后都不影响'
+    source: '据 BarrelWine.cs:283-286;FormalRecipeFermentation.cs:26-45'
+  - type: 'process'
+    text: '批量酿: 荔枝原浆与水稻原浆各一份放进酿造桶, 空瓶区放原版空瓶、酵母区放酵母; 每瓶取两份原浆各 1 次用量配 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 180, 是远凡交汇一章的常见价位, 荔枝配苦艾、辣椒、甘蔗、柠檬的几款和茉莉配水稻、甘蔗的都在这档'
+    source: '据 BarrelWine.cs:47-49,52-54,76,80;zh.csv:655'
+  - type: 'limit'
+    text: '两颗果实里只要有一味不在这张表上, 就按远来档错配落成异调(基础价 115); 荔枝单酿是 220 的荔枝酒, 水稻单酿是 115 的米酒, 都不是这一瓶'
+    source: '据 BarrelWine.cs:25,235-236,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '荔枝配水稻是远凡交汇 16 条里的第 1 条; 这一章只收远来果实配凡间果实, 两味都远来或都凡间就归到别的章（据 BrewingManualRecipes.cs:219-237,221）'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区后点开始, 每瓶扣两份各 1 次用量; 两份原浆的品质总分除以 4 后四舍五入, 作为每瓶酒的果实加分（据 BrewingBarrel.cs:444-449,485-490）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_rice_fruit'
+  - 'be_lychee_wine'
+  - 'be_lychee_wormwood_wine'
+  - 'be_moxiang_miniang_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 180, 成品占 1×4 格; 配方在《酿酒手册》的远凡交汇一章, 是该章 16 条里的第 1 条。(据 BarrelWine.cs:47,442;BrewingManualRecipes.cs:219-237)'
+---

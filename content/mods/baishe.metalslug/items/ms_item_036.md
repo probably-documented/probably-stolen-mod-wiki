@@ -1,0 +1,32 @@
+---
+item_id: 'ms_item_036'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'drag-target'
+    text: '拖进载具的装备槽; 备装 +6, 火力 +2, 是全部配件里备装加成最高的一件, 占 1 空间'
+    source: '据 MsVehicleParts.cs:54 与 MsVehicleSlots.cs:17-28; MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '塔马每趟固定带 3 件, 并走批发: 他的货整批买下打 15% 折扣, 收玩家东西时另加 15 的收货修正'
+    source: '据 MsTradePolicy.cs:20-31 与 MsCustomers.cs:249-257, 489-508'
+  - type: 'showcase'
+    text: '当弹药摆进展示柜, 累计 145 点弹药价值后当天 60% 把来客换成叛军士兵, 托勒密士兵, 摩登或艾伦'
+    source: '据 MsVisits.cs:522-536, 584-628, 667-672'
+sources:
+  - source: '塔马的货单'
+    detail: '塔马是三件各 3 份的固定货单: 汽油, 弹药, 爆炸物 (据 MsTradePolicy.cs:27 与 MsCustomers.cs:489-508)'
+    probability: '每趟 3 件'
+  - source: '远征战利品'
+    detail: '远征按出征两台载具的空间与火力定件数, 机动决定 1-2 天后返回, 第 1-3 关的池里含弹药 (据 MsExpedition.cs:183-203, 334-348)'
+  - source: '原版简易武器掉落表'
+    detail: 'weapon 类挂到 makeshiftWeaponTable, 每件权重 0.8 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.8'
+  - source: '叛军士兵的货单'
+    detail: '叛军士兵的 6 件货池含弹药, 每次随机上 4 件 (据 MsTradePolicy.cs:85 与 MsCustomers.cs:522-554)'
+    probability: '4/6'
+related:
+  - 'ms_item_038'
+  - 'ms_item_053'
+  - 'ms_item_045'
+  - 'ms_item_040'
+notes: '2×2 格, 价格 90; 违禁品 2 级(中级); 装备槽配件, 同级里备装加成最高 (据 MsItemCatalog.cs:34; MsVehicleParts.cs:54; MsContraband.cs:72-74)。'
+---

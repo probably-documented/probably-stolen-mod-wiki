@@ -1,0 +1,31 @@
+---
+item_id: 'gw_crate_black_large'
+mod: 'deep_space_armory'
+usage:
+  - type: 'use'
+    text: '双击开箱，池子只有 8 把枪：BFG 9000 权重 0.4、WA2000 权重 1.2，主力是 M4A1、M16A4、塔沃尔 21、M110 各 10 到 15 权重的现代枪；配件 3 到 5 件，弹匣 2 到 3 个，每个弹匣基础 40% 穿甲（幸运会再往上加），是四箱里穿甲率最高的一档。'
+    source: '据 CrateItems.cs:179-253、CratesContent.cs:48-71'
+  - type: 'sell'
+    text: '货架价 780，是四款盲盒里最贵的；开箱后价值掉到 50，空箱只剩这点残值。'
+    source: '据 CrateShelfPricePatch.cs:9-19、CrateOpenLuckPatch.cs:9-14'
+  - type: 'limit'
+    text: '箱内格子 5×6，比另外三箱的 4×5 大一圈，只适合装长枪与多件配件；没买下之前双击打不开，买下后忽略内部价值的限制才解除。'
+    source: '据 CrateItems.cs:30、CrateOwnershipGatePatch.cs:8-19、CrateBoughtPatch.cs:8-13'
+sources:
+  - source: '黑市军火贩子'
+    detail: '黑市声望 20 以上、开店天数除以 7 余 2 时上门；对白结束从弹匣与四种盲盒里随机摆 2 到 4 件，盲盒优先，黑市大箱在这一档里不带赃物标记（据 Suppliers.cs:252-282、Suppliers.cs:2737-2742）。'
+  - source: '任务板「爱与和平 III」'
+    detail: '第一章任务链最后一档：累计卖出 10 把违禁武器，交付后给 1 个黑市大武器箱（据 JobBoard.cs:381-408、Localization/zh.csv:537-539）。'
+  - source: '铁血仰慕者礼物'
+    detail: '铁血声望到 60 解锁「铁血的伙伴」后，每天开店按累计天数掷一次礼物，七种预设等概率，其中一档就是黑市大武器箱；连续 12 天没收到时必出（据 IronbloodAdmirerGifts.cs:24-63、IronbloodAdmirerGifts.cs:65-77、IronbloodAdmirerGifts.cs:124-170、IronbloodFaction.cs:41-45）。'
+    probability: '七分之一，再乘当日触发概率（3% 起，每天加 6%，第 12 天必出）'
+  - source: '计量官电话订货'
+    detail: '电话订购的随机盲盒四款等概率，黑市大箱是其中之一（据 MetrologyPhone.cs:361-364、MetrologyPhone.cs:616-637）。'
+    probability: '十二分之一'
+related:
+  - 'gw_crate_black_small'
+  - 'gw_crate_rev'
+  - 'gw_crate_sec'
+  - 'gw_gun_bfg9000'
+notes: '价格 780、外形 6×3、箱内格子 5×6；装箱时幸运越高抽枪次数越多（次数 = 1 + 幸运/50，上限 3，取最贵的一把），配件与弹匣数量也随幸运上浮；首次开箱时若当前幸运高于装箱记录，会清空重抽一次（据 CratesContent.cs:48-71、CrateItems.cs:202-203、CrateItems.cs:255-271、CrateItems.cs:133-177）。'
+---

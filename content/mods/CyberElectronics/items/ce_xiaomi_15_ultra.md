@@ -1,0 +1,33 @@
+---
+item_id: 'ce_xiaomi_15_ultra'
+mod: 'CyberElectronics'
+usage:
+  - type: 'process'
+    text: '属于 11 款可上台机型，也是四款全身屏机型之一（另有苹果 16 Pro、三星 S25 Ultra、华为 Mate 70 Pro），换壳必须用全身屏手机外壳，普通外壳装不上。'
+    source: '据 CyberElectronics.decompiled.cs:72304-72330；CyberElectronics/Catalog.cs:78-108'
+  - type: 'sell'
+    text: '回收报价取当前价值 380、50×数量、部件估值减故障扣款三者最高；二手与锁定各扣 50、贴膜或屏幕破损合计扣 30、报废扣 100，最低按 50 结算，四项全中约剩 150。'
+    source: '据 CyberElectronics.decompiled.cs:61542-61635、21795-21840；FeatureRules.cs:7-79'
+  - type: 'showcase'
+    text: '出厂等级 16（达到 15 的门槛），摆进展示柜会展出高阶机型：上层零件工具商的抽取权重按 3 计、其他上层客户按 2 计；380 的价值也足以把每日买家换成电子产品买家或回收商。'
+    source: '据 CyberElectronics.decompiled.cs:89366-89410、89290-89310、80526-80536'
+  - type: 'process'
+    text: '品牌主板会记录来源机型，来源是小米 15 Ultra 时整机性能 +8%；出厂部件等级 16，在 11 款里排第 4 档，低于红魔 19、华为 18 和银环 20。'
+    source: '据 CyberElectronics.decompiled.cs:69773-69795、63680-63697'
+sources:
+  - source: '下层翻新商'
+    detail: '手机九成是二手、三成是报废，性能取两次 35 到 85 中较低的一次；它按机型收全部 11 款手机，380 的小米 15 Ultra 在货单里。(据 CyberElectronics.decompiled.cs:89197-89265、7903-7909)'
+    probability: '每 2 到 5 天一次'
+  - source: '上层零件工具商'
+    detail: '手机只有一成二手、不生成报废机，性能取两次 35 到 85 的较高值；同样收全部 11 款机型，成色通常比下层翻新商好。(据 CyberElectronics.decompiled.cs:89197-89265、7903-7909)'
+    probability: '每 2 到 5 天一次'
+  - source: '小偷'
+    detail: '原版小偷供货后 45% 概率追加 1 到 2 件电子产品；380 超过拾荒客的非赃物手机上限 300，所以拾荒客这条线带不来它，只能靠小偷的赃物追加。(据 CyberElectronics.decompiled.cs:28850-28895、7897-7913)'
+    probability: '45%'
+related:
+  - 'ce_huawei_mate_70_pro'
+  - 'ce_samsung_s25_ultra'
+  - 'ce_apple_16_pro'
+  - 'ce_phone_mainboard_brand'
+notes: '价值 380，占 2×3，稀有度 rare；全身屏机型用 ce_repair_shell_fullscreen，品牌主板加成 +8%；它不是上层区专属，下层翻新商也能出，但拾荒客的非赃物手机价值上限 300 把它挡在外面。(据 CyberElectronics.Content.catalog.json:106-118；CyberElectronics/Catalog.cs:78-108；CyberElectronics.decompiled.cs:69773-69795、28850-28895)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_naval_pistol'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者按 LUXURY_ITEM 收货，整把卖给他就行，预算 350 + 天数×15；130 的标价远低于他的起步预算，到访当天基本吃得下。'
+    source: '据 Suppliers.cs:766-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '放进展示柜能让入侵者当天到访概率 +10 个百分点（6% 到 16%）；4×2 的枪身塞进柜子几乎不占地方，卖不掉的古董也能先拿来招客。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189、EarlyGunsContent.cs:225-226'
+  - type: 'limit'
+    text: '收集品分支不建改装窗口，没有弹匣槽、配件槽与制造配方；口径字段的 45 只是档案值，因为收藏品根本不初始化枪械。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:208-227'
+sources:
+  - source: '黑市武器箱'
+    detail: '池内 19 条、雷电手枪被隐藏名单滤掉后 18 把可用，海军燧发手枪权重 1.0、可用权重合计 88.3；幸运多抽取最高价值时，130 的定价几乎抢不过现代枪（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.0/88.3，约 1.1%'
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价 130 上架（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '对话结束后 35% 概率塞一件古董，按 1.6 倍标价，这把要 208；另有 15% 概率改塞一个黑市武器箱（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+related:
+  - 'gw_gun_mississippi_1841'
+  - 'gw_gun_hand_cannon'
+  - 'gw_gun_wheellock'
+  - 'gw_crate_black_small'
+notes: '价格 130、占 4×2；定义值威力 42、风格 52、可靠性 34、后坐 50、人机 52、精度 34、维修 34，收藏品不会把它们写进物品；LOWTECH、违禁等级 0（据 EarlyGunsContent.cs:206-227、GunItems.cs:399-431）。'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_04'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '饮料本体: 热量 100, 1×2 的罐装冰茶; 品类 FOOD / BREVAGE / TREAT, IsDrink=true, Canned=false, 直接饮用'
+    source: '据 ItemCatalog.cs:1614-1622、ItemCatalog.cs:2070'
+  - type: 'use'
+    text: '冷藏: Chill=true, 原版冰箱判 false 后补丁接手返回 true; 「冰凉利口」是描述里的说法, 实际能不能冰取决于这条补丁'
+    source: '据 ItemCatalog.cs:1621、ChillablePatch.cs:5-11'
+  - type: 'sell'
+    text: '顾玉京上门时可能带货: 饮冰室的 10 种常用饮里有这件, 每次按档位摆 2-7 件, 无酒精饮品单趟最多 4 件; 整摊买下另走 8% 批发折扣'
+    source: '据 NpcStock.cs:18,43-75、NpcRuntime.cs:767-799、NpcRuntime.cs:607'
+  - type: 'mod'
+    text: '换货池里也有它(Weight 8): 顾客带原版饮料来报价时同样会触发替换, 所以猎奇以外的柜台货也可能出现这一罐'
+    source: '据 ItemCatalog.cs:1623、VendorSpawning.cs:422-475、NpcOrdinaryPool.cs:10-19'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '饮冰室的抽取范围是 8 种酒、10 种常用饮与 27 种扩展饮(不含 drink_28), 这件在常用饮名单中; 每次到访按档位摆 2-7 件, 无酒精的上限 4 件, 酒的上限 3 件, 同一次不重复. 摆不上柜台的部分会被容量挡掉(据 NpcStock.cs:18-26,43-75、NpcRuntime.cs:767-799)'
+    probability: '每趟饮冰室 2-7 件, 单件出现率待补充'
+  - source: '食物商贩换货'
+    detail: 'Weight 8 属低权重档, 与两款可乐、合成奶咖同权; 只换顾客带来的单件、未装袋原版 FOOD/BREVAGE, 换不换看件数配平(据 VendorSpawning.cs:401-480、BalancePolicy.cs:11-22、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版在 F9 菜单的 Spawn 下按「Food / Overclock Citrus Strong Iced Tea」刷一件; 未退役才有这个入口(据 ItemModule.cs:38-50、ItemModule.cs:78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_02'
+  - 'visual_probe_20261031_three.drink_12'
+  - 'visual_probe_20261031_three.drink_ext_19'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 23, 占 1×2 格(宽 1 × 高 2), 热量 100, 非罐头非肉类, 商贩池权重 8; Chill=true, IsDrink=true, AudioKind=2(铝罐). 名称与描述来自 zh.csv:151-152. 比永昼缓释提神茶便宜 5 元、热量高 40; 在五款茶饮里价位第三, 只比 15 元的基准合成茶饮与 20 元的脉冲强化提神茶贵(据 ItemCatalog.cs:1606-1626、ItemDef.cs:43-53).'
+---

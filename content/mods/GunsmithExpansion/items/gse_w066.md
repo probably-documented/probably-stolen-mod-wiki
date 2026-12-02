@@ -1,0 +1,35 @@
+---
+item_id: 'gse_w066'
+mod: GunsmithExpansion
+title: ''
+usage:
+  - type: 'sell'
+    text: '二档枪在店里是中级违禁品：没有 II 级武器许可证时加价 +70%，有证时按 II 级管制品加价 +35%。摆进展示柜或枪柜后，由店里最高的许可证决定招来哪一层买枪的顾客。'
+    source: '据 Books/gse_manual_zh.json:87、Books/gse_manual_zh.json:106'
+  - type: 'order'
+    text: '帮派成员的定制单要二级管制冲锋枪，火力至少 78、人机工效至少 17；它 88 与 35 都过线。按 10 毫米算「同类最佳」，六项合计 440，下层区的 309、雇佣兵与上层区的 419 都够，三层顾客都可能点它。'
+    source: '据 Books/gse_manual_zh.json:665、Books/gse_manual_zh.json:678、Catalog.cs:65'
+  - type: 'mod'
+    text: '开顶部导轨槽与三个特殊槽；能装《枪械目录》第 3 章的 1 至 10、20 至 22 号配件，特殊槽没有可装的型号。后坐力控制 100、风格 100，压枪与卖相都在同档前列，人机工效 35 偏紧。'
+    source: '据 Fittings.cs:620-1018、Books/gse_catalog_zh.json 第 3 章、Catalog.cs:65'
+  - type: 'craft'
+    text: '可以测绘后打印：二级空白芯片配便携式 X 射线扫描仪测绘，工作量 65，枪占 21 格用 3 个金属锭（纯度不限），要金属打印模组与计算机数控模组；机匣打出后拖一份枪械零件装成整枪，成色全新。'
+    source: '据 Books/gse_manual_zh.json:331-334、Books/gse_manual_zh.json:367、Books/gse_manual_zh.json:371-375、Books/gse_manual_zh.json:385'
+sources:
+  - source: '林肯军火行'
+    detail: '好感度 Lv.1 起上架二档枪，要 II 级武器许可证；每天每种 1 把，价格为价值的 100%、115%、130% 或 145%（按难度），成色极佳再 +12%、全新 +25%（据 LincolnGoods.cs:112-129、Books/gse_manual_zh.json:470、Books/gse_manual_zh.json:479、Books/gse_manual_zh.json:487-488）。'
+  - source: '退休枪匠的枪械箱'
+    detail: '拨 4867 订「枪械箱」并指定冲锋枪类；箱里的枪等级等于店里最高的武器许可证，没有故障，普通难度 470 信用点（据 Books/gse_manual_zh.json:413、Books/gse_manual_zh.json:426-428、Books/gse_manual_zh.json:439）。'
+    probability: '成色：较差 10%、一般 50%、良好 35%、极佳 5%'
+  - source: '顾客卖枪'
+    detail: '上层区公民在一档与二档里挑一把带来；帮派战争期间，下层区来客里 19.4% 是帮派成员，只带二档枪（据 GunSellers.cs:19、GunSellers.cs:30-48、Books/gse_manual_zh.json:711）。'
+    probability: '每个型号：上层区公民 1.2%、帮派成员 2.1%'
+  - source: 'CorpPresence 制式目录'
+    detail: 'meridian 厂牌的枪会列进 Meridian Co 公司窗口的「制式」页，最低档位等于这把枪的档位；没装 CorpPresence 时没有这条来路（据 CorpLink.cs:101-121）。'
+related:
+  - 'gse_w055'
+  - 'gse_w067'
+  - 'gse_w074'
+  - 'gse_w026'
+notes: '六项属性依次为火力 88、风格 100、可靠性 67、后坐力控制 100、人机工效 35、精准度 50；可修复度 45，枪械零件翻新第一次 45%，失败一次加 45%。用螺丝刀拆解可得 5 个枪械零件（据 Catalog.cs:65、ModOrders.cs:19、Books/gse_manual_zh.json:235、Repair.cs:111-139）。'
+---

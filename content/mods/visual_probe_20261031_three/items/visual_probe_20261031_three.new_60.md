@@ -1,0 +1,31 @@
+---
+item_id: 'visual_probe_20261031_three.new_60'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '食物本体: 热量 450, 只占 2×1 两格, 每格 225 卡; 和合成脂肪能量块同为小件, 但热量只有它的六成不到; 品类 FOOD / TREAT, 非罐头非肉类'
+    source: '据 ItemCatalog.cs:1465-1476、ItemCatalog.cs:2070'
+  - type: 'sell'
+    text: '康陶摊位的成品之一: 在 Cheng 名单第 7 位, 55 元在摊位上属高价小件, 一次摆货最多见到两份'
+    source: '据 ItemCatalog.cs:1465、NpcStock.cs:13,82-128、NpcRuntime.cs:767-798'
+  - type: 'limit'
+    text: '性价比差: 55 元换 450 卡, 约 8.2 卡/元, 本批倒数第三, 只比电解质补给冻(6.6)和营养膏夹心甜甜圈(7.0)高; 买它买的是两格里塞干果的便携性'
+    source: '据 ItemCatalog.cs:1465-1468、ItemDef.cs:43-53'
+  - type: 'use'
+    text: '拿放手感是纸盒: AudioKind = 0 且 Canned = false, 走 InitCartonBox; Chill = false 所以不进冷藏'
+    source: '据 ItemCatalog.cs:1469-1474、ItemCatalog.cs:2083-2098、ChillablePatch.cs:5-11'
+sources:
+  - source: '康陶摊位摆货'
+    detail: 'Cheng 名单第 7 位, 摊位权重 1.0; 康陶食品每次从 25 种成品里按权重抽 4~6 种, 再补齐到 4~8 件, 同键最多 2 份(据 NpcStock.cs:13,98-128、NpcRuntime.cs:767-798)'
+  - source: '食物商贩换货'
+    detail: 'Weight 10 非酒, 换货权重 10; 与摊位互不影响, 两条通道各自独立触发(据 VendorSpawning.cs:401-480、ItemDef.cs:43-53)'
+    probability: '每件原版食物报价约 50%(mod 与原版数量持平时)'
+  - source: 'F9 调试刷出'
+    detail: '测试版 F9 菜单 Spawn 下「Food / Military Dried Fruit Block」刷一件; 调试项按英文 fallback 名逐个注册(据 ItemModule.cs:38-50、ItemModule.cs:78-121)'
+related:
+  - 'visual_probe_20261031_three.09_militech_mre_expired'
+  - 'visual_probe_20261031_three.new_52'
+  - 'visual_probe_20261031_three.new_57'
+  - 'visual_probe_20261031_three.new_73'
+notes: '价格 55, 占 2×1 格(宽 2 × 高 1), 热量 450, 非罐头非肉类, 商贩池权重 10; Chill=false, IsDrink=false, AudioKind=0. 与军用科技过期口粮一样走「军用口粮」的叙事, 但价位比同批的真空冷食餐块高出近一倍而热量少 200 卡, 是本批最不划算的正餐类小件; 名称与描述来自 zh.csv:137-138(据 ItemCatalog.cs:1457-1477、ItemDef.cs:43-53).'
+---

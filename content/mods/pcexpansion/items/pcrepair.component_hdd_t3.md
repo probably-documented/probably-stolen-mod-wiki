@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.component_hdd_t3'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进主板的固态位：1TB 由 2 组 512GB 闪存相加；T3 主板仍是 1 个固态位，想要双盘得等 T4/T5 主板。'
+    source: '据 MachineLayout.cs:184-192、ComponentRecipes.cs:312-318、ComponentAssembly.cs:143-146'
+  - type: 'craft'
+    text: 'T3 主控的封装料升到固态主控裸片 ×1、金属锭 ×3、通用电子 ×5；配固态通用机体与 2 组闪存组 · 512GB，装出来的档位看主控而不是闪存容量。'
+    source: '据 ProductionCatalog.cs:109、ProductionCatalog.cs:141、ProductionCatalog.cs:194-199、ComponentAssembly.cs:122-141'
+  - type: 'use'
+    text: '接单按 1024GB 判定：T3 固态订单要 1024GB，T3 工作站与图形整机也各要 1024GB；拿 T2 盘去交会因容量不足被拒。'
+    source: '据 ProductionContractRules.cs:161-164、ProductionContractRules.cs:200-206、ProductionContractRules.cs:256-282'
+  - type: 'process'
+    text: '拆解回到机体、主控 T3 与 2 组 512GB 闪存；子件容量会随件保留，所以拆下来的闪存组可以留给下一块盘用。'
+    source: '据 ComponentAssembly.cs:193-215、ComponentItemDefinitions.cs:285-311'
+sources:
+  - source: '洛夕硬件预订'
+    detail: 'T3 固态在每日 10 款 T1–T4 目录里按型号出售，每型号限订一件，到货后按行情议价，参考价不含零售加价（据 ServerOrderCatalog.cs:95-114、ServerOrdersRuntime.cs:402、zh.csv:1244）。'
+  - source: '物资箱拆卸'
+    detail: '存储槽位每格 65% 出件，T3 箱命中 T3 的概率 45%，T4 箱降一档同样有 34%（据 CaseContents.cs:5-9、CrateLootPlanner.cs:318-325、CrateLootPlanner.cs:350-364）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '自行生产装配'
+    detail: '闪存组 · 512GB 要存储裸片 ×2 封装，固态通用机体只要打印耗材 ×1，主要成本落在 T3 主控的金属锭与通用电子上（据 ProductionCatalog.cs:109、ProductionCatalog.cs:141、ProductionCatalog.cs:194-199）。'
+related:
+  - 'pcrepair.component_hdd_t3_broken'
+  - 'pcrepair.component_hdd_t2'
+  - 'pcrepair.component_hdd_t4'
+  - 'pcrepair.ssd_controller_t3'
+  - 'pcrepair.ssd_flash_512gb'
+  - 'pcrepair.component_motherboard_t3'
+notes: '价值 513 C、占 3×1；额定容量 1024GB（2 组 512GB）；子件 30 + 423 + 2×30 正好合计 513（据 HardwareEconomyPrices.cs:61-75、ComponentRecipes.cs:426-431）。'
+---

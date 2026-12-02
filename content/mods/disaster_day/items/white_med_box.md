@@ -1,0 +1,30 @@
+---
+item_id: 'white_med_box'
+mod: 'disaster_day'
+usage:
+  - type: 'story'
+    text: '序章里穿生化服的研究员尤大把它寄放在你这里：选「好，我帮你保管」才给；他叮嘱千万别偷偷卖掉，否则你我都会有大麻烦'
+    source: '据 DisasterDayEvents.cs:5241-5278, zh.csv:98-108'
+  - type: 'story'
+    text: '尤大来告别时第一段就收回箱子（箱子被销毁），随后给一支实验用阿斯莫夫、再把蓝色样本箱放到柜台上；前提是第二次隔离时选了「我会注意看看」，既没把箱子交出去也没被没收'
+    source: '据 DisasterDayEvents.cs:5406-5432, :5374-5377, zh.csv:289-299'
+  - type: 'story'
+    text: '第二次隔离时军人上门搜查，选「(把箱子给他)」当场销毁箱子、换 3000₵ 酬劳；只有手里有这只箱子时这个选项才出现'
+    source: '据 DisasterDayEvents.cs:5317-5334, zh.csv:115-118'
+  - type: 'limit'
+    text: '拿到箱子的第二天起，只要把它摆上柜台当货卖，军人就会上门收走：治安声望 -60、记一条 650 的罪，隔天还有人来提这件事'
+    source: '据 DisasterDayEvents.cs:5072-5134, zh.csv:89-91'
+  - type: 'limit'
+    text: '它被登记成剧情箱：撬锁判定直接返回否，撬棍和开锁器都打不开；回购资格判定也把它排除在外，卖不进回收站'
+    source: '据 DisasterDayItems.cs:92-95, DisasterDay_CanOpenLock_Patch.cs:5-15, DisasterDay_RepoEligible_Patch.cs:5-14'
+sources:
+  - source: '尤大的寄放'
+    detail: '序章里研究员说手上有个很麻烦的东西、想先放你这里保管，回来拿时会给你不少好处；选「好，我帮你保管」拿到箱子，选「抱歉，我不想惹这种麻烦」就没有（据 DisasterDayEvents.cs:5241-5278, zh.csv:98-108）'
+    probability: '剧情固定一个'
+related:
+  - 'disasterday_lighthouse_box'
+  - 'disasterday_lighthouse_med_box'
+  - 'disasterday_asimov'
+  - 'disasterday_youda_card'
+notes: '价格 650，占 6×4 格、内部 7×5 格；管制品等级 3、危害等级 3，提示会改写成「灯塔三级危害物」，还带一把打不开的剧情锁（据 DisasterDayItems.cs:162-177, :105-121, DisasterDay_MechanicText_Patch.cs:29-43, zh.csv:310）。'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_mississippi_1841'
+mod: 'deep_space_armory'
+usage:
+  - type: 'sell'
+    text: '入侵者只收奢侈品与磁带，这把古董按 LUXURY_ITEM 计，可以整把卖给他换现，预算 350 + 天数×15；古董没有改装窗口，换成现钱是最直接的用法。'
+    source: '据 Suppliers.cs:766-798、IntruderBuyPatch.cs:9-14'
+  - type: 'showcase'
+    text: '摆进展示柜能把入侵者的当天到访概率从 6% 提到 16%（+10 个百分点）；展示柜判定看的就是 LUXURY_ITEM 标签。'
+    source: '据 NaturalVisits.cs:22、NaturalVisits.cs:60、NaturalVisits.cs:155-189'
+  - type: 'limit'
+    text: '走收集品分支：不建枪械改装窗口、没有弹匣槽与配件槽，也没有任何芯片配方；口径字段写的是 45，但收藏品不初始化枪械，这个值不参与弹匣匹配。'
+    source: '据 GunItems.cs:115-118、GunItems.cs:399-431、EarlyGunsContent.cs:274-293'
+sources:
+  - source: '黑市武器箱'
+    detail: '池内 19 条、雷电手枪被隐藏名单滤掉后 18 把可用，密西西比权重 1.2、可用权重合计 88.3；幸运值高时箱子会多抽几次取价值最高的一把，200 的定价很难赢过现代枪（据 CratesContent.cs:25-46、CrateItems.cs:255-303）。'
+    probability: '单次权重 1.2/88.3，约 1.4%'
+  - source: '枪械批发商'
+    detail: '第 6 天起每逢开店天数能被 9 整除就到店，从 14 件古董里随机挑 3 到 5 件按原价 200 摆上柜台，密西西比是否在列不固定（据 AntiqueTrade.cs:37-57、AntiqueTrade.cs:85-112）。'
+    probability: '每次到店随机 3 到 5 件，14 件池'
+  - source: '黄牛（CreateScalper）'
+    detail: '对话结束后 35% 概率塞一件古董，按 1.6 倍标价，这把要 320（据 AntiqueTrade.cs:137-178、AntiqueTrade.cs:180-200）。'
+    probability: '35%'
+related:
+  - 'gw_gun_naval_pistol'
+  - 'gw_gun_charleville'
+  - 'gw_gun_baker'
+  - 'gw_crate_black_small'
+notes: '价格 200、占 8×2；定义值威力 64、风格 52、可靠性 42、后坐 54、人机 46、精度 60、维修 42，收藏品分支不会把它们写进物品；LOWTECH、违禁等级 0，不需要枪证（据 EarlyGunsContent.cs:272-293、GunItems.cs:399-431）。'
+---

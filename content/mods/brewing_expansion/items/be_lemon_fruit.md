@@ -1,0 +1,30 @@
+---
+item_id: 'be_lemon_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 40 卡路里'
+    source: '据 BrewingHydroponics.cs:51,236-256;BrewingFruits.cs:104'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗柠檬、一份酵母和 750 毫升水发酵, 两颗同种出柠檬酒(基础价 115); 柠檬与甘蔗、苦艾草、黄瓜、荔枝、辣椒、茉莉、青提、桂花、星尘莓各有一款双果配方, 配对不分先后'
+    source: '据 BarrelWine.cs:165-168,173-176,193-196,227-228,263-266,271-274,299-302,331-334,347-350,375-378;BrewingBarrel.cs:444'
+  - type: 'process'
+    text: '压原浆: 四颗柠檬一起放进原浆浓缩器的普通果实区, 出一份柠檬原浆; 每份有 4 次用量, 酿酒时每瓶取 1 次'
+    source: '据 PulpConcentrator.cs:281-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 30, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:46,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗柠檬种子过夜产 1 颗柠檬, 品质分按持有证书抽: 无证书 -1／1／2 各 30%／50%／20%, 初级证书 10%／60%／30%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:8-16）'
+  - source: '水培收获'
+    detail: '柠檬是第 1 档作物, 单轮基础产量 4、耗水 120, 收获时按植株健康把份额拆成正常果与迷你柠檬, 健康 ≥96 时每颗另有概率换成巨大柠檬（据 BrewingHydroponics.cs:51,66,316-333）'
+related:
+  - 'be_lemon_seed'
+  - 'be_lemon_fruit_huge'
+  - 'be_lemon_fruit_small'
+  - 'be_lemon_wine'
+  - 'be_suantian_banzhan_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 30, 占 2×2 格; 品质分记 -1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:46,92,94)'
+---

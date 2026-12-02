@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_ak105'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '数控机床插革命军芯片，把一把 AK74 放进枪位升阶：另交 1 个革命军零件与 1 个高精组件，工作量 115；旧枪上的配件必须先卸下来，开工后 AK74 被销毁。'
+    source: '据 GunsContent.cs:1002-1026、MachineRecipes.cs:23-62、MachineController.cs:603-637'
+  - type: 'mod'
+    text: '占 8×3 格；5.45 口径，标准匣与加长匣都收，装上加长匣会换枪身贴图；它自己又是 AK12 的升阶底枪，升 AK12 时同样会被吃掉。'
+    source: '据 GunItems.cs:434-454、MagContent.cs:146、GunsContent.cs:1027-1052'
+  - type: 'limit'
+    text: '基准价 530，违禁等级 3；革命军系列带 GW_NEVER_RESTRICTED_TAG，ArmoryPermits 会主动拆掉它的受限等级、不按枪证管，但违禁等级仍写在物品上。'
+    source: '据 GunsContent.cs:1014-1016、GunsContent.cs:1160-1164、ArmoryPermits.cs:14-20'
+sources:
+  - source: '黑市大武器箱'
+    detail: '八把枪的池子里权重 20，与格洛克 18 并列最高；黑市大箱的枪格必出一把，抽中后配件 3 到 5 件、弹匣 2 到 3 个（据 CratesContent.cs:48-71）。'
+    probability: '池内权重 20'
+  - source: '革命军武器盲盒'
+    detail: '革命军 14 把枪里权重 12，排在 tac-9、AK74、UZI 之后（据 CratesContent.cs:82-98）。'
+    probability: '池内权重 12'
+  - source: '白烨戈'
+    detail: '她按酒库存条件上门时，货架随机补 1 到 2 件枪与配件，枪的候选是 AK105、M16A1、tac-9、UZI 四把，每抽一次四分之一是 AK105（据 Suppliers.cs:1199-1204）。'
+    probability: '每次抽取四分之一'
+related:
+  - 'gw_gun_ak74'
+  - 'gw_gun_ak12'
+  - 'gw_gun_ak103'
+  - 'gw_mag_545'
+notes: '价格 530、占 8×3、MIDLINE；定义值火力 62、可靠性 56、人机工效 54、精准度 48，按 MIDLINE 的 1.15 系数落成 71/64/62/55，风格 50、后坐力 40、维修难度 58 不缩放。订单 Tier3 判定里也把 AK105 算进去（据 GunsContent.cs:1002-1026、GunItems.cs:152-157、OrderTierCompatPatch.cs:15-20）。'
+---

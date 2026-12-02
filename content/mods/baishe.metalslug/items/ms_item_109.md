@@ -1,0 +1,30 @@
+---
+item_id: 'ms_item_109'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'use'
+    text: '整台当收藏或材料货: 4×2 的格子占位, 敞开也没有内饰槽位, 装不进任何载具配件'
+    source: '据 MsItemCatalog.cs:103; MsVehicleSlots.cs:8-35'
+  - type: 'sell'
+    text: '马可收 VEHICLE, 预算 2400-3600; 塔马的 6000 更宽, 收购价 +15, 320 的车在他那里能多卖一点'
+    source: '据 MsTradePolicy.cs:7-30, 269-278; MsCustomers.cs:249, 333'
+  - type: 'limit'
+    text: '和摩托对比最明显: 摩托 300 是 T1 可改装车, 出租车贵 20 却查不到档位, 订单与改装配件都与它无关'
+    source: '据 MsVehicleStats.cs:62, 60-77; MsVehicleOrders.cs:488-495'
+  - type: 'showcase'
+    text: '320 的单件价值仍在 145 线以上, 摆进展柜会把来客往载具方向拉, 单台就够引出黑市收车人'
+    source: '据 MsVisits.cs:584-647; MsVanillaBuyers.cs:30-64'
+sources:
+  - source: '相川姐妹商店'
+    detail: '无档位车位每次上架 1 台, 出租车在 9 台的池子里, 抽中概率九分之一 (据 MsSistersShop.cs:79-90, 98)'
+    probability: '9 台里抽 1 台'
+  - source: '原版材料掉落表'
+    detail: '登记为 material, 走 materialTable; 无档位所以权重是 0.35 (据 MsSupply.cs:165-183, 194-211)'
+    probability: '权重 0.35'
+related:
+  - 'ms_item_110'
+  - 'ms_item_111'
+  - 'ms_item_092'
+  - 'ms_item_102'
+notes: '价格 320, 占 4×2; 类型 VEHICLE|MS, 不带 CONTRABAND (据 MsItemCatalog.cs:103)。'
+---

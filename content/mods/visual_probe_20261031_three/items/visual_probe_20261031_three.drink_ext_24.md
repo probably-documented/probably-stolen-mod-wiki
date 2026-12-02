@@ -1,0 +1,32 @@
+---
+item_id: 'visual_probe_20261031_three.drink_ext_24'
+mod: 'visual_probe_20261031_three'
+usage:
+  - type: 'eat'
+    text: '直接喝: 热量 160, 是扩展软饮里的高热量一档; 无酒精, 非罐头非肉类; 名称里的「真牛奶」没有对应配料或加工步骤, 只是命名'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:500-504 + ProbableFoodPack/ItemCatalog.cs:2068-2071'
+  - type: 'use'
+    text: '冷藏与音效: Chill=true 放得进冰箱; AudioKind=1 玻璃瓶音; 1x2 尺寸与其它扩展软饮一致, 不因为贵 20 元就多占格'
+    source: '据 ProbableFoodPack/AdditionalDrinkCatalog.cs:502-508 + ProbableFoodPack/ItemCatalog.cs:2083-2086 + ProbableFoodPack/ChillablePatch.cs:5-11'
+  - type: 'limit'
+    text: '饮冰室名额: 88 元的软饮还是只占一个名额, 单趟无酒精上限 4 件; 它抽出后不会挤掉同价的其它软饮名额, 只是池子里少了它'
+    source: '据 ProbableFoodPack/NpcStock.cs:24-29, 46-59'
+  - type: 'sell'
+    text: '商贩替换: 扩展饮专池按权重 1 等权; 卖价高不代表更容易出现在商贩货架上, 权重只看 Weight 与酒精加成'
+    source: '据 ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/VendorSpawning.cs:453-479 + ProbableFoodPack/ItemDef.cs:43-53'
+sources:
+  - source: '顾玉京(饮冰室)带货'
+    detail: '软饮之一, 单趟无酒精最多 4 件, 总件数按档位 2-4 或 5-7; 买入修正 -9, 赠出桂花糕后 -18, 整摊再打 8% 批发(据 ProbableFoodPack/NpcStock.cs:24-29, 46-59 + ProbableFoodPack/NpcRuntime.cs:605-607, 769 + ProbableFoodPack/NpcCakeState.cs:71-78 + ProbableFoodPack/NpcWholesale.cs:165-172)'
+    probability: '软饮共 25 款等权, 单件约占一个名额的 1/25'
+  - source: '普通食品商人的库存替换'
+    detail: '仅当顾客拿来单件、未装袋的原版 FOOD/BREVAGE, 且配平掷硬币通过; 随后 1% 判定落到扩展饮池, 27 款等权抽取(据 ProbableFoodPack/VendorSpawning.cs:411-479 + ProbableFoodPack/NpcOrdinaryPool.cs:8-19 + ProbableFoodPack/BalancePolicy.cs:11-22)'
+    probability: '约 0.02%'
+  - source: 'F9 调试刷出'
+    detail: 'F9 菜单 Spawn 下有「Food / β-Lavender Real-Milk Tea」(据 ProbableFoodPack/ItemModule.cs:38-50, 78-120)'
+related:
+  - 'visual_probe_20261031_three.drink_ext_17'
+  - 'visual_probe_20261031_three.drink_ext_25'
+  - 'visual_probe_20261031_three.drink_ext_28'
+  - 'visual_probe_20261031_three.npc_card_yin'
+notes: '价格 88, 占 1x2 格, 热量 160, 非罐头非肉类, 商贩池权重 1; Chill=true, IsDrink=true, AudioKind=1(玻璃); 定义 Retired=false. 名称与描述来自 zh.csv:235-236. 25 款软饮里 88 元排第二, 只低于 128 元的天穹特选茉莉银针, 比第三贵的西湖龙井原产珍藏茶(80)高 8 元; 160 卡与 β-谷物奶茶、白色星期天香草奶昔、午夜伯爵奶茶同档; 同 mod 的转基因β-小麦粉也带 β 前缀, 但两者之间没有配方相连(据 ProbableFoodPack/AdditionalDrinkCatalog.cs:491-512).'
+---

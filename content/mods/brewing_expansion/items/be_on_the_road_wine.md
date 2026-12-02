@@ -1,0 +1,32 @@
+---
+item_id: 'be_on_the_road_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '杨梅配小麦, 顺序不限: 两颗果实进空酒瓶, 加酵母与 750 毫升水发酵, 出来就是在路上; 这是情思手记里唯一用小麦的一条'
+    source: '据 BarrelWine.cs:95,181-184,249-250'
+  - type: 'process'
+    text: '批量酿: 杨梅原浆与小麦原浆各一份进酿造桶, 每瓶各取 1 次用量、扣 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 250, 与桂信迟酸、绛痕沉蔗、灼泪衔丹同为 250 一档; 酒卖给任何顾客都按基础价值累计证书进度, 泥泥也收这件 SUBSTANCE'
+    source: '据 BarrelWine.cs:57-59,95,450-451;CertificateCustomerSale.cs:8-14'
+  - type: 'process'
+    text: '陈化: 进流年酒柜后每个有效夜晚按 1 加 整数部分(质量÷125) 加龄, 每天价值 +3, 冰镇效果一并挂上'
+    source: '据 LiunianWineAge.cs:20-43;LiunianCabinet.cs:444-461;Localization/zh.csv:411'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '杨梅配小麦是这条专属配方; 杨梅单酿是 380 的绛珠凝露, 配茉莉是粉色信号、配甘蔗是绛痕沉蔗、配辣椒是灼泪衔丹; 小麦单酿是 115（据 BarrelWine.cs:26,36-37,161-164,181-184,351-358）'
+  - source: '酿造桶批量'
+    detail: '两种果实各自压成原浆, 桶里按原浆的果实 id 结算配方; 每瓶的品质分等于两份原浆总分除以 4 后四舍五入（据 BrewingBarrel.cs:310-320,444-449,485-489）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_wheat_fruit'
+  - 'be_bayberry_seed'
+  - 'be_wheat_seed'
+  - 'be_bayberry_wine'
+  - 'be_pink_signal_wine'
+  - 'be_scarlet_circus_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 250, 成品占 1×4 格; 配方在《酿酒手册》情思手记一章, 是该章 10 条里的第 9 条, 同章第 10 条是杨梅配花椒的猩红马戏团。(据 BarrelWine.cs:95,442;BrewingManualRecipes.cs:249-250)'
+---

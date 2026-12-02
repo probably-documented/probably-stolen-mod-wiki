@@ -1,0 +1,31 @@
+---
+item_id: 'be_bayberry_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗杨梅; 产物按持有的酿酒证书抽品质分, 一晚成功产出一次整台耗 12 kJ。一晚能处理几颗由证书决定: 无证书 2 颗, 初级证书 5 颗'
+    source: '据 BrewingSeeds.cs:43;IncubatorRecipes.cs:47-51;SeedIncubator.cs:12,191,228-230,248'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 3 档作物, 生长进度 40, 单轮基础产量 3, 每轮耗水 180、养分 150(范围 50)、矿物质 50; 收获按植株健康拆成正常果与小果, 健康够高时还有机会出巨大杨梅'
+    source: '据 BrewingHydroponics.cs:59,64-70,124-128,316-333'
+  - type: 'sell'
+    text: '基础价 120, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:43,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时会摆出一批种子, 颗数按证书 4/7/9/13/16; 杨梅属情思档, 每颗只有约 3% 的权重落到情思档(与桂花各半), 之前一直没出情思档时这个权重会逐次上调（据 FormalVisitors.cs:335-347,380-390,536-548）'
+    probability: '每颗约 1.5%, 情思档权重可从 3% 升到 8%(杨梅约占一半)'
+  - source: '情思盲盒'
+    detail: '双击情思盲盒(基础价 520)开出两颗种子, 在桂花与杨梅之间等概率; 盒里只放这两种（据 RemainingConsumables.cs:171,181-185）'
+    probability: '每颗 50%'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子; 杨梅是第 3 档, 要领到高级酿酒证书才解除不育、能留种（据 BrewingHydroponics.cs:168,316-339;NiniCertificates.cs:162-164）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_bayberry_fruit_huge'
+  - 'be_bayberry_fruit_small'
+  - 'be_bayberry_wine'
+  - 'be_incubator'
+  - 'be_premium_blindbox'
+notes: '种子价 120, 占 1×2 格; 与果实不同, 不能吃也不能酿酒。(据 BrewingSeeds.cs:43,60)'
+---

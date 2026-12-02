@@ -1,0 +1,30 @@
+---
+item_id: 'upperdistrict.gloves'
+mod: 'upperdistrict'
+usage:
+  - type: 'use'
+    text: '放进外出装载槽后，本次外出的警戒上限 +15；三级小偷本身另有 +10，这两项可叠加，果园除外'
+    source: '据 UpperDistrict.Native/ModEntry.cs:5111-5114；UpperDistrict.Native.Core/ExpeditionRules.cs:100-111'
+  - type: 'use'
+    text: '每次偷窃的警戒增长 -1，结果最低为 0：这套减免会先抵掉撬棍的 +1，再抵随机出来的 2~6 点'
+    source: '据 UpperDistrict.Native/ModEntry.cs:5913；UpperDistrict.Native.Core/ExpeditionRules.cs:114-127'
+  - type: 'use'
+    text: '工业区工厂同样享受上限与减免，工厂警戒读的是同一个 AlertLimitBonus'
+    source: '据 UpperDistrict.Native/ModEntry.cs:1786、1843；UpperDistrict.Native.Core/FactoryRules.cs:64-85'
+  - type: 'limit'
+    text: '只在店外生效：手套必须在外出背包槽或左右口袋（含其子容器）里，否则警戒上限与减免都不算'
+    source: '据 UpperDistrict.Native/ModEntry.cs:5784-5808'
+sources:
+  - source: '搬家公司补货'
+    detail: '搬家公司商店的柜台会为还没有的工具补货，手套在名单里；买走后计入待补货，柜台重开时补上（据 UpperDistrict.Native.Core/MerchantAvailabilityRules.cs:13；UpperDistrict.Native/ModEntry.cs:3483-3494、3165-3175）'
+  - source: '博士的原版商店'
+    detail: '提示写明手套与撬棍在博士的原版商店出售，白天还能在那里看等级、买经验（据 UpperDistrict.Locale.zh.csv:57）'
+  - source: '职业小偷开局'
+    detail: '开局持有「职业小偷」perk 时连同撬棍一起发放，缺空位会推迟到有地方再给（据 UpperDistrict.Native/ModEntry.cs:5578-5596、5313）'
+related:
+  - 'upperdistrict.crowbar'
+  - 'upperdistrict.truck'
+  - 'upperdistrict.sealer'
+  - 'be_cyber_bag'
+notes: '价值 3000，占 4×3 格，无使用次数；旧存档占格不一致时要在柜台或背包腾出 4×3 才会自动改写（据 UpperDistrict.Native/ModEntry.cs:5559、5571、1564-1600）。'
+---

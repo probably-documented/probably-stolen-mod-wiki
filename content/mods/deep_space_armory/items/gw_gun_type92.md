@@ -1,0 +1,32 @@
+---
+item_id: 'gw_gun_type92'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '民用芯片直接出枪：工作量 60，材料废金属 2 与枪械零件 1，是全 mod 最便宜的一条枪械配方；它同时是格洛克 18 的底枪，升阶时会被销毁。'
+    source: '据 GunsContent.cs:129-150、GunsContent.cs:152-176、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199'
+  - type: 'mod'
+    text: '4×3；手枪且非 HIGHEND，缩放系数被强制回 1，所以落库值就是定义值；9mm 标准匣与加长匣都收，装加长匣换成扩容贴图、卸匣换成无匣贴图；导轨槽装不了 RDS，但下挂激光有锚点（37,-12），枪口配件按 62,11 定位，装上枪口后枪身向右扩 2 格。'
+    source: '据 GunItems.cs:28-35、GunItems.cs:152-157、GunItems.cs:161-177、VanillaAttachmentCompat.cs:31-38、VanillaAttachmentCompat.cs:119-123、VanillaAttachmentCompat.cs:191-193、VanillaAttachmentCompat.cs:744-776'
+  - type: 'sell'
+    text: '下层军火商到店时 45% 概率补一把手枪，从 92 式与格洛克 18 里二选一；它自己也能摆柜台卖，基准价只有 80，是全 mod 最便宜的一档枪。'
+    source: '据 LowerLevelGunSellerPatch.cs:8-14、Suppliers.cs:225-232、GunItems.cs:192-193'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第一档，报酬下限为市场价 70%（三档以下）。'
+    source: '据 OrderTierCompatPatch.cs:11-20、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '下层军火商（CreateLLGunSeller）'
+    detail: '对话结束后 45% 概率追加一把手枪，候选只有 92 式与格洛克 18，各占一半（据 LowerLevelGunSellerPatch.cs:8-14、Suppliers.cs:225-232）。'
+    probability: '到访时 45%，二选一'
+  - source: '数控机床'
+    detail: '民用芯片清单里的起点枪，材料只要废金属与枪械零件；黑市芯片按代码也放行民用系，同样能造它（据 MachineRecipes.cs:39-44、ChipsContent.cs:15-30）。'
+  - source: '崇拜者礼物'
+    detail: '铁血人形来访系统里带「ironblood_friend」时，拜服者会在开店时按积攒天数掷概率送礼（越久越接近必给）；七个预设里「随机手枪」占一份，再从 92 式、M1911、格洛克 18、沙漠之鹰里抽一把（据 IronbloodAdmirerGifts.cs:31-36、IronbloodAdmirerGifts.cs:65-106、IronbloodAdmirerGifts.cs:151-155）。'
+    probability: '预设 1/7，再四选一'
+related:
+  - 'gw_gun_g18'
+  - 'gw_gun_m1911'
+  - 'gw_mag_9mm'
+  - 'gw_chip_civil'
+notes: '价格 80、占 4×3；LOWTECH 名义系数 1.08，但手枪且非 HIGHEND 会被强制回 1，落库值等于定义值：威力 33、风格 36、可靠性 46、后坐 42、人机 58、精度 45、维修 72；违禁等级 1，民用系不带免受限标签（据 GunsContent.cs:129-150、GunItems.cs:152-157、GunItems.cs:144-151）。'
+---

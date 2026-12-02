@@ -1,0 +1,33 @@
+---
+item_id: 'be_sichuan_pepper_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 把花椒; 产物另抽品质分, 一晚能处理几颗由证书决定: 无证书 2 颗, 初级证书 5 颗, 整台每晚耗 12 kJ'
+    source: '据 BrewingSeeds.cs:34;IncubatorRecipes.cs:47-51;SeedIncubator.cs:14,191,228-230'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 1 档作物, 单轮基础产量 4, 每轮耗水 120、养分 150(范围 75)、矿物质 50; 收获按植株健康拆成正常果与小果, 健康高时有机会出巨大花椒'
+    source: '据 BrewingHydroponics.cs:50,64-70,124-128,316-333'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性; 买来不种也能原价卖给客人'
+    source: '据 BrewingSeeds.cs:34,61'
+  - type: 'limit'
+    text: '水培留种要先解除固有不育: 花椒是第 1 档, 领到初级证书后才会每次收成返 1 颗种子; 没证书前种子带 BE_HYDROPONIC_CERTIFICATE_LOCK 与 10 级不育'
+    source: '据 BrewingHydroponics.cs:203-232,336-339;BrewingCertificates.cs:9;NiniCertificates.cs:162-164'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时摆出的种子颗数按证书 4/7/9/13/16; 每颗先掷档位, 凡间档约占 78%~81%, 落进凡间档后再在 9 种凡间种子里随机（据 FormalVisitors.cs:343-357,382-390,536-550）'
+    probability: '每颗约 8.7%~9%'
+  - source: '种子盲盒'
+    detail: '低级盲盒(基础价 70)开两颗凡间种子, 两次独立抽取, 每个种子位在 9 种里各 1/9; 中级及以上的盲盒只出远来、情思、遗光档（据 RemainingConsumables.cs:169-172,181-185）'
+    probability: '每个种子位 11.1%'
+  - source: '水培留种'
+    detail: '水培收获时该档已解锁就固定返 1 颗种子, 繁育力强可加数量; 花椒属第 1 档, 初级证书即解锁（据 BrewingHydroponics.cs:336-339;NiniCertificates.cs:162-164）'
+related:
+  - 'be_sichuan_pepper_fruit'
+  - 'be_sichuan_pepper_fruit_huge'
+  - 'be_sichuan_pepper_fruit_small'
+  - 'be_sichuan_pepper_wine'
+  - 'be_low_blindbox'
+notes: '种子价 20, 占 1×2 格; 与果实不同, 不能吃也不能直接酿酒, 只能种; 种子袋与低级盲盒都按凡间档处理。(据 BrewingSeeds.cs:34,58-60;RemainingConsumables.cs:169)'
+---

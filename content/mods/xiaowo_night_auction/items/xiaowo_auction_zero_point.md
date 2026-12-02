@@ -1,0 +1,30 @@
+---
+item_id: 'xiaowo_auction_zero_point'
+mod: 'xiaowo_night_auction'
+usage:
+  - type: 'sell'
+    text: '卖给夜拍工程承包商:itemTypes 是 MODULE 与 MACHINE,两者都在工程商人的收购标签里,收购 id 清单也单列了本件;64000 的货值吃掉未建立合作时 10 万预算的 64%,核心伙伴档 20 万预算的 32%'
+    source: '据 AuctionMerchants.cs:132-138,196-205;AuctionMerchantRules.cs:7-51;AuctionMerchantRelations.cs:109-138'
+  - type: 'trade'
+    text: '当赠礼交给工程承包商时按 64000 计入累计额,单件直接越过 25000 的核心伙伴线(+10% 收购,预算提到 20 万);到顶后商人不再收赠礼,再送会被拒绝'
+    source: '据 AuctionMerchantRelations.cs:155-170,197-270;AuctionMerchantRules.cs:7-51,62-69'
+  - type: 'limit'
+    text: '带 MODULE 类型却装不进模组槽:可安装模块只有自校准制造核心(+15% 品质)与量子同步控制板(+10% 效率),本件拿不到模块加成;MACHINE 也只是标签,原生模板 junk,双击没有机器交互'
+    source: '据 AuctionItemLinkRules.cs:59-67;AuctionItemLinks.cs:139-191;AuctionExclusiveCatalog.cs:221'
+  - type: 'order'
+    text: '接工程类采购委托时能算进度:不限货号的 3 到 5 件单子只要求单价不低于 100¢,卖一件本件就抵 1 件;指定 1 件一级货的单子只点名 tier 1,本件是 tier 3,不会被点到'
+    source: '据 AuctionCommissions.cs:34-40;AuctionOrderRules.cs:34-47,52-60'
+  - type: 'story'
+    text: '持有即记入藏品收集册的工程栏;该栏 17 件,集齐领 2000¢,全册 5000¢'
+    source: '据 AuctionCollection.cs:26-36,93-117'
+sources:
+  - source: '夜拍集装箱'
+    detail: '工程箱的候选货物(tier 3),只有高级场的箱子能进池(新手场与中级场的 tier 上限分别是 1 与 2);64000 越过高级场的全部四条阈值,固定落在权重 1 的第 5 档。它又高于高级场 7000 到 30000 的基准值上限,只有品质倍率把箱内目标价值抬到 64000 以上的箱子(Jackpot 240-361%,Hidden 800-1200%)才装得下,属于压箱底的大货(据 AuctionCatalog.cs:240-280;AuctionLootRules.cs:13-26,37-94;AuctionRules.cs:65-73,127-137)'
+related:
+  - 'xiaowo_auction_grav_flywheel'
+  - 'xiaowo_auction_microreactor'
+  - 'xiaowo_auction_quantum_controller'
+  - 'xiaowo_auction_control_core'
+  - 'xiaowo_auction_container'
+notes: '价格 64000,占 2×2 格;类型 MODULE 与 MACHINE,tier 3;原生模板 junk,不可堆叠、单位 1(据 AuctionExclusiveCatalog.cs:221;AuctionExclusiveSpec.cs:21-27;AuctionExclusiveFactory.cs:147-148);工程栏最贵,压过重力稳定飞轮(55000),在全表里仅次于无主权黑钻(68000)与军用权限母钥(65000)。'
+---

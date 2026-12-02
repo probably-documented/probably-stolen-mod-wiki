@@ -1,0 +1,1645 @@
+{
+  "id": "tobacco_expansion",
+  "name": "香烟拓展",
+  "version": "0.5.4.3",
+  "author": "xuxu",
+  "prerequisites": [
+    "brewing_expansion"
+  ],
+  "description": "17种自制香烟、真假／烟况／贴牌鉴定、特殊NPC与烟酒委托。需要先安装酿酒拓展。",
+  "itemCount": 50,
+  "items": [
+    {
+      "id": "te_tobacco_seed",
+      "aliases": [],
+      "name": "烟草种子",
+      "mod": "tobacco_expansion",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_烟草种子.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "放入种子孵化器的原料区，装好有电的电池，过夜得到烟草；烟草烘干、切丝后可用于制烟。\n每台每晚默认最多孵化2份，初／中／高级酿酒证书提高至5／7／18份。当晚有成功产出时整台耗电12；空仓、满仓或全部失败不耗电，缺电或满仓不消耗种子。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:9",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:2",
+        "categories": "declared:TobaccoExpansion/Items.cs:158",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:9 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_leaf",
+      "aliases": [],
+      "name": "烟草",
+      "mod": "tobacco_expansion",
+      "price": 25,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "先放入烘干机得到干烟草，再把刀具拖到干烟草上切丝。\n没有烘干机时，放置两天也会变成受潮的干烟草，可直接切丝；但湿烟丝制出的烟有不可修复的瑕疵，价值降低30%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:3",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:10",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:4",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:10 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_leaf_small",
+      "aliases": [],
+      "name": "迷你烟叶",
+      "mod": "tobacco_expansion",
+      "price": 25,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_迷你烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "先放入烘干机得到干烟草，再把刀具拖到干烟草上切丝。\n没有烘干机时，放置两天也会变成受潮的干烟草，可直接切丝；但湿烟丝制出的烟有不可修复的瑕疵，价值降低30%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:430",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:11",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:4",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:11 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_leaf_large",
+      "aliases": [],
+      "name": "大烟叶",
+      "mod": "tobacco_expansion",
+      "price": 25,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_大烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "先放入烘干机得到干烟草，再把刀具拖到干烟草上切丝。\n没有烘干机时，放置两天也会变成受潮的干烟草，可直接切丝；但湿烟丝制出的烟有不可修复的瑕疵，价值降低30%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:431",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:12",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:4",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:12 (Width)"
+      }
+    },
+    {
+      "id": "te_dry_tobacco",
+      "aliases": [],
+      "name": "干烟草",
+      "mod": "tobacco_expansion",
+      "price": 35,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_干烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把刀具拖到干烟草上切丝：普通刀具得到1份烟丝，xuxu小刀得到2份。\n干烟草过夜会受潮，仍可切丝；可先用烘干机去除潮气，避免制出瑕疵烟。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:5",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:13",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:6",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:13 (Width)"
+      }
+    },
+    {
+      "id": "te_dry_tobacco_small",
+      "aliases": [],
+      "name": "迷你干烟叶",
+      "mod": "tobacco_expansion",
+      "price": 35,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_迷你干烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一片小得多的干烟叶，只能用xuxu小刀切丝，每片切出1份。普通刀具无法处理它。\n迷你干烟叶过夜会受潮，仍可切丝。湿烟丝制出的烟有不可修复的瑕疵，价值降低30%。加工前可用烘干机去除潮气。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:470",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:14",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:518",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:14 (Width)"
+      }
+    },
+    {
+      "id": "te_dry_tobacco_large",
+      "aliases": [],
+      "name": "巨大干烟叶",
+      "mod": "tobacco_expansion",
+      "price": 35,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_大干烟叶.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一片宽大的干烟叶，普通刀具可切4份烟丝，xuxu小刀可切8份。\n也可整片作茄衣：制烟机的烟纸区放1片巨大干烟叶，烟丝区放4份烟丝，耗4点电，卷成1支雪茄。\n巨大干烟叶过夜会受潮，仍可切丝或卷茄。湿料做出的雪茄有不可修复的瑕疵，价值降低30%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:471",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:15",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:519",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:15 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_shred",
+      "aliases": [],
+      "name": "烟丝",
+      "mod": "tobacco_expansion",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_烟丝.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入制烟机的烟丝区。每包烟需要1份烟丝、2张卷烟纸和4电量；果味提取液与药品为选放材料。\n烟丝过夜会受潮，可用烘干机重新烘干。湿烟丝也能制烟，但成品瑕疵无法修复，价值降低30%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:7",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:16",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:8",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:16 (Width)"
+      }
+    },
+    {
+      "id": "te_rolling_paper",
+      "aliases": [],
+      "name": "卷烟纸",
+      "mod": "tobacco_expansion",
+      "price": 5,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_卷烟纸.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "薄纸收拢叶香，也收拢一段安静的时光。\n放入制烟机的烟纸区，每包香烟消耗2张。也可直接放入整盒卷烟纸，由机器自动取用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:9",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:17",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:10",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:17 (Width)"
+      }
+    },
+    {
+      "id": "te_rolling_paper_box",
+      "aliases": [],
+      "name": "盒装卷烟纸",
+      "mod": "tobacco_expansion",
+      "price": 1,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_盒装卷烟纸.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "满盒装有8张卷烟纸，够4包香烟用纸。双击打开可查看剩余纸张。\n可整盒放入制烟机烟纸区，机器每包自动取用2张，空盒保留；也可与散装纸搭配使用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:11",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:18",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:12",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:18 (Width)"
+      }
+    },
+    {
+      "id": "te_extract_syringe",
+      "aliases": [],
+      "name": "空针管",
+      "mod": "tobacco_expansion",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_空针管.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把空针管拖到果实上，消耗1颗果实得到1份提取液，成功制烟后针管消失。拖到原浆上每次抽取四分之一，可抽2次，余液不能混入其它口味。将提取液放入制烟机提取液区，每包消耗1份。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:13",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:19",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:14",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:19 (Width)"
+      }
+    },
+    {
+      "id": "te_partial_fruit_pulp",
+      "aliases": [],
+      "name": "剩余原浆",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_茉莉花原浆.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把还有提取次数的针管拖到剩余原浆上，每次抽取四分之一原浆，得到1份制烟用提取液。不能再用于完整原浆的酿酒配方。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:15",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:20",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:16",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:20 (Width)"
+      }
+    },
+    {
+      "id": "te_xuxu_knife",
+      "aliases": [],
+      "name": "xuxu小刀",
+      "mod": "tobacco_expansion",
+      "price": 300,
+      "shape": [
+        3,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_xuxu小刀.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "把小刀拖到干烟叶上切丝。迷你、普通、巨大干烟叶每片分别切出1、2、8份；普通刀具无法切迷你干烟叶，切普通、巨大干烟叶分别出1、4份。切丝保留干湿状态。\n也可用于杀老鼠，并能放进工具箱。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:17",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:21",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:18",
+        "categories": "declared:TobaccoExpansion/Items.cs:136",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:21 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_sign",
+      "aliases": [],
+      "name": "香烟灯牌",
+      "mod": "tobacco_expansion",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_香烟灯牌.png",
+      "categories": [
+        "SUBSTANCE"
+      ],
+      "tags": [],
+      "description": "放进展示柜，开店时邀请烟贩与辰子到访。辰子每天带来一次性公司贴牌，烟贩出售香烟。\n委托在桌上的外环区委托机接取、提交和领奖，不需要辰子在场，也不需要展示灯牌。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:19",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:22",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:20",
+        "categories": "declared:TobaccoExpansion/Items.cs:141",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:22 (Width)"
+      }
+    },
+    {
+      "id": "te_cigar",
+      "aliases": [],
+      "name": "雪茄",
+      "mod": "tobacco_expansion",
+      "price": 1050,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_雪茄.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "由一整片巨大干烟叶做茄衣，四份烟丝做填料，纯手工制成。\n这种雪茄只有上层区的老爷和真正赚够了钱的人才抽得起。\n烧得极慢，烟气在舌根停很久，后劲很大，回味无穷。\n在防潮盒外放满两晚就会受潮，放在普通仓库里也一样。受潮后价值降低30%，成品无法烘干修复。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:514",
+        "price": "declared:TobaccoExpansion/ItemDefinitions.cs:23",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (SetTobaccoSprite(\"te_asset_\" + Art))",
+        "description": "declared:Localization/zh.csv:515",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/ItemDefinitions.cs:23 (Width)"
+      }
+    },
+    {
+      "id": "te_tobacco_dryer",
+      "aliases": [],
+      "name": "烘干机",
+      "mod": "tobacco_expansion",
+      "price": 200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_烘干机.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "双击打开。电池区放入有电的电池，原料区放入烟草、受潮干烟草或受潮烟丝。\n点击「开始加工」烘干全部可处理原料，整批耗电6；过夜自动烘干1份，也耗电6。成品区须放得下整批成品，空间不足不消耗原料或电量。右侧说明纸可查看完整用法。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:61",
+        "price": "declared:TobaccoExpansion/Machines.cs:71 (SetValue(200))",
+        "icon": "declared:TobaccoExpansion/Machines.cs:76 (SetTobaccoSprite(\"te_asset_\" + ...))",
+        "description": "declared:Localization/zh.csv:62",
+        "categories": "declared:TobaccoExpansion/Machines.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Machines.cs:74 (GridShapeBuilder(3, 3))"
+      }
+    },
+    {
+      "id": "te_cigarette_machine",
+      "aliases": [],
+      "name": "制烟机",
+      "mod": "tobacco_expansion",
+      "price": 200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_制烟机.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "双击打开。电池区放有电电池，烟丝区放烟丝，烟纸区放散装或整盒卷烟纸。每次点击或过夜制作1包，消耗1份烟丝、2张纸和4电量。\n选放：提取液区放装有提取液的针管，每包消耗1份；不放则制作基础烟。梦尘区的全部药品（含整组数量）会一次并入同一包烟，快感与毒性相加。湿烟丝会产生不可修复的瑕疵。成品从成品区取出，详见右侧说明纸。\n雪茄：在烟纸区放1片巨大干烟叶、烟丝区放4份烟丝，耗4电量。茄衣或烟丝受潮会制出瑕疵雪茄。放入茄衣时优先做雪茄，不消耗卷烟纸、提取液或添加物。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:63",
+        "price": "declared:TobaccoExpansion/Machines.cs:71 (SetValue(200))",
+        "icon": "declared:TobaccoExpansion/Machines.cs:76 (SetTobaccoSprite(\"te_asset_\" + ...))",
+        "description": "declared:Localization/zh.csv:64",
+        "categories": "declared:TobaccoExpansion/Machines.cs:73",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Machines.cs:74 (GridShapeBuilder(3, 3))"
+      }
+    },
+    {
+      "id": "te_cigarette_regular",
+      "aliases": [],
+      "name": "xuxu牌基础香烟",
+      "mod": "tobacco_expansion",
+      "price": 100,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_xuxu牌基础香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n只有淡淡的烟草味和一点暖。不爱说话的人，抽得久。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:43",
+        "price": "declared:TobaccoExpansion/Items.cs:122 (flavor 为 null 时 100)",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"xuxu牌基础香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_lore_basic / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_inspection_guide",
+      "aliases": [],
+      "name": "果味香烟真伪鉴定手册",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_xuxu香烟鉴定手册.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "双击翻阅，用底部箭头翻页，右上角按钮放大。共14页，展示七款果味烟的真品包装、字样、防伪标与商标对照。\n用放大镜查看待鉴定的香烟，再与手册比对。手册用于判断真伪；瑕疵请用香烟的「检查烟况」，一次性公司贴牌请用「检查贴牌」。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:65",
+        "price": "declared:TobaccoExpansion/InspectionGuide.cs:79 (SetValue(0))",
+        "icon": "declared:TobaccoExpansion/InspectionGuide.cs:80",
+        "description": "declared:Localization/zh.csv:66",
+        "categories": "declared:TobaccoExpansion/InspectionGuide.cs:84",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/InspectionGuide.cs:95 (GridShapeBuilder(2, 3))"
+      }
+    },
+    {
+      "id": "te_tobacco_manual",
+      "aliases": [],
+      "name": "香烟手册",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_香烟玩法手册.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "双击阅读。全8页介绍香烟拓展的种植、制烟、鉴定、交易、贴牌与委托。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:472",
+        "price": "declared:TobaccoExpansion/TobaccoManual.cs:26 (SetValue(0))",
+        "icon": "declared:TobaccoExpansion/TobaccoManual.cs:27",
+        "description": "declared:Localization/zh.csv:473",
+        "categories": "declared:TobaccoExpansion/TobaccoManual.cs:29",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/TobaccoManual.cs:28 (GridShapeBuilder(2, 3))"
+      }
+    },
+    {
+      "id": "te_moisture_box",
+      "aliases": [],
+      "name": "防潮盒",
+      "mod": "tobacco_expansion",
+      "price": 750,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_防潮盒.png",
+      "categories": [],
+      "tags": [],
+      "description": "双击打开。每页12×12格，用原版储物舱扩容套件可加一页，最多5页。盒内的雪茄、干烟叶和烟丝过夜不受潮，鲜烟叶暂停自然风干。已有的潮湿和瑕疵会保留。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:516",
+        "price": "declared:TobaccoExpansion/MoistureBox.cs:37 (SetValue(750))",
+        "icon": "declared:TobaccoExpansion/MoistureBox.cs:50 (循环 te_asset_防潮盒 / _旧版)",
+        "description": "declared:Localization/zh.csv:517",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/MoistureBox.cs:38 (GridShapeBuilder(3, 2))"
+      }
+    },
+    {
+      "id": "te_producer_stamp_machine",
+      "aliases": [],
+      "name": "制烟印章机",
+      "mod": "tobacco_expansion",
+      "price": 50,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_印章机.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "双击打开，将特殊委托获得的公司印章放入任一槽位，在右侧选择「激活」。同时只能激活一枚。\n把印章机拖到自己的一包香烟上，将其原公司改为激活的公司，按新公司加减价，并清除一次性贴牌。印章和印章机均不消耗。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:84",
+        "price": "declared:TobaccoExpansion/StampMachine.cs:46 (flag 为 true 时 50)",
+        "icon": "declared:TobaccoExpansion/StampMachine.cs:59",
+        "description": "declared:Localization/zh.csv:75",
+        "categories": "declared:TobaccoExpansion/StampMachine.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StampMachine.cs:56 (GridShapeBuilder(1, 2))"
+      }
+    },
+    {
+      "id": "te_tobacco_hydroponic_guide",
+      "aliases": [],
+      "name": "香烟水培手册",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/tobacco_expansion/te_asset_香烟水培手册.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "双击阅读。介绍烟草水培、收成、种子基因和多年生委托。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:439",
+        "price": "declared:TobaccoExpansion/TobaccoHydroponicGuide.cs:28 (SetValue(0))",
+        "icon": "declared:TobaccoExpansion/TobaccoHydroponicGuide.cs:30",
+        "description": "declared:Localization/zh.csv:440",
+        "categories": "declared:TobaccoExpansion/TobaccoHydroponicGuide.cs:31",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/TobaccoHydroponicGuide.cs:29 (GridShapeBuilder(2, 3))"
+      }
+    },
+    {
+      "id": "te_producer_stamp_1",
+      "aliases": [],
+      "name": "帕斯泰尔公司印章",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商印章1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入制烟印章机并激活，再把印章机拖到自己的一包香烟上，将原公司改为「帕斯泰尔公司」。\n按标准价格计价，无公司加价或减价。替换原公司的加减价，不叠加。特殊委托奖励，可永久重复使用，不是一次性贴牌。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:383 (代入 Localization/zh.csv:109)",
+        "price": "declared:TobaccoExpansion/StampMachine.cs:46 (flag 为 false 时 0)",
+        "icon": "declared:TobaccoExpansion/StampMachine.cs:59 (生产商印章1)",
+        "description": "declared:Localization/zh.csv:387 (代入公司 / te_stamp_standard)",
+        "categories": "declared:TobaccoExpansion/StampMachine.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StampMachine.cs:56 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_disposable_producer_label_1",
+      "aliases": [],
+      "name": "帕斯泰尔公司一次性贴牌",
+      "mod": "tobacco_expansion",
+      "price": 10,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商贴牌1.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把本贴牌拖到自己的一包香烟上，消耗1张，将显示的公司名称改为「帕斯泰尔公司」。\n该公司按标准价格计价，无公司加价或减价。替换原公司的加减价，不叠加。\n「检查贴牌」会撕掉贴牌，恢复原公司与价格，不退回贴牌。顾客识破时扣10点外环区声望；委托仍按原公司估值。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:382 (代入 Localization/zh.csv:109)",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:31 (DisposableLabelPrices[1])",
+        "icon": "declared:TobaccoExpansion/Overlabels.cs:88 (生产商贴牌1)",
+        "description": "declared:Localization/zh.csv:386 (代入公司 / te_overlabel_standard)",
+        "categories": "declared:TobaccoExpansion/Overlabels.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Overlabels.cs:65 (GridShapeBuilder(2, 1))"
+      }
+    },
+    {
+      "id": "te_producer_stamp_2",
+      "aliases": [],
+      "name": "远日点星际印章",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商印章2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入制烟印章机并激活，再把印章机拖到自己的一包香烟上，将原公司改为「远日点星际」。\n公司价格加成20%。替换原公司的加减价，不叠加。特殊委托奖励，可永久重复使用，不是一次性贴牌。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:383 (代入 Localization/zh.csv:110)",
+        "price": "declared:TobaccoExpansion/StampMachine.cs:46 (flag 为 false 时 0)",
+        "icon": "declared:TobaccoExpansion/StampMachine.cs:59 (生产商印章2)",
+        "description": "declared:Localization/zh.csv:387 (代入公司 / te_stamp_bonus 20)",
+        "categories": "declared:TobaccoExpansion/StampMachine.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StampMachine.cs:56 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_disposable_producer_label_2",
+      "aliases": [],
+      "name": "远日点星际一次性贴牌",
+      "mod": "tobacco_expansion",
+      "price": 25,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商贴牌2.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把本贴牌拖到自己的一包香烟上，消耗1张，将显示的公司名称改为「远日点星际」。\n该公司的价格加成为20%。替换原公司的加减价，不叠加。\n「检查贴牌」会撕掉贴牌，恢复原公司与价格，不退回贴牌。顾客识破时扣10点外环区声望；委托仍按原公司估值。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:382 (代入 Localization/zh.csv:110)",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:31 (DisposableLabelPrices[2])",
+        "icon": "declared:TobaccoExpansion/Overlabels.cs:88 (生产商贴牌2)",
+        "description": "declared:Localization/zh.csv:386 (代入公司 / te_overlabel_bonus 20)",
+        "categories": "declared:TobaccoExpansion/Overlabels.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Overlabels.cs:65 (GridShapeBuilder(2, 1))"
+      }
+    },
+    {
+      "id": "te_producer_stamp_3",
+      "aliases": [],
+      "name": "开普勒印章",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商印章3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入制烟印章机并激活，再把印章机拖到自己的一包香烟上，将原公司改为「开普勒」。\n公司价格加成40%。替换原公司的加减价，不叠加。特殊委托奖励，可永久重复使用，不是一次性贴牌。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:383 (代入 Localization/zh.csv:111)",
+        "price": "declared:TobaccoExpansion/StampMachine.cs:46 (flag 为 false 时 0)",
+        "icon": "declared:TobaccoExpansion/StampMachine.cs:59 (生产商印章3)",
+        "description": "declared:Localization/zh.csv:387 (代入公司 / te_stamp_bonus 40)",
+        "categories": "declared:TobaccoExpansion/StampMachine.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StampMachine.cs:56 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_disposable_producer_label_3",
+      "aliases": [],
+      "name": "开普勒一次性贴牌",
+      "mod": "tobacco_expansion",
+      "price": 60,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商贴牌3.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把本贴牌拖到自己的一包香烟上，消耗1张，将显示的公司名称改为「开普勒」。\n该公司的价格加成为40%。替换原公司的加减价，不叠加。\n「检查贴牌」会撕掉贴牌，恢复原公司与价格，不退回贴牌。顾客识破时扣10点外环区声望；委托仍按原公司估值。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:382 (代入 Localization/zh.csv:111)",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:31 (DisposableLabelPrices[3])",
+        "icon": "declared:TobaccoExpansion/Overlabels.cs:88 (生产商贴牌3)",
+        "description": "declared:Localization/zh.csv:386 (代入公司 / te_overlabel_bonus 40)",
+        "categories": "declared:TobaccoExpansion/Overlabels.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Overlabels.cs:65 (GridShapeBuilder(2, 1))"
+      }
+    },
+    {
+      "id": "te_producer_stamp_4",
+      "aliases": [],
+      "name": "xuxu外环公司印章",
+      "mod": "tobacco_expansion",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商印章4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "放入制烟印章机并激活，再把印章机拖到自己的一包香烟上，将原公司改为「xuxu外环公司」。\n公司价格加成80%。替换原公司的加减价，不叠加。特殊委托奖励，可永久重复使用，不是一次性贴牌。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:383 (代入 Localization/zh.csv:112)",
+        "price": "declared:TobaccoExpansion/StampMachine.cs:46 (flag 为 false 时 0)",
+        "icon": "declared:TobaccoExpansion/StampMachine.cs:59 (生产商印章4)",
+        "description": "declared:Localization/zh.csv:387 (代入公司 / te_stamp_bonus 80)",
+        "categories": "declared:TobaccoExpansion/StampMachine.cs:47",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StampMachine.cs:56 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_disposable_producer_label_4",
+      "aliases": [],
+      "name": "xuxu外环公司一次性贴牌",
+      "mod": "tobacco_expansion",
+      "price": 120,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/tobacco_expansion/te_asset_生产商贴牌4.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "把本贴牌拖到自己的一包香烟上，消耗1张，将显示的公司名称改为「xuxu外环公司」。\n该公司的价格加成为80%。替换原公司的加减价，不叠加。\n「检查贴牌」会撕掉贴牌，恢复原公司与价格，不退回贴牌。顾客识破时扣10点外环区声望；委托仍按原公司估值。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:382 (代入 Localization/zh.csv:112)",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:31 (DisposableLabelPrices[4])",
+        "icon": "declared:TobaccoExpansion/Overlabels.cs:88 (生产商贴牌4)",
+        "description": "declared:Localization/zh.csv:386 (代入公司 / te_overlabel_bonus 80)",
+        "categories": "declared:TobaccoExpansion/Overlabels.cs:64",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Overlabels.cs:65 (GridShapeBuilder(2, 1))"
+      }
+    },
+    {
+      "id": "te_cigarette_chili",
+      "aliases": [],
+      "name": "辣椒香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_辣椒香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完喉咙烧起来，胃是热的。夜班前抽一根，风吹在身上都不凉了。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:44",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"辣椒香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_chili_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_rice",
+      "aliases": [],
+      "name": "水稻香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_水稻香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完肚子是饱的。明知道是假的，心里还是踏实。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:45",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"水稻香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_rice_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_wheat",
+      "aliases": [],
+      "name": "小麦香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_小麦香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完嘴里留着麦香，仿佛躺在晒过的麦堆上，暖洋洋的，让人想睡一觉。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:46",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"小麦香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_wheat_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_wormwood",
+      "aliases": [],
+      "name": "苦艾草香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_苦艾草香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完苦味散开，眼前发亮，想法一个接一个。苦涩的香气总是令人多想。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:47",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"苦艾草香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_wormwood_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_sichuan_pepper",
+      "aliases": [],
+      "name": "花椒香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_花椒香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完嘴里麻麻的，让人从痛苦到麻木，劲大才能压住事儿。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:48",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"花椒香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_sichuan_pepper_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_lemon",
+      "aliases": [],
+      "name": "柠檬香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_柠檬香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完满口酸，困意没了。人总有需要强制开机的时候。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:49",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"柠檬香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_lemon_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_yellow_grape",
+      "aliases": [],
+      "name": "黄葡萄香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_黄葡萄香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完喉咙甜腻，像喝了口贵酒。体面是装的，味道是真的。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:50",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"黄葡萄香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_yellow_grape_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_sugarcane",
+      "aliases": [],
+      "name": "甘蔗香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_甘蔗香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完嘴里回甜，牙缝里还留着渣。仿佛嘴里嚼了一根甘蔗。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:51",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"甘蔗香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_sugarcane_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_cucumber",
+      "aliases": [],
+      "name": "黄瓜香烟",
+      "mod": "tobacco_expansion",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_黄瓜香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "凡间稀有度的香烟。\n抽完一股凉，从喉咙滑到胃里。仿佛喝到了夏天的井水，冰凉且清爽。",
+      "flavor": "街角常见的一包烟，熟悉得像每天走过的路。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:52",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[0])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"黄瓜香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_cucumber_lore / te_tier_0)",
+        "flavor": "declared:Localization/zh.csv:426",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_lychee",
+      "aliases": [],
+      "name": "荔枝香烟",
+      "mod": "tobacco_expansion",
+      "price": 260,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_荔枝香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "远来稀有度的香烟。\n抽完满口甜香，指尖发黏，就连手都是甜的。",
+      "flavor": "拆开烟盒，就像拆开一封异乡来信。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:53",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[1])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"荔枝香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_lychee_lore / te_tier_1)",
+        "flavor": "declared:Localization/zh.csv:427",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_jasmine",
+      "aliases": [],
+      "name": "茉莉香烟",
+      "mod": "tobacco_expansion",
+      "price": 260,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_茉莉香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "远来稀有度的香烟。\n抽完有淡淡幽香，将人熏出了睡意。夜里才开的花，专给睡不着的人。",
+      "flavor": "拆开烟盒，就像拆开一封异乡来信。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:54",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[1])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"茉莉香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_jasmine_lore / te_tier_1)",
+        "flavor": "declared:Localization/zh.csv:427",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_green_grape",
+      "aliases": [],
+      "name": "青提香烟",
+      "mod": "tobacco_expansion",
+      "price": 260,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_青提香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "远来稀有度的香烟。\n抽完先涩后甘。酸甜是前调，甘甜是后调。",
+      "flavor": "拆开烟盒，就像拆开一封异乡来信。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:55",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[1])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"青提香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_green_grape_lore / te_tier_1)",
+        "flavor": "declared:Localization/zh.csv:427",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_osmanthus",
+      "aliases": [],
+      "name": "桂花香烟",
+      "mod": "tobacco_expansion",
+      "price": 450,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_桂花香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "情思稀有度的香烟。\n抽完一缕桂花香，久久不散。那年别在襟上的那枝还在，人没回来。",
+      "flavor": "有些旧事已说不清，熟悉的气味却还记得。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:56",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[2])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"桂花香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_osmanthus_lore / te_tier_2)",
+        "flavor": "declared:Localization/zh.csv:428",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_bayberry",
+      "aliases": [],
+      "name": "杨梅香烟",
+      "mod": "tobacco_expansion",
+      "price": 450,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_杨梅香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "情思稀有度的香烟。\n抽完酸酸涩涩的味道散到了心头。她等到白头，只等到一封信。",
+      "flavor": "有些旧事已说不清，熟悉的气味却还记得。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:57",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[2])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"杨梅香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_bayberry_lore / te_tier_2)",
+        "flavor": "declared:Localization/zh.csv:428",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_stardust_berry",
+      "aliases": [],
+      "name": "星尘莓香烟",
+      "mod": "tobacco_expansion",
+      "price": 900,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_星尘莓香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "遗光稀有度的香烟。\n抽完口感凉凉的，仿佛置身无垠的星空，让人能够沉静下来思考一些事情。",
+      "flavor": "产地的名字早已淡去，这缕余香却留了下来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:58",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[3])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"星尘莓香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_stardust_berry_lore / te_tier_3)",
+        "flavor": "declared:Localization/zh.csv:429",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_cigarette_void_plum",
+      "aliases": [],
+      "name": "虚空李香烟",
+      "mod": "tobacco_expansion",
+      "price": 900,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_虚空李香烟.png",
+      "categories": [
+        "SUBSTANCE",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "遗光稀有度的香烟。\n抽完仿佛失去了重力，置身太空之中。",
+      "flavor": "产地的名字早已淡去，这缕余香却留了下来。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:59",
+        "price": "declared:TobaccoExpansion/GameplaySettings.cs:27 (FruitCigarettePrices[3])",
+        "icon": "declared:TobaccoExpansion/Items.cs:152 (Art = \"虚空李香烟\")",
+        "description": "declared:Localization/zh.csv:385 (代入 te_cigarette_void_plum_lore / te_tier_3)",
+        "flavor": "declared:Localization/zh.csv:429",
+        "categories": "declared:TobaccoExpansion/Items.cs:192,193",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/Items.cs:148 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_story_book_forty_seven",
+      "aliases": [],
+      "name": "《四十七篇》",
+      "mod": "tobacco_expansion",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_外环区《四十七》.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "外环区的故事，共10页。购入后双击或右键「打开」翻阅，可放大阅读。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:68",
+        "price": "declared:TobaccoExpansion/StoryBooks.cs:102 (SetValue(50))",
+        "icon": "declared:TobaccoExpansion/StoryBooks.cs:103 (Cover = \"外环区《四十七》\")",
+        "description": "declared:Localization/zh.csv:67 (代入 PageCount=10)",
+        "categories": "declared:TobaccoExpansion/StoryBooks.cs:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StoryBooks.cs:104 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_story_book_nini",
+      "aliases": [],
+      "name": "《泥泥篇》",
+      "mod": "tobacco_expansion",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_外环区《泥泥》.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "外环区的故事，共17页。购入后双击或右键「打开」翻阅，可放大阅读。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:69",
+        "price": "declared:TobaccoExpansion/StoryBooks.cs:102 (SetValue(50))",
+        "icon": "declared:TobaccoExpansion/StoryBooks.cs:103 (Cover = \"外环区《泥泥》\")",
+        "description": "declared:Localization/zh.csv:67 (代入 PageCount=17)",
+        "categories": "declared:TobaccoExpansion/StoryBooks.cs:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StoryBooks.cs:104 (GridShapeBuilder(2, 2))"
+      }
+    },
+    {
+      "id": "te_story_book_short_stories",
+      "aliases": [],
+      "name": "外环区短篇小故事",
+      "mod": "tobacco_expansion",
+      "price": 50,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/tobacco_expansion/te_asset_外环区《短篇故事》.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "外环区的故事，共13页。购入后双击或右键「打开」翻阅，可放大阅读。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:70",
+        "price": "declared:TobaccoExpansion/StoryBooks.cs:102 (SetValue(50))",
+        "icon": "declared:TobaccoExpansion/StoryBooks.cs:103 (Cover = \"外环区《短篇故事》\")",
+        "description": "declared:Localization/zh.csv:67 (代入 PageCount=13)",
+        "categories": "declared:TobaccoExpansion/StoryBooks.cs:106",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:TobaccoExpansion/StoryBooks.cs:104 (GridShapeBuilder(2, 2))"
+      }
+    }
+  ]
+}

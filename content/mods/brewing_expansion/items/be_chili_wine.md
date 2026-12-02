@@ -1,0 +1,30 @@
+---
+item_id: 'be_chili_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '把两颗辣椒放进空酒瓶, 加酵母和 750 毫升水发酵, 1 天后成酒; 也可以把辣椒压成原浆, 在酿造桶里批量酿, 一批最多 4 瓶'
+    source: '据 BarrelWine.cs:24,217-218;BrewingBarrel.cs:444-448,481-484'
+  - type: 'craft'
+    text: '辣椒还能与别的果实混酿: 配柠檬出熔岩, 配花椒出赤麻渡, 配杨梅出灼泪衔丹, 配荔枝出清荔流霞, 顺序不分先后'
+    source: '据 BarrelWine.cs:173-176,259-262,291-294,355-358'
+  - type: 'sell'
+    text: '成酒可以卖给任意 NPC, 销售额按基础价值累计酿酒证书进度; 放进流年酒柜陈化, 每陈化 1 天价值 +3'
+    source: '据 BarrelWine.cs:448-451;NiniCertificates.cs:16-23;LiunianWineAge.cs:33'
+  - type: 'limit'
+    text: '品质分看投入果实的得分: 6 分升到琼浆玉液(售价 +75%), 7 分升到云液玉髓(+100%); 两颗 2 分果实本身只有 4 分, 用两颗果实再加 1 分, 酵母与优质水各加 1 分才够 7 分'
+    source: '据 zh.csv:644;BrewingWineQuality.cs:10,118-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '空瓶里放两颗果实、酵母和 750 毫升水即可开酿, 果实组合决定成品配方; 两颗辣椒同酿即为此酒, 与柠檬、花椒、杨梅、荔枝的四组混酿另有配方（据 zh.csv:653;BarrelWine.cs:213-254）'
+  - source: '酿造桶批量'
+    detail: '把辣椒压成原浆后在酿造桶里酿: 原浆区放两份、空瓶区放原版空酒瓶、酵母区放酵母, 每瓶耗 750 毫升水与两份原浆各 1 次用量, 一批最多 4 瓶（据 BrewingBarrel.cs:444-448;FruitPulp.cs:9）'
+related:
+  - 'be_chili_fruit'
+  - 'be_chimadu_wine'
+  - 'be_lava_wine'
+  - 'be_zhuolei_xiandan_wine'
+  - 'be_large_brewing_barrel'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 115, 成品占 1×4 格; 同时属于 ALCOHOL／SUBSTANCE／LUXURY_ITEM 三类。(据 BarrelWine.cs:24,442,455-457)'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'be_bayberry_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 70 卡路里'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:59,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里放两颗果实、酵母和 750 毫升水发酵; 两颗同种出杨梅酒(基础价 380), 与茉莉、小麦、甘蔗、辣椒、桂花、花椒、星尘莓各有一款专有配方, 配对不分先后'
+    source: '据 BarrelWine.cs:37,161-164,181-192,243-244,351-362;BrewingBarrel.cs:444'
+  - type: 'process'
+    text: '压原浆: 四颗同种杨梅一起放进原浆浓缩器的普通果实区, 出一份杨梅原浆; 一份原浆有 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:288-300,333-336;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 130, 自带顾客收购特性, 可以摆进柜台卖给客人'
+    source: '据 BrewingFruits.cs:54,95'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗杨梅种子过夜产 1 颗杨梅; 品质分按持有证书抽, 无证书为 −1／1／2 分各 30%／50%／20%, 初级证书各 10%／60%／30%（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:6-16）'
+  - source: '水培收获'
+    detail: '杨梅是第 3 档作物, 单轮基础产量 3, 收获时按植株健康把份额拆成正常果与小果, 健康 ≥96 时每颗另有概率换成巨大杨梅（据 BrewingHydroponics.cs:59,316-333）'
+related:
+  - 'be_bayberry_seed'
+  - 'be_bayberry_fruit_huge'
+  - 'be_bayberry_fruit_small'
+  - 'be_bayberry_wine'
+  - 'be_pink_signal_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 130, 占 2×2 格; 品质分记 −1／1／2, 会带进成酒加分。(据 BrewingFruits.cs:54,92,94)'
+---

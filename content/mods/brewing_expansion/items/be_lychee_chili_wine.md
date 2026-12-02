@@ -1,0 +1,33 @@
+---
+item_id: 'be_lychee_chili_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗荔枝配一根辣椒, 再加一份酵母和 750 毫升水在空酒瓶里发酵, 出来就是清荔流霞, 两颗不分先后'
+    source: '据 BarrelWine.cs:49,291-294;BrewingBarrel.cs:444-448'
+  - type: 'craft'
+    text: '也能批量酿: 荔枝和辣椒各压成原浆, 两份原浆进酿造桶的原料区, 空瓶与酵母各就位后加水点开始, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9'
+  - type: 'process'
+    text: '成品进流年酒柜陈化, 每晚 1 加 整数部分(质量÷125) 天, 每加 1 天价值 +3 并带冰镇'
+    source: '据 LiunianWineAge.cs:33,43;Localization/zh.csv:411'
+  - type: 'sell'
+    text: '基础价 180, 与荔枝糯米冰酿、箬叶幽香、茉香米酿、花蔗流年同为远凡交汇的 180 一档; 卖给任何客人都按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:47-55,450-451;CertificateCustomerSale.cs:9-13'
+  - type: 'limit'
+    text: '荔枝是第 2 档远来果实(种子 45、果实 60), 辣椒只是凡间档, 所以配方收在《酿酒手册》远凡交汇, 是该章 16 条里的第 3 条; 品质分 6 升琼浆玉液(+75%)、7 升云液玉髓(+100%), 酿造桶路线果实分最高 4 分(+25%)'
+    source: '据 BrewingSeeds.cs:39;BrewingFruits.cs:50;BrewingManualRecipes.cs:219-237;Localization/zh.csv:378,644;BrewingBarrel.cs:485-490'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '荔枝配辣椒是远凡交汇里的这一条; 荔枝配水稻是荔枝糯米冰酿, 配苦艾草是箬叶幽香, 配甘蔗是荔语微甜, 配柠檬是美梦拼图, 两份荔枝则是荔枝酒, 都同为 180 或 220 一档（据 Localization/zh.csv:378;BarrelWine.cs:283-294,327-330,165-168,235-236）'
+  - source: '酿造桶批量'
+    detail: '两种果实先各压原浆(4 颗一份), 两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 每瓶扣两份原浆各 1 次用量与 750 毫升水（据 BrewingBarrel.cs:310-320,444-448;FruitPulp.cs:9）'
+related:
+  - 'be_lychee_fruit'
+  - 'be_lychee_seed'
+  - 'be_chili_fruit'
+  - 'be_chili_seed'
+  - 'be_lychee_rice_wine'
+  - 'be_lychee_wormwood_wine'
+notes: '价格 180, 成品占 1×4 格; 荔枝酒(两份荔枝)是 220, 这一瓶是荔枝配辣椒。(据 BarrelWine.cs:33,49,442)'
+---

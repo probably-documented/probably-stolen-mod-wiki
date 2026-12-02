@@ -1,0 +1,33 @@
+---
+item_id: 'ms_item_046'
+mod: 'baishe.metalslug'
+usage:
+  - type: 'mod'
+    text: '拖进载具的武器槽(每台只有 1 个): 火力 +5, 强化 +3, 风格, 备装与机动不变; 武器槽里唯一加强化的一件, 装上即重算五维'
+    source: '据 MsVehicleParts.cs:49;MsVehicleSlots.cs:14-29,61-81;MsVehicleStats.cs:126-166'
+  - type: 'sell'
+    text: '英里, 叛军士兵, 托勒密士兵, 摩登与艾伦的收购单都认 MILITARY 与 AMMUNITION; 任何商人的出售货单里都没有它, 只能靠自己找'
+    source: '据 MsTradePolicy.cs:7-134,171-181,403-426'
+  - type: 'showcase'
+    text: '单件 180 已过展示柜 145 的判定线, 摆进去能以 60% 概率把普通来客定向成军械买家(英里, 叛军士兵, 托勒密士兵, 摩登, 艾伦)'
+    source: '据 MsVisits.cs:584-627,649-680'
+  - type: 'limit'
+    text: '带 CONTRABAND, 违禁等级 1, 是本 mod 军械里最低的一档'
+    source: '据 MsContraband.cs:7-11,67-78,171-172'
+sources:
+  - source: '原版军械掉落表'
+    detail: '以 0.8 权重登记进 makeshiftWeaponTable, 和原版拼装武器同表 (据 MsSupply.cs:50-70,165-209)'
+    probability: '权重 0.8'
+  - source: '相川姐妹商店'
+    detail: '第 8 天开放; 每次上架 6 个载具配件, 从 22 种配件里随机抽, 上架价按当天状态浮动 (据 MsSistersShop.cs:66-100,136-160)'
+    probability: '每次 6 种配件之一'
+  - source: 'S.V 大型军备箱'
+    detail: '带 weapon 掉落标记, 在大型军备箱的武器/电池/军用池里按价值加权抽取 (据 MsBoxes.cs:94-101,375-392,456-480)'
+    probability: '按价值加权'
+related:
+  - 'ms_item_053'
+  - 'ms_item_045'
+  - 'ms_item_048'
+  - 'ms_item_044'
+notes: '价格 180, 占 2×2; 类型 WEAPON|MILITARY|CONTRABAND|AMMUNITION|MS, 创建时另补 VEHICLE_MOD 类型与武器槽标签; 违禁等级 1 (据 MsItemCatalog.cs:44;MsVehicleParts.cs:88-96;MsContraband.cs:67-78)。'
+---

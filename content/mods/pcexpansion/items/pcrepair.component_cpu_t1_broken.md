@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.component_cpu_t1_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '旧件回收：破损 CPU 是少数能整件进回收的破损件，按 36 C 的 50% 折成材料；开局点高效利用为 75%，陈列 miku 再加 25 个百分点，封顶 100%，余值不返还。'
+    source: '据 ItemSnapshotFacts.cs:355-372、BatchRecyclingAdapter.cs:150-156、Recycling.cs:47-58'
+  - type: 'learn'
+    text: '还能当蓝图扫描仪的样品：CPU 整件可扫描，破损样品要求扫描仪当前品质加成不低于 16，T1 的研究费是 60 C、50 工作量，扫描完样品退回储存箱。'
+    source: '据 ProductionRecipe.cs:58-78、ProductionRuntime.cs:614-644'
+  - type: 'limit'
+    text: '没有拆件配方也没有维修配方：CPU 不属于六族子件，配件工作台拆不开；批量拆修机的维修只收子件和机箱、主板机体。'
+    source: '据 ComponentRecipes.cs:167-201、BatchServiceConversion.cs:164-180'
+  - type: 'limit'
+    text: '装进主板或服务器会让检测停在内部坏件，服务器安装直接拒绝破损件；装机佬也不收破损散件。'
+    source: '据 MachineAssessment.cs:27-29、ServerRoomRackRules.cs:225-241、AssemblerCommerceRules.cs:77-89'
+sources:
+  - source: '拾荒垃圾表'
+    detail: '拾荒的 dumpingGround 垃圾表新增一组破损电脑件，占 junkTable 权重的 10%；组内破损 T1 件权重 1、T2 件权重 0.5、破损 T1 机箱权重 0.2（据 ScavengingIntegration.cs:219-239）。'
+    probability: '组内权重 1（T2 同族 0.5）'
+  - source: '破损机箱（盲盒）'
+    detail: 'CPU 槽出货里 40% 权重为破损，T1 破损 CPU 会按箱子档位的偏移出货，T1、T2、T3 箱子都抽得到（据 CaseContents.cs:5-13、CrateLootPlanner.cs:335-346）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+related:
+  - 'pcrepair.component_cpu_t1'
+  - 'pcrepair.component_cpu_t2_broken'
+  - 'pcrepair.component_motherboard_t1_broken'
+  - 'pcrepair.computer_case_t1_broken'
+  - 'pcrepair.component_scanner'
+notes: '价值 36 C（180 C 的 20%）、占 2×2；PCREPAIR_BROKEN。50% 回收预算只有 18 C，最多换 1 份线缆 16 C、3D打印耗材 12 C、金属螺丝 14 C 或废金属 10 C，电子零件 33 C 起换不到（据 ComponentCatalog.cs:141-149、ProductionCatalog.cs:15-31）。'
+---

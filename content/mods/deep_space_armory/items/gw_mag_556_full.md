@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_556_full'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机切普通弹，把 [[gw_mag_556]] 放进料格：每只空匣配金属锭 1 + 废金属 1，装填工作量 20，原来的空匣被吃掉、换出这只满匣；一次最多 24 只一起算，材料按只数扣。'
+    source: '据 MachineController.cs:681-757、MagContent.cs:133-145'
+  - type: 'use'
+    text: '装到任何有弹匣槽的 5.56 枪上（M16A1、AR-15、M4A1、HK416、M16A4、FAMAS、MDR、Tavor 21、AUG 共 9 把）：火力 +15、可靠性 +3、后坐力 0，并带 AMMUNITION 类型与 NORMAL_AMMO 标签。'
+    source: '据 MagItems.cs:30-40、MagItems.cs:83-92、MagItems.cs:93-105、GunsContent.cs:463、GunsContent.cs:488、GunsContent.cs:513、GunsContent.cs:539、GunsContent.cs:564、GunsContent.cs:640、GunsContent.cs:665、GunsContent.cs:690、GunsContent.cs:716'
+  - type: 'sell'
+    text: '柜台按 110 出售；建筑师只收弹药与材料类，预算 500 + 天数×10，代理人另按 AMMUNITION 收，预算 800 + 天数×20。'
+    source: '据 Suppliers.cs:1221-1237、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 1：没枪证时算违禁品，持枪证 I 之后自动转成 RESTRICTED_1 管制类别，只是换标签、不销毁。'
+    source: '据 MagContent.cs:214-218、MagItems.cs:67-70、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机灌装'
+    detail: '只有这一条路：空匣加一盒普通弹料，普通模式一匣一匣地灌，机器没有芯片格也没有批量拨盘（据 MachineController.cs:152-169、MachineController.cs:188-191、MachineController.cs:681-757）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '商人货单与垃圾场表里都只有空匣，装满的 5.56 不会直接从任何渠道到手，买空匣再灌是唯一办法（据 Suppliers.cs:200-284、LootTables/armory_loot.json:8-13）。'
+related:
+  - 'gw_mag_556'
+  - 'gw_mag_556_ap'
+  - 'gw_mag_556_high_full'
+  - 'gw_gun_hk416'
+  - 'gw_machine_ammo'
+notes: '价格 110 = 空匣 20 + 每盒 90，占 2×2，不堆叠（据 MagContent.cs:171、MagContent.cs:216、MagItems.cs:21-28）。满匣比空匣多 15 点火力但只值多 90，灌装赚的是枪的数值不是差价（据 MagItems.cs:83-92）。'
+---

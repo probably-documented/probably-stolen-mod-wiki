@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.ram_body_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '拿它装机只能装出破损内存条：整条带破损标记，插上主板后整机检测先报内部坏件，跑分与收购都过不了；颗粒容量照样计入，但没人会要一条坏机体的内存。'
+    source: '据 ComponentAssembly.cs:338-378、MachineAssessment.cs:20-30、zh.csv:318'
+  - type: 'process'
+    text: '维修只要 3D打印耗材 ×1，维修费零，修好回到 20 C 的完好机体；这是内存族里唯一能靠材料修的散件，颗粒组没有配方。'
+    source: '据 PartProcessing.cs:90-94、WorkroomComponentParts.cs:289-330、zh.csv:306'
+  - type: 'process'
+    text: '不修只能回收：残值 4 C，50% 预算 2 C、75% 预算 3 C，连一份材料都换不出；机体属于可修件，报废模式也不收。'
+    source: '据 Recycling.cs:16-31、PartProcessing.cs:57-63、zh.csv:313'
+  - type: 'sell'
+    text: '两个装机佬都不接破损裸件，手机装机佬只收完好件，摆上柜台卖不掉。'
+    source: '据 AssemblerTrading.cs:231-271'
+sources:
+  - source: '机体成型机次品'
+    detail: '内存机体配方基础良率 90%，10% 出破损机体；配方不耗实体材料，只扣本机溶液 30 mL，加工费 0 C（据 ProductionCatalog.cs:108、ProductionRuntime.cs:1310-1325）。'
+    probability: '每件 10%'
+  - source: '拆破损内存条'
+    detail: '破损内存拆件时按种子把 25%／50%／75% 的子件判损，机体损坏权重 1，是机体与颗粒里最低的，所以拆坏内存更容易先坏颗粒（据 ComponentRecipe.cs:79-95、ComponentAssembly.cs:193-336）。'
+related:
+  - 'pcrepair.ram_body'
+  - 'pcrepair.ram_memory_4gb_broken'
+  - 'pcrepair.ram_memory_16gb_broken'
+  - 'pcrepair.component_ram_t1_broken'
+  - 'pcrepair.case_former'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 4 C（20÷5）、占 1×3；不挂档位标签，只挂 PCREPAIR_BROKEN；修料 1 份 3D打印耗材（供货价 12 C）换回 20 C 机体，是这十件里最便宜的一次维修（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:315-342、PartProcessing.cs:90-94、ProductionCatalog.cs:19）。'
+---

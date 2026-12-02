@@ -1,0 +1,3919 @@
+{
+  "id": "deep_space_armory",
+  "name": "深空前线：可能是铁血工造 / Probably the Iron Blood Works",
+  "version": "1.5.5",
+  "author": "sumi桃",
+  "prerequisites": [],
+  "description": "深空前线：新增一批枪械、弹匣、零件、打印机芯片与可携带的制造机器，以及阵营「铁血工造」和上门的商人。",
+  "itemCount": 119,
+  "items": [
+    {
+      "id": "gw_part_precision",
+      "aliases": [],
+      "name": "高精组件",
+      "mod": "deep_space_armory",
+      "price": 61,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_part_precision.png",
+      "categories": [
+        "MATERIAL",
+        "MATERIAL_TAG"
+      ],
+      "tags": [],
+      "description": "用于中高阶枪械的精密加工件。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/PartsContent.cs:18",
+        "price": "declared:Gunworks/PartsContent.cs:19",
+        "icon": "declared:Gunworks/PartItems.cs:7",
+        "description": "declared:Gunworks/PartItems.cs:7",
+        "categories": "declared:Gunworks/PartItems.cs:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/PartItems.cs:12"
+      }
+    },
+    {
+      "id": "gw_part_security",
+      "aliases": [],
+      "name": "治安部武器零件",
+      "mod": "deep_space_armory",
+      "price": 120,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_part_security.png",
+      "categories": [
+        "MATERIAL",
+        "MATERIAL_TAG"
+      ],
+      "tags": [],
+      "description": "治安部流出的制式枪械零件，用于制造与升阶治安部武器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/PartsContent.cs:33",
+        "price": "declared:Gunworks/PartsContent.cs:34",
+        "icon": "declared:Gunworks/PartItems.cs:7",
+        "description": "declared:Gunworks/PartItems.cs:7",
+        "categories": "declared:Gunworks/PartItems.cs:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/PartItems.cs:12"
+      }
+    },
+    {
+      "id": "gw_part_rebel",
+      "aliases": [],
+      "name": "革命军武器零件",
+      "mod": "deep_space_armory",
+      "price": 90,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_part_rebel.png",
+      "categories": [
+        "MATERIAL",
+        "MATERIAL_TAG"
+      ],
+      "tags": [],
+      "description": "革命军军需渠道的枪械零件，用于制造与升阶革命军武器。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/PartsContent.cs:48",
+        "price": "declared:Gunworks/PartsContent.cs:50",
+        "icon": "declared:Gunworks/PartItems.cs:7",
+        "description": "declared:Gunworks/PartItems.cs:7",
+        "categories": "declared:Gunworks/PartItems.cs:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/PartItems.cs:12"
+      }
+    },
+    {
+      "id": "gw_part_ic",
+      "aliases": [],
+      "name": "集成电路",
+      "mod": "deep_space_armory",
+      "price": 45,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_part_ic.png",
+      "categories": [
+        "MATERIAL",
+        "MATERIAL_TAG"
+      ],
+      "tags": [],
+      "description": "把普通电子件封装成的控制电路，精密枪械与配件都要用。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/PartsContent.cs:63",
+        "price": "declared:Gunworks/PartsContent.cs:64",
+        "icon": "declared:Gunworks/PartItems.cs:7",
+        "description": "declared:Gunworks/PartItems.cs:7",
+        "categories": "declared:Gunworks/PartItems.cs:7",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/PartItems.cs:12"
+      }
+    },
+    {
+      "id": "gw_mag_9mm",
+      "aliases": [],
+      "name": "9mm 弹匣",
+      "mod": "deep_space_armory",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（15 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_full",
+      "aliases": [],
+      "name": "9mm 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 55,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（15 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_ap",
+      "aliases": [],
+      "name": "9mm 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 95,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（15 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_high",
+      "aliases": [],
+      "name": "9mm 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（15 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_high_full",
+      "aliases": [],
+      "name": "9mm 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 170,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（15 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_high_ap",
+      "aliases": [],
+      "name": "9mm 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（15 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:131",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45",
+      "aliases": [],
+      "name": ".45 弹匣",
+      "mod": "deep_space_armory",
+      "price": 12,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（7 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45_full",
+      "aliases": [],
+      "name": ".45 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 67,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（7 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45_ap",
+      "aliases": [],
+      "name": ".45 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 107,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（7 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45_high",
+      "aliases": [],
+      "name": ".45 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（7 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45_high_full",
+      "aliases": [],
+      "name": ".45 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 200,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（7 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_45_high_ap",
+      "aliases": [],
+      "name": ".45 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 330,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_45_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（7 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:132",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556",
+      "aliases": [],
+      "name": "5.56 弹匣",
+      "mod": "deep_space_armory",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556_full",
+      "aliases": [],
+      "name": "5.56 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 110,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556_ap",
+      "aliases": [],
+      "name": "5.56 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 170,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556_high",
+      "aliases": [],
+      "name": "5.56 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556_high_full",
+      "aliases": [],
+      "name": "5.56 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 220,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_556_high_ap",
+      "aliases": [],
+      "name": "5.56 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 340,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_556_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:145",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545",
+      "aliases": [],
+      "name": "5.45 弹匣",
+      "mod": "deep_space_armory",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545_full",
+      "aliases": [],
+      "name": "5.45 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 115,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545_ap",
+      "aliases": [],
+      "name": "5.45 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 175,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545_high",
+      "aliases": [],
+      "name": "5.45 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545_high_full",
+      "aliases": [],
+      "name": "5.45 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 230,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_545_high_ap",
+      "aliases": [],
+      "name": "5.45 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 350,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_545_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:146",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39",
+      "aliases": [],
+      "name": "7.62×39 弹匣",
+      "mod": "deep_space_armory",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39_full",
+      "aliases": [],
+      "name": "7.62×39 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39_ap",
+      "aliases": [],
+      "name": "7.62×39 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 180,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39_high",
+      "aliases": [],
+      "name": "7.62×39 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（30 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39_high_full",
+      "aliases": [],
+      "name": "7.62×39 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 240,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x39_high_ap",
+      "aliases": [],
+      "name": "7.62×39 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 360,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x39_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（30 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:152",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51",
+      "aliases": [],
+      "name": "7.62×51 弹匣",
+      "mod": "deep_space_armory",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（20 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51_full",
+      "aliases": [],
+      "name": "7.62×51 弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 105,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（20 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51_ap",
+      "aliases": [],
+      "name": "7.62×51 弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 165,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（20 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51_high",
+      "aliases": [],
+      "name": "7.62×51 加长弹匣",
+      "mod": "deep_space_armory",
+      "price": 40,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51_high.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 2 盒（20 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51_high_full",
+      "aliases": [],
+      "name": "7.62×51 加长弹匣（已装填）",
+      "mod": "deep_space_armory",
+      "price": 210,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51_high_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（20 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_762x51_high_ap",
+      "aliases": [],
+      "name": "7.62×51 加长弹匣（已装填·穿甲）",
+      "mod": "deep_space_armory",
+      "price": 330,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_762x51_high_ap.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 2 盒（20 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:153",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_939",
+      "aliases": [],
+      "name": "9×39 弹匣",
+      "mod": "deep_space_armory",
+      "price": 20,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_939.png",
+      "categories": [],
+      "tags": [],
+      "description": "空匣，可灌装 1 盒（20 发）",
+      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:159",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_mag_939_full",
+      "aliases": [],
+      "name": "9×39 弹匣（满）",
+      "mod": "deep_space_armory",
+      "price": 140,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_939_full.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "已灌装 1 盒（20 发）",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:22",
+        "price": "declared:Gunworks/MagContent.cs:159",
+        "icon": "declared:Gunworks/MagItems.cs:16",
+        "description": "declared:Gunworks/MagItems.cs:23",
+        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "categories": "declared:Gunworks/MagItems.cs:33",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:78"
+      }
+    },
+    {
+      "id": "gw_gun_type92",
+      "aliases": [],
+      "name": "92 式自动手枪",
+      "mod": "deep_space_armory",
+      "price": 80,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_type92.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9mm 弹匣　扩容：9mm 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:130",
+        "price": "declared:Gunworks/GunsContent.cs:139",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:141",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_g18",
+      "aliases": [],
+      "name": "格洛克 18 冲锋手枪",
+      "mod": "deep_space_armory",
+      "price": 360,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_g18.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9mm 弹匣　扩容：9mm 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:155",
+        "price": "declared:Gunworks/GunsContent.cs:164",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:166",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_tac9",
+      "aliases": [],
+      "name": "tac-9 冲锋枪",
+      "mod": "deep_space_armory",
+      "price": 220,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_tac9.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9mm 弹匣　扩容：9mm 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:180",
+        "price": "declared:Gunworks/GunsContent.cs:189",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:191",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_uzi",
+      "aliases": [],
+      "name": "UZI 冲锋枪",
+      "mod": "deep_space_armory",
+      "price": 390,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_uzi.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9mm 弹匣　扩容：9mm 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:206",
+        "price": "declared:Gunworks/GunsContent.cs:215",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:217",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_evo3",
+      "aliases": [],
+      "name": "蝎式 EVO3 冲锋枪",
+      "mod": "deep_space_armory",
+      "price": 590,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_evo3.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9mm 弹匣　扩容：9mm 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:233",
+        "price": "declared:Gunworks/GunsContent.cs:242",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:244",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_m1911",
+      "aliases": [],
+      "name": "M1911 勃朗宁手枪",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m1911.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：.45 弹匣　扩容：.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:259",
+        "price": "declared:Gunworks/GunsContent.cs:268",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:270",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:136"
+      }
+    },
+    {
+      "id": "gw_gun_deagle",
+      "aliases": [],
+      "name": "沙漠之鹰手枪",
+      "mod": "deep_space_armory",
+      "price": 520,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_deagle.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：.45 弹匣　扩容：.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:284",
+        "price": "declared:Gunworks/GunsContent.cs:293",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:295",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_m16a1",
+      "aliases": [],
+      "name": "M16A1 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 420,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m16a1.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:462",
+        "price": "declared:Gunworks/GunsContent.cs:471",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:473",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_ar15",
+      "aliases": [],
+      "name": "AR-15 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 640,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ar15.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:487",
+        "price": "declared:Gunworks/GunsContent.cs:496",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:498",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_m4a1",
+      "aliases": [],
+      "name": "M4A1 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 950,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m4a1.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:512",
+        "price": "declared:Gunworks/GunsContent.cs:521",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:523",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_hk416",
+      "aliases": [],
+      "name": "HK416 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 1280,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_hk416.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:538",
+        "price": "declared:Gunworks/GunsContent.cs:547",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:549",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_m16a4",
+      "aliases": [],
+      "name": "M16A4 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 640,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m16a4.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:563",
+        "price": "declared:Gunworks/GunsContent.cs:572",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:574",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_m110",
+      "aliases": [],
+      "name": "M110 精确射手步枪",
+      "mod": "deep_space_armory",
+      "price": 950,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m110.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:588",
+        "price": "declared:Gunworks/GunsContent.cs:597",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:599",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_hk417",
+      "aliases": [],
+      "name": "HK417 精确射手步枪",
+      "mod": "deep_space_armory",
+      "price": 1370,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_hk417.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:614",
+        "price": "declared:Gunworks/GunsContent.cs:623",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:625",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_famas",
+      "aliases": [],
+      "name": "L85A1",
+      "mod": "deep_space_armory",
+      "price": 320,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_famas.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:639",
+        "price": "declared:Gunworks/GunsContent.cs:648",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:650",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_mdr",
+      "aliases": [],
+      "name": "MDR 无托突击步枪",
+      "mod": "deep_space_armory",
+      "price": 530,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_mdr.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:664",
+        "price": "declared:Gunworks/GunsContent.cs:673",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:675",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_tavor21",
+      "aliases": [],
+      "name": "Tavor-21 无托突击步枪",
+      "mod": "deep_space_armory",
+      "price": 830,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_tavor21.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:689",
+        "price": "declared:Gunworks/GunsContent.cs:698",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:700",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_aug",
+      "aliases": [],
+      "name": "AUG 无托突击步枪",
+      "mod": "deep_space_armory",
+      "price": 1160,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_aug.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.56 弹匣　扩容：5.56 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:715",
+        "price": "declared:Gunworks/GunsContent.cs:724",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:726",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_psg1",
+      "aliases": [],
+      "name": "PSG-1 狙击步枪",
+      "mod": "deep_space_armory",
+      "price": 980,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_psg1.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:741",
+        "price": "declared:Gunworks/GunsContent.cs:750",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:753",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:755"
+      }
+    },
+    {
+      "id": "gw_gun_m200",
+      "aliases": [],
+      "name": "M200 狙击步枪",
+      "mod": "deep_space_armory",
+      "price": 1500,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_m200.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:770",
+        "price": "declared:Gunworks/GunsContent.cs:779",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:782",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:784"
+      }
+    },
+    {
+      "id": "gw_gun_wa2000",
+      "aliases": [],
+      "name": "WA2000 狙击步枪",
+      "mod": "deep_space_armory",
+      "price": 1300,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_wa2000.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:799",
+        "price": "declared:Gunworks/GunsContent.cs:808",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:811",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:813"
+      }
+    },
+    {
+      "id": "gw_gun_vss",
+      "aliases": [],
+      "name": "VSS 微声狙击步枪",
+      "mod": "deep_space_armory",
+      "price": 900,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_vss.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9×39 弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:821",
+        "price": "declared:Gunworks/GunsContent.cs:830",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:833",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:835"
+      }
+    },
+    {
+      "id": "gw_gun_9a91",
+      "aliases": [],
+      "name": "9A-91 微声冲锋枪",
+      "mod": "deep_space_armory",
+      "price": 320,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_9a91.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9×39 弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:849",
+        "price": "declared:Gunworks/GunsContent.cs:858",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:861",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:863"
+      }
+    },
+    {
+      "id": "gw_gun_asval",
+      "aliases": [],
+      "name": "AS Val 微声突击步枪",
+      "mod": "deep_space_armory",
+      "price": 620,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_asval.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9×39 弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:874",
+        "price": "declared:Gunworks/GunsContent.cs:883",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:886",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:888"
+      }
+    },
+    {
+      "id": "gw_gun_ots14",
+      "aliases": [],
+      "name": "OTs-14 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 980,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ots14.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：9×39 弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:903",
+        "price": "declared:Gunworks/GunsContent.cs:912",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:915",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:917"
+      }
+    },
+    {
+      "id": "gw_gun_ump45",
+      "aliases": [],
+      "name": "UMP45 冲锋枪",
+      "mod": "deep_space_armory",
+      "price": 700,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ump45.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:931",
+        "price": "declared:Gunworks/GunsContent.cs:940",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:943",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunsContent.cs:945"
+      }
+    },
+    {
+      "id": "gw_gun_ak74",
+      "aliases": [],
+      "name": "AK74 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ak74.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.45 弹匣　扩容：5.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:980",
+        "price": "declared:Gunworks/GunsContent.cs:989",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:991",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_ak105",
+      "aliases": [],
+      "name": "AK105 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 530,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ak105.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.45 弹匣　扩容：5.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1005",
+        "price": "declared:Gunworks/GunsContent.cs:1014",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1016",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_ak12",
+      "aliases": [],
+      "name": "AK12 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 850,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ak12.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.45 弹匣　扩容：5.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1030",
+        "price": "declared:Gunworks/GunsContent.cs:1039",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1041",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_ak103",
+      "aliases": [],
+      "name": "AK103 突击步枪",
+      "mod": "deep_space_armory",
+      "price": 530,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_ak103.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×39 弹匣　扩容：7.62×39 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1056",
+        "price": "declared:Gunworks/GunsContent.cs:1065",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1067",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_rpk16",
+      "aliases": [],
+      "name": "RPK-16 轻机枪",
+      "mod": "deep_space_armory",
+      "price": 970,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_rpk16.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：5.45 弹匣　扩容：5.45 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1081",
+        "price": "declared:Gunworks/GunsContent.cs:1090",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1092",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_fal",
+      "aliases": [],
+      "name": "FAL 战斗步枪",
+      "mod": "deep_space_armory",
+      "price": 560,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_fal.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "MIDLINE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1107",
+        "price": "declared:Gunworks/GunsContent.cs:1116",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1118",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_g3a3",
+      "aliases": [],
+      "name": "G3A3 战斗步枪",
+      "mod": "deep_space_armory",
+      "price": 860,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_g3a3.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：7.62×51 弹匣　扩容：7.62×51 加长弹匣",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GunsContent.cs:1132",
+        "price": "declared:Gunworks/GunsContent.cs:1141",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/GunsContent.cs:1143",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GunItems.cs:133"
+      }
+    },
+    {
+      "id": "gw_gun_hand_cannon",
+      "aliases": [],
+      "name": "中世纪手铳（古董）",
+      "mod": "deep_space_armory",
+      "price": 95,
+      "shape": [
+        4,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_gun_hand_cannon.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支早期手铳，金属管配上木柄。它的年代比准头更值得称道。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:77",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:88",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:90",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:93"
+      }
+    },
+    {
+      "id": "gw_gun_matchlock",
+      "aliases": [],
+      "name": "荷兰火绳枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 150,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_matchlock.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支荷兰火绳枪，修长枪管与厚重木托保留着早期军械的庄重。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:99",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:110",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:112",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:115"
+      }
+    },
+    {
+      "id": "gw_gun_wheellock",
+      "aliases": [],
+      "name": "荷兰簧轮手枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 175,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_wheellock.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把荷兰簧轮手枪，精巧的点火机构藏在古朴轮廓之中。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:121",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:132",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:134",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:137"
+      }
+    },
+    {
+      "id": "gw_gun_blunderbuss",
+      "aliases": [],
+      "name": "燧发喇叭口短铳（古董）",
+      "mod": "deep_space_armory",
+      "price": 160,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_blunderbuss.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支枪口外扩的燧发短铳，短粗轮廓带着旅人与水手的旧日气息。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:143",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:154",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:156",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:159"
+      }
+    },
+    {
+      "id": "gw_gun_brown_bess",
+      "aliases": [],
+      "name": "布朗·贝斯燧发火枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 190,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_brown_bess.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支布朗·贝斯燧发火枪，修长木托与朴实铁件见证了旧式步兵的时代。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:165",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:176",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:178",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:181"
+      }
+    },
+    {
+      "id": "gw_gun_charleville",
+      "aliases": [],
+      "name": "夏勒维尔1766式燧发火枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 195,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_charleville.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支法国夏勒维尔1766式燧发火枪，制式步兵军械的线条依然清晰。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:187",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:198",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:200",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:203"
+      }
+    },
+    {
+      "id": "gw_gun_naval_pistol",
+      "aliases": [],
+      "name": "海军燧发手枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 130,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_naval_pistol.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把海军燧发手枪，短小枪身带着船舱与甲板的年代感。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:209",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:220",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:222",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:225"
+      }
+    },
+    {
+      "id": "gw_gun_baker",
+      "aliases": [],
+      "name": "贝克线膛步枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 215,
+      "shape": [
+        8,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_baker.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支贝克线膛步枪，朴实木托配上早期线膛设计。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:231",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:242",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:244",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:247"
+      }
+    },
+    {
+      "id": "gw_gun_hall_1819",
+      "aliases": [],
+      "name": "霍尔M1819后装步枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 230,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_hall_1819.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支霍尔M1819后装步枪，独特的枪尾结构记录着火器设计的转折。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:253",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:264",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:266",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:269"
+      }
+    },
+    {
+      "id": "gw_gun_mississippi_1841",
+      "aliases": [],
+      "name": "1841式密西西比击发步枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 200,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_mississippi_1841.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支1841式密西西比击发步枪，厚实木托与传统军用轮廓。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:275",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:286",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:288",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:291"
+      }
+    },
+    {
+      "id": "gw_gun_dreyse",
+      "aliases": [],
+      "name": "德莱塞针发步枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 240,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_dreyse.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支德莱塞针发步枪，针发与后装设计曾是那个时代的新风潮。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:297",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:308",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:310",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:313"
+      }
+    },
+    {
+      "id": "gw_gun_colt_1851",
+      "aliases": [],
+      "name": "柯尔特1851海军型转轮手枪（古董）",
+      "mod": "deep_space_armory",
+      "price": 210,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_colt_1851.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把柯尔特1851海军型转轮手枪，纤细枪管与木质握把。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:319",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:330",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:332",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:335"
+      }
+    },
+    {
+      "id": "gw_gun_colt_saa",
+      "aliases": [],
+      "name": "柯尔特单动军用转轮手枪",
+      "mod": "deep_space_armory",
+      "price": 280,
+      "shape": [
+        4,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_colt_saa.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一把使用 .45 Colt 弹药的单动转轮手枪，结实枪身与经典轮廓。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:341",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:352",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:354",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:357"
+      }
+    },
+    {
+      "id": "gw_gun_winchester1873",
+      "aliases": [],
+      "name": "温彻斯特M1873杠杆步枪",
+      "mod": "deep_space_armory",
+      "price": 430,
+      "shape": [
+        8,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_gun_winchester1873.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "LOWTECH"
+      ],
+      "tags": [],
+      "description": "一支使用 .44-40 WCF 弹药的杠杆步枪，木托与标志性的杠杆。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:363",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:374",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:419",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:376",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:379"
+      }
+    },
+    {
+      "id": "gw_gun_bfg9000",
+      "aliases": [],
+      "name": "毁灭战士BFG 9000能量狙击枪",
+      "mod": "deep_space_armory",
+      "price": 3000,
+      "shape": [
+        7,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_gun_bfg9000.png",
+      "categories": [
+        "WEAPON",
+        "FIREARM",
+        "HIGHEND"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "使用弹匣：虚构能量",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/EarlyGunsContent.cs:385",
+        "price": "declared:Gunworks/EarlyGunsContent.cs:395",
+        "icon": "declared:Gunworks/GunItems.cs:121",
+        "description": "declared:Gunworks/GunItems.cs:140",
+        "flavor": "declared:Gunworks/GunItems.cs:141",
+        "categories": "declared:Gunworks/EarlyGunsContent.cs:397",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/EarlyGunsContent.cs:400"
+      }
+    },
+    {
+      "id": "gw_chip_ironblood_2",
+      "aliases": [],
+      "name": "铁血工造芯片 · 二级权限",
+      "mod": "deep_space_armory",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_ironblood_2.png",
+      "categories": [],
+      "tags": [],
+      "description": "铁血工造签发的中级权限芯片，权限等同于黑市芯片。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipsContent.cs:55",
+        "price": "declared:Gunworks/ChipsContent.cs:55",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipsContent.cs:55",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_chip_ironblood_1",
+      "aliases": [],
+      "name": "铁血工造芯片 · 一级权限",
+      "mod": "deep_space_armory",
+      "price": 1,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_ironblood_1.png",
+      "categories": [],
+      "tags": [],
+      "description": "铁血工造签发的低级权限芯片，可用于民用枪械的便携制造。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipsContent.cs:56",
+        "price": "declared:Gunworks/ChipsContent.cs:56",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipsContent.cs:56",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_chip_civil",
+      "aliases": [],
+      "name": "民用芯片",
+      "mod": "deep_space_armory",
+      "price": 200,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_civil.png",
+      "categories": [],
+      "tags": [],
+      "description": "允许便携数控机床制造民用枪械。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipItems.cs:9",
+        "price": "declared:Gunworks/ChipsContent.cs:19",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipItems.cs:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_chip_blackmarket",
+      "aliases": [],
+      "name": "黑市芯片",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_blackmarket.png",
+      "categories": [],
+      "tags": [],
+      "description": "允许便携数控机床制造黑市枪械。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipItems.cs:9",
+        "price": "declared:Gunworks/ChipsContent.cs:27",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipItems.cs:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_chip_security",
+      "aliases": [],
+      "name": "治安部芯片",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_security.png",
+      "categories": [],
+      "tags": [],
+      "description": "允许便携数控机床制造治安部枪械。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipItems.cs:9",
+        "price": "declared:Gunworks/ChipsContent.cs:35",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipItems.cs:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_chip_revolution",
+      "aliases": [],
+      "name": "革命军芯片",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_chip_revolution.png",
+      "categories": [],
+      "tags": [],
+      "description": "允许便携数控机床制造革命军枪械。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChipItems.cs:9",
+        "price": "declared:Gunworks/ChipsContent.cs:43",
+        "icon": "declared:Gunworks/ChipItems.cs:28",
+        "description": "declared:Gunworks/ChipItems.cs:9",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChipItems.cs:31"
+      }
+    },
+    {
+      "id": "gw_machine_cnc",
+      "aliases": [],
+      "name": "便携数控机床",
+      "mod": "deep_space_armory",
+      "price": 620,
+      "shape": [
+        4,
+        5
+      ],
+      "icon": "items/deep_space_armory/gw_machine_cnc.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "制造与升阶枪械、生产配件与中间产物。可安装性能模组提速，也能直接运行原版打印芯片。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MachineController.cs:209",
+        "price": "declared:Gunworks/MachinesContent.cs:18",
+        "icon": "declared:Gunworks/MachineController.cs:203",
+        "description": "declared:Gunworks/MachineController.cs:210",
+        "categories": "declared:Gunworks/MachineController.cs:217",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MachineController.cs:208"
+      }
+    },
+    {
+      "id": "gw_machine_parts",
+      "aliases": [],
+      "name": "配件制造机",
+      "mod": "deep_space_armory",
+      "price": 400,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_machine_parts.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "批量生产枪械配件与枪械零件，比机床更高效。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MachineController.cs:209",
+        "price": "declared:Gunworks/MachinesContent.cs:29",
+        "icon": "declared:Gunworks/MachineController.cs:203",
+        "description": "declared:Gunworks/MachineController.cs:210",
+        "categories": "declared:Gunworks/MachineController.cs:217",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MachineController.cs:208"
+      }
+    },
+    {
+      "id": "gw_machine_ammo",
+      "aliases": [],
+      "name": "灌装机",
+      "mod": "deep_space_armory",
+      "price": 600,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_machine_ammo.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "把空弹匣灌装成满匣，每批一匣，一晚最多三匣。芯片决定能灌哪些口径。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MachineController.cs:209",
+        "price": "declared:Gunworks/MachinesContent.cs:40",
+        "icon": "declared:Gunworks/MachineController.cs:203",
+        "description": "declared:Gunworks/MachineController.cs:210",
+        "categories": "declared:Gunworks/MachineController.cs:217",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MachineController.cs:208"
+      }
+    },
+    {
+      "id": "gw_crate_black_small",
+      "aliases": [],
+      "name": "黑市武器箱",
+      "mod": "deep_space_armory",
+      "price": 280,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_crate_black_small.png",
+      "categories": [],
+      "tags": [],
+      "description": "封好的黑市货箱，必出一把枪。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CrateItems.cs:49",
+        "price": "declared:Gunworks/CratesContent.cs:19",
+        "icon": "declared:Gunworks/CrateItems.cs:43",
+        "description": "declared:Gunworks/CrateItems.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CrateItems.cs:48"
+      }
+    },
+    {
+      "id": "gw_crate_black_large",
+      "aliases": [],
+      "name": "黑市大武器箱",
+      "mod": "deep_space_armory",
+      "price": 780,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_crate_black_large.png",
+      "categories": [],
+      "tags": [],
+      "description": "更大的黑市货箱，枪更重，配件也更多。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CrateItems.cs:49",
+        "price": "declared:Gunworks/CratesContent.cs:52",
+        "icon": "declared:Gunworks/CrateItems.cs:43",
+        "description": "declared:Gunworks/CrateItems.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CrateItems.cs:48"
+      }
+    },
+    {
+      "id": "gw_crate_rev",
+      "aliases": [],
+      "name": "革命军武器盲盒",
+      "mod": "deep_space_armory",
+      "price": 550,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_crate_rev.png",
+      "categories": [],
+      "tags": [],
+      "description": "革命军军需渠道流出的武器箱，必出一把枪。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CrateItems.cs:49",
+        "price": "declared:Gunworks/CratesContent.cs:76",
+        "icon": "declared:Gunworks/CrateItems.cs:43",
+        "description": "declared:Gunworks/CrateItems.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CrateItems.cs:48"
+      }
+    },
+    {
+      "id": "gw_crate_sec",
+      "aliases": [],
+      "name": "治安部武器盲盒",
+      "mod": "deep_space_armory",
+      "price": 620,
+      "shape": [
+        6,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_crate_sec.png",
+      "categories": [],
+      "tags": [],
+      "description": "治安部剩余物资里混出来的一箱枪。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CrateItems.cs:49",
+        "price": "declared:Gunworks/CratesContent.cs:104",
+        "icon": "declared:Gunworks/CrateItems.cs:43",
+        "description": "declared:Gunworks/CrateItems.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CrateItems.cs:48"
+      }
+    },
+    {
+      "id": "gw_oath_token",
+      "aliases": [],
+      "name": "誓约之证",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_oath_token.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "与心意相通的战术少女缔结誓约的证明。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OathContent.cs:14",
+        "price": "declared:Gunworks/OathContent.cs:14",
+        "icon": "declared:Gunworks/OathContent.cs:14",
+        "description": "declared:Gunworks/OathContent.cs:14",
+        "flavor": "declared:Gunworks/OathContent.cs:14",
+        "categories": "declared:Gunworks/OathContent.cs:14",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OathContent.cs:14"
+      }
+    },
+    {
+      "id": "gw_guard_ant",
+      "aliases": [],
+      "name": "兵蚁",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        5,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_guard_ant.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "铁血工造送来的超级无敌可爱大兵蚁。它会在店里巡逻、招呼客人，让店铺更有人气——吸引力 +100（每天因此多来几位客人）。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GuardAnt.cs:18",
+        "price": "declared:Gunworks/GuardAnt.cs:18",
+        "icon": "declared:Gunworks/GuardAnt.cs:18",
+        "description": "declared:Gunworks/GuardAnt.cs:18",
+        "flavor": "declared:Gunworks/GuardAnt.cs:18",
+        "categories": "declared:Gunworks/GuardAnt.cs:18",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GuardAnt.cs:24"
+      }
+    },
+    {
+      "id": "gw_whiskey_jack",
+      "aliases": [],
+      "name": "杰克丹尼威士忌",
+      "mod": "deep_space_armory",
+      "price": 420,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_whiskey_jack.png",
+      "categories": [
+        "LUXURY_ITEM",
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "一瓶陈年田纳西威士忌，黑标。可使用 5 次。",
+      "flavor": "饮用后：下次拾荒 +5 次搜索，且不会受伤；第二天会有一位上层区顾客上门。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/StoryItems.cs:13",
+        "price": "declared:Gunworks/StoryItems.cs:13",
+        "icon": "declared:Gunworks/StoryItems.cs:13",
+        "description": "declared:Gunworks/StoryItems.cs:13",
+        "flavor": "declared:Gunworks/StoryItems.cs:13",
+        "categories": "declared:Gunworks/StoryItems.cs:41",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/StoryItems.cs:13"
+      }
+    },
+    {
+      "id": "gw_chocolate_liqueur",
+      "aliases": [],
+      "name": "酒心巧克力",
+      "mod": "deep_space_armory",
+      "price": 120,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_chocolate_liqueur.png",
+      "categories": [
+        "FOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "白烨戈留下的酒心巧克力，里面的酒很烈。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/StoryGifts.cs:19",
+        "price": "declared:Gunworks/StoryGifts.cs:23",
+        "icon": "declared:Gunworks/StoryGifts.cs:17",
+        "description": "declared:Gunworks/StoryGifts.cs:20",
+        "categories": "declared:Gunworks/StoryGifts.cs:21",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/StoryGifts.cs:18"
+      }
+    },
+    {
+      "id": "gw_birch_letter",
+      "aliases": [],
+      "name": "白烨戈的信",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_birch_letter.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "白烨戈留下的信，纸上有一点酒味。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/StoryGifts.cs:35",
+        "price": "declared:Gunworks/StoryGifts.cs:38",
+        "icon": "declared:Gunworks/StoryGifts.cs:33",
+        "description": "declared:Gunworks/StoryGifts.cs:36",
+        "categories": "declared:Gunworks/StoryGifts.cs:37",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/StoryGifts.cs:34"
+      }
+    },
+    {
+      "id": "gw_item_ironblood_sign",
+      "aliases": [],
+      "name": "铁血灯牌",
+      "mod": "deep_space_armory",
+      "price": 120,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_item_ironblood_sign.png",
+      "categories": [],
+      "tags": [],
+      "description": "展示在店内时，每天必定有一位随机的铁血人形到访。",
+      "flavor": "“S.F. 铁血工造”——红色灯管在暗处缓慢明灭。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/IronbloodSign.cs:30",
+        "price": "declared:Gunworks/IronbloodSign.cs:33",
+        "icon": "declared:Gunworks/IronbloodSign.cs:23",
+        "description": "declared:Gunworks/IronbloodSign.cs:31",
+        "flavor": "declared:Gunworks/IronbloodSign.cs:32",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/IronbloodSign.cs:29"
+      }
+    },
+    {
+      "id": "gw_fire_control_core",
+      "aliases": [],
+      "name": "火控核心",
+      "mod": "deep_space_armory",
+      "price": 900,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_fire_control_core.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "铁血工造的射击控制核心，可用于改造人形的火控系统。",
+      "flavor": "“把它装上去，那只玩具就会开始思考怎么打中你。”",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/FireControlCore.cs:22",
+        "price": "declared:Gunworks/FireControlCore.cs:25",
+        "icon": "declared:Gunworks/FireControlCore.cs:16",
+        "description": "declared:Gunworks/FireControlCore.cs:23",
+        "flavor": "declared:Gunworks/FireControlCore.cs:24",
+        "categories": "declared:Gunworks/FireControlCore.cs:28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/FireControlCore.cs:21"
+      }
+    },
+    {
+      "id": "gw_charge_array",
+      "aliases": [],
+      "name": "铁血单位充能阵列",
+      "mod": "deep_space_armory",
+      "price": 600,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_charge_array.png",
+      "categories": [],
+      "tags": [],
+      "description": "铁血工造为充能设备准备的阵列箱。内部空间尚未启用。",
+      "flavor": "“等阵列接上，整个街区都会亮起来。”",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChargeArray.cs:51",
+        "price": "declared:Gunworks/ChargeArray.cs:54",
+        "icon": "declared:Gunworks/ChargeArray.cs:49",
+        "description": "declared:Gunworks/ChargeArray.cs:52",
+        "flavor": "declared:Gunworks/ChargeArray.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChargeArray.cs:50"
+      }
+    },
+    {
+      "id": "gw_oath_certificate",
+      "aliases": [],
+      "name": "誓约证书 · ?",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_oath_token.png",
+      "categories": [],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OathService.cs:196",
+        "price": "declared:Gunworks/OathService.cs:197",
+        "icon": "declared:Gunworks/OathService.cs:194",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OathService.cs:195"
+      }
+    },
+    {
+      "id": "gw_ironblood_note",
+      "aliases": [],
+      "name": "铁血工造采购单",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/deep_space_armory/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "代理人留下的采购清单。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/AgentStory.cs:169",
+        "price": "declared:Gunworks/AgentStory.cs:171",
+        "icon": "declared:Gunworks/AgentStory.cs:168",
+        "description": "declared:Gunworks/AgentStory.cs:170",
+        "categories": "declared:Gunworks/AgentStory.cs:174",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gw_metrology_card",
+      "aliases": [],
+      "name": "计量官的便签",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/deep_space_armory/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张折过的便签，字迹工整得像印刷体。上面写着计量官的号码（7714），拿着它就能在电话里联系她。",
+      "flavor": "「打这个号，别在店里喊我的名字。」",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MetrologyCard.cs:19",
+        "price": "declared:Gunworks/MetrologyCard.cs:22",
+        "icon": "declared:Gunworks/MetrologyCard.cs:18",
+        "description": "declared:Gunworks/MetrologyCard.cs:20",
+        "flavor": "declared:Gunworks/MetrologyCard.cs:21",
+        "categories": "declared:Gunworks/MetrologyCard.cs:25",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gw_sec_backpack",
+      "aliases": [],
+      "name": "治安部勤务背包",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/deep_space_armory/simple_backpack.png",
+      "categories": [],
+      "tags": [],
+      "description": "治安部制式勤务背包，扣具上还留着编号。中级违禁品。",
+      "flavor": "「这东西不该在你手上。」",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/SecLoot.cs:27",
+        "price": "declared:Gunworks/SecLoot.cs:25",
+        "icon": "declared:Gunworks/SecLoot.cs:20",
+        "description": "declared:Gunworks/SecLoot.cs:28",
+        "flavor": "declared:Gunworks/SecLoot.cs:29",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "gw_sec_badge",
+      "aliases": [],
+      "name": "治安部警徽",
+      "mod": "deep_space_armory",
+      "price": 260,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_sec_badge.png",
+      "categories": [],
+      "tags": [],
+      "description": "一枚治安部制式警徽，背面刻着不认识的编号。",
+      "flavor": "擦得比枪还亮。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/SecLoot.cs:44",
+        "price": "declared:Gunworks/SecLoot.cs:48",
+        "icon": "declared:Gunworks/SecLoot.cs:38",
+        "description": "declared:Gunworks/SecLoot.cs:45",
+        "flavor": "declared:Gunworks/SecLoot.cs:46",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/SecLoot.cs:43"
+      }
+    },
+    {
+      "id": "gw_chibi_executioner",
+      "aliases": [],
+      "name": "刽子手（Q版）",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_chibi_executioner.png",
+      "categories": [],
+      "tags": [],
+      "description": "会自己动的小人。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/ChibiPet.cs:27",
+        "price": "declared:Gunworks/ChibiPet.cs:30",
+        "icon": "declared:Gunworks/ChibiPet.cs:25",
+        "description": "declared:Gunworks/ChibiPet.cs:28",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/ChibiPet.cs:26"
+      }
+    },
+    {
+      "id": "gw_gift_ironblood",
+      "aliases": [],
+      "name": "铁血心意礼包",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        4,
+        4
+      ],
+      "icon": "items/deep_space_armory/gw_gift_ironblood.png",
+      "categories": [],
+      "tags": [],
+      "description": "铁血工造送来的心意，左边是誓约之证，右边是一只兵蚁。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/GiftBox.cs:49",
+        "price": "declared:Gunworks/GiftBox.cs:53",
+        "icon": "declared:Gunworks/GiftBox.cs:43",
+        "description": "declared:Gunworks/GiftBox.cs:50",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/GiftBox.cs:48"
+      }
+    },
+    {
+      "id": "gw_terminal",
+      "aliases": [],
+      "name": "铁血通讯终端",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        4,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_terminal.png",
+      "categories": [],
+      "tags": [],
+      "description": "铁血工造发来的加密通讯终端。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/TerminalItem.cs:31",
+        "price": "declared:Gunworks/TerminalItem.cs:35",
+        "icon": "declared:Gunworks/TerminalItem.cs:26",
+        "description": "declared:Gunworks/TerminalItem.cs:32",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/TerminalItem.cs:29"
+      }
+    }
+  ]
+}

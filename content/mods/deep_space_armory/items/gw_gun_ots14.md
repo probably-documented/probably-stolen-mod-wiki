@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_ots14'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '革命军芯片里的 AS Val→OTs-14 升阶项：旧枪格放 AS Val，另交革命军武器零件 2 与高精组件 1，工作量 140；旧枪配件要卸空，开工会销毁 AS Val，成品按模组品质缩放六项基础值。'
+    source: '据 GunsContent.cs:902-926、MachineRecipes.cs:39-46、MachineRecipes.cs:187-199、MachineController.cs:603-637'
+  - type: 'mod'
+    text: '8×3 高清大图；9×39 只有标准匣（20 发），没有加长与穿甲档，装匣或卸匣会换枪身贴图；导轨能装瞄具（锚点 56,6），下挂槽没有定位点，激光装得进但不会画出贴图。'
+    source: '据 GunItems.cs:72-80、GunItems.cs:161-173、GunItems.cs:434-454、MagContent.cs:159、VanillaAttachmentCompat.cs:119-123、VanillaAttachmentCompat.cs:303-306'
+  - type: 'limit'
+    text: '违禁等级 3，但定义里写了 NeverRestricted，革命军系也会被统一打上 GW_NEVER_RESTRICTED_TAG，ArmoryPermits 会拆掉它的受限等级；原版订单第三档名单里没有它。'
+    source: '据 GunsContent.cs:913-920、GunsContent.cs:1160-1164、ArmoryPermits.cs:14-20、OrderTierCompatPatch.cs:15-20'
+  - type: 'sell'
+    text: '可以摆柜台，也能卖给按 WEAPON/FIREARM 收购的代理人；980 的标价要等代理人攒几天预算（每天 +20，起步 800）。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:543-554、Suppliers.cs:532'
+sources:
+  - source: '革命军武器盲盒'
+    detail: '从池内 14 把枪里按权重抽，OTs-14 权重 2、权重合计 122.2；盲盒由革命军军需官每次到店必带一个（据 CratesContent.cs:82-98、Suppliers.cs:214-223）。'
+    probability: '单次权重 2/122.2，约 1.6%'
+  - source: '数控机床'
+    detail: '革命军芯片清单里的 AS Val→OTs-14 升阶项，底枪固定 AS Val；不走箱子时这是唯一来源（据 MachineRecipes.cs:39-44、GunsContent.cs:920）。'
+related:
+  - 'gw_gun_asval'
+  - 'gw_gun_vss'
+  - 'gw_mag_939'
+  - 'gw_chip_revolution'
+  - 'gw_part_rebel'
+notes: '价格 980、占 8×3；HIGHEND 系数 1.25，源码基础值威力 72、风格 58、可靠性 66、后坐 48、人机 58、精度 52、维修 50；违禁等级 3 且免受限（定义与革命军系两条都会置位）（据 GunsContent.cs:902-926、GunsContent.cs:1160-1164、GunItems.cs:148-157）。'
+---

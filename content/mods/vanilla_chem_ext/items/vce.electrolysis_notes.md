@@ -1,0 +1,31 @@
+---
+item_id: 'vce.electrolysis_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '第 1 步:液体容器接搅拌机,加若干盐矿石搅成氯化钠(食盐);再加水,水的体积至少是食盐的 0.3 倍。'
+    source: '据 zh.csv:261(electrolysis_1);Electrolyzer.cs:40'
+  - type: 'learn'
+    text: '第 2 步:容器放进电解机,装上能量电池,等第二天从两侧气罐收氢气和氯气。机器每晚最多电解 240 毫升食盐(随机器性能上升);每 1 毫升食盐消耗 0.3 毫升水,在原料容器里生成 1 毫升碱,同时产出氢气、氯气各 0.5 毫升。缺盐、缺水、缺电或气罐满就停机;机器质量从 -100 到 +100 时产物倍率从 x0.5 到 x1.5。'
+    source: '据 zh.csv:262,268(electrolysis_2, electrolysis_8);Electrolyzer.cs:38-52,348-352,355-390,470-490'
+  - type: 'learn'
+    text: '第 3-4 步:把氢气罐移到氯气罐上(或反过来)合并气体,多余的气留在原罐;混合气罐放上加热板,加热到 120°C 以上,氢气和氯气按 1:1 烧成两倍体积的氯化氢。'
+    source: '据 zh.csv:263-264(electrolysis_3, electrolysis_4)'
+  - type: 'learn'
+    text: '第 5-6 步:氯化氢罐移到盛水的容器上溶解成盐酸,最多让酸占液体总量的 40%(500 毫升水最多溶 333 毫升酸),多余气体留在罐里;要稀酸就用滴管或量筒兑水。往盛碱的容器里倒氯化氢会被中和消耗。电解后的盐水可先过滤再进蒸发器,第二天回收碱液。'
+    source: '据 zh.csv:265-266(electrolysis_5, electrolysis_6)'
+  - type: 'learn'
+    text: '附录:盐矿石可打 GP 矿业电话订购(6 块 1 天到,12 块 2 天到,累计花满 350 后解锁服务),任何搅拌机每块约出 80 毫升食盐;卡特尔小贩出售空气罐,气罐最多装 5 升,右键可以放气。产物 A 接液体容器时,机器改为电解油脂:每 1 毫升油脂出 0.8 毫升甲苯(进产物 A 容器)和 0.5 毫升氢气(进产物 B 气罐)。'
+    source: '据 zh.csv:267-268(electrolysis_7, electrolysis_8);Electrolyzer.cs:46-52,392-430'
+sources:
+  - source: '进阶化学手册'
+    detail: '手册的「电解食盐水笔记」一章收录同一篇正文,共用 electrolysis_* 键;手册价 200,化学家开局自带。(据 GuideBook.cs:443-447;GuideBook.cs:2304-2322)'
+  - source: '展示台'
+    detail: '独立笔记物品只在展示台出现,正常玩法不流通;手册里有同样的章节。(据 ShowcaseKit.cs:408-421)'
+related:
+  - 'vce_salt_ore'
+  - 'vce_electrolyzer'
+  - 'vce_gas_canister'
+  - 'vce.advanced_chem_guide'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文与手册同名章节共用 electrolysis_* 键;最后一行的 [[omit]] 不显示。(据 HandNote.cs:15,36-38;Notes.cs:92-99;zh.csv:269)'
+---

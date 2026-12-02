@@ -1,0 +1,30 @@
+---
+item_id: 'be_bipo_liuguang_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '黄葡萄配黄瓜, 两颗一起放进空酒瓶, 加酵母和 750 毫升水发酵就是碧珀流光, 顺序随意; 走酿造桶就先把两种果实各压一份原浆'
+    source: '据 BarrelWine.cs:43,267-270;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '批量酿时瓶数取两份原浆剩余用量的较小值, 每瓶扣两份各 1 次用量、1 个空瓶、1 份酵母和 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-320,454-461;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 是双果酒里的最低一档, 与单果的米酒、啤酒同价; 卖给任何客人仍按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:24-32,43,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '黄瓜也能配柠檬或苦艾, 那两款都是同价 115 的双果酒; 别只看价钱认酒, 黄葡萄配黄瓜才是碧珀流光'
+    source: '据 BarrelWine.cs:193-196,271-274;Localization/zh.csv:747'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '黄葡萄种子 20、黄瓜种子 20, 凑两颗果实就是最便宜的一档混酿; 黄葡萄配水稻、甘蔗、小麦、青提另有别的酒（据 BarrelWine.cs:157-160,223-230,275-282,315-318,339-342）'
+  - source: '酿造桶批量'
+    detail: '黄葡萄原浆与黄瓜原浆各一份进原料区, 空瓶进空瓶区、酵母进酵母区, 水按每瓶 750 毫升备足再点开始（据 BrewingBarrel.cs:120-139,310-320）'
+related:
+  - 'be_yellow_grape_fruit'
+  - 'be_yellow_grape_seed'
+  - 'be_cucumber_fruit'
+  - 'be_cucumber_seed'
+  - 'be_suan_huanggua_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在手册凡间双穗一章, 是该章 14 条里的第 4 条。(据 BarrelWine.cs:43,442;BrewingManualRecipes.cs:200)'
+---

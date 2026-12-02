@@ -1,0 +1,32 @@
+---
+item_id: 'SnowKing_order_icecity'
+mod: 'probably_snow_king'
+title: ''
+usage:
+  - type: 'trade'
+    text: '在交易界面按 5¢ 买下爱好者摆出的这张订单；当天不买，隔天会被自动收走、号码归还。买下后从当天起算 3 天有效期，面板顶部和悬停描述会显示还剩几天'
+    source: '据 DeliveryOrder.cs:547-559、1202-1247；据 README:172-187'
+  - type: 'use'
+    text: '买下后 3 天内双击订单打开提交面板，把饮品放进 6×6 输入区再点【提交】；每一杯都必须是本模组饮品且满足订单上的全部需求，少放、多放、混进别的东西都会被拒'
+    source: '据 DeliveryOrder.cs:935-1007、613-620；据 README:188-193'
+  - type: 'order-requirement'
+    text: '冰城订单的品牌专属需求从「只能红茶 / 不能红茶」里抽 0~1 条；通用需求 1~2 条来自三分糖、七分糖、加 2 种小料、加 3 种小料，糖度和 2/3 种小料两两互斥'
+    source: '据 DeliveryOrder.cs:44-64、314-336；据 README:195-201'
+  - type: 'use'
+    text: '鼠标悬停不用买也能看到全部需求和剩余天数；提交完成或到期后订单自动销毁，号码立刻空出来给下一张'
+    source: '据 DeliveryOrder.cs:568-582、1264-1285；据 README:180-183、208-209'
+sources:
+  - source: '爱好者到店'
+    detail: '展示柜上摆本模组饮品，当天会来一位奶茶或咖啡爱好者；跟玩家说完话后把冰城、瑞雪各一张订单摆到交易台上，各标价 5¢、显示未购买（据 DeliveryOrder.cs:749-840；据 IceCityFan.cs:62-94；据 README:168-177）'
+  - source: '结算倍率'
+    detail: '提交按零售价结算：零售加价 15% + 小费 15% + 每条需求 5%，1/2/3 条需求分别 ×1.35 / ×1.40 / ×1.45；实际到手 = 输入区所有物品总价值 × 倍率（据 DeliveryOrder.cs:338-347、935-1007；据 README:202-207）'
+  - source: '订单号码'
+    detail: '号码先来先占、从最小空号起发，同一号码只可能有一张在世上；订单过期或提交后号码立刻归还，号码状态记在存档里，读档不重号（据 DeliveryOrder.cs:349-435、873-918；据 README:176-179）'
+related:
+  - 'SnowKing_order_ruixue'
+  - 'SnowKing_readtea_drink_blacktea_milk'
+  - 'SnowKing_drink_cheese'
+  - 'SnowKing_canned_sugar'
+  - 'SnowKing_topping_pearl'
+notes: '数据里没有描述和风味（均为 null），订单名、悬停描述和需求行都是运行时按品牌、号码、需求拼出来的（据 DeliveryOrder.cs:528-634）。价格固定 5¢（据 DeliveryOrder.cs:66、518）。'
+---

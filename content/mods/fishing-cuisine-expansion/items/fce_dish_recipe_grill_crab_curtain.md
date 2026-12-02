@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_grill_crab_curtain'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '烧烤架放进厨具区、火候中火或大火就是碳烤，鱼油放不放都不改变烧烤架的判定；主材放帝王赤甲蟹整只，另需鱼油、火爆辣椒、料酒三样'
+    source: '据 CookingMethodRules.cs:41-43；Runtime.cs:229'
+  - type: 'craft'
+    text: '目标分 95，帝王赤甲蟹碳烤适性 +20，合计 115 被压到上限 100，所以只要主材对就是满分菜；份量只影响 unitValue 和订单里的食材价值'
+    source: '据 CookingScoringRules.cs:300-308；CookingOutcomeCore.cs:10-22'
+  - type: 'limit'
+    text: '一份火爆辣椒就是辣度 1 档、正常辣；想要重辣得再补一份辣椒凑到 2 档，鱼油、料酒、辣椒三样已占满三个调料位，不能再加第四种'
+    source: '据 CookingIngredientRules.cs:24-27；CookingSelectionRules.cs:17-22'
+  - type: 'order'
+    text: '非初始配方，第一次做出才解锁进订单池；满分对最低评分要求最稳，但菜名或做法错了照样各扣两星，评分补不回来'
+    source: '据 OrderService.cs:66-72,435；CuisineProgressStore.cs:43-59'
+  - type: 'eat'
+    text: '可以直接吃，详情开头写的是把蟹肉放回背壳、用鱼油和辣椒烤香的简介；热量按整只蟹和三样辅料累加'
+    source: '据 CookingService.cs:84,102-113；Runtime.cs:735-746'
+sources:
+  - source: '料理台'
+    detail: '烧烤架碳烤整只帝王赤甲蟹，配鱼油、火爆辣椒、料酒；蟹与钓鱼侧调料整件消耗，料酒扣 1 次.(据 Runtime.cs:229；CookingService.cs:142-166)'
+  - source: '厨师菜谱'
+    detail: '菜谱里主材帝王赤甲蟹、辅料鱼油与火爆辣椒与料酒；整只蟹只出一道菜.(据 厨师菜谱.txt:25；Runtime.cs:1675)'
+related:
+  - 'fce_cookware_grill'
+  - 'fce_cooking_wine'
+  - 'fce_dish_recipe_grill_hot'
+  - 'fce_dish_recipe_steam_plain'
+  - 'fce_fishing_kitchen'
+notes: '价格 1（模板价）；无品类；占 2×2 格；带 dish 附件，目标是 26 道配方里最高的 95，靠蟹的碳烤适性顶到满分.(据 FishingCuisineExpansion.content.items.json:213-229；CookingScoringRules.cs:300-308)'
+---

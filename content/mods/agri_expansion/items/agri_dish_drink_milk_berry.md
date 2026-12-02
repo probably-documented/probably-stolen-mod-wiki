@@ -1,0 +1,33 @@
+---
+item_id: 'agri_dish_drink_milk_berry'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)投入封装奶 1 份、荧光莓 1 份,选中已学会的「萤莓乳饮」制作,即时出餐、不耗电,归入料理机的「饮品」分类。奶必须是挤奶器封装的 1000 mL 一份(agri_livestock_milk),用容器接来的散奶要先打包'
+    source: '据 AgriLivestockCooking.cs:33、AgriCookingProduction.cs:139-157、AgriMilkingMachine.cs:158、AgriCookingMachine.cs:137-169,357'
+  - type: 'water'
+    text: '每份另需 500 mL 普通水、优质水或纯水,同一批只能用同一水质,手动供水会保留容器;水质系数普通 1.0、优质 1.25、纯水 1.5,低于普通水不能做。成品品质 = 两样食材品质系数的均值 × 水质系数;荧光莓的成熟状态会把自身系数乘以 0.8—1.3。双份概率按食材规格累计,多做一份就多耗 500 mL 水,水量不够时整批不制作、原料不消耗'
+    source: '据 AgriDrinkRules.cs:8,68-87、AgriDrinkWater.cs:18-56、AgriCookingProduction.cs:181-190,208-213'
+  - type: 'drink'
+    text: '可直接饮用,一份 500 mL;热量按投入食材累计,封装奶每份计 600,荧光莓按自身热量标签计。成品继承原料中最鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:46-53,112-124、AgriCookingProduction.cs:197、AgriLivestockCooking.cs:131-149'
+  - type: 'sell'
+    text: '放进外卖终端(agri_takeaway_terminal)的普通外卖区逐步售出,或凑齐阵营订单后整单交付,按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带朊病毒标签的成品不能上架。未卖出的饮品仍会变质'
+    source: '据 AgriDelivery.cs:107,214-220,300-330、AgriCommerceRules.cs:17-28'
+sources:
+  - source: '料理机烹制'
+    detail: '需先学会同名食谱;2 种配料各 1 份,成品没有固定售价,由食材标准价值合计加饮品额外 2 后×1.2,再加 60,最后乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+  - source: '食谱来源'
+    detail: '2.0.12 新增的两款奶饮之一;不是解锁赠送的三张起始食谱,普通小偷对话结束时有 30% 机会上架一张未学会的配方,食物小偷则必定上架一张(据 README.txt:4、AgriCookingRules.cs:43、AgriCookingThiefStockPatch.cs:12、AgriCookingFoodThiefStockPatch.cs:11、AgriCookingAccess.cs:110-120)'
+    probability: '普通小偷 30%,食物小偷 100%'
+related:
+  - 'agri_recipe_drink_milk_berry'
+  - 'agri_livestock_milk'
+  - 'agri_livestock_milker'
+  - 'agri_cooking_machine'
+  - 'agri_takeaway_terminal'
+  - 'agri_dish_drink_milk_coffee'
+  - 'agri_dish_drink_berry'
+notes: '数据里 price 为空,售价是动态的;占 2×3 格,不能堆叠。荧光莓的 BERRY_CONDITION_INT 取 −2 到 3 参与品质计算,越好的果子成品品质越高(据 AgriDrinkRules.cs:79-87);非酒精饮品。'
+---

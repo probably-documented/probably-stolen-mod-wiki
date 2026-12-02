@@ -1,0 +1,30 @@
+---
+item_id: 'agri_dish_leaf_meat_rice'
+mod: 'agri_expansion'
+title: ''
+usage:
+  - type: 'cook'
+    text: '在料理机(agri_cooking_machine)里投入阔叶菜、黄金穗、任意一种「肉」各 1 份,选中已学会的「青菜肉饭」制作,即时出餐、不耗电;三种兽肉(穗羽鸟、短角豚、卷绒兽)都算「肉」,投料规格按小/标准/大/巨大计 0.5/1/2/3 的品质系数'
+    source: '据 AgriCookingRules.cs:28、AgriCookingProduction.cs:16-71,129-199、AgriCookingMachine.cs:348-357'
+  - type: 'method'
+    text: '便签上的做法:肉切小块,和黄金穗粒焖熟;阔叶菜切碎后拌进去,再闷一小会儿——三种配料,归在「精致菜品」栏'
+    source: '据 AgriCookingRules.cs:28、AgriCookingMachine.cs:137-169'
+  - type: 'eat'
+    text: '可直接食用,热量按投入食材累计;成品会继承原料中最新鲜一份的新鲜度,原料带动物朊病毒标签时成品也会带上'
+    source: '据 AgriCookingItems.cs:44、AgriCookingItems.cs:112-124'
+  - type: 'sell'
+    text: '放进外卖终端,开门营业后逐步售出;也可把整张阵营订单一次交付,订单按总价值 1.5 倍结算并给 1—3 点下单阵营声望;带动物朊病毒标签的成品不能上架'
+    source: '据 AgriDelivery.cs:107,214-220、AgriCommerceRules.cs:18-28'
+sources:
+  - source: '解锁赠送'
+    detail: '「青菜肉饭」是解锁「料理工艺」(agri_expansion.COOKING)时随料理机、食谱簿一起发放的三张起始食谱之一,不必另外购买(据 AgriCookingRules.cs:43、AgriCookingAccess.cs:45-68)'
+  - source: '料理机烹制'
+    detail: '3 种配料各 1 份,成品无固定售价,由食材标准价值×1.2 加 60 再乘品质实时算出(据 AgriCookingRules.cs:77-85、AgriCookingProduction.cs:190)'
+related:
+  - 'agri_recipe_leaf_meat_rice'
+  - 'broadleaf'
+  - 'golden_ear'
+  - 'agri_grainbird_meat_m'
+  - 'agri_cooking_machine'
+notes: '数据里 price 为空,售价是动态的;占 3×2 格,不能堆叠。三份标准料时双份概率为 0%,换大或巨大规格才分别加 25、50 个百分点;穿厨师制服另有 15%—30% 的概率多做一份(据 AgriCookingRules.cs:72-75、AgriCookingProduction.cs:172-180)。'
+---

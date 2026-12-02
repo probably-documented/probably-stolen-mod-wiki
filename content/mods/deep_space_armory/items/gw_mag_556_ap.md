@@ -1,0 +1,30 @@
+---
+item_id: 'gw_mag_556_ap'
+mod: 'deep_space_armory'
+usage:
+  - type: 'process'
+    text: '灌装机面板切到穿甲弹，把 [[gw_mag_556]] 放进料格：每只空匣只配金属锭 1（不需要废金属），工作量仍是 20，产出这只满匣；穿甲与普通是同一条流水线，靠单选切换。'
+    source: '据 MachineController.cs:157-169、MachineController.cs:440-457、MachineController.cs:681-757、MagContent.cs:137-145'
+  - type: 'use'
+    text: '装 5.56 口径的枪：火力 +25、可靠性 +2，比普通满匣多 10 点火力、少 1 点可靠性；带 AMMUNITION 与 ARMOR_PIERCING_AMMO 标签，枪的改动窗口按弹药类型读它。'
+    source: '据 MagItems.cs:30-40、MagItems.cs:83-92、GunsContent.cs:463、GunsContent.cs:488、GunsContent.cs:513、GunsContent.cs:539、GunsContent.cs:564、GunsContent.cs:640、GunsContent.cs:665、GunsContent.cs:690、GunsContent.cs:716'
+  - type: 'sell'
+    text: '柜台按 170 出售，是普通满匣的 1.5 倍；代理人按 AMMUNITION 与违禁品类别收购，预算 800 + 天数×20。'
+    source: '据 MagContent.cs:216、MagContent.cs:235、Suppliers.cs:529-554'
+  - type: 'limit'
+    text: '违禁等级 2：只持枪证 I 不够，要持枪证 II 才把整批自动转成 RESTRICTED_2 管制物品，否则一直算违禁品。'
+    source: '据 MagContent.cs:234-241、MagItems.cs:67-70、ArmoryPermits.cs:43-52'
+sources:
+  - source: '灌装机穿甲模式'
+    detail: '穿甲匣没有直接货单，只能拿空匣去灌装机切穿甲弹灌出来；若空匣没有穿甲版（例如 9×39），机器会提示切回普通模式，而 5.56 两档都有（据 MachineController.cs:760-779、MagContent.cs:145）。'
+    probability: '材料够就必然出，无随机'
+  - source: '不直接出售'
+    detail: '垃圾场与四路商人只给空匣，穿甲满匣一律自灌（据 LootTables/armory_loot.json:8-13、Suppliers.cs:200-284）。'
+related:
+  - 'gw_mag_556_full'
+  - 'gw_mag_556_high_ap'
+  - 'gw_gun_m4a1'
+  - 'gw_machine_ammo'
+  - 'gw_chip_security'
+notes: '价格 170 = 空匣 20 + 每盒穿甲弹 150，占 2×2，不堆叠（据 MagContent.cs:171、MagContent.cs:235、MagItems.cs:21-28）。穿甲弹每盒比普通弹贵 60（150 对 90），所以满匣差价也是 60（据 MagContent.cs:145）。'
+---

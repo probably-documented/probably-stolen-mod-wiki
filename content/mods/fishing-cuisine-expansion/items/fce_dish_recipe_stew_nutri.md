@@ -1,0 +1,32 @@
+---
+item_id: 'fce_dish_recipe_stew_nutri'
+mod: 'fishing-cuisine-expansion'
+usage:
+  - type: 'craft'
+    text: '煮锅小火慢焖，主材是净水鱼整鱼；营养果是辅料，要和鱼一起放食材区、整颗消耗，不能当调料；这条配方没有必需调料，调料区可以全空；手册的写法是营养果与鱼小火慢焖，让果香融进鱼肉'
+    source: '据 CookingMethodRules.cs:19-28；Runtime.cs:234；IngredientReader.cs:30-32；ManualSession.cs:315'
+  - type: 'craft'
+    text: '非初始配方目标分 90；净水鱼炖煮适性 +4，标准份 94 分，轻食 92、大份 96、盛宴 97'
+    source: '据 Runtime.cs:234,1455-1463；CookingScoringRules.cs:442-451；CookingOutcomeCore.cs:9-21'
+  - type: 'order'
+    text: '非初始配方，做过一次才解锁并进入订单池；交单时要对上营养果焖鱼的菜名，再按盐度、辣度、份量、食材价值与最低评分逐项扣星'
+    source: '据 CookingService.cs:181-184；CuisineProgressStore.cs:43-61；OrderRules.cs:89-135'
+  - type: 'limit'
+    text: '没有必需调料不等于什么都能加：营养果放错到调料区就不算辅料；调料区只容得下盐和辣椒这类配方外允许项，补酱油、白醋、糖、料酒或鱼油都会让配方失配'
+    source: '据 CookingRecipeRules.cs:20-39；CookingSelectionRules.cs:17-22；IngredientReader.cs:30-32'
+  - type: 'eat'
+    text: '详情开头写净水鱼清爽、吸足果香后多一层柔和甜润；代码给净水鱼的特性是清淡多汁、宜白灼清蒸，但炖煮适性 +4 仍高于白灼 +1，手册也推荐小火慢焖'
+    source: '据 CookingService.cs:110-113；CookingScoringRules.cs:442-451,705'
+sources:
+  - source: '料理台'
+    detail: '煮锅小火焖一条净水鱼，配一颗营养果；营养果整颗消耗，不需要瓶装调料，热菜抽 5 点电.(据 Runtime.cs:234；CookingService.cs:60-68,142-165)'
+  - source: '厨师菜谱'
+    detail: '菜谱第 5 行：炖煮营养果焖鱼、主材净水鱼、辅料营养果；菜谱在威利的渔具铺出售.(据 厨师菜谱.txt:5；Runtime.cs:1676)'
+related:
+  - 'fce_cookware_pot'
+  - 'fce_fishing_kitchen'
+  - 'fce_dish_recipe_stew_plain'
+  - 'fce_dish_recipe_stew_dark'
+  - 'fce_cuisine_manual'
+notes: '价格 1（模板价）；无品类；占 3×3 格；带 dish 附件；物品模板 150 kcal，成品实际热量按投入材料累加；命中配方后 unitValue = 食材价值×0.7×(1＋评分/100)，四舍五入且至少 1.(据 FishingCuisineExpansion.content.items.json:503-521；CookingOutcomeCore.cs:22)'
+---

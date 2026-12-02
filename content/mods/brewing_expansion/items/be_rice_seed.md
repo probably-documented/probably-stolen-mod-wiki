@@ -1,0 +1,31 @@
+---
+item_id: 'be_rice_seed'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '放进种子孵化器的原料区, 电池位装上有电电池, 过夜每颗种子出 1 颗水稻; 一晚能处理几颗由证书决定: 无证书 2 颗, 初级证书 5 颗; 一晚成功产出一次整台耗 12 kJ'
+    source: '据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230,248;BrewingCertificates.cs:10'
+  - type: 'process'
+    text: '也能直接种进水培机: 第 1 档作物, 工作量 16, 单轮基础产量 4, 每轮耗水 120、养分 150(容差 75)、矿物质 50; 领到初级证书后解除不育, 非多年生植株每轮固定返 1 颗种子'
+    source: '据 BrewingHydroponics.cs:47,64-70,124-133,336-339'
+  - type: 'sell'
+    text: '基础价 20, 自带顾客收购特性, 可以放进柜台卖给客人'
+    source: '据 BrewingSeeds.cs:31,61'
+sources:
+  - source: '四十七的种子袋'
+    detail: '四十七来店时摆出一批种子, 颗数按证书 4/7/9/13/16; 无证书时凡间档占 81%, 9 种凡间种子等概率, 水稻约 9% 一颗（据 FormalVisitors.cs:335-347,381-391,536-548）'
+    probability: '约 9% 一颗(无证书)'
+  - source: '凡间盲盒'
+    detail: '双击凡间盲盒(基础价 70)开出两颗凡间种子, 在 9 种凡间种子之间等概率独立抽两次, 可能重复（据 RemainingConsumables.cs:169,181-185）'
+    probability: '每颗 1/9'
+  - source: '水培留种'
+    detail: '水稻是第 1 档, 要领到初级证书才解除不育; 非多年生植株每轮固定返 1 颗, 领证之后种子可以自给（据 BrewingHydroponics.cs:168,336-339;NiniCertificates.cs:162-164）'
+related:
+  - 'be_rice_fruit'
+  - 'be_rice_fruit_huge'
+  - 'be_rice_fruit_small'
+  - 'be_rice_wine'
+  - 'be_incubator'
+  - 'be_basic_cert'
+notes: '种子价 20, 占 1×2 格; 它只能种, 没有卡路里也不能当酿酒原料。(据 BrewingSeeds.cs:31,58-60)'
+---

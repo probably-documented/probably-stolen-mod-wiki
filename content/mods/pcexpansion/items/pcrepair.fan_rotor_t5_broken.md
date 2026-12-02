@@ -1,0 +1,31 @@
+---
+item_id: 'pcrepair.fan_rotor_t5_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'limit'
+    text: '当成 T5 风扇用不了：装出的整件带破损标记，检测会指出内部坏件；它的价值只剩 68 C，修回完好的成本是主要开销。'
+    source: '据 ComponentAssembly.cs:338-378、WorkroomComponentParts.cs:190-213、zh.csv:318'
+  - type: 'process'
+    text: '维修扣线缆 ×12（约 192 C），维修费为零；修好回到 fan_rotor_t5、价值 341 C，比新造一件 227 C 省 35 C 材料。'
+    source: '据 PartProcessing.cs:92-95、WorkroomComponentParts.cs:289-330、zh.csv:306'
+  - type: 'process'
+    text: '回收材料：残值 68 C，预算 34 C；2 根线缆（32 C）、1 份电子零件（33 C）、3 份废金属（30 C）、2 份螺丝（28 C）、2 份 3D打印耗材（24 C）任选其一。'
+    source: '据 Recycling.cs:42-55、Recycling.cs:94-109、BatchRecyclingAdapter.cs:150-155、ProductionCatalog.cs:17-22'
+  - type: 'sell'
+    text: '破损散件没人收：手机装机佬要完好部件，下层装机佬与洛夕只看整件，破损件既不收也不按 T5 高阶件算。'
+    source: '据 AssemblerTrading.cs:230-272、AssemblerCommerceRules.cs:77-88、zh.csv:333-334'
+sources:
+  - source: '部件加工机出破损件'
+    detail: 'T5 转子基础良率 85%，15% 的批次直接出破损件；配方线缆 ×5、电子零件 ×4、本机溶液 80 mL、加工费 15 C、每批 6 件（据 ProductionCatalog.cs:249-253、ProductionCatalog.cs:341-344、zh.csv:413）。'
+    probability: '每件 15%'
+  - source: '拆解破损 T5 风扇'
+    detail: '破损 T5 风扇拆件预算按 361 C 完好价还原，再按 25%、50%、75% 的部件比例判坏；机体与转子两件里至少坏一件，最坏两件全坏（据 ComponentAssembly.cs:193-315、BatchServiceConversion.cs:60-72、zh.csv:297）。'
+    probability: '25%、50%、75% 三档'
+related:
+  - 'pcrepair.fan_rotor_t5'
+  - 'pcrepair.component_fan_t5_broken'
+  - 'pcrepair.fan_body_broken'
+  - 'pcrepair.component_fan_t5'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 68 C、占 1×1；破损价 = 341 ÷5 向下取整（68.2 → 68）；修料 192 C 仍低于 341 C 完好价，但接近新造 227 C，拆到多只时先算总料（据 WorkroomComponentParts.cs:73-76、PartProcessing.cs:92-95、ProductionCatalog.cs:249-253）。'
+---

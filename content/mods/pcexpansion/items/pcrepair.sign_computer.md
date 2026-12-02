@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.sign_computer'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '放进店铺橱窗才算摆出：开门那一刻灯牌在场，才会记入当天的展示；开门后再摆进去当天不补判，要等下一个游戏日开门才生效。'
+    source: '据 FactionCommerce.cs:12-30、ShowcaseAttachment.cs:5-10'
+  - type: 'use'
+    text: '摆出后电脑材料卖家的每日来访概率由 30% 提到 75%，电脑配件小偷由 15% 提到 30%；卖家第 5 天起、小偷第 12 天起才可能来，两类在开门时独立判定，成功后追加到当天来客队尾，不出现在原版「预期的普通顾客」列表里。'
+    source: '据 NpcSupplyRules.cs:9-33、NpcCommerceRuntime.cs:1765-1795、zh.csv:1519'
+  - type: 'use'
+    text: '灯牌带展示类型「电脑配件与维修材料」，还会招来采购客、维修委托客、装机客、电脑收购商、工厂及企业采购专员；橱窗里展示完好的 T4、T5 配件也仍能吸引电脑收购商。'
+    source: '据 ShowcaseAttachment.cs:5-10、NativeItemInteraction.cs:22-49、zh.csv:1519、zh.csv:1527'
+  - type: 'limit'
+    text: '同类灯牌不叠加，摆一块就够；它只值 100 C、占 2×2，没有品类，不能当配件或材料使用。'
+    source: '据 zh.csv:1519、NpcItemDefinitions.cs:271-278'
+  - type: 'sell'
+    text: '洛夕只在你不持有、也没把它存进工作间储存箱时，随货带 1 块；已经有一块就不会再上货，所以别指望靠反复买灯牌叠概率。'
+    source: '据 NpcCommerceRuntime.cs:478、OwnedShopItemAttachment.cs:23-61'
+sources:
+  - source: '洛夕带货'
+    detail: '洛夕以手机装机佬身份到访时，在常规机箱货单后面额外上架 1 块电脑灯牌；若你已经拥有一块，或工作间储存箱里已存着一块，这一项就不上（据 NpcCommerceRuntime.cs:460-478、NpcItemDefinitions.cs:221-228）。'
+    probability: '每次到访至多 1 块'
+  - source: 'DIY 电脑商开局'
+    detail: '选择「DIY 电脑商」开局会直接发 1 块，与三本手册、背包、部件加工机、0504 名片、破损 T1 机箱和 T1 CPU 一起放在店内固定领取位（据 StartingPerkRules.cs:50-63、StartingGiftClaims.cs:137-141）。'
+related:
+  - 'pcrepair.assembly_handbook'
+  - 'pcrepair.contact_card_0504'
+  - 'pcrepair.computer_case_t1_broken'
+  - 'pcrepair.component_gpu_t4'
+  - 'pcrepair.component_cpu_t5'
+notes: '价值 100 C、占 2×2；没有品类，ShowcaseAttachment 把它注册成展示类型 PCREPAIR_COMPUTER_MATERIAL；同 id 灯牌不叠加，摆一块即可（据 NpcItemDefinitions.cs:271-278、ShowcaseAttachment.cs:5-10、zh.csv:1519）。'
+---

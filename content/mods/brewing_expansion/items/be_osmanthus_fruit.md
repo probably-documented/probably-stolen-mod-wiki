@@ -1,0 +1,31 @@
+---
+item_id: 'be_osmanthus_fruit'
+mod: 'brewing_expansion'
+usage:
+  - type: 'eat'
+    text: '可以直接吃, 每颗 20 卡路里'
+    source: '据 BrewingFruits.cs:104;BrewingHydroponics.cs:58,236-256'
+  - type: 'craft'
+    text: '作酿酒原料: 空酒瓶里两颗桂花加酵母与 750 毫升水, 两颗同种出桂魄流金(基础价 380); 配柠檬出桂信迟酸(250)、配杨梅出错季书(520)、配荔枝出桂荔荔(300), 配对不分先后'
+    source: '据 BarrelWine.cs:36,209-212,239-244,347-350,359-362;BrewingBarrel.cs:444-448'
+  - type: 'process'
+    text: '压原浆: 四颗同种桂花一起放进原浆浓缩器的普通果实区, 出一份桂花原浆; 一份原浆有 4 次用量, 酿酒时每瓶各取 1 次'
+    source: '据 PulpConcentrator.cs:288-300,333-336;FruitPulp.cs:9'
+  - type: 'limit'
+    text: '没写进专属配方的组合会落到兜底酒: 桂花配小麦、茉莉这类表里没有的, 按最高稀有度(情思)落到 220 的错付'
+    source: '据 BarrelWine.cs:395,410-419'
+sources:
+  - source: '种子孵化器'
+    detail: '一颗桂花种子过夜产 1 颗桂花, 并单独抽品质分; 一晚能处理几颗由证书决定, 无证书 2 颗、初级证书 5 颗（据 IncubatorRecipes.cs:47-51;SeedIncubator.cs:191,228-230;IncubatorFruitQuality.cs:7-16）'
+  - source: '水培收获'
+    detail: '桂花是第 3 档作物, 单轮基础产量 3、耗水 180, 收获时按植株健康把份额拆成正常果与迷你果, 健康 ≥96 时每颗另有概率换成巨大桂花（据 BrewingHydroponics.cs:58,64-70,316-333）'
+related:
+  - 'be_osmanthus_seed'
+  - 'be_osmanthus_fruit_huge'
+  - 'be_osmanthus_fruit_small'
+  - 'be_osmanthus_wine'
+  - 'be_guixin_chisu_wine'
+  - 'be_cuoji_shu_wine'
+  - 'be_brewing_fruit_pulp'
+notes: '价格 130, 占 2×2 格, 品类 FOOD; 品质分记 -1／1／2, 会带进成酒加分; 情思档果实, 水培要到高级证书才解除不育、能留种。(据 BrewingFruits.cs:53,92,94;BrewingHydroponics.cs:168)'
+---

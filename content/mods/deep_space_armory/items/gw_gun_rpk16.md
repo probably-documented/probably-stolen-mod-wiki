@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_rpk16'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '革命军芯片里的 AK103→RPK-16 升阶项：旧枪格放 AK103，材料高精组件 2、集成电路 1、革命军武器零件 1，工作量 135；底枪是 7.62×39 的 AK103，产出却是 5.45×39，升阶同时换了口径，配件要卸空、旧枪会被销毁。'
+    source: '据 GunsContent.cs:1080-1102、MachineRecipes.cs:39-46、MachineController.cs:603-637'
+  - type: 'mod'
+    text: '8×3（128×48 贴图按 16 像素一格铺成）；5.45 标准匣与加长匣都收；导轨能装瞄具（49,2），下挂激光有锚点（82,-16，用步枪版贴图），枪口按 122,18 定位。'
+    source: '据 GunItems.cs:133、GunItems.cs:161-177、MagContent.cs:146、VanillaAttachmentCompat.cs:113-117、VanillaAttachmentCompat.cs:280-281'
+  - type: 'sell'
+    text: '可以摆柜台，也能卖给按 WEAPON/FIREARM 收购的代理人；970 的定价超过代理人 800 的起步预算，要等他多来几天。'
+    source: '据 GunItems.cs:192-193、GunItems.cs:285-306、Suppliers.cs:543-554、Suppliers.cs:532'
+  - type: 'order'
+    text: '原版枪械订单按档判定时算第三档，报酬下限为市场价 85%。'
+    source: '据 OrderTierCompatPatch.cs:15-20、GunOrderValueFloorPatch.cs:13-37'
+sources:
+  - source: '革命军武器盲盒'
+    detail: '池内 14 把枪、权重合计 122.2，RPK-16 权重只有 0.2，是全池最低的一档；盲盒由革命军军需官每次到店必带（据 CratesContent.cs:82-98、Suppliers.cs:214-223）。'
+    probability: '单次权重 0.2/122.2，约 0.16%'
+  - source: '数控机床'
+    detail: '革命军芯片清单里的 AK103→RPK-16 升阶项，底枪固定 AK103；比开箱子稳定得多（据 MachineRecipes.cs:39-44、GunsContent.cs:1095）。'
+related:
+  - 'gw_gun_ak103'
+  - 'gw_gun_ak12'
+  - 'gw_mag_545'
+  - 'gw_part_ic'
+  - 'gw_chip_revolution'
+notes: '价格 970、占 8×3；HIGHEND 系数 1.25，源码基础值威力 82、风格 54、可靠性 58、后坐 50、人机 42、精度 44、维修 46；革命军系自动带免受限标签，违禁等级 3（据 GunsContent.cs:1080-1102、GunsContent.cs:1160-1164、GunItems.cs:148-157）。'
+---

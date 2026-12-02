@@ -1,0 +1,30 @@
+---
+item_id: 'be_moli_qingti_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '茉莉花与青提各一颗入空酒瓶, 加酵母和 750 毫升水发酵, 得到茉莉青提; 两味都属远来档, 是手册里唯一的双远合酿'
+    source: '据 BarrelWine.cs:56,343-346;Localization/zh.csv:653'
+  - type: 'process'
+    text: '酿造桶路线: 茉莉花原浆与青提原浆各一份, 每瓶扣两份各 1 次用量、1 个空瓶、1 份酵母、750 毫升水; 两份原浆各只有 4 次用量, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:315-320,444-461;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 220, 与两份茉莉的夜香浮雪、两份青提的霜凝青提同价, 是远来档的标配价; 卖给客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:34-35,56,450-451;CertificateCustomerSale.cs:10-12;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '茉莉配甘蔗、水稻、柠檬、黄瓜都是 180, 只有配青提这一条抬到 220; 青提配小麦、黄瓜、黄葡萄、苦艾、柠檬也都是 180'
+    source: '据 BarrelWine.cs:47-54,307-334'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '双远合酿整章只有这一条; 两味远来档果实的种子各 45、果实各 60, 比凡间档贵一倍 (据 BrewingManualRecipes.cs:238;BrewingSeeds.cs:40-41;BrewingFruits.cs:50-52)'
+  - source: '酿造桶批量'
+    detail: '两份原浆进原料区、空瓶进空瓶区、酵母进酵母区, 加水点开始; 果实品质总分除以 4 后加到每瓶酒上 (据 BrewingBarrel.cs:310-320,444-449,485-490)'
+related:
+  - 'be_jasmine_fruit'
+  - 'be_jasmine_seed'
+  - 'be_green_grape_fruit'
+  - 'be_green_grape_seed'
+  - 'be_mobai_qinglu_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 220, 成品占 1×4 格; 配方独占手册双远合酿一章, 全章仅此一条. (据 BarrelWine.cs:56,442;BrewingManualRecipes.cs:238)'
+---

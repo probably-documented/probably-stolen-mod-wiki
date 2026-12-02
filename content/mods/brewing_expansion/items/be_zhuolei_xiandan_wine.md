@@ -1,0 +1,31 @@
+---
+item_id: 'be_zhuolei_xiandan_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '杨梅配辣椒: 一颗情思档、一颗凡间档, 两颗果实加酵母与 750 毫升水发酵, 出的是灼泪衔丹; 两颗果子顺序不限'
+    source: '据 BarrelWine.cs:59,355-358;Localization/zh.csv:653'
+  - type: 'process'
+    text: '两样都能压原浆: 杨梅 4 颗一份、辣椒 4 颗一份, 各取 1 次用量进酿造桶, 每瓶再配 750 毫升水; 一批最多 4 瓶, 成品自动进成品区'
+    source: '据 BrewingBarrel.cs:444-448;PulpConcentrator.cs:288-300;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 250, 与桂信迟酸、绛痕沉蔗同为 250 一档; 杨梅单酿要 380, 这条只用一颗杨梅, 是情思线里较省料的一瓶'
+    source: '据 BarrelWine.cs:37,57-59;Localization/zh.csv:654'
+  - type: 'limit'
+    text: '品质分仍按果实与辅料算: 6 分琼浆玉液(+75%), 7 分云液玉髓(+100%); 想冲 7 分要两颗 2 分果再加酵母与优质水'
+    source: '据 Localization/zh.csv:644;BrewingWineQuality.cs:118-145'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '收在《酿酒手册》情思手记一章, 是该章 10 条里的第 5 条, 排在杨梅+甘蔗之后、桂花+杨梅之前（据 BrewingManualRecipes.cs:239-251）'
+  - source: '酿造桶批量'
+    detail: '杨梅与辣椒压出的原浆混用时, 果实加分=(两份品质分之和)÷4 四舍五入, 同批同分; 前后批不继承（据 BrewingBarrel.cs:485-490;Localization/zh.csv:415）'
+related:
+  - 'be_bayberry_fruit'
+  - 'be_bayberry_seed'
+  - 'be_chili_fruit'
+  - 'be_chili_seed'
+  - 'be_cuoji_shu_wine'
+  - 'be_jianghen_chenzhe_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 250, 成品占 1×4 格; 杨梅配茉莉、小麦、甘蔗、桂花、花椒、星尘莓各出另一款酒, 只有配辣椒是这一瓶; 陈化每晚 +3。(据 BarrelWine.cs:59,161-164,181-192,243-244,351-362,442)'
+---

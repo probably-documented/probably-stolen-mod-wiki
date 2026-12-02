@@ -1,0 +1,30 @@
+---
+item_id: 'be_maigan_niang_wine'
+mod: 'brewing_expansion'
+usage:
+  - type: 'craft'
+    text: '一颗小麦配一根甘蔗, 两颗果实塞进空酒瓶, 加一份酵母和 750 毫升水发酵, 出来就是麦甘酿; 小麦的麦香淡、甘蔗的甜直接, 两味不分先后'
+    source: '据 BarrelWine.cs:279-282;FormalRecipeFermentation.cs:26-45'
+  - type: 'process'
+    text: '批量走酿造桶: 小麦原浆与甘蔗原浆各一份进原料区, 空瓶进空瓶区、酵母进酵母区, 每瓶取两份原浆各 1 次用量配 750 毫升水, 一批最多 4 瓶'
+    source: '据 BrewingBarrel.cs:310-320,444-449;FruitPulp.cs:9'
+  - type: 'sell'
+    text: '基础价 115, 与凡间档单酿、凡间双穗的组合酒同价; 卖给任意客人按基础价值累计证书进度'
+    source: '据 BarrelWine.cs:40-45,450-451;CertificateCustomerSale.cs:9-12'
+  - type: 'limit'
+    text: '两味都属凡间档, 表外的搭配只会落到杂酿(基础价 80): 小麦配水稻是故穗、配黄葡萄是爵士、配苦艾是旧布料, 甘蔗配柠檬是酸甜半盏、配黄葡萄是蜜金丸杓, 都不叫麦甘酿'
+    source: '据 BarrelWine.cs:157-172,255-282,339-342,410-419'
+sources:
+  - source: '空酒瓶发酵'
+    detail: '小麦配甘蔗是凡间双穗 14 条里的第 7 条; 这一章收的是两种凡间果实的组合, 单酿另归凡间单酿一章（据 BrewingManualRecipes.cs:195-211,203）'
+  - source: '酿造桶批量'
+    detail: '小麦种子 20、甘蔗种子 20, 两种果实各一颗就能凑一瓶; 两份原浆的品质总分除以 4 后四舍五入, 算作每瓶酒的果实加分（据 BrewingSeeds.cs:31,37;BrewingBarrel.cs:485-490）'
+related:
+  - 'be_wheat_fruit'
+  - 'be_sugarcane_fruit'
+  - 'be_gusui_wine'
+  - 'be_daopo_shuanggan_wine'
+  - 'be_mijin_wanzhao_wine'
+  - 'be_large_brewing_barrel'
+notes: '价格 115, 成品占 1×4 格; 配方在《酿酒手册》的凡间双穗一章, 是该章 14 条里的第 7 条。(据 BarrelWine.cs:46,442;BrewingManualRecipes.cs:195-211)'
+---

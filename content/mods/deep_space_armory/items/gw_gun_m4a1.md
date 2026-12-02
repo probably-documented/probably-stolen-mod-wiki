@@ -1,0 +1,30 @@
+---
+item_id: 'gw_gun_m4a1'
+mod: 'deep_space_armory'
+usage:
+  - type: 'craft'
+    text: '治安部芯片 + AR-15 升阶：工作量 125，治安部武器零件 1、高精组件 1、集成电路 1；升阶会把旧枪销毁再生成新枪，配件要先全部拆下。'
+    source: '据 GunsContent.cs:521-533、MachineController.cs:603-636'
+  - type: 'use'
+    text: '5.56 弹匣；原版导轨、下挂、枪口三类挂件都能挂，下挂位置在 UnderOverrides 里单独覆写成 64,-3。'
+    source: '据 VanillaAttachmentCompat.cs:173-183、VanillaAttachmentCompat.cs:119-123、VanillaAttachmentCompat.cs:228-230'
+  - type: 'story'
+    text: '白烨戈第二章也认这把枪，交出去换 3025 现金；她只会收 M16A1 或 M4A1 中的一把，选项二选一。'
+    source: '据 Suppliers.cs:1013-1031、BirchStory2.cs:205-213'
+  - type: 'order'
+    text: '枪械订单里按第三档计；订单报酬有市场价 70% 的下限，第三档及以上按 85% 兜底。'
+    source: '据 OrderTierCompatPatch.cs:14-32、GunOrderValueFloorPatch.cs:7-35'
+sources:
+  - source: '黑市大箱'
+    detail: '大箱 8 个枪械权重里 M4A1 占 15（池内合计 96.6），和 M16A4、Tavor 21 同档；黑市军火贩子每次带 2 到 4 件货，可能摆出这只箱子（据 CratesContent.cs:48-71、Suppliers.cs:252-282）。'
+    probability: '单次权重 15/96.6，约 15.5%'
+  - source: '铁血仰慕者礼物'
+    detail: '解锁铁血之友后，开百叶窗按连续天数累积概率送礼，七种礼物之一是黑市武器箱；箱子到手后再按池子抽枪（据 IronbloodAdmirerGifts.cs:24-63、IronbloodAdmirerGifts.cs:79-106）。'
+    probability: '礼物七选一，再按箱内权重抽'
+related:
+  - 'gw_gun_ar15'
+  - 'gw_gun_hk416'
+  - 'gw_part_ic'
+  - 'gw_mag_556'
+notes: '价格 950、占 8×3；MIDLINE 系数 1.15，源码基础值威力 70、风格 60、可靠性 62、后坐 34、人机 56、精度 51、维修 48；违禁等级 3（据 GunsContent.cs:511-534、GunItems.cs:152-157）。'
+---

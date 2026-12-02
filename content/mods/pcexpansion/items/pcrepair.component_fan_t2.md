@@ -1,0 +1,32 @@
+---
+item_id: 'pcrepair.component_fan_t2'
+mod: 'pcexpansion'
+usage:
+  - type: 'use'
+    text: '装进机箱风扇槽；T2 机箱仍只有 1 个风扇位，选它就等于定下整机的风扇档，想装两只风扇得换 T3 以上机箱。'
+    source: '据 MachineLayout.cs:178-198、zh.csv:318'
+  - type: 'use'
+    text: '散热容量 75，比 T1 多 35 点；T2 整机 CPU 40 + 显卡 60，T2 散热器 50 单独只有 0.5，加一只 T2 风扇后 (50+75)/100 到 1.25，冷却项封顶。'
+    source: '据 BenchmarkOperatingModel.cs:11-19、BenchmarkOperatingModel.cs:48-61、ComputerBenchmark.cs:48-51'
+  - type: 'limit'
+    text: 'T2 把整机档压到 2，最高可配 T5（跨度 3）；采购客的 T1 单要求整机档正好 1，T2 风扇装进去就交不了货。'
+    source: '据 MachineAssessment.cs:46-49、MachineAssessment.cs:88-91、BenchmarkVisitorClients.cs:149-153'
+  - type: 'process'
+    text: '拆成机体 + T2 转子；T2 转子完好价 74 C，整件 94 C = 20 + 74；破损整件拆解时按完好价 94 C 还原预算，带伤子件修好再装回。'
+    source: '据 ComponentRecipes.cs:191-195、ComponentAssembly.cs:193-201、ComponentAssembly.cs:338-378、ProductionCatalog.cs:238'
+sources:
+  - source: '洛夕硬件预订'
+    detail: '每日配件目录的 10 个名额从 32 个 T1–T4 型号里抽，T2 风扇偶尔才轮到；下单后按到货日送到柜台（据 ServerOrderCatalog.cs:95-112、ServerOrdersRuntime.cs:399-420）。'
+  - source: '破损机箱（盲盒）拆卸'
+    detail: '拆破机箱时风扇槽会掉整件，箱档只决定档位分布，T2 箱反而更容易掉 T1 件（约 54%），T2 约 45%（据 CaseContents.cs:5-9、CaseUnboxing.cs:81-97、CrateLootPlanner.cs:314-365）。'
+    probability: '每格 65% 出件，出件中 40% 为破损'
+  - source: '散件组装'
+    detail: '风扇通用机体仍用 3D打印耗材 ×1，T2 转子在部件加工机用线缆 ×1 加工，两件在配件工作台装成整件（据 ProductionCatalog.cs:111、ProductionCatalog.cs:238、zh.csv:1645）。'
+related:
+  - 'pcrepair.component_fan_t1'
+  - 'pcrepair.component_fan_t3'
+  - 'pcrepair.fan_body'
+  - 'pcrepair.fan_rotor_t2'
+  - 'pcrepair.computer_case_t2'
+notes: '价值 94 C、占 2×2；档位 T2、散热容量 75；破损件 19 C（按 18.8 C 四舍五入）；T2 不挂高端配件加价（据 ComponentCatalog.cs:95、HardwareEconomyPrices.cs:61-76、ComponentCatalog.cs:141-166）。'
+---

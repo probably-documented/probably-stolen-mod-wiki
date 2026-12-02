@@ -1,0 +1,33 @@
+---
+item_id: 'pcrepair.parts_mill'
+mod: 'pcexpansion'
+usage:
+  - type: 'craft'
+    text: '放在工作间开机后按已学蓝图加工板体与机电部件：主板 T1–T5、风扇转子 T1–T5、电容组 T1–T5、散热器 T1–T5，以及标准／增强风扇模组；成品直接进工作间储存箱。'
+    source: '据 ProductionCatalog.cs:147-152、ProductionCatalog.cs:212-236、ProductionCatalog.cs:237-274、ProductionCatalog.cs:305-334、zh.csv:656'
+  - type: 'limit'
+    text: '一台机最多排 5 批，新机默认关机；每批件数按配方上限（电容组 T1 8 件、T2 6 件、T3／T4 各 4 件），原料只从工作间储存箱里的单件未组装材料扣。'
+    source: '据 ProductionRuntime.cs:89-90、ProductionRuntime.cs:781-820、ProductionRuntime.cs:842-883、zh.csv:465'
+  - type: 'process'
+    text: '要溶液的配方得先往本机熔炼仓投金属锭、废金属或清空的破损机箱：熔炼仓容量 5000 mL，溶液只归本机，电容组与主板配方不耗溶液，T2 风扇转子每件要 20 mL。'
+    source: '据 ProductionRuntime.cs:91、ProductionRuntime.cs:151-160、ProductionRuntime.cs:819-830、ProductionCatalog.cs:238、zh.csv:452'
+  - type: 'learn'
+    text: '没学会的配方不会出现在本机列表：蓝图站在第 6／12／24／40／55 天按难度开卖，也可以把合格样品放进蓝图扫描仪研究；主板、机箱与藏品不能扫描。'
+    source: '据 ProductionCatalog.cs:68-78、ProductionRuntime.cs:191-195、zh.csv:439'
+  - type: 'use'
+    text: '每轮出 100 点工作量再加机器性能加成；开机常态耗电 24 W、关机 0 W，档位越高的配方单件工作量越大（电容组 T4 每件 50 点）。'
+    source: '据 ProductionCycleMachine.cs:291-306、ProductionCycleMachine.cs:330-352、ProductionCatalog.cs:227-231'
+sources:
+  - source: '开局职业「DIY 电脑商」'
+    detail: '选这个开局会随挎包、手册、破机箱与 T1 CPU 一起送来一台部件加工机，电池槽里预装 20 点电量的电池；开局现金少 250 C、房租多 70 C（据 StartingMerchant.cs:94-111、StartingPerkRules.cs:44-60、StartingGiftsRuntime.cs:370-395、zh.csv:1512-1513）。'
+  - source: '洛夕设备预订'
+    detail: '机房电脑的设备目录里常备这台机，参考价 2000 C；预订不扣款，洛夕次日送到柜台议价成交，设备沿用共享预订名额、同款可重复订（据 ServerOrderCatalog.cs:24、ServerOrderCatalog.cs:33-44、zh.csv:1244、zh.csv:1271）。'
+related:
+  - 'pcrepair.case_former'
+  - 'pcrepair.chip_packager'
+  - 'pcrepair.component_scanner'
+  - 'pcrepair.psu_body'
+  - 'pcrepair.psu_power_t1'
+  - 'pcrepair.component_motherboard_t1'
+notes: '基价 2000 C、占 3×2；开机 24 W、关机 0 W；队列 5 批；熔炼仓 5000 mL 只归本机（据 ProductionCycleMachine.cs:205-222、ProductionCycleMachine.cs:291-301、ProductionRuntime.cs:89-91）。'
+---

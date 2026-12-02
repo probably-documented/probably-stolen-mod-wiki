@@ -12,6 +12,7 @@
 //   │  ├─ mechanics/<文件名>.md   机制词条
 //   │  └─ images/                 这个 mod 的页面用的图片
 //   ├─ site/<文件名>.md           不属于任何 mod 的站点页面
+//   ├─ installation_guide/<slug>/_index.md  安装攻略页面(兼容 index.md)
 //   └─ images/                    主站导航页用的图片
 //
 // 检查(tools/build/content-lint.js)、图片发布(tools/build/content-images.js)和
@@ -24,6 +25,7 @@ const path = require('node:path');
 
 const MD = /\.md$/i;
 const INDEX_FILE = '_index.md';
+const GUIDE_INDEX_FILES = ['_index.md', 'index.md'];
 const REDIRECTS_FILE = 'redirects.yaml';
 const IMAGES_DIR = 'images';
 
@@ -93,6 +95,29 @@ async function nestedIndexFiles(dir) {
   return found.sort();
 }
 
+async function installationGuidePages(dir) {
+  const found = [];
+  async function visit(current, relative = '') {
+    for (const entry of await listDir(current)) {
+      if (!entry.isDirectory() || entry.name === IMAGES_DIR) continue;
+      const child = path.join(current, entry.name);
+      const slug = relative === '' ? entry.name : `${relative}/${entry.name}`;
+      let file = null;
+      for (const name of GUIDE_INDEX_FILES) {
+        const candidate = path.join(child, name);
+        if (await exists(candidate)) {
+          file = candidate;
+          break;
+        }
+      }
+      if (file !== null) found.push({ slug, dir: child, file });
+      await visit(child, slug);
+    }
+  }
+  await visit(dir);
+  return found.sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
+}
+
 async function readMod(modsDir, entry) {
   const dir = path.join(modsDir, entry.name);
   const indexFile = path.join(dir, INDEX_FILE);
@@ -115,6 +140,7 @@ async function readMod(modsDir, entry) {
  *   home: string|null,
  *   sections: Array<{ slug: string, file: string }>,
  *   site: Array<{ slug: string, file: string }>,
+ *   installationGuides: Array<{ slug: string, dir: string, file: string }>,
  *   mods: Array<{ id: string, dir: string, indexFile: string|null, redirectsFile: string|null,
  *     items: Array<{ id: string, file: string }>, mechanics: Array<{ slug: string, file: string }>,
  *     nestedIndexFiles: string[] }>,
@@ -123,7 +149,7 @@ async function readMod(modsDir, entry) {
  * }>}
  */
 async function readContentLayout(contentDir) {
-  const layout = { home: null, sections: [], site: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
+  const layout = { home: null, sections: [], site: [], installationGuides: [], mods: [], strayFiles: [], legacyDirs: [], imageFolders: [] };
   if (contentDir == null || !(await isDirectory(contentDir))) return layout;
 
   const home = path.join(contentDir, 'home.md');
@@ -131,6 +157,7 @@ async function readContentLayout(contentDir) {
   const slugsOf = (dir) => mdFiles(path.join(contentDir, dir)).then((files) => files.map(({ id, file }) => ({ slug: id, file })));
   layout.sections = await slugsOf('sections');
   layout.site = await slugsOf('site');
+  layout.installationGuides = await installationGuidePages(path.join(contentDir, 'installation_guide'));
 
   const modsDir = path.join(contentDir, 'mods');
   for (const entry of await listDir(modsDir)) {
@@ -154,6 +181,9 @@ async function readContentLayout(contentDir) {
   }
   layout.imageFolders.push(...await folder(path.join(contentDir, 'sections', IMAGES_DIR), ['sections/images']));
   layout.imageFolders.push(...await folder(path.join(contentDir, 'site', IMAGES_DIR), ['site/images']));
+  for (const page of layout.installationGuides) {
+    layout.imageFolders.push(...await folder(path.join(page.dir, IMAGES_DIR), [`installation_guide/${page.slug}/images`]));
+  }
 
   return layout;
 }

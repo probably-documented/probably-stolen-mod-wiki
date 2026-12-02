@@ -1,0 +1,30 @@
+---
+item_id: 'pcrepair.fan_rotor_t2_broken'
+mod: 'pcexpansion'
+usage:
+  - type: 'process'
+    text: '线缆 ×3 修回 T2 转子，价值 14 C → 74 C；缺料时可以改走「回收材料」，按残值预算折算成某一种材料。'
+    source: '据 PartProcessing.cs:103-106、WorkroomComponentParts.cs:289-330、Recycling.cs:16-31'
+  - type: 'limit'
+    text: '带伤装出的 T2 风扇还是破损件，进机箱会让整机停在坏件；它也不能报废，可修件在报废模式里保留。'
+    source: '据 ComponentAssembly.cs:338-383、PartProcessing.cs:43-63、zh.csv:1731'
+  - type: 'process'
+    text: '生产失败出的是 15 C 而不是 14 C：破损件先按 ceil(74/5) 计，再受「成本 3/4」上限约束，与拆解判损的向下取整不同。'
+    source: '据 Recycling.cs:57-60、ProductionRuntime.cs:1318-1330'
+  - type: 'sell'
+    text: '收购渠道只认完好子件，破损转子连手机装机佬也不收。'
+    source: '据 AssemblerTrading.cs:23-45、AssemblerTrading.cs:265-270、AssemblerCommerceRules.cs:77-88'
+sources:
+  - source: '拆解破损 T2 风扇'
+    detail: '破损 T2 风扇拆件时按损坏种子判损，转子的损坏权重是 2、机体是 1，所以坏转子比坏机体更容易出现（据 ComponentAssembly.cs:216-335、ComponentRecipe.cs:79-95、BatchServiceConversion.cs:54-72）。'
+    probability: '2 件子件时 25%／50% 坏 1 件、75% 坏 2 件'
+  - source: '部件加工机失败品'
+    detail: 'T2 转子基础良率 88%，没中的那 12% 出破损件（据 ProductionRuntime.cs:1318-1330、ProductionCatalog.cs:238）。'
+    probability: '基础良率 88%，失败率 12%'
+related:
+  - 'pcrepair.fan_rotor_t2'
+  - 'pcrepair.fan_rotor_t1_broken'
+  - 'pcrepair.component_fan_t2_broken'
+  - 'pcrepair.batch_service_tool'
+notes: '价值 14 C、占 1×1；保留 PCREPAIR_T2 与 PCREPAIR_BROKEN，和完好件只差价值与标记，维修材料同为线缆 ×3（据 ComponentAssembly.cs:28-35、ComponentItemDefinitions.cs:326-344、PartProcessing.cs:103-106）。'
+---

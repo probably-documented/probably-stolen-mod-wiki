@@ -1,0 +1,31 @@
+---
+item_id: 'dsc_test_supply_micro_forceps'
+mod: 'DeepSpaceClinic_InventoryTest'
+usage:
+  - type: 'use'
+    text: '清创手术的主力：在伤口上点击或按住拖动，把三块金属碎屑全部取出；镊子清创是第 3 步，第 4 步缝线，漏掉碎屑清创判定不成功。'
+    source: '据 TestMod.cs:11776-11791、SurgerySession.cs:516-520、WoundCare.cs:69-84'
+  - type: 'use'
+    text: '手部义体手术：按住拖过掌部切口显露接口，随后换接线钳做准星校准；眼部手术则要在眼球处点击或拖动取出眼球。'
+    source: '据 TestMod.cs:16152、16175、SurgerySession.cs:124-129'
+  - type: 'use'
+    text: '眼部手术的 RequiredTools 会额外要求镊子（手部则本来就是第一器械）；开台前放进准备区，缺可用件会被「准备区缺少可用器械」拦下。'
+    source: '据 TestMod.cs:11826-11834、18445-18452'
+  - type: 'limit'
+    text: '可重复使用：满耐久 8，每台手术只扣 1 点；同一台手术里多步反复取用也不叠加，每次接触术区污染 +8。'
+    source: '据 TestMod.cs:5803-5826、5989-6009、8198-8204'
+sources:
+  - source: '维克托夜间诊所'
+    detail: '开展医疗业务后在维克托货架购买，20 C，属「医疗器械」档，是整张货架上最便宜的器械；还没收徒时也能买到，买走约半秒补回。(据 ViktorShopCatalog.cs:52、TestMod.cs:15398-15411、17244-17288)'
+  - source: '实习医生开局'
+    detail: '以实习医生开局时随基础医疗箱发放一把，是开局 9 件器械之一。(据 TestMod.cs:8597-8640)'
+  - source: '清创来访补给'
+    detail: '接清创病人时若没有可用镊子，补给会把一把镊子连同检测仪、洞巾、碘伏、针线组合、纱布和清创手册放进原库存，需要 2×2 空位。(据 TestMod.cs:17891-17904)'
+related:
+  - 'dsc_test_supply_eye_microblade'
+  - 'dsc_test_supply_interface_crimper'
+  - 'dsc_test_implant_hands'
+  - 'dsc_clinic_manual_wound'
+  - 'dsc_test_supply_universal'
+notes: '20 C、占 2×2、品类 MEDICAL；耐久 8、可复用；开局医疗箱、清创补给与货架三处来源，未收徒也能补货（据 TestMod.cs:5803、8785-8803、19631、ViktorShopCatalog.cs:52）。'
+---
