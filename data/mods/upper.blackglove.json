@@ -1,11 +1,11 @@
 {
   "id": "upper.blackglove",
   "name": "深空当铺:可能是销赃职业扩展 / Probably Stolen: Fence Career Expansion",
-  "version": "1.0.558",
+  "version": "1.0.871",
   "author": "207自由人(联机名称:猪咪#2TPDJJ）",
   "prerequisites": [],
-  "description": "给“销赃人”开局加一条完整的黑活线：上层区的奴仆每周上门派活，关店后花钱雇人处理，第二天柜台上收到纸条和从目标身上搜来的东西，下周结算。声望够高时，老板会亲自来见你，再往后王尔德会带着他的条件找上门。\nA full black-work storyline for the Fence origin. The servant drops by weekly with contracts; after closing you pay someone to handle them; next morning a note and the loot wait on your counter; the week after, the servant collects. Get far enough and the boss of the upper district comes himself - then Wilde shows up with his own terms.",
-  "itemCount": 17,
+  "description": "给“销赃人”开局加一条完整的黑活线：上层区的奴仆每周上门派活，关店后花钱雇人处理，第二天柜台上收到纸条和从目标身上搜来的东西，下周结算。声望够高时，老板会亲自来见你，再往后王尔德会带着他的条件找上门。\r\r\r\nA full black-work storyline for the Fence origin. The servant drops by weekly with contracts; after closing you pay someone to handle them; next morning a note and the loot wait on your counter; the week after, the servant collects. Get far enough and the boss of the upper district comes himself - then Wilde shows up with his own terms.",
+  "itemCount": 32,
   "items": [
     {
       "id": "bg_forged_keycard",
@@ -29,14 +29,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:341 (bg_item_keycard_name via UpperBlackGlove/Contraband.cs:238)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:240 (unitValue = 260L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:245 (SetSpriteAndShapeFromMod \"forged_keycard\")",
-        "description": "declared:Localization/zh.csv:342 (bg_item_keycard_desc via UpperBlackGlove/Contraband.cs:239)",
-        "categories": "declared:UpperBlackGlove/Contraband.cs:252 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "name": "declared:Localization/zh.csv:358 (bg_item_keycard_name via UpperBlackGlove/Contraband.cs:286)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:288 (unitValue = 260L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:293 (SetSpriteAndShapeFromMod \"forged_keycard\")",
+        "description": "declared:Localization/zh.csv:359 (bg_item_keycard_desc via UpperBlackGlove/Contraband.cs:287)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:300 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/forged_keycard.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:245 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/forged_keycard.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:293 SetSpriteAndShapeFromMod)"
       }
     },
     {
@@ -61,14 +61,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:348 (bg_item_ledger_name via UpperBlackGlove/Contraband.cs:746)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:748 (unitValue = 840L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:753 (SetSpriteAndShapeFromMod \"black_ledger\")",
-        "description": "declared:Localization/zh.csv:349 (bg_item_ledger_desc via UpperBlackGlove/Contraband.cs:747)",
-        "categories": "declared:UpperBlackGlove/Contraband.cs:761 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "name": "declared:Localization/zh.csv:365 (bg_item_ledger_name via UpperBlackGlove/Contraband.cs:1226)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:1228 (unitValue = 840L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:1233 (SetSpriteAndShapeFromMod \"black_ledger\")",
+        "description": "declared:Localization/zh.csv:366 (bg_item_ledger_desc via UpperBlackGlove/Contraband.cs:1227)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:1241 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/black_ledger.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:753 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/black_ledger.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:1233 SetSpriteAndShapeFromMod)"
       }
     },
     {
@@ -93,14 +93,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:351 (bg_item_phone_name via UpperBlackGlove/Contraband.cs:767)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:769 (unitValue = 520L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:774 (SetSpriteAndShapeFromMod \"flip_phone\")",
-        "description": "declared:Localization/zh.csv:352 (bg_item_phone_desc via UpperBlackGlove/Contraband.cs:768)",
-        "categories": "declared:UpperBlackGlove/Contraband.cs:782 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "name": "declared:Localization/zh.csv:368 (bg_item_phone_name via UpperBlackGlove/Contraband.cs:1247)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:1249 (unitValue = 520L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:1254 (SetSpriteAndShapeFromMod \"flip_phone\")",
+        "description": "declared:Localization/zh.csv:369 (bg_item_phone_desc via UpperBlackGlove/Contraband.cs:1248)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:1262 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/flip_phone.png 48x32 / 16 (UpperBlackGlove/Contraband.cs:774 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/flip_phone.png 48x32 / 16 (UpperBlackGlove/Contraband.cs:1254 SetSpriteAndShapeFromMod)"
       }
     },
     {
@@ -125,14 +125,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:384 (bg_item_chicken_name via UpperBlackGlove/Contraband.cs:628)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:630 (unitValue = 250L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:635 (SetSpriteAndShapeFromMod \"fried_chicken\")",
-        "description": "declared:Localization/zh.csv:385 (bg_item_chicken_desc via UpperBlackGlove/Contraband.cs:629)",
-        "categories": "declared:UpperBlackGlove/Contraband.cs:642 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
+        "name": "declared:Localization/zh.csv:401 (bg_item_chicken_name via UpperBlackGlove/Contraband.cs:1108)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:1110 (unitValue = 250L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:1115 (SetSpriteAndShapeFromMod \"fried_chicken\")",
+        "description": "declared:Localization/zh.csv:402 (bg_item_chicken_desc via UpperBlackGlove/Contraband.cs:1109)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:1122 (MarkContraband) + 本体 ContrabandHelper.cs:26 (SetGameItemType(\"CONTRABAND\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/fried_chicken.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:635 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/fried_chicken.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:1115 SetSpriteAndShapeFromMod)"
       }
     },
     {
@@ -155,13 +155,13 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:480 (bg_item_bingbong_name via UpperBlackGlove/Contraband.cs:258)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:260 (unitValue = 600L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:265 (SetSpriteAndShapeFromMod \"bingbong\")",
-        "description": "declared:Localization/zh.csv:481 (bg_item_bingbong_desc via UpperBlackGlove/Contraband.cs:259)",
+        "name": "declared:Localization/zh.csv:501 (bg_item_bingbong_name via UpperBlackGlove/Contraband.cs:306)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:308 (unitValue = 600L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:313 (HardShape \"bingbong\")",
+        "description": "declared:Localization/zh.csv:502 (bg_item_bingbong_desc via UpperBlackGlove/Contraband.cs:307)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/bingbong.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:265 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:313 HardShape)"
       }
     },
     {
@@ -184,13 +184,13 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:482 (bg_item_golden_idol_name via UpperBlackGlove/Contraband.cs:336)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:338 (unitValue = 888L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:343 (HardShape \"golden_bingbong\")",
-        "description": "declared:Localization/zh.csv:483 (bg_item_golden_idol_desc via UpperBlackGlove/Contraband.cs:337)",
+        "name": "declared:Localization/zh.csv:503 (bg_item_golden_idol_name via UpperBlackGlove/Contraband.cs:488)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:490 (unitValue = 888L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:502 (HardShape \"golden_bingbong\")",
+        "description": "declared:Localization/zh.csv:504 (bg_item_golden_idol_desc via UpperBlackGlove/Contraband.cs:489)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:343 HardShape)"
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:502 HardShape)"
       }
     },
     {
@@ -213,13 +213,13 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:484 (bg_item_rare_hat_name via UpperBlackGlove/Contraband.cs:356)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:358 (unitValue = 1500L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:370 (HardShape \"rare_hat\")",
-        "description": "declared:Localization/zh.csv:485 (bg_item_rare_hat_desc via UpperBlackGlove/Contraband.cs:357)",
+        "name": "declared:Localization/zh.csv:505 (bg_item_rare_hat_name via UpperBlackGlove/Contraband.cs:659)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:661 (unitValue = 1500L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:673 (HardShape \"rare_hat\")",
+        "description": "declared:Localization/zh.csv:506 (bg_item_rare_hat_desc via UpperBlackGlove/Contraband.cs:660)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:370 HardShape)"
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:673 HardShape)"
       }
     },
     {
@@ -244,14 +244,164 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:486 (bg_item_cloth_fruit_name via UpperBlackGlove/Contraband.cs:388)",
-        "price": "declared:UpperBlackGlove/Contraband.cs:390 (unitValue = 600L)",
-        "icon": "declared:UpperBlackGlove/Contraband.cs:394 (HardShape \"cloth_fruit\")",
-        "description": "declared:Localization/zh.csv:487 (bg_item_cloth_fruit_desc via UpperBlackGlove/Contraband.cs:389)",
-        "categories": "declared:UpperBlackGlove/Contraband.cs:393 (SetGameItemType(\"FOOD\"))",
+        "name": "declared:Localization/zh.csv:507 (bg_item_cloth_fruit_name via UpperBlackGlove/Contraband.cs:855)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:857 (unitValue = 600L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:861 (HardShape \"cloth_fruit\")",
+        "description": "declared:Localization/zh.csv:508 (bg_item_cloth_fruit_desc via UpperBlackGlove/Contraband.cs:856)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:860 (SetGameItemType(\"FOOD\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:394 HardShape)"
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:861 HardShape)"
+      }
+    },
+    {
+      "id": "bg_prayer_beads",
+      "aliases": [],
+      "name": "佛珠手链",
+      "mod": "upper.blackglove",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/prayer_beads.png",
+      "categories": [],
+      "tags": [],
+      "description": "一串蓝色佛珠手链，珠子被盘得发亮，绳结上还留着旧主人的汗渍。拥有它时，贩卖违禁品产生的犯罪金额减半。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1361 (bg_item_prayer_beads_name via UpperBlackGlove/Contraband.cs:1547)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:1549 (unitValue = 2000L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:1551 (HardShape \"prayer_beads\")",
+        "description": "declared:Localization/zh.csv:1362 (bg_item_prayer_beads_desc via UpperBlackGlove/Contraband.cs:1548)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:1551 HardShape)"
+      }
+    },
+    {
+      "id": "bg_collector_relic",
+      "aliases": [],
+      "name": "红头骨藏品",
+      "mod": "upper.blackglove",
+      "price": 2000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/red_skull.png",
+      "categories": [],
+      "tags": [],
+      "description": "一个红色的头骨藏品?有钱人的奇怪癖好，或许能激活什么潜力，效果是犯罪留下的证据减少15%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1408 (bg_item_relic_name via UpperBlackGlove/Contraband.cs:686)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:688 (unitValue = 2000L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:707 (HardShape \"red_skull\")",
+        "description": "declared:Localization/zh.csv:1409 (bg_item_relic_desc via UpperBlackGlove/Contraband.cs:687)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:707 HardShape)"
+      }
+    },
+    {
+      "id": "bg_chen_treasure",
+      "aliases": [],
+      "name": "辰辰压箱底的宝贝",
+      "mod": "upper.blackglove",
+      "price": 5000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/chen_treasure.png",
+      "categories": [],
+      "tags": [],
+      "description": "一只镶红宝石的旧首饰箱，锁扣上刻着辰辰家的纹章。他把它押给了你。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1398 (bg_item_chen_treasure_name via UpperBlackGlove/Contraband.cs:720)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:722 (unitValue = 5000L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:741 (HardShape \"chen_treasure\")",
+        "description": "declared:Localization/zh.csv:1399 (bg_item_chen_treasure_desc via UpperBlackGlove/Contraband.cs:721)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:741 HardShape)"
+      }
+    },
+    {
+      "id": "bg_purple_pheromone",
+      "aliases": [],
+      "name": "“紫晶”费洛蒙香水",
+      "mod": "upper.blackglove",
+      "price": 1000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/purple_pheromone.png",
+      "categories": [
+        "CONTRABAND",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "使用后，与当前顾客的交易收益将提升50%。你同时只能获得一种香水效果的增益。由技艺登峰造极的香水大师所制，但似乎掺杂了令人致幻，永久损失大脑的效果，因此被列为高危级违禁品，但仍然可遇而不可求。",
+      "flavor": "瓶身里那抹紫色在灯下会缓缓流动，像有人在里面呼吸。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1331 (bg_item_purple_perfume_name via UpperBlackGlove/Contraband.cs:551)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:554 (unitValue = 1000L)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:574 (SetSpriteAndShapeFromMod \"purple_pheromone\")",
+        "description": "declared:Localization/zh.csv:1332 (bg_item_purple_perfume_desc via UpperBlackGlove/Contraband.cs:552)",
+        "flavor": "declared:Localization/zh.csv:1333 (bg_item_purple_perfume_flavor via UpperBlackGlove/Contraband.cs:553)",
+        "categories": "declared:UpperBlackGlove/Contraband.cs:559 (ContrabandHelper.InitContrabandItem(val, 3) -> CONTRABAND) + UpperBlackGlove/Contraband.cs:566 (SetGameItemType(\"LUXURY_ITEM\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/purple_pheromone.png 32x32 / 16 (UpperBlackGlove/Contraband.cs:574 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_shell_fossil",
+      "aliases": [],
+      "name": "螺类化石",
+      "mod": "upper.blackglove",
+      "price": 4444,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/upper.blackglove/shell_fossil.png",
+      "categories": [],
+      "tags": [],
+      "description": "似乎坚不可摧，你很好奇究竟是何种生物曾拥有这样的部分。拥有这件物品时，当调查进度首次达到 100，会清零，随后该遗物失效——颜色变暗，价值只剩 1。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1560 (bg_item_shell_fossil_name via UpperBlackGlove/Contraband.cs:1524)",
+        "price": "declared:UpperBlackGlove/Contraband.cs:1527 (unitValue = (Save.ShellFossilSpent == 1) ? 1 : 4444; 未使用状态价 4444)",
+        "icon": "declared:UpperBlackGlove/Contraband.cs:1529 (HardShape \"shell_fossil\")",
+        "description": "declared:Localization/zh.csv:1561 (bg_item_shell_fossil_desc via UpperBlackGlove/Contraband.cs:1525)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_3.png 48x48 / 16 (UpperBlackGlove/Contraband.cs:1529 HardShape)"
       }
     },
     {
@@ -307,10 +457,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:882 (bg_assassin_card_name via UpperBlackGlove/AssassinBroker.cs:61)",
+        "name": "declared:Localization/zh.csv:903 (bg_assassin_card_name via UpperBlackGlove/AssassinBroker.cs:61)",
         "price": "declared:UpperBlackGlove/AssassinBroker.cs:63 (unitValue = 0L)",
         "icon": "declared:UpperBlackGlove/AssassinBroker.cs:75 (SetSpriteAndShapeFromMod \"assassin_card\")",
-        "description": "declared:Localization/zh.csv:883 (bg_assassin_card_desc via UpperBlackGlove/AssassinBroker.cs:62)",
+        "description": "declared:Localization/zh.csv:904 (bg_assassin_card_desc via UpperBlackGlove/AssassinBroker.cs:62)",
         "categories": "declared:UpperBlackGlove/AssassinBroker.cs:66 (SetGameItemType(\"DOCUMENT\"))",
         "usage": "待补充",
         "sources": "待补充",
@@ -339,10 +489,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:978 (bg_peer_card_name via UpperBlackGlove/PeerCard.cs:47)",
+        "name": "declared:Localization/zh.csv:999 (bg_peer_card_name via UpperBlackGlove/PeerCard.cs:47)",
         "price": "declared:UpperBlackGlove/PeerCard.cs:49 (unitValue = 0L)",
         "icon": "declared:UpperBlackGlove/PeerCard.cs:61 (SetSpriteAndShapeFromMod \"peer_card\")",
-        "description": "declared:Localization/zh.csv:979 (bg_peer_card_desc via UpperBlackGlove/PeerCard.cs:48)",
+        "description": "declared:Localization/zh.csv:1000 (bg_peer_card_desc via UpperBlackGlove/PeerCard.cs:48)",
         "categories": "declared:UpperBlackGlove/PeerCard.cs:52 (SetGameItemType(\"DOCUMENT\"))",
         "usage": "待补充",
         "sources": "待补充",
@@ -371,10 +521,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:924 (bg_pasteur_card_name via UpperBlackGlove/PasteurArc.cs:250)",
+        "name": "declared:Localization/zh.csv:945 (bg_pasteur_card_name via UpperBlackGlove/PasteurArc.cs:250)",
         "price": "declared:UpperBlackGlove/PasteurArc.cs:252 (unitValue = 0L)",
         "icon": "declared:UpperBlackGlove/PasteurArc.cs:264 (SetSpriteAndShapeFromMod \"pasteur_card\")",
-        "description": "declared:Localization/zh.csv:925 (bg_pasteur_card_desc via UpperBlackGlove/PasteurArc.cs:251)",
+        "description": "declared:Localization/zh.csv:946 (bg_pasteur_card_desc via UpperBlackGlove/PasteurArc.cs:251)",
         "categories": "declared:UpperBlackGlove/PasteurArc.cs:255 (SetGameItemType(\"DOCUMENT\"))",
         "usage": "待补充",
         "sources": "待补充",
@@ -401,13 +551,13 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:1033 (bg_supply_box_name via UpperBlackGlove/SupplyMerchant.cs:152)",
-        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:154 (unitValue = 888L)",
-        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:158 (BindSprite \"supply_card\")",
-        "description": "declared:Localization/zh.csv:1034 (bg_supply_box_desc via UpperBlackGlove/SupplyMerchant.cs:153)",
+        "name": "declared:Localization/zh.csv:1054 (bg_supply_box_name via UpperBlackGlove/SupplyMerchant.cs:154)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:156 (unitValue = 888L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:160 (BindSprite \"supply_card\")",
+        "description": "declared:Localization/zh.csv:1055 (bg_supply_box_desc via UpperBlackGlove/SupplyMerchant.cs:155)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/supply_card.png 96x64 / 16 (UpperBlackGlove/SupplyMerchant.cs:158 BindSprite)"
+        "shape": "declared:Textures/Items/supply_card.png 96x64 / 16 (UpperBlackGlove/SupplyMerchant.cs:160 BindSprite)"
       }
     },
     {
@@ -432,14 +582,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:1029 (bg_blank_card_name via UpperBlackGlove/SupplyMerchant.cs:1033)",
-        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1035 (unitValue = 0L)",
-        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1045 (BindSprite \"blank_card\")",
-        "description": "declared:Localization/zh.csv:1030 (bg_blank_card_desc via UpperBlackGlove/SupplyMerchant.cs:1034)",
-        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1038 (SetGameItemType(\"DOCUMENT\"))",
+        "name": "declared:Localization/zh.csv:1050 (bg_blank_card_name via UpperBlackGlove/SupplyMerchant.cs:1119)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1121 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1131 (BindSprite \"blank_card\")",
+        "description": "declared:Localization/zh.csv:1051 (bg_blank_card_desc via UpperBlackGlove/SupplyMerchant.cs:1120)",
+        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1124 (SetGameItemType(\"DOCUMENT\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/blank_card.png 32x16 / 16 (UpperBlackGlove/SupplyMerchant.cs:1045 BindSprite)"
+        "shape": "declared:Textures/Items/blank_card.png 32x16 / 16 (UpperBlackGlove/SupplyMerchant.cs:1131 BindSprite)"
       }
     },
     {
@@ -464,14 +614,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:1031 (bg_sudoku_name via UpperBlackGlove/SupplyMerchant.cs:1052)",
-        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1054 (unitValue = 0L)",
-        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1064 (BindSprite \"sudoku_note\")",
-        "description": "declared:Localization/zh.csv:1032 (bg_sudoku_desc via UpperBlackGlove/SupplyMerchant.cs:1053)",
-        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1057 (SetGameItemType(\"DOCUMENT\"))",
+        "name": "declared:Localization/zh.csv:1052 (bg_sudoku_name via UpperBlackGlove/SupplyMerchant.cs:1138)",
+        "price": "declared:UpperBlackGlove/SupplyMerchant.cs:1140 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SupplyMerchant.cs:1150 (BindSprite \"sudoku_note\")",
+        "description": "declared:Localization/zh.csv:1053 (bg_sudoku_desc via UpperBlackGlove/SupplyMerchant.cs:1139)",
+        "categories": "declared:UpperBlackGlove/SupplyMerchant.cs:1143 (SetGameItemType(\"DOCUMENT\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/sudoku_note.png 48x48 / 16 (UpperBlackGlove/SupplyMerchant.cs:1064 BindSprite)"
+        "shape": "declared:Textures/Items/sudoku_note.png 48x48 / 16 (UpperBlackGlove/SupplyMerchant.cs:1150 BindSprite)"
       }
     },
     {
@@ -496,14 +646,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:1118 (bg_odin_badge_name via UpperBlackGlove/OdinOps.cs:62)",
-        "price": "declared:UpperBlackGlove/OdinOps.cs:64 (unitValue = 800L)",
-        "icon": "declared:UpperBlackGlove/OdinOps.cs:67 (SetSpriteAndShapeFromMod \"rev_badge\")",
-        "description": "declared:Localization/zh.csv:1119 (bg_odin_badge_desc via UpperBlackGlove/OdinOps.cs:63)",
-        "categories": "declared:UpperBlackGlove/OdinOps.cs:61 (SetGameItemType(\"MISC\"))",
+        "name": "declared:Localization/zh.csv:1143 (bg_odin_badge_name via UpperBlackGlove/OdinOps.cs:61)",
+        "price": "declared:UpperBlackGlove/OdinOps.cs:63 (unitValue = 800L)",
+        "icon": "declared:UpperBlackGlove/OdinOps.cs:66 (SetSpriteAndShapeFromMod \"rev_badge\")",
+        "description": "declared:Localization/zh.csv:1144 (bg_odin_badge_desc via UpperBlackGlove/OdinOps.cs:62)",
+        "categories": "declared:UpperBlackGlove/OdinOps.cs:60 (SetGameItemType(\"MISC\"))",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Textures/Items/rev_badge.png 16x32 / 16 (UpperBlackGlove/OdinOps.cs:67 SetSpriteAndShapeFromMod)"
+        "shape": "declared:Textures/Items/rev_badge.png 16x32 / 16 (UpperBlackGlove/OdinOps.cs:66 SetSpriteAndShapeFromMod)"
       }
     },
     {
@@ -526,12 +676,308 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:1232 (bg_item_deed_name via UpperBlackGlove/DeedHandover.cs:37)",
+        "name": "declared:Localization/zh.csv:1259 (bg_item_deed_name via UpperBlackGlove/DeedHandover.cs:37)",
         "price": "declared:UpperBlackGlove/DeedHandover.cs:39 (unitValue = 0L)",
         "icon": "declared:UpperBlackGlove/DeedHandover.cs:44 (SetSpriteAndShape(\"Items/items_misc\", \"deed\"), 本体图集; Textures/Items/forged_deed.png 没有被任何注册引用)",
-        "description": "declared:Localization/zh.csv:1233 (bg_item_deed_desc via UpperBlackGlove/DeedHandover.cs:38)",
+        "description": "declared:Localization/zh.csv:1260 (bg_item_deed_desc via UpperBlackGlove/DeedHandover.cs:38)",
         "usage": "待补充",
         "sources": "待补充"
+      }
+    },
+    {
+      "id": "bg_chen_card",
+      "aliases": [],
+      "name": "辰辰的名片",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/upper.blackglove/chen_card.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张印着「奢侈品商人辰辰」的名片，边角还有烫金花纹。背面写着电话 4321。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1324 (bg_chen_card_name via UpperBlackGlove/LuxuryDealer.cs:99)",
+        "price": "declared:UpperBlackGlove/LuxuryDealer.cs:101 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/LuxuryDealer.cs:113 (SetSpriteAndShapeFromMod \"chen_card\")",
+        "description": "declared:Localization/zh.csv:1325 (bg_chen_card_desc via UpperBlackGlove/LuxuryDealer.cs:100)",
+        "categories": "declared:UpperBlackGlove/LuxuryDealer.cs:104 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/chen_card.png 32x16 / 16 (UpperBlackGlove/LuxuryDealer.cs:113 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_mentor_note",
+      "aliases": [],
+      "name": "导师笔记：销赃扩展的一些指南",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/upper.blackglove/mentor_note.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一本潦草的笔记，写着销赃这行的门道。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1334 (bg_item_mentor_note_name via UpperBlackGlove/MentorNote.cs:38)",
+        "price": "declared:UpperBlackGlove/MentorNote.cs:40 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/MentorNote.cs:65 (SetSpriteAndShapeFromMod \"mentor_note\")",
+        "description": "declared:Localization/zh.csv:1335 (bg_item_mentor_note_desc via UpperBlackGlove/MentorNote.cs:39)",
+        "categories": "declared:UpperBlackGlove/MentorNote.cs:44 (SetGameItemType(\"DOCUMENT\"))",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/mentor_note.png 32x48 / 16 (UpperBlackGlove/MentorNote.cs:65 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_dream_dust_oxy",
+      "aliases": [],
+      "name": "一小瓶“梦尘”",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/upper.blackglove/dream_dust.png",
+      "categories": [],
+      "tags": [],
+      "description": "下层区自制的一种廉价兴奋粉。被用来暂时忘却生活在空间站里的残酷现实。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperBlackGlove/DreamDisguise.cs:195,200 (克隆本体 dream_dust 后复制 val3.name) + 本体本地化 Item_zh item_dream_dust_name",
+        "price": "declared:UpperBlackGlove/DreamDisguise.cs:191 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/DreamDisguise.cs:213 (SetSpriteAndShapeFromMod \"dream_dust\")",
+        "description": "declared:UpperBlackGlove/DreamDisguise.cs:207 (克隆本体 dream_dust 后复制 val3.shortDescription) + 本体本地化 Item_zh item_dream_dust_desc",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/dream_dust.png 16x16 / 16 (UpperBlackGlove/DreamDisguise.cs:213 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_dream_dust_night",
+      "aliases": [],
+      "name": "一小瓶“梦尘”",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/upper.blackglove/dream_dust.png",
+      "categories": [],
+      "tags": [],
+      "description": "下层区自制的一种廉价兴奋粉。被用来暂时忘却生活在空间站里的残酷现实。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:UpperBlackGlove/DreamDisguise.cs:195,200 (克隆本体 dream_dust 后复制 val3.name) + 本体本地化 Item_zh item_dream_dust_name",
+        "price": "declared:UpperBlackGlove/DreamDisguise.cs:191 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/DreamDisguise.cs:213 (SetSpriteAndShapeFromMod \"dream_dust\")",
+        "description": "declared:UpperBlackGlove/DreamDisguise.cs:207 (克隆本体 dream_dust 后复制 val3.shortDescription) + 本体本地化 Item_zh item_dream_dust_desc",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/dream_dust.png 16x16 / 16 (UpperBlackGlove/DreamDisguise.cs:213 SetSpriteAndShapeFromMod)"
+      }
+    },
+    {
+      "id": "bg_cursed_pearl",
+      "aliases": [],
+      "name": "诅咒珍珠",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/cursed_pearl.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚过夜会随机吃掉一个相邻的价值100以上的物品，当一件不满100时会随机吃掉仓库里价值100以上的物品，都不满足时不触发，触发10天后会产生质变",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1567 (bg_item_cursed_pearl_name via UpperBlackGlove/PearlCurse.cs:35)",
+        "price": "declared:UpperBlackGlove/PearlCurse.cs:50 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/PearlCurse.cs:52 (HardShape \"cursed_pearl\")",
+        "description": "declared:Localization/zh.csv:1568 (bg_item_cursed_pearl_desc via UpperBlackGlove/PearlCurse.cs:58)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/PearlCurse.cs:52 HardShape)"
+      }
+    },
+    {
+      "id": "bg_golden_pearl",
+      "aliases": [],
+      "name": "金色珍珠",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/golden_pearl.png",
+      "categories": [],
+      "tags": [],
+      "description": "过一夜后，吃掉相邻的一件物品，生成一个价值在100以上的物品",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1569 (bg_item_golden_pearl_name via UpperBlackGlove/PearlCurse.cs:36)",
+        "price": "declared:UpperBlackGlove/PearlCurse.cs:50 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/PearlCurse.cs:52 (HardShape \"golden_pearl\")",
+        "description": "declared:Localization/zh.csv:1570 (bg_item_golden_pearl_desc via UpperBlackGlove/PearlCurse.cs:36)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/PearlCurse.cs:52 HardShape)"
+      }
+    },
+    {
+      "id": "bg_burning_blood",
+      "aliases": [],
+      "name": "燃烧之血",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/burning_blood.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚上过夜时，会增加300的涉嫌杀人犯罪金额，满10天发生质变",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1589 (bg_item_burning_blood_name via UpperBlackGlove/BloodCurse.cs:31)",
+        "price": "declared:UpperBlackGlove/BloodCurse.cs:46 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/BloodCurse.cs:48 (HardShape \"burning_blood\")",
+        "description": "declared:Localization/zh.csv:1590 (bg_item_burning_blood_desc via UpperBlackGlove/BloodCurse.cs:54)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/BloodCurse.cs:48 HardShape)"
+      }
+    },
+    {
+      "id": "bg_dark_blood",
+      "aliases": [],
+      "name": "黑暗之血",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/upper.blackglove/dark_blood.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚降低150犯罪金额",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1591 (bg_item_dark_blood_name via UpperBlackGlove/BloodCurse.cs:32)",
+        "price": "declared:UpperBlackGlove/BloodCurse.cs:46 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/BloodCurse.cs:48 (HardShape \"dark_blood\")",
+        "description": "declared:Localization/zh.csv:1592 (bg_item_dark_blood_desc via UpperBlackGlove/BloodCurse.cs:45)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2.png 32x32 / 16 (UpperBlackGlove/BloodCurse.cs:48 HardShape)"
+      }
+    },
+    {
+      "id": "bg_stone_sword",
+      "aliases": [],
+      "name": "石中剑",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/upper.blackglove/stone_sword.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚上过夜时，会扣除当前的信用点的10%，触发10次后发生质变",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1597 (bg_item_stone_sword_name via UpperBlackGlove/SwordCurse.cs:29)",
+        "price": "declared:UpperBlackGlove/SwordCurse.cs:44 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SwordCurse.cs:46 (HardShapeBlock \"stone_sword\")",
+        "description": "declared:Localization/zh.csv:1598 (bg_item_stone_sword_desc via UpperBlackGlove/SwordCurse.cs:52)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2x3.png 32x48 / 16 (UpperBlackGlove/SwordCurse.cs:46 HardShapeBlock)"
+      }
+    },
+    {
+      "id": "bg_jade_sword",
+      "aliases": [],
+      "name": "玉之剑",
+      "mod": "upper.blackglove",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/upper.blackglove/jade_sword.png",
+      "categories": [],
+      "tags": [],
+      "description": "每晚上过夜时，增加当前信用点的5%",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Localization/zh.csv:1599 (bg_item_jade_sword_name via UpperBlackGlove/SwordCurse.cs:30)",
+        "price": "declared:UpperBlackGlove/SwordCurse.cs:44 (unitValue = 0L)",
+        "icon": "declared:UpperBlackGlove/SwordCurse.cs:46 (HardShapeBlock \"jade_sword\")",
+        "description": "declared:Localization/zh.csv:1600 (bg_item_jade_sword_desc via UpperBlackGlove/SwordCurse.cs:43)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Textures/Items/shape_block_2x3.png 32x48 / 16 (UpperBlackGlove/SwordCurse.cs:46 HardShapeBlock)"
       }
     }
   ]

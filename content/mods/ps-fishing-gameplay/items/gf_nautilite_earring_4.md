@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_earring_4'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '在加工台首饰加工区放 1 颗星紫芯（4 号宝石）和耳环模具，点进入切割进入晶面排样；小圆与菱形是小件、椭圆与水滴是大件，轮廓不得越界或重叠过近，每放下一个合法轮廓就产出 1 枚星紫芯耳环，结算时星紫芯原件被消耗、耳环模具保留'
+    source: '据 Fishing.Items.nautilite.json:90-97; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop/GemCutInspectionView.cs:156-169,233-292; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop.Logic.Nautilites/GemCutRules.cs:150-202'
+  - type: 'sell'
+    text: '星紫芯耳环小件底价 170、大件底价 358，乘来源品质与 1.50 后四舍五入；星紫芯在虹蚀螺的宝石倍率为 125%，重盐螺与沉毒螺均为 90%，品质公式还乘入螺种品级价值、品级百分比与宝石特质倍率，每件单价写入 GF_GEMCUT_PRICE 覆盖定义价'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:7-9,34-46,72-97; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260; Fishing.Nautilites.json:81-92,112-191'
+  - type: 'craft'
+    text: '加工台升级精度组件后大件星紫芯耳环每件加 40 底价；升级台切割若在边角余料里还能放下一个小圆并留够刀缝，会回收 1 份紫晶粉；配件格放 1 个金属底托使整批加价 20% 且最多加 150，切割成功时底托被消耗'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-209; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '成品因 GF_GEMCUT_PRICE 标签不可堆叠；单件估价超过 500 时会转为 LUXURY_ITEM；定义价 100，占 1×1 格，类型 HOUSEHOLD_GOOD 并带 GEMSTONE_TAG，不能放入矿物精制材料格'
+    source: '据 TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260; Fishing.Items.nautilite.json:396-410; TackleShop.Mod.Nautilites/MineralProcessing.cs:55-71'
+sources:
+  - source: '螺石加工台首饰加工（星紫芯 + 耳环模具）'
+    detail: '把星紫芯和耳环模具放进加工台首饰加工区并完成晶面排样，配方表指定输出 gf_nautilite_earring_4；一枚星紫芯可依轮廓数量切出多枚耳环，产出区空间不足时整批回滚并保留星紫芯、模具与排样（据 Fishing.Items.nautilite.json:90-97; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop/GemCutInspectionView.cs:273-292）'
+    probability: '不随机：排样合法轮廓数量决定产出件数'
+related:
+  - 'gf_nautilite_ore_4'
+  - 'gf_nautilite_mold_earring'
+  - 'gf_nautilite_earring_1'
+  - 'gf_nautilite_earring_2'
+  - 'gf_nautilite_earring_3'
+  - 'gf_nautilite_necklace_4'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_amethyst_powder'
+notes: '价格 100，占 1×1 格，类型 HOUSEHOLD_GOOD，带 GEMSTONE_TAG，挂 gemHandCut 与 mineralOrigin；星紫芯宝石基础值 400、壳层比例 40%，升级后大件工艺加值 40，高价成品转 LUXURY_ITEM 且不可堆叠（据 Fishing.Items.nautilite.json:396-410; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260）'
+---

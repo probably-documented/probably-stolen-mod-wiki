@@ -1,11 +1,11 @@
 {
   "id": "vanilla_chem_ext",
   "name": "原版化学扩展 / Vanilla Chemistry Expansion",
-  "version": "1.11.1",
+  "version": "1.12.0",
   "author": "gdm56",
   "prerequisites": [],
   "description": "以原版化学系统为基础的扩展。梦魔菌毒素：梦帽菇和梦魇帽菇萃取液 1:1 混合，在 0.5–5% 酸度下冷藏生成，压制成合法医美注射剂，只有药用级以上才值钱；步骤收录在进阶化学手册里，卡特尔小贩出售。矿石化学：金属矿石可在装满 4 个化学模组的搅拌机里搅碎，制取生石灰和硅胶，用来去除酸碱里滤不掉的化学污染物和重金属，帮助药品做到实验室纯。另有淀粉基因、工业酒精（水解、酵母过夜发酵、冷冻浓缩）、勾兑葡萄酒（品质、双标签与欺诈机制）、啤酒（桶装、罐装、扎啤，分三档品质）、高级韧棉织物，核废料后处理（撬开核废料、萃取钚做成钚安瓿、玻璃固化裂变产物，小心辐射病）、空心灯（实验室辣椒，提纯成合法的失能剂，卖给上层区和治安部能冲减罪名和调查进度），电解食盐水（订购盐矿，电解出碱、氢气和氯气，合成氯化氢再溶成盐酸，批量自制纯净的酸碱），抗生素（培养枝顶孢霉菌、在发酵罐里选育菌种、打碎提取头孢菌素 C 压成抗生素片；同一组基因组卖多了会产生抗药性，得靠诱变换代），以及火药工业（用硝酸和甲苯制成三硝基甲苯，压成炸药；硝酸纤维素放进子弹复装机压制子弹）。 /An expansion built on the vanilla chemistry system. Dream Toxin: mix Dream Cap and Nightmare Cap extracts 1:1 with 0.5-5% acid and refrigerate to form it, then press legal cosmetic injectors that only sell at pharma grade or better; the steps are in the Advanced Chemistry Handbook sold by the Cartel Vendor. Ore chemistry: crush metal ore in a blender with all 4 chem modules to make quicklime and silica gel, which remove the unfilterable chemical contaminant and heavy metal from acid and base so drugs can reach lab-pure grade. Also adds starch genes, industrial alcohol (hydrolysis, overnight yeast fermentation, freeze concentration), blended wine with quality, two labels and fraud rules, beer (kegs, cans and draft beer in three quality tiers), an advanced Kotton fabric, nuclear waste reprocessing (pry open nuclear waste, extract plutonium into ampoules, vitrify the fission products, beware radiation sickness), and Hollow's Lantern (a lab-bred chili refined into a legal incapacitant that lowers your crimes and investigation progress when sold to the Upper Level or Security), brine electrolysis (order rock salt, electrolyse it into base, hydrogen and chlorine, burn the gases into hydrogen chloride and dissolve it into acid, for pure acid and base in bulk), and antibiotics (breed Acremonium strains in a fermenter, blend them for cephalosporin C and press antibiotic tablets; sell too much under one genome and resistance catches up with it, so you mutate your way to a new one), and explosives (nitrate toluene into TNT and press it into dynamite; load nitrocellulose into the Reloading Press for pistol rounds).",
-  "itemCount": 55,
+  "itemCount": 79,
   "items": [
     {
       "id": "dream_toxin.injector",
@@ -374,11 +374,11 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:454 (dynamite_name) + Dynamite.cs:55",
+        "name": "declared:zh.csv:455 (dynamite_name) + Dynamite.cs:55",
         "price": "declared:Dynamite.cs:58",
         "icon": "declared:Dynamite.cs:66",
-        "description": "declared:zh.csv:455 (dynamite_desc) + Dynamite.cs:56",
-        "flavor": "declared:zh.csv:456 (dynamite_flavor) + Dynamite.cs:57",
+        "description": "declared:zh.csv:456 (dynamite_desc) + Dynamite.cs:56",
+        "flavor": "declared:zh.csv:457 (dynamite_flavor) + Dynamite.cs:57",
         "categories": "declared:Dynamite.cs:59,60",
         "usage": "待补充",
         "sources": "待补充",
@@ -407,10 +407,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:448 (chlorine_tablets_name) + ChlorineTablets.cs:54",
+        "name": "declared:zh.csv:449 (chlorine_tablets_name) + ChlorineTablets.cs:54",
         "price": "declared:ChlorineTablets.cs:56",
         "icon": "declared:ChlorineTablets.cs:53 (原版净水片盒)",
-        "description": "declared:zh.csv:449 (chlorine_tablets_desc) + ChlorineTablets.cs:55",
+        "description": "declared:zh.csv:450 (chlorine_tablets_desc) + ChlorineTablets.cs:55",
         "categories": "declared:ChlorineTablets.cs:57",
         "usage": "待补充",
         "sources": "待补充"
@@ -630,14 +630,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:221 (salt_ore_name) + SaltOre.cs:74",
-        "price": "declared:SaltOre.cs:76",
-        "icon": "declared:SaltOre.cs:85",
-        "description": "declared:zh.csv:253 (salt_ore_desc) + SaltOre.cs:75",
-        "categories": "declared:SaltOre.cs:78,79",
+        "name": "declared:zh.csv:221 (salt_ore_name) + SaltOre.cs:82",
+        "price": "declared:SaltOre.cs:84",
+        "icon": "declared:SaltOre.cs:90",
+        "description": "declared:zh.csv:253 (salt_ore_desc) + SaltOre.cs:83",
+        "categories": "declared:SaltOre.cs:86,87",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:SaltOre.cs:85 + Textures/Items/vce_salt_ore.png 48x32 (16px 格)"
+        "shape": "declared:SaltOre.cs:90 + Textures/Items/vce_salt_ore.png 48x32 (16px 格)"
       }
     },
     {
@@ -728,10 +728,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:457 (nitrocellulose_s_name) + Nitrocellulose.cs:88",
+        "name": "declared:zh.csv:458 (nitrocellulose_s_name) + Nitrocellulose.cs:88",
         "price": "declared:Nitrocellulose.cs:31 (value 参数 54L)",
         "icon": "declared:Nitrocellulose.cs:93",
-        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "description": "declared:zh.csv:461 (nitrocellulose_desc) + Nitrocellulose.cs:89",
         "categories": "declared:Nitrocellulose.cs:91",
         "usage": "待补充",
         "sources": "待补充",
@@ -760,10 +760,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:458 (nitrocellulose_name) + Nitrocellulose.cs:88",
+        "name": "declared:zh.csv:459 (nitrocellulose_name) + Nitrocellulose.cs:88",
         "price": "declared:Nitrocellulose.cs:33 (value 参数 69L)",
         "icon": "declared:Nitrocellulose.cs:93",
-        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "description": "declared:zh.csv:461 (nitrocellulose_desc) + Nitrocellulose.cs:89",
         "categories": "declared:Nitrocellulose.cs:91",
         "usage": "待补充",
         "sources": "待补充",
@@ -792,10 +792,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:459 (nitrocellulose_l_name) + Nitrocellulose.cs:88",
+        "name": "declared:zh.csv:460 (nitrocellulose_l_name) + Nitrocellulose.cs:88",
         "price": "declared:Nitrocellulose.cs:35 (value 参数 90L)",
         "icon": "declared:Nitrocellulose.cs:93",
-        "description": "declared:zh.csv:460 (nitrocellulose_desc) + Nitrocellulose.cs:89",
+        "description": "declared:zh.csv:461 (nitrocellulose_desc) + Nitrocellulose.cs:89",
         "categories": "declared:Nitrocellulose.cs:91",
         "usage": "待补充",
         "sources": "待补充",
@@ -824,10 +824,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:461 (reloading_press_name) + ReloadingPress.cs:179",
+        "name": "declared:zh.csv:462 (reloading_press_name) + ReloadingPress.cs:179",
         "price": "declared:ReloadingPress.cs:182",
         "icon": "declared:ReloadingPress.cs:186",
-        "description": "declared:zh.csv:462 (reloading_press_desc) + ReloadingPress.cs:180",
+        "description": "declared:zh.csv:463 (reloading_press_desc) + ReloadingPress.cs:180",
         "flavor": "declared:ReloadingPress.cs:181 (flavorText = \"\")",
         "categories": "declared:ReloadingPress.cs:183",
         "usage": "待补充",
@@ -857,10 +857,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:499 (hplc_name) + Hplc.cs:187",
+        "name": "declared:zh.csv:502 (hplc_name) + Hplc.cs:187",
         "price": "declared:Hplc.cs:190",
         "icon": "declared:Hplc.cs:194",
-        "description": "declared:zh.csv:526 (hplc_desc) + Hplc.cs:188",
+        "description": "declared:zh.csv:529 (hplc_desc) + Hplc.cs:188",
         "flavor": "declared:Hplc.cs:189 (flavorText = \"\")",
         "categories": "declared:Hplc.cs:191",
         "usage": "待补充",
@@ -891,10 +891,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:500 (sep_funnel_name) + SepFunnel.cs:227",
+        "name": "declared:zh.csv:503 (sep_funnel_name) + SepFunnel.cs:227",
         "price": "declared:SepFunnel.cs:233",
         "icon": "declared:SepFunnel.cs:235",
-        "description": "declared:zh.csv:501 (sep_funnel_desc) + SepFunnel.cs:228",
+        "description": "declared:zh.csv:504 (sep_funnel_desc) + SepFunnel.cs:228",
         "flavor": "declared:SepFunnel.cs:229 (flavorText = \"\")",
         "categories": "declared:SepFunnel.cs:230,231",
         "usage": "待补充",
@@ -925,10 +925,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:559 (condenser_name) + Condenser.cs:190",
+        "name": "declared:zh.csv:562 (condenser_name) + Condenser.cs:190",
         "price": "declared:Condenser.cs:197",
         "icon": "declared:Condenser.cs:235 (空罐 → _dry)",
-        "description": "declared:zh.csv:560 (condenser_desc) + Condenser.cs:191",
+        "description": "declared:zh.csv:563 (condenser_desc) + Condenser.cs:191",
         "flavor": "declared:Condenser.cs:192 (flavorText = \"\")",
         "categories": "declared:Condenser.cs:193,194",
         "usage": "待补充",
@@ -958,10 +958,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:581 (still_name) + Condenser.cs:318",
+        "name": "declared:zh.csv:584 (still_name) + Condenser.cs:318",
         "price": "declared:Condenser.cs:353",
         "icon": "declared:Condenser.cs:394 (无加热容器、空 → _dry)",
-        "description": "declared:zh.csv:582 (still_desc) + Condenser.cs:319",
+        "description": "declared:zh.csv:585 (still_desc) + Condenser.cs:319",
         "categories": "declared:Condenser.cs:352",
         "usage": "待补充",
         "sources": "待补充",
@@ -991,10 +991,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:561 (hose_name) + Hose.cs:143",
+        "name": "declared:zh.csv:564 (hose_name) + Hose.cs:143",
         "price": "declared:Hose.cs:146",
         "icon": "declared:Hose.cs:185 (未连接 → vce_hose)",
-        "description": "declared:zh.csv:562 (hose_desc) + Hose.cs:144",
+        "description": "declared:zh.csv:565 (hose_desc) + Hose.cs:144",
         "flavor": "declared:Hose.cs:145 (flavorText = \"\")",
         "categories": "declared:Hose.cs:147,148",
         "usage": "待补充",
@@ -1055,14 +1055,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:386 (strain_name) + Strain.cs:80",
-        "price": "declared:Strain.cs:83",
-        "icon": "declared:Strain.cs:102",
-        "description": "declared:zh.csv:387 (strain_desc) + Strain.cs:81",
-        "flavor": "declared:zh.csv:388 (strain_flavor) + Strain.cs:82",
+        "name": "declared:zh.csv:386 (strain_name) + Strain.cs:86",
+        "price": "declared:Strain.cs:89",
+        "icon": "declared:Strain.cs:109",
+        "description": "declared:zh.csv:387 (strain_desc) + Strain.cs:87",
+        "flavor": "declared:zh.csv:388 (strain_flavor) + Strain.cs:88",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Strain.cs:102 + Textures/Items/vce_strain.png 16x16 (16px 格)"
+        "shape": "declared:Strain.cs:109 + Textures/Items/vce_strain.png 16x16 (16px 格)"
       }
     },
     {
@@ -1087,15 +1087,15 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:389 (strain_frozen_name) + Strain.cs:117",
-        "price": "declared:Strain.cs:120",
-        "icon": "declared:Strain.cs:133",
-        "description": "declared:zh.csv:390 (strain_frozen_desc) + Strain.cs:118",
-        "flavor": "declared:zh.csv:391 (strain_frozen_flavor) + Strain.cs:119",
-        "categories": "declared:Strain.cs:121",
+        "name": "declared:zh.csv:389 (strain_frozen_name) + Strain.cs:124",
+        "price": "declared:Strain.cs:127",
+        "icon": "declared:Strain.cs:140",
+        "description": "declared:zh.csv:390 (strain_frozen_desc) + Strain.cs:125",
+        "flavor": "declared:zh.csv:391 (strain_frozen_flavor) + Strain.cs:126",
+        "categories": "declared:Strain.cs:128",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Strain.cs:133 + Textures/Items/vce_strain_frozen.png 48x48 (16px 格)"
+        "shape": "declared:Strain.cs:140 + Textures/Items/vce_strain_frozen.png 48x48 (16px 格)"
       }
     },
     {
@@ -1120,15 +1120,676 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:413 (fermenter_name) + Fermenter.cs:321",
-        "price": "declared:Fermenter.cs:128",
-        "icon": "declared:Fermenter.cs:210 (没有菌种 → vce_fermenter)",
-        "description": "declared:zh.csv:414 (fermenter_desc) + Fermenter.cs:322",
-        "flavor": "declared:zh.csv:415 (fermenter_flavor) + Fermenter.cs:323",
-        "categories": "declared:Fermenter.cs:129",
+        "name": "declared:zh.csv:414 (fermenter_name) + Fermenter.cs:326",
+        "price": "declared:Fermenter.cs:132",
+        "icon": "declared:Fermenter.cs:215 (没有菌种 → vce_fermenter)",
+        "description": "declared:zh.csv:415 (fermenter_desc) + Fermenter.cs:327",
+        "flavor": "declared:zh.csv:416 (fermenter_flavor) + Fermenter.cs:328",
+        "categories": "declared:Fermenter.cs:133",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Fermenter.cs:210 + Textures/Items/vce_fermenter.png 48x64 (16px 格)"
+        "shape": "declared:Fermenter.cs:215 + Textures/Items/vce_fermenter.png 48x64 (16px 格; Fermenter.cs:214 没有菌种/空管 → vce_fermenter, 装菌种 → vce_fermenter_b, 装人造肉管 → vce_fermenter_meat)"
+      }
+    },
+    {
+      "id": "vce_artificial_meat",
+      "aliases": [],
+      "name": "人造肉",
+      "mod": "vanilla_chem_ext",
+      "price": 159,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_artificial_meat.png",
+      "categories": [
+        "FOOD",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "在发酵罐里培养出来的肉，和真肉几乎分不出来。",
+      "flavor": "没有骨头，没有肥肉边，雪花纹均匀得有点过分。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:623 (artificial_meat_name) + ArtificialMeat.cs:154",
+        "price": "declared:ArtificialMeat.cs:158",
+        "icon": "declared:ArtificialMeat.cs:167",
+        "description": "declared:zh.csv:624 (artificial_meat_desc) + ArtificialMeat.cs:155",
+        "flavor": "declared:zh.csv:625 (artificial_meat_flavor) + ArtificialMeat.cs:156",
+        "categories": "declared:ArtificialMeat.cs:164,165",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ArtificialMeat.cs:167 + Textures/Items/vce_artificial_meat.png 48x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_meat_cells",
+      "aliases": [],
+      "name": "冻存管",
+      "mod": "vanilla_chem_ext",
+      "price": 20,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_meat_cells_empty.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES",
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "25 mL 冻存管，只能装细胞悬液。每 5 mL 细胞悬液能在发酵罐里长出一块人造肉。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:626 (meat_cells_name) + ArtificialMeat.cs:182",
+        "price": "declared:ArtificialMeat.cs:188",
+        "icon": "declared:ArtificialMeat.cs:269",
+        "description": "declared:zh.csv:627 (meat_cells_desc) + ArtificialMeat.cs:183",
+        "flavor": "declared:ArtificialMeat.cs:184 (flavorText = \"\")",
+        "categories": "declared:ArtificialMeat.cs:185,186",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:ArtificialMeat.cs:269 + Textures/Items/vce_meat_cells_empty.png 16x32 (16px 格; 空管 → empty, 低/半/满分别按液量换同尺寸后缀)"
+      }
+    },
+    {
+      "id": "vce_isotope_separator",
+      "aliases": [],
+      "name": "激光同位素分离机",
+      "mod": "vanilla_chem_ext",
+      "price": 1500,
+      "shape": [
+        5,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_isotope_separator.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "把金属锭蒸成金属蒸汽，用激光分离同位素。500–2000 MW 提纯铀（最高 60%）；超过 2000 MW 增殖产钚；2600 MW 以上且仅放纯水时可制取压缩氘化锂。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:641 (isotope_separator_name) + IsotopeSeparator.cs:419",
+        "price": "declared:IsotopeSeparator.cs:323",
+        "icon": "declared:IsotopeSeparator.cs:327",
+        "description": "declared:zh.csv:642 (isotope_separator_desc) + IsotopeSeparator.cs:420",
+        "flavor": "declared:IsotopeSeparator.cs:421 (flavorText = \"\")",
+        "categories": "declared:IsotopeSeparator.cs:324",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:IsotopeSeparator.cs:327 + Textures/Items/vce_isotope_separator.png 80x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_assembly_bench",
+      "aliases": [],
+      "name": "核装置装配台",
+      "mod": "vanilla_chem_ext",
+      "price": 2500,
+      "shape": [
+        4,
+        6
+      ],
+      "icon": "items/vanilla_chem_ext/vce_assembly_bench.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "带全息分析仪的精密装配台，支持枪式、内爆-助爆式与泰勒–乌拉姆式构型。直接向各部件凹槽倒入液体，拖入空容器即可取出。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:780 (assembly_bench_name) + AssemblyBench.cs:1301",
+        "price": "declared:AssemblyBench.cs:1197",
+        "icon": "declared:AssemblyBench.cs:1201",
+        "description": "declared:zh.csv:781 (assembly_bench_desc) + AssemblyBench.cs:1302",
+        "flavor": "declared:AssemblyBench.cs:1303 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1198",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1201 + Textures/Items/vce_assembly_bench.png 64x96 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_device_gun",
+      "aliases": [],
+      "name": "枪式核装置",
+      "mod": "vanilla_chem_ext",
+      "price": null,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_device_gun_metal.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "由核装置装配台装配完成的枪式裂变装置。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:782 (dev_gun_name) + AssemblyBench.cs:1970 + AssemblyBench.cs:1985 (默认 dev_gun_name)",
+        "price": "declared:AssemblyBench.cs:1990 (按当量运行时重算)",
+        "icon": "declared:AssemblyBench.cs:1988 (默认金属外壳 → vce_device_gun_metal)",
+        "description": "declared:zh.csv:783 (dev_gun_desc) + AssemblyBench.cs:1971 + AssemblyBench.cs:1986",
+        "flavor": "declared:AssemblyBench.cs:1987 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1940",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1988 + Textures/Items/vce_device_gun_metal.png 32x48 (16px 格; 默认金属外壳 → _metal, 贫铀外壳 → _du)"
+      }
+    },
+    {
+      "id": "vce_device_implosion",
+      "aliases": [],
+      "name": "内爆式核装置",
+      "mod": "vanilla_chem_ext",
+      "price": null,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_device_implosion_metal.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "采用炸药透镜与雷管圈对称压缩的内爆式核装置，也可作为泰勒–乌拉姆式的初级。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:784 (dev_implosion_name) + AssemblyBench.cs:1976 + AssemblyBench.cs:1985 (默认 dev_implosion_name)",
+        "price": "declared:AssemblyBench.cs:1990 (按当量运行时重算)",
+        "icon": "declared:AssemblyBench.cs:1988 (默认金属外壳 → vce_device_implosion_metal)",
+        "description": "declared:zh.csv:786 (dev_implosion_desc) + AssemblyBench.cs:1977 + AssemblyBench.cs:1986",
+        "flavor": "declared:AssemblyBench.cs:1987 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1940",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1988 + Textures/Items/vce_device_implosion_metal.png 48x48 (16px 格; 默认金属外壳 → _metal, 贫铀外壳 → _du)"
+      }
+    },
+    {
+      "id": "vce_device_thermo",
+      "aliases": [],
+      "name": "泰勒–乌拉姆式热核装置",
+      "mod": "vanilla_chem_ext",
+      "price": null,
+      "shape": [
+        3,
+        4
+      ],
+      "icon": "items/vanilla_chem_ext/vce_device_thermo_metal.png",
+      "categories": [
+        "WEAPON"
+      ],
+      "tags": [],
+      "description": "两级辐射内爆热核装置，威力可达百万吨级。\n来自Mod作者：恭喜你已经完成了本mod中最复杂的终局产品！现在享受你横行霸道的人生吧！",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:787 (dev_thermo_name) + AssemblyBench.cs:1982 + AssemblyBench.cs:1985 (默认 dev_thermo_name)",
+        "price": "declared:AssemblyBench.cs:1990 (按当量运行时重算)",
+        "icon": "declared:AssemblyBench.cs:1988 (默认金属外壳 → vce_device_thermo_metal)",
+        "description": "declared:zh.csv:770 (dev_thermo_desc) + AssemblyBench.cs:1983 + AssemblyBench.cs:1986",
+        "flavor": "declared:AssemblyBench.cs:1987 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1940",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1988 + Textures/Items/vce_device_thermo_metal.png 48x64 (16px 格; 默认金属外壳 → _metal, 贫铀外壳 → _du)"
+      }
+    },
+    {
+      "id": "vce_well_slug",
+      "aliases": [],
+      "name": "弹丸凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_slug.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填浓缩铀或钚；枪式上限 60 kg，忌用高钚-240 增殖钚。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:791 (well_slug_name) + AssemblyBench.cs:1420 (NameKey = well_slug_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:802 (well_hint_fissile) + AssemblyBench.cs:1421 (HintKey = well_hint_fissile)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_slug.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_target",
+      "aliases": [],
+      "name": "靶块凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_target.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填浓缩铀或钚；枪式上限 60 kg，忌用高钚-240 增殖钚。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:792 (well_target_name) + AssemblyBench.cs:1420 (NameKey = well_target_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:802 (well_hint_fissile) + AssemblyBench.cs:1421 (HintKey = well_hint_fissile)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_target.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_tamper_top",
+      "aliases": [],
+      "name": "上惰层凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_tamper_top.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填贫铀（尾料铀-235 < 0.5%）或直接拖入金属锭。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:793 (well_tamper_top_name) + AssemblyBench.cs:1420 (NameKey = well_tamper_top_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:803 (well_hint_tamper) + AssemblyBench.cs:1421 (HintKey = well_hint_tamper)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_tamper_top.png 32x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_tamper_bot",
+      "aliases": [],
+      "name": "下惰层凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_tamper_bot.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填贫铀（尾料铀-235 < 0.5%）或直接拖入金属锭。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:794 (well_tamper_bot_name) + AssemblyBench.cs:1420 (NameKey = well_tamper_bot_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:803 (well_hint_tamper) + AssemblyBench.cs:1421 (HintKey = well_hint_tamper)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_tamper_bot.png 32x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_tamper_ring",
+      "aliases": [],
+      "name": "惰层环凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_tamper_ring.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填贫铀（尾料铀-235 < 0.5%）或直接拖入金属锭。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:795 (well_tamper_ring_name) + AssemblyBench.cs:1420 (NameKey = well_tamper_ring_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:803 (well_hint_tamper) + AssemblyBench.cs:1421 (HintKey = well_hint_tamper)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_tamper_ring.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_lens",
+      "aliases": [],
+      "name": "炸药透镜凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_lens.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填奥克托今（快）与 TNT（慢）混合液，理想比 4:6。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:796 (well_lens_name) + AssemblyBench.cs:1420 (NameKey = well_lens_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:804 (well_hint_lens) + AssemblyBench.cs:1421 (HintKey = well_hint_lens)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_lens.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_core",
+      "aliases": [],
+      "name": "弹芯凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_core.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填钚或浓缩铀；混入约 2% 压缩氘化锂可激活助爆。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:797 (well_core_name) + AssemblyBench.cs:1420 (NameKey = well_core_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:805 (well_hint_core) + AssemblyBench.cs:1421 (HintKey = well_hint_core)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_core.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_initiator",
+      "aliases": [],
+      "name": "点火器凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_initiator.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填高纯低钚-240 钚或浓缩铀（上限 2 kg），理想为弹芯 10%。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:798 (well_initiator_name) + AssemblyBench.cs:1420 (NameKey = well_initiator_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:806 (well_hint_initiator) + AssemblyBench.cs:1421 (HintKey = well_hint_initiator)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_initiator.png 16x16 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_tamper_sec",
+      "aliases": [],
+      "name": "次级惰层凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_tamper_sec.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填贫铀（尾料铀-235 < 0.5%）或直接拖入金属锭。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:799 (well_tamper_sec_name) + AssemblyBench.cs:1420 (NameKey = well_tamper_sec_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:803 (well_hint_tamper) + AssemblyBench.cs:1421 (HintKey = well_hint_tamper)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_tamper_sec.png 32x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_fusion",
+      "aliases": [],
+      "name": "聚变燃料凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_fusion.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填压缩氘化锂（10 mL = 1 kg，上限 1.5 T / 15 L）。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:800 (well_fusion_name) + AssemblyBench.cs:1420 (NameKey = well_fusion_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:807 (well_hint_fusion) + AssemblyBench.cs:1421 (HintKey = well_hint_fusion)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_fusion.png 32x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_well_sparkplug",
+      "aliases": [],
+      "name": "火花塞凹槽",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        1,
+        3
+      ],
+      "icon": "items/vanilla_chem_ext/vce_well_sparkplug.png",
+      "categories": [
+        "TOOL"
+      ],
+      "tags": [],
+      "description": "装填低钚-240 钚或浓缩铀（上限 20 kg），理想为聚变燃料 1%。",
+      "flavor": "",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:801 (well_sparkplug_name) + AssemblyBench.cs:1420 (NameKey = well_sparkplug_name)",
+        "price": "declared:AssemblyBench.cs:1394",
+        "icon": "declared:AssemblyBench.cs:1396",
+        "description": "declared:zh.csv:808 (well_hint_sparkplug) + AssemblyBench.cs:1421 (HintKey = well_hint_sparkplug)",
+        "flavor": "declared:AssemblyBench.cs:1422 (flavorText = \"\")",
+        "categories": "declared:AssemblyBench.cs:1392",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AssemblyBench.cs:1396 + Textures/Items/vce_well_sparkplug.png 16x48 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_uranium_ore",
+      "aliases": [],
+      "name": "铀矿石",
+      "mod": "vanilla_chem_ext",
+      "price": 250,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/vanilla_chem_ext/vce_uranium_ore.png",
+      "categories": [
+        "MATERIAL",
+        "BASIC_MATERIAL"
+      ],
+      "tags": [],
+      "description": "沉重的富铀矿块。用搅拌机打碎可得约 500 毫升含铀-235 与铀-238 的混合液。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:723 (uranium_ore_name) + UraniumOre.cs:25",
+        "price": "declared:UraniumOre.cs:27",
+        "icon": "declared:UraniumOre.cs:33",
+        "description": "declared:zh.csv:724 (uranium_ore_desc) + UraniumOre.cs:26",
+        "categories": "declared:UraniumOre.cs:29,30",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:UraniumOre.cs:33 + Textures/Items/vce_uranium_ore.png 48x32 (16px 格)"
+      }
+    },
+    {
+      "id": "vce_card_rev_radical",
+      "aliases": [],
+      "name": "激进派联络卡",
+      "mod": "vanilla_chem_ext",
+      "price": 0,
+      "shape": [
+        2,
+        1
+      ],
+      "icon": "items/vanilla_chem_ext/vce_card_rev_radical.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": "一张深灰与军绿拼色的粗制卡片，印着无政府主义标志和一串电话号码。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:715 (rev_radical_card_name) + RevRadicalCard.cs:46",
+        "price": "declared:RevRadicalCard.cs:50",
+        "icon": "declared:RevRadicalCard.cs:49",
+        "flavor": "declared:zh.csv:716 (rev_radical_card_flavor) + RevRadicalCard.cs:47",
+        "categories": "declared:RevRadicalCard.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:RevRadicalCard.cs:49 + Textures/Items/vce_card_rev_radical.png 32x16 (16px 格)"
       }
     },
     {
@@ -1153,11 +1814,11 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:400 (antibiotic_name) + Antibiotics.cs:127",
+        "name": "declared:zh.csv:401 (antibiotic_name) + Antibiotics.cs:127",
         "price": "declared:Antibiotics.cs:130 (运行时按纯度重算, Antibiotics.cs:178)",
         "icon": "declared:Antibiotics.cs:137",
-        "description": "declared:zh.csv:401 (antibiotic_desc) + Antibiotics.cs:128",
-        "flavor": "declared:zh.csv:402 (antibiotic_flavor) + Antibiotics.cs:129",
+        "description": "declared:zh.csv:402 (antibiotic_desc) + Antibiotics.cs:128",
+        "flavor": "declared:zh.csv:403 (antibiotic_flavor) + Antibiotics.cs:129",
         "categories": "declared:Antibiotics.cs:131",
         "usage": "待补充",
         "sources": "待补充",
@@ -1410,11 +2071,11 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:81 (guide_book_name) + GuideBook.cs:2271",
-        "price": "declared:GuideBook.cs:2279",
-        "icon": "declared:GuideBook.cs:2273 (原版 book2)",
-        "description": "declared:zh.csv:82 (guide_book_desc) + GuideBook.cs:2272",
-        "categories": "declared:GuideBook.cs:2275",
+        "name": "declared:zh.csv:81 (guide_book_name) + GuideBook.cs:2371",
+        "price": "declared:GuideBook.cs:2379",
+        "icon": "declared:GuideBook.cs:2373 (原版 book2)",
+        "description": "declared:zh.csv:82 (guide_book_desc) + GuideBook.cs:2372",
+        "categories": "declared:GuideBook.cs:2375",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -1741,7 +2402,7 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:427 (antibiotic_notes_name) + HandNote.cs:37",
+        "name": "declared:zh.csv:428 (antibiotic_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
         "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
@@ -1771,7 +2432,127 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:zh.csv:482 (explosives_notes_name) + HandNote.cs:37",
+        "name": "declared:zh.csv:483 (explosives_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.artificial_meat_notes",
+      "aliases": [],
+      "name": "人造肉培养笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/vanilla_chem_ext/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:634 (artificial_meat_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.gun_device_notes",
+      "aliases": [],
+      "name": "枪式装置装配规程",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/vanilla_chem_ext/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:695 (gun_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.implosion_device_notes",
+      "aliases": [],
+      "name": "内爆-助爆装置装配笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/vanilla_chem_ext/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:702 (imp_notes_name) + HandNote.cs:37",
+        "price": "declared:HandNote.cs:38 + HandNote.cs:15",
+        "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
+        "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",
+        "usage": "待补充",
+        "sources": "待补充"
+      }
+    },
+    {
+      "id": "vce.thermo_device_notes",
+      "aliases": [],
+      "name": "泰勒–乌拉姆装置装配笔记",
+      "mod": "vanilla_chem_ext",
+      "price": 400,
+      "shape": [
+        null,
+        null
+      ],
+      "icon": "items/vanilla_chem_ext/handnote.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": null,
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:zh.csv:708 (tu_notes_name) + HandNote.cs:37",
         "price": "declared:HandNote.cs:38 + HandNote.cs:15",
         "icon": "declared:HandNote.cs:36 (PreBuiltItemHelper.CreateHandnote 克隆原版 handnote)",
         "categories": "declared:HandNote.cs:36 (克隆原版 handnote 的类型 DOCUMENT)",

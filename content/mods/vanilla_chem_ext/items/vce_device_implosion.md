@@ -1,0 +1,32 @@
+---
+item_id: 'vce_device_implosion'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'craft'
+    text: '在核装置装配台「内爆-助爆式」页装配: 4 个雷管槽各放一块可用电量至少 100 kJ 的电池(装配时 4 块都消耗); 弹芯槽装弹芯燃料、点火器槽装点火器, 两槽合计不超过 20 kg 且点火器不超过 2 kg; 透镜槽倒入奥克托今(HMX)与 TNT 混合液, 总装药量以每 kg 燃料 43.75 mL 为满额(不足按立方衰减); 惰层环最多 20 块金属锭或 100 kg 贫铀。按「装配」后所有装料耗尽并生成装置。'
+    source: '据 AssemblyBench.cs:710-791,895-915,1204-1210,2066-2164;zh.csv:705-706'
+  - type: 'process'
+    text: '雷管圈 4 块电池都至少 100 kJ 且透镜品质×装药充足率>=80% 时才开始压缩, 压缩率从 1 倍升到满额 2 倍(临界质量按压缩率平方的倒数降低); 理想透镜为 HMX:TNT=4:6, 品质以 40% HMX 占比为准, 装满时 4:6 给出约 2 倍压缩; 弹芯混入压缩氘化锂 0%-5% 体积有效, 2% 时最高并给 K +0.137(约 3 倍当量), 超过 5% 无加成。'
+    source: '据 AssemblyBench.cs:718-750,793-856;zh.csv:704-707,785'
+  - type: 'limit'
+    text: '点火器占弹芯质量 10% 时最有效, 10%-30% 间线性衰减, 超过 30% 无加成; 点火器材料系数铀为 0.7、钚为 max(0,1-3×钚-240占比), 低钚-240 钚优于铀; 弹芯本身不因钚-240 受罚; K>=1 时当量=0.99607×exp(8×(K-1))×维持时间, 维持时间=0.01×min(20,燃料kg)+0.05×惰层kg, K<1 装配后哑火(当量 0)。'
+    source: '据 AssemblyBench.cs:633-644,710-752;zh.csv:705-706'
+  - type: 'use'
+    text: '右键「核试验」同样不消耗装置: 按当量×200/kt 重算价值并打款其 10%, 全势力声望 -20, 当量>0 时次日启动 7 天核恐慌(当量>20 kt 时议价必成); 右键「点燃」直接进入 vce_vive_la_rev 结局。'
+    source: '据 AssemblyBench.cs:1933-1949,1994-2064;DeviceContextMenuLabelPatch.cs:22-38;NuclearPanic.cs:18-29,72-90;NuclearPanicBargainChancePatch.cs:9-14;zh.csv:700'
+  - type: 'story'
+    text: '首次装配出 K>1 的内爆或助爆装置会触发革命军的下一阶段来访; 它作为初级时还能进一步装配泰勒–乌拉姆式装置。'
+    source: '据 AssemblyBench.cs:1211-1212,2172-2175;RevRadical.cs:287-303'
+sources:
+  - source: '核装置装配台（内爆-助爆式）'
+    detail: '在装配台「内爆-助爆式」页装满雷管圈、弹芯、点火器、透镜与惰层后按「装配」得到; 弹芯混入压缩氘化锂体积占比>0.1% 时名称变为「助爆式核装置」, 装料全部消耗, 价格按当量×200 运行时重算。(据 AssemblyBench.cs:1933-1991,2066-2164)'
+related:
+  - 'vce_assembly_bench'
+  - 'vce_well_core'
+  - 'vce_well_initiator'
+  - 'vce_well_lens'
+  - 'vce_well_tamper_ring'
+  - 'vce.implosion_device_notes'
+  - 'vce_device_thermo'
+notes: 'WEAPON 品类, 占 3×3, 违禁等级 3; 价格按当量×200/kt 运行时重算(哑火 0); 弹芯含压缩氘化锂>0.1% 体积时改名「助爆式核装置」并加 VCE_DEV_BOOST_TAG; 用贫铀惰层时换 _du 贴图, 否则 _metal; 是泰勒–乌拉姆页初级槽唯一可放的物品。(据 AssemblyBench.cs:1211,1933-1991,2086-2097)'
+---

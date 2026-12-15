@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_ore_3'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'process'
+    text: '螺石切口结果为 3 时在加工台提取出赤霞芯；价格按 160 基础值 × 品质 × 料量 × 1.50 重算，基础值比绿萤芯和蓝晶芯高，但切出权重更低'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288; TackleShop.Logic.Nautilites/MineralValueRules.cs:50-80; Fishing.Items.nautilite.json:178-190; Fishing.Nautilites.json:81-86'
+  - type: 'craft'
+    text: '在首饰加工里与模具配合切割：赤霞芯小件底价为戒指 64、耳环 68、项链 72，大件戒指 133、耳环 143、项链 153，再乘品质与 1.50；成品售价超过 500 时会自动带上 LUXURY_ITEM 类型'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Logic.Nautilites/MineralValueRules.cs:34-46,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260'
+  - type: 'craft'
+    text: '赤霞芯在沉毒螺上有最高的 125% 宝石倍率，重盐螺仅 85%、虹蚀螺 95%；加工台升级精度组件后，大件赤霞芯首饰每件额外加 16 点底价，切割后剩余边角料可回收 1 份赤铁粉'
+    source: '据 Fishing.Nautilites.json:112-191; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-200; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '属于 1–4 号首饰宝石，只接受宝石槽，不能投入矿物精制材料格；价格 10，占 1×1，带 GEMSTONE_TAG'
+    source: '据 TackleShop.Logic.Nautilites/NautiliteRules.cs:177-189; TackleShop.Mod.Nautilites/MineralProcessing.cs:55-84; Fishing.Items.nautilite.json:178-190'
+sources:
+  - source: '螺石加工台提取（露矿切口）'
+    detail: '有露矿切口的螺石在加工台提取时，结果 3 的每个切口各出 1 块赤霞芯；该结果在劣/常/佳/典品级的切出权重为 240/7000、504/9000、792/11000、1232/13000，同时按切口确定晶面料量与宝石特质（据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288,318-348; Fishing.Nautilites.json:8-49; TackleShop.Logic.Nautilites/MineralValueRules.cs:50-70,99-115; TackleShop.Logic.Nautilites/GemCutRules.cs:19-26）'
+    probability: '每刀按品级权重抽出，劣品约 3.43%、常品 5.60%、佳品 7.20%、典藏约 9.48%'
+related:
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_ore_2'
+  - 'gf_nautilite_ore_4'
+  - 'gf_nautilite_ring_3'
+  - 'gf_nautilite_earring_3'
+  - 'gf_nautilite_necklace_3'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_shell'
+notes: '价格 10，占 1×1 格，类型 MATERIAL 并带 GEMSTONE_TAG；GemBaseValues 索引 2 为 160、GemShellPercent 为 20%，料量 38%–285%，特质倍率 80%–125%；升级台切割回收赤铁粉，赤铁粉是制作金属底托的原料之一（据 Fishing.Items.nautilite.json:178-190; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:15-32,72-80; TackleShop.Mod.Nautilites/MineralProcessing.cs:29-35,37-42）'
+---

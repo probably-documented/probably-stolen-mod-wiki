@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_precision_module'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'use'
+    text: '把精度组件单独放进加工台矿物精制的 8 格材料区（材料区只有这 1 件时按钮变成安装组件），点安装会消耗它并给当前加工台永久装上 GF_NAUTILITE_PRECISION 标记；材料区混入其它物品则不识别为升级，已升级的加工台再次放入只提示已升级不消耗'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:415-483; TackleShop.Mod.Nautilites/MineralProcessing.cs:15,44-53; TackleShop.localization.zh.json:2198-2201,2207-2208'
+  - type: 'craft'
+    text: '在加工台矿物精制中由高级研磨剂与金属底托按 1:1 合成，一次最多执行 10 份；高级研磨剂来自紫晶粉配低级研磨剂，金属底托来自赤铁粉配铜蓝粉'
+    source: '据 TackleShop.Mod.Nautilites/MineralProcessing.cs:23,29-35,95-130; TackleShop/GemProcessingManualView.cs:249-275'
+  - type: 'process'
+    text: '升级效果一：研磨 5–8 号低阶矿时劣质矿无需第 3 块同类矿或研磨剂补料，普通矿固定 2 块出 1 份粉、高纯度矿 1 块出 2 份；效果二：切割椭圆/水滴大件首饰时按宝石色各加固定工艺值 3/7/16/40；效果三：切割后若余料还能完整放下小圆并留缝，额外回收 1 份同色系矿粉（绿→绿泥石粉、蓝→铜蓝粉、赤→赤铁粉、紫→紫晶粉）'
+    source: '据 TackleShop.Mod.Nautilites/MineralProcessing.cs:37-53,150-230; TackleShop.Logic.Nautilites/MineralValueRules.cs:40,82-94; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118; TackleShop.Logic.Nautilites/GemCutRules.cs:204-221'
+  - type: 'limit'
+    text: '价格 130，占 1×1 格，类型 MATERIAL 与 REFINED_MATERIAL；是矿物精制配方链的最终产物，只能进精制材料区，单个加工台只需安装一次'
+    source: '据 Fishing.Items.nautilite.json:598-613; TackleShop.Mod.Items.Setup/ItemCategoryUpgrade.cs:44-53; TackleShop.Mod.Nautilites/MineralProcessing.cs:44-53'
+sources:
+  - source: '螺石加工台矿物精制（配方合成）'
+    detail: '在加工台矿物精制材料区同时放入高级研磨剂与金属底托，按 1:1 配比合成，一次最多产出 10 份精度组件；产出区空间不足时不扣原料（据 TackleShop.Mod.Nautilites/MineralProcessing.cs:29-35,95-130; TackleShop/GemProcessingManualView.cs:249-275; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:451-489）'
+    probability: '不随机：每 1 份高级研磨剂加 1 份金属底托固定产出 1 份加工台精度组件'
+related:
+  - 'gf_nautilite_advanced_polish'
+  - 'gf_nautilite_metal_mount'
+  - 'gf_nautilite_basic_polish'
+  - 'gf_nautilite_hematite_powder'
+  - 'gf_nautilite_amethyst_powder'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_ore_4'
+notes: '价格 130，占 1×1 格，类型 MATERIAL 与 REFINED_MATERIAL；本地化描述为单独放入材料栏、永久升级加工台，升级后大件首饰按宝石色加 3/7/16/40 工艺值、劣矿研磨免补料并解锁边角料回收（据 Fishing.Items.nautilite.json:598-613; TackleShop.localization.zh.json:2673-2675; TackleShop.Logic.Nautilites/MineralValueRules.cs:40,82-94; TackleShop.Mod.Nautilites/MineralProcessing.cs:15,44-53）'
+---

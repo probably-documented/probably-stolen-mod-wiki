@@ -1,7 +1,7 @@
 {
   "id": "tobacco_expansion",
   "name": "香烟拓展",
-  "version": "0.5.4.3",
+  "version": "0.5.4.4",
   "author": "xuxu",
   "prerequisites": [
     "brewing_expansion"

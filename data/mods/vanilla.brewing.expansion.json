@@ -1,11 +1,11 @@
 {
   "id": "vanilla.brewing.expansion",
   "name": "原版酿酒拓展",
-  "version": "1.9.28",
+  "version": "1.9.40",
   "author": "不豪寺五花",
   "prerequisites": [],
   "description": "在《深空当铺》中加入“果儿酿药酒”“镭闪菇酿”“青草莫士忌”与“液体好运”：用原版酒瓶、6L 水桶或瓶装水（微型）酿造，按评分产出六档品质；支持食用帽菇无违禁标签、奢侈品/医疗品类型，以及瓶装水（微型）与金属锭的液体好运配方；另含可升级的合成/超级酵母生物反应器与开局赠送的配方书。",
-  "itemCount": 4,
+  "itemCount": 5,
   "items": [
     {
       "id": "vbe_synth_bioreactor",
@@ -95,15 +95,48 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:VanillaBrewingExpansion.Items/WineCase.cs:140 + Localization/zh.csv:118",
-        "price": "declared:VanillaBrewingExpansion.Items/WineCase.cs:145",
-        "icon": "declared:VanillaBrewingExpansion.Items/WineCase.cs:143",
-        "description": "declared:VanillaBrewingExpansion.Items/WineCase.cs:141 (shortDescription) + Localization/zh.csv:119",
-        "flavor": "declared:VanillaBrewingExpansion.Items/WineCase.cs:142 (flavorText 与 shortDescription 同键 vbe_wine_case_desc) + Localization/zh.csv:119",
-        "categories": "declared:VanillaBrewingExpansion.Items/WineCase.cs:146",
+        "name": "declared:VanillaBrewingExpansion.Items/WineCase.cs:258 + Localization/zh.csv:118",
+        "price": "declared:VanillaBrewingExpansion.Items/WineCase.cs:263",
+        "icon": "declared:VanillaBrewingExpansion.Items/WineCase.cs:261",
+        "description": "declared:VanillaBrewingExpansion.Items/WineCase.cs:259 (shortDescription) + Localization/zh.csv:119",
+        "flavor": "declared:VanillaBrewingExpansion.Items/WineCase.cs:260 (flavorText 与 shortDescription 同键 vbe_wine_case_desc) + Localization/zh.csv:119",
+        "categories": "declared:VanillaBrewingExpansion.Items/WineCase.cs:264",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:VanillaBrewingExpansion.Items/WineCase.cs:144"
+        "shape": "declared:VanillaBrewingExpansion.Items/WineCase.cs:262"
+      }
+    },
+    {
+      "id": "vbe_champagne_bottle",
+      "aliases": [],
+      "name": "香槟酒瓶",
+      "mod": "vanilla.brewing.expansion",
+      "price": 20,
+      "shape": [
+        2,
+        4
+      ],
+      "icon": "items/vanilla.brewing.expansion/vbe_champagne_bottle.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": "酿造香槟用的瓶子",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:28 + Localization/zh.csv:193",
+        "price": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:33",
+        "icon": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:31",
+        "description": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:30 (shortDescription = string.Empty)",
+        "flavor": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:29 (flavorText) + Localization/zh.csv:194",
+        "categories": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:34",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:VanillaBrewingExpansion.Items/ChampagneBottle.cs:32"
       }
     },
     {

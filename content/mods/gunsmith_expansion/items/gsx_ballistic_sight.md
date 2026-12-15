@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_ballistic_sight'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'drag-target'
+    text: '装进导轨槽：精度 +50、外形 +5、可靠性 −10，火力、后坐力控制、人机工效不变；不限枪型，所有开导轨槽的枪都能装（当前版本 NO_RAIL 为空，柳叶刀、奔牛、堡垒也都有导轨槽）。'
+    source: '据 GunsmithExpansion/GunMods.cs:72、GunMods.cs:80-118、GunsmithExpansion/Guns.cs:78、Guns.cs:203、Guns.cs:246-249'
+  - type: 'use'
+    text: '在维克丝的射击场里被 Scoped 判定当作瞄具：宽于 96 像素的枪（如 9×3 的堡垒）装上它后从 RIFLE 档升为 SNIPER 档，弹匣与上膛节奏改成狙击枪那一套；两倍镜和名字带 scope 的配件同样会触发这个判定。'
+    source: '据 GunsmithExpansion/RangeGame.cs:935-945、RangeGame.cs:3246-3283、RangeGame.cs:902-933'
+  - type: 'sell'
+    text: '把未安装的它放上柜台卖给枪械改装爱好者时，改装等级 3 级会触发 20% 的改装爱好者加价。'
+    source: '据 GunsmithExpansion/Workshop.cs:155、Workshop.cs:159-173、Workshop.cs:504-528'
+  - type: 'process'
+    text: '未安装时用螺丝刀拆解回收：按价值 480 的 40% 结算为 192，返 7 个枪械零件（计 175）加 1 块废金属（计 10），合计 185，不超过价值的 67%。'
+    source: '据 GunMods.cs:72、Salvage.cs:31-65、ScrewdriverSalvagePatch.cs:14-23'
+sources:
+  - source: '自行打印'
+    detail: '用弹道瞄具芯片（gsx_modchip_ballistic_sight）在打印机里制作：进度 80，一次消耗 1 个金属锭加 4 个电子元件（普通），产出 2 件；芯片没标 metal 标记，不额外要求金属打印模组，但要求投入格里所有金属锭全是完美纯度（GSX_PERFECT_INGOTS），有非完美金属锭就不开工。（据 Production.cs:149-160、Production.cs:248-267、RareMaterials.cs:132-163）'
+  - source: '维克丝军械库（芯片）'
+    detail: '对应的芯片是库存等级 3 的货，签下合同 III 并具备三级资格才挂板，基准价 1080；她的板子只卖不收，买下后跟回店里，成品本身不在货板上。（据 NightShop.cs:177、NightShop.cs:510、NightShop.cs:550-615、NightShop.cs:675-686）'
+related:
+  - 'gsx_modchip_ballistic_sight'
+  - 'gsx_alloy_liner'
+  - 'gsx_scope_2x'
+  - 'gsx_holo_sight'
+  - 'gsx_bastion'
+  - 'gsx_tagged_parcel'
+notes: '价值 480、占 2×1；GUN_MOD 导轨件、无违禁；另登记一份 30% 基础值（外形 2、可靠性 −3、精度 15）；装到枪上走 rds 位（偏移 −8），有专属瞄具贴图（据 GunsmithExpansion/GunMods.cs:72、GunMods.cs:110-111、GunMods.cs:128-131、Overlays.cs:80-82）。'
+---

@@ -1,0 +1,33 @@
+---
+item_id: 'ce_huawei_mate_xts'
+mod: 'CyberElectronics'
+usage:
+  - type: 'use'
+    text: '12 款可上台机型之一，和折光一样走折叠机布局：工作台底图 432×432，默认摆位 154/94，八类部件照常拆装；装外壳时只认同一折叠机型的外壳，折光外壳装不上，它也不在全身屏名单里，换壳用非全身屏手机外壳。'
+    source: '据 CyberElectronics.decompiled.cs:123438-123441、123488-123498、123862-123872、120546-120590；CyberElectronics/Catalog.cs:77-107'
+  - type: 'sell'
+    text: '标价 520；回收报价取当前价值、50×数量、组件估值扣故障后较高者，二手 -50、锁定 -50、贴膜或屏幕破损合计 -30、报废 -100，最低按 50 结算；这些扣款只对检测中已暴露的问题生效。'
+    source: '据 CyberElectronics.decompiled.cs:110818-110930、110866-110930；CyberElectronics/FeatureRules.cs:7-79'
+  - type: 'showcase'
+    text: '放进展示柜按 ce_electronics 计总价值招来电子产品买家或回收商；出厂等级 18 达到 15 的门槛，会触发高阶机型展示：上层零件工具商抽取权重按 3 计、其他上层客户按 2 计，新机买家的机型权重也按 2 计。'
+    source: '据 CyberElectronics.decompiled.cs:142184-142213、142270-142315、66211-66242、143016-143038'
+  - type: 'process'
+    text: '主板来源记为华为 Mate XTs 时按通用主板而非品牌主板处理（旧记录里误记成品牌主板的会迁回通用），整机性能加成 +6%；出厂部件等级 18、品质档位 1 到 4，和 Mate 70 Pro 同档。'
+    source: '据 CyberElectronics.decompiled.cs:120681-120825、113117-113151、113263-113288'
+sources:
+  - source: '下层区电子产品商人'
+    detail: '每 2 到 5 天随机来访，摆广告牌时 1 到 3 天；收全部手机机型，手机九成二手、三成报废，性能两次 35 到 85 取低；出货前还会把至多 2 条手机货换成基础手机盒，首条必换、第二条六成概率换，一条手机都没有时保底把最后一个位置换成手机盒。(据 CyberElectronics.decompiled.cs:50954-50976、66395、142093-142145、143230-143252、143506-143537)'
+    probability: '每 2 到 5 天一次'
+  - source: '上层区电子产品商人'
+    detail: '上层区客户池的供货商，同样收全部手机机型，只有一成二手、不生成报废机，性能两次 35 到 85 取高；配出的手机盒是高级款，摆出高阶机型时它在客户池里的抽取权重按 3 计。(据 CyberElectronics.decompiled.cs:142093-142145、142184-142213、143230-143252、143506-143537)'
+    probability: '每 2 到 5 天一次'
+  - source: '小偷'
+    detail: '原版小偷供货结束时有 45% 概率追加 1 到 2 件电子产品；只有赃物通道放行手机，且不设 300 价值上限，按手机 5、电脑 3、视听 2 的默认权重抽品类后再抽机型，520 的 Mate XTs 也在池里。(据 CyberElectronics.decompiled.cs:50954-50976、74206-74217、74261-74297、74301-74333)'
+    probability: '45%'
+related:
+  - 'ce_foldlight_dual_phone'
+  - 'ce_huawei_mate_70_pro'
+  - 'ce_phone_mainboard'
+  - 'ce_redmagic_10_pro'
+notes: '价值 520（12 款手机中最高），占 3×3（与折光同为仅有的两款 3×3 手机），稀有度 legendary；出厂部件等级 18，品质 1 到 4 档，主板来源加成 +6% 且按通用主板结算；物品栏用专属图标 ce_huawei_mate_xts_inventory.png；工作台按折叠机布局 432×432；不在客户送修订单的机型池里（EligibleModels 显式排除）；图鉴未获得时提前显示机型名、简介仍要获得后解锁（据 CyberElectronics.Content.catalog.json:132-144；CyberElectronics.decompiled.cs:100335-100338、120546-120590、162845、166312、166385；CyberElectronics/Items.cs:497-504）。'
+---

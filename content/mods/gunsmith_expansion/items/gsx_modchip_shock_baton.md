@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_modchip_shock_baton'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'craft'
+    text: '插进打印机芯片槽：进度 30，吃 2 块废金属加 1 卷 3D 打印耗材，一次打出 1 根脉冲警棍；虽然材料全是塑料与废金属，它标了金属件，打印机仍要装金属打印模组才开工。'
+    source: '据 GunsmithExpansion/Production.cs:173-185、GunsmithExpansion/Production.cs:248-263'
+  - type: 'use'
+    text: '成品是近战武器（WEAPON + MELEE_WEAPON），不算枪械、无需许可证；价值 100、自带 1 级违禁，有电击和击打两种模式。'
+    source: '据 GunsmithExpansion/Impulse.cs:59-65、GunsmithExpansion/Impulse.cs:68-80、Localization/zh.csv:63-64、Localization/zh.csv:1035、Localization/zh.csv:1037'
+  - type: 'mod'
+    text: '可吃警棍大容量能量电池（gsx_impulse_battery）：拖到警棍上使用一次，价值 +60 并记上已装电池标记；只有脉冲警棍收这件电池，它也不吃限压解除器。'
+    source: '据 GunsmithExpansion/Impulse.cs:34-46、GunsmithExpansion/Impulse.cs:104-123、Localization/zh.csv:67-68'
+  - type: 'use'
+    text: '原版打印机的近战批量模组（MachinePrinter.CountMeleeBatchModules 统计的模组）每装一个，完成时额外各追加 1 根脉冲警棍；芯片默认只出 1 根，没有 x2 前缀。'
+    source: '据 GunsmithExpansion/FinishPrintingPatch.cs:58-72、GunsmithExpansion/Impulse.cs:24、GunsmithExpansion/Production.cs:181-182'
+  - type: 'sell'
+    text: '军械库 2 级货，标价 310；芯片本体价值 260，是脉冲三件套芯片里价格居中的一枚。'
+    source: '据 GunsmithExpansion/NightShop.cs:178-180、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/Production.cs:182-183'
+sources:
+  - source: '维克丝军械库'
+    detail: '芯片货页，库存等级 2，合同 II 与对应资格到位才挂；基准价 310，成品脉冲警棍价值 100。（据 GunsmithExpansion/NightShop.cs:179、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/Impulse.cs:64）'
+related:
+  - 'gsx_shock_baton'
+  - 'gsx_modchip_stun_prod'
+  - 'gsx_impulse_battery'
+  - 'gsx_pulse_pistol'
+  - 'gsx_chip_pouch'
+notes: '价格 260、图标用金属芯片 printer_chip4（因为配方标了 metal）；成品占 6×1、自带违禁 1 级，装上大容量能量电池后价值从 100 涨到 160（据 GunsmithExpansion/Production.cs:181-184、GunsmithExpansion/Production.cs:250、GunsmithExpansion/Impulse.cs:64、GunsmithExpansion/Impulse.cs:113-123）。'
+---

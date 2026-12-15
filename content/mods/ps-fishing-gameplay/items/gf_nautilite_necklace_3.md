@@ -1,0 +1,32 @@
+---
+item_id: 'gf_nautilite_necklace_3'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '在加工台首饰加工区把 1 颗赤霞芯（3 号宝石）与项链模具分别放入宝石槽和模具槽，点进入切割后在赤霞芯晶面摆放轮廓：小圆、菱形是小件，椭圆、水滴是大件；轮廓须在晶面内且彼此留出刀缝，每个有效轮廓产出 1 枚赤霞芯项链，赤霞芯原件被销毁'
+    source: '据 Fishing.Items.nautilite.json:114-121; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop/GemCutInspectionView.cs:156-169,233-292; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop.Logic.Nautilites/GemCutRules.cs:150-202'
+  - type: 'sell'
+    text: '赤霞芯项链小件底价 72、大件底价 153，乘赤霞芯来源品质与 1.50 后取整；赤霞芯在沉毒螺的宝石倍率为 125%，重盐螺 85%、虹蚀螺 95%，品质公式同时计入螺种品级价值、品级百分比与宝石特质倍率，成品单价覆盖定义价'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:7-9,34-46,72-97; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260; Fishing.Nautilites.json:81-92,112-191'
+  - type: 'craft'
+    text: '加工台升级精度组件后，大件赤霞芯项链每件再加 16 底价；若升级台切割后剩余晶面还能完整容纳一个小圆并留足刀缝，会回收 1 份赤铁粉；配件格放 1 个金属底托则整批加价 20%、最多加 150，成功结算消耗底托'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-209; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '成品因 GF_GEMCUT_PRICE 标签不可堆叠；单件估价超过 500 会额外归类为 LUXURY_ITEM；基础定义价 150，占 1×3 格，类型 HOUSEHOLD_GOOD 并带 GEMSTONE_TAG'
+    source: '据 TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260; Fishing.Items.nautilite.json:455-469'
+sources:
+  - source: '螺石加工台首饰加工（赤霞芯 + 项链模具）'
+    detail: '首饰加工区放入赤霞芯与项链模具，界面按宝石与模具拼出项链款式，完成排样后产出 gf_nautilite_necklace_3；每件成品盖上矿源标签与动态价，产出区空间不足时整批失败并保留原料、模具和排样（据 Fishing.Items.nautilite.json:114-121; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop/GemCutInspectionView.cs:273-292）'
+    probability: '不随机：由排样中有效轮廓数量决定'
+related:
+  - 'gf_nautilite_ore_3'
+  - 'gf_nautilite_mold_necklace'
+  - 'gf_nautilite_ring_3'
+  - 'gf_nautilite_earring_3'
+  - 'gf_nautilite_necklace_1'
+  - 'gf_nautilite_necklace_2'
+  - 'gf_nautilite_necklace_4'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_hematite_powder'
+notes: '价格 150，占 1×3 格，类型 HOUSEHOLD_GOOD，带 GEMSTONE_TAG，挂 gemHandCut 与 mineralOrigin；赤霞芯宝石基础值 160、壳层比例 20%，升级后大件工艺加值 16，成品动态价覆盖定义价且不可堆叠（据 Fishing.Items.nautilite.json:455-469; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260）'
+---

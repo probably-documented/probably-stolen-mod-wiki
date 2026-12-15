@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_pipe_gun'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '成品是 WEAPON + FIREARM + MAKESHIFT 的手工 .22 枪：火力 19、风格 5、可靠性 22、后坐力控制 30、人机工效 35、精度 16，维修 65，口径标签 22；自带 1 级违禁，新建默认状态为 2（良好）。'
+    source: '据 GunsmithExpansion/SammWeapons.cs:49-58、GunsmithExpansion/Guns.cs:197-241、Localization/zh.csv:271'
+  - type: 'process'
+    text: '用螺丝刀拆解：先卸回枪上的配件，再固定返 2 块废金属；它不是柳叶刀、奔牛、堡垒三把高端枪，拆解不会掉首次拆解的框架芯片。'
+    source: '据 GunsmithExpansion/ModGunDisassemblyPatch.cs:20-51、GunsmithExpansion/Workshop.cs:20-22、GunsmithExpansion/Workshop.cs:256-286、GunsmithExpansion/RareMaterials.cs:53-78'
+  - type: 'order'
+    text: 'Progression.OrderTierOf 把它归为 I 级；ModGunTierPatch 会把带有 ADV_GUN_TAG 且等级匹配的已拥有 mod 枪计入“拥有该等级枪”的订单门槛。它不在上门枪械卖家的常规补货名单里，SellerGuns 四级数组都不含 gsx_pipe_gun。'
+    source: '据 GunsmithExpansion/Progression.cs:579-603、GunsmithExpansion/ModGunTierPatch.cs:15-29、GunsmithExpansion/Workshop.cs:131-139'
+  - type: 'story'
+    text: '把 FR1-ES 存档盘（gsx_corpo_data）插进这把枪时，FriesSoul.Kind 按 rifle 分支配台词；手册也把土制管枪与解放之刃并列在同一页。'
+    source: '据 GunsmithExpansion/FriesSoul.cs:216-257、GunsmithExpansion/Guide.cs:226-231、Localization/zh.csv:940-941'
+sources:
+  - source: '来卖枪的下层区居民（ll_gun_seller）'
+    detail: '这位顾客的对话末尾挂着 OfferPipe：掷 20% 成功时把 1 把土制管枪放进直接出售货表，枪的状态按 50/50 取 4 或 3（旧枪）。（据 GunsmithExpansion/SammWeapons.cs:80-101、GunsmithExpansion/SammWeapons.cs:103-109、GunsmithExpansion/SammWeapons.cs:119-132、Localization/zh.csv:941）'
+    probability: '每次上门 20%；出枪后状态 4 与 3 各半（据 GunsmithExpansion/SammWeapons.cs:105、GunsmithExpansion/SammWeapons.cs:125）'
+  - source: '垃圾倾倒场搜寻'
+    detail: '每消耗一次倾倒场搜寻尝试后额外掷 1%：抽中会生成 1 把状态 4（较差/磨损）的土制管枪，标记为已拥有并尝试放进倾倒场存货；空间不足时 TryAcceptAllOrDestroy 会销毁它，成功时提示“你找到了一把磨损的土制管枪”。（据 GunsmithExpansion/SammDumpSearchPatch.cs:29-55、Localization/zh.csv:941、Localization/zh.csv:1026）'
+    probability: '每次有效搜寻 1%（据 GunsmithExpansion/SammDumpSearchPatch.cs:43）'
+related:
+  - 'gsx_liberation_edge'
+  - 'gsx_ammo_22_reload'
+  - 'gsx_pocket_pistol'
+  - 'gsx_gunsmith_guide'
+notes: '价格 65、占 6×3；WEAPON / FIREARM / MAKESHIFT，违禁 1 级，新建默认状态 2（良好）；两条获取路径会把状态改为 4/3 或 4。拆解固定返 2 块废金属，不给高端枪的首次拆解芯片（据 GunsmithExpansion/SammWeapons.cs:39、GunsmithExpansion/SammWeapons.cs:49-58、GunsmithExpansion/SammWeapons.cs:125、GunsmithExpansion/SammDumpSearchPatch.cs:45、GunsmithExpansion/Workshop.cs:20-22、GunsmithExpansion/RareMaterials.cs:53-78）。'
+---

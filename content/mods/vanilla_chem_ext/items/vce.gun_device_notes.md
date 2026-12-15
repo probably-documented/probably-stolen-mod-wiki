@@ -1,0 +1,32 @@
+---
+item_id: 'vce.gun_device_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '规程一、二: 铀矿石粉碎、过滤后得铀液 (52 毫升计 1 kg), 分离机在 500-2000 MW 提纯, 丰度上限 60%, 铀-235 低于 0.5% 的尾料留作贫铀; 枪式原理是把一块次临界铀射入另一块, 合体即超临界, K<1 为哑火, 装配前先用计算器核算; 凹槽拖入液体即倒入, 拖入空瓶即倒出。'
+    source: '据 zh.csv:696-697(gun_notes_1, gun_notes_2)'
+  - type: 'learn'
+    text: '规程三: 弹丸与靶块两槽的燃料合计上限 60 kg, 铀丰度以 50% 为标准, 低于此当量骤降; 弹丸质量不少于靶块的一半; 禁用增殖钚, 钚-240 会导致提前起爆。'
+    source: '据 zh.csv:698(gun_notes_3)'
+  - type: 'learn'
+    text: '规程四: 惰层装 20 块金属锭或 100 kg 贫铀, 用来延长约束时间; 发射药按每 kg 弹丸需 35 毫升纯 TNT 配, 每捆炸药配 100 份硝化棉。'
+    source: '据 zh.csv:699(gun_notes_4)'
+  - type: 'learn'
+    text: '规程五、六: 枪式装置列为武器及高危违禁品, 每 kt 基础价 200; 右键「核试验」不消耗成品, 得其 1/10 价值, 全势力声望 -20, 次日起核恐慌 7 天 (超 20 kt 议价必成); 右键「点燃」直接终局。参考配置为 30 kg 55% 铀 (弹丸 10 kg / 靶块 20 kg) + 满贫铀 + 足量发射药, 约 15 kt。'
+    source: '据 zh.csv:700-701(gun_notes_5, gun_notes_6)'
+sources:
+  - source: '革命军联络人（首次供货）'
+    detail: '革命军联络人首次供货时随 machine_bay 免费送出一张枪式装置装配规程, 同时附激光同位素分离机与核装置装配台; 之后不会重复送。(据 RevRadical.cs:656-679,1121-1142)'
+  - source: '调试菜单'
+    detail: '调试菜单「Assembly bench: 3 process notes」可一次领到三篇装置笔记; 核链测试包也会在物品栏塞入三篇。(据 AssemblyBench.cs:439-442,2501-2520;RevRadical.cs:1158-1178)'
+related:
+  - 'vce_device_gun'
+  - 'vce_assembly_bench'
+  - 'vce_well_slug'
+  - 'vce_well_target'
+  - 'vce_well_tamper_top'
+  - 'vce_well_tamper_bot'
+  - 'vce_isotope_separator'
+  - 'vce.implosion_device_notes'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文 6 行 gun_notes_1..6。(据 HandNote.cs:15,36-38;Notes.cs:138-145)'
+---

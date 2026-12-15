@@ -1,10 +1,40 @@
 {
   "id": "better_merchants",
   "name": "Better Merchants",
-  "version": "2.0.4",
+  "version": "2.3.1",
   "author": "Erodenn",
   "prerequisites": [],
   "description": "Lets you buy from your suppliers and retired traders in person: new night shops on the transit screen, with nothing in the vanilla game removed.",
-  "itemCount": 0,
-  "items": []
+  "itemCount": 1,
+  "items": [
+    {
+      "id": "better_merchants.night_market",
+      "aliases": [],
+      "name": "夜市",
+      "mod": "better_merchants",
+      "price": 2000,
+      "shape": [
+        3,
+        2
+      ],
+      "icon": "items/better_merchants/better_merchants_night_market_tablet.png",
+      "categories": [],
+      "tags": [],
+      "description": "能向夜间商店下单的商人平板。双击打开。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:BetterMerchants/NightMarketTablet.cs:64 (obj.name = ShopConfig.Text(\"night_market_tablet_name\")) + Localization/zh.csv:248",
+        "price": "declared:BetterMerchants/NightMarketTablet.cs:66 (obj.unitValue = 2000L)",
+        "icon": "declared:BetterMerchants/NightMarketTablet.cs:61 (SetSpriteAndShapeFromMod 的 sprite \"better_merchants_night_market_tablet\") + Textures/Items/better_merchants_night_market_tablet.png",
+        "description": "declared:BetterMerchants/NightMarketTablet.cs:65 (obj.shortDescription = ShopConfig.Text(\"night_market_tablet_desc\")) + Localization/zh.csv:249",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:BetterMerchants/NightMarketTablet.cs:62 (Footprint.Apply 用嵌入 footprints.json 的 solid \"3x2\" 覆盖) + footprints.json:170 (solid \"3x2\") + Textures/Items/better_merchants_night_market_tablet.png 48x32px / 16 (SetSpriteAndShapeFromMod 按贴图定形)"
+      }
+    }
+  ]
 }

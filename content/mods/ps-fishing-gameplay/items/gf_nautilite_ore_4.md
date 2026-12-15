@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_ore_4'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'process'
+    text: '露矿螺石切口结果为 4 时在加工台产出星紫芯；提取估值使用四色宝石里最高的 400 基础值，按 400 × 品质 × 料量 × 1.50 取整，但它的切出概率是四色中最低的'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288; TackleShop.Logic.Nautilites/MineralValueRules.cs:50-80; Fishing.Items.nautilite.json:193-205; Fishing.Nautilites.json:81-86'
+  - type: 'craft'
+    text: '星紫芯在加工台与戒指/耳环/项链模具切割：小件底价戒指 160、耳环 170、项链 180，大件戒指 333、耳环 358、项链 383，乘品质与 1.50 后基本都会超过 500 并变成奢侈品'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Logic.Nautilites/MineralValueRules.cs:34-46,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:245-258'
+  - type: 'craft'
+    text: '星紫芯在虹蚀螺上的宝石倍率最高，达 125%，重盐与沉毒都是 90%；加工台升级精度组件后大件星紫芯首饰每件再加 40 点底价，排样留出的边角可回收 1 份紫晶粉'
+    source: '据 Fishing.Nautilites.json:112-191; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-200; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '属于 1–4 号首饰宝石，只接受宝石槽，不能投入矿物精制材料格；价格 10，占 1×1，带 GEMSTONE_TAG'
+    source: '据 TackleShop.Logic.Nautilites/NautiliteRules.cs:177-189; TackleShop.Mod.Nautilites/MineralProcessing.cs:55-84; Fishing.Items.nautilite.json:193-205'
+sources:
+  - source: '螺石加工台提取（露矿切口）'
+    detail: '把带露矿切口的螺石放入加工台提取，结果 4 的每个切口各出 1 块星紫芯；它在劣/常/佳/典品级的切出权重为 120/7000、224/9000、360/11000、616/13000，高品级才容易出现高折射与星纹特质（据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288,318-348; Fishing.Nautilites.json:8-49; TackleShop.Logic.Nautilites/MineralValueRules.cs:15-32,50-70,99-115; TackleShop.Logic.Nautilites/GemCutRules.cs:19-26）'
+    probability: '每刀按品级权重抽出，劣品约 1.71%、常品约 2.49%、佳品约 3.27%、典藏约 4.74%'
+related:
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_ore_2'
+  - 'gf_nautilite_ore_3'
+  - 'gf_nautilite_ring_4'
+  - 'gf_nautilite_earring_4'
+  - 'gf_nautilite_necklace_4'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_shell'
+notes: '价格 10，占 1×1 格，类型 MATERIAL 并带 GEMSTONE_TAG；GemBaseValues 索引 3 为 400、GemShellPercent 为 40%，料量 38%–285%，特质倍率 80%–125%；升级台切割可回收紫晶粉，紫晶粉还可与高级研磨剂配合做精度组件（据 Fishing.Items.nautilite.json:193-205; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:15-32,72-80; TackleShop.Mod.Nautilites/MineralProcessing.cs:29-35,37-42）'
+---

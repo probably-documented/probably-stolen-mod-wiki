@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_modchip_pulse_pistol'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'craft'
+    text: '插进 3D 打印机的芯片槽：进度 50，消耗 4 块废金属和 2 卷 3D 打印耗材，一次打印出 1 把脉冲手枪；芯片标了金属件，打印机必须装金属打印模组，但不要求数控模组或完美纯度金属锭。'
+    source: '据 GunsmithExpansion/Production.cs:186-198、GunsmithExpansion/Production.cs:248-267'
+  - type: 'use'
+    text: '成品脉冲手枪是 WEAPON + MELEE_WEAPON，不算枪械、无需许可证；价值 210、无违禁。文案称它能远距离发射带电飞镖、限压器完好时非致命；下单后想买近战武器的顾客会收走它。'
+    source: '据 GunsmithExpansion/Impulse.cs:65、GunsmithExpansion/Impulse.cs:68-80、Localization/zh.csv:65-66、Localization/zh.csv:1035-1037'
+  - type: 'mod'
+    text: '成品可吃限压解除器（gsx_voltage_delimiter）：装上后电压限制解除、价值 +60（210→270），并永久成为 2 级违禁品；它不吃脉冲警棍专属的大容量能量电池。'
+    source: '据 GunsmithExpansion/Impulse.cs:34-46、GunsmithExpansion/Impulse.cs:104-123、Localization/zh.csv:70-71'
+  - type: 'use'
+    text: '原版打印机的近战批量模组（MachinePrinter.CountMeleeBatchModules 统计的模组）每装一个，打印完成时额外追加 1 把脉冲手枪；脉冲三件套武器都吃这条追加。'
+    source: '据 GunsmithExpansion/FinishPrintingPatch.cs:58-72、GunsmithExpansion/Impulse.cs:24'
+  - type: 'sell'
+    text: '军械库 3 级货，基准价 480；芯片本体价值 400，带 PRINTER_CHIP_TAG，订单簿与黑市人脉的折扣照常生效，折扣后不低于基准价 75%。'
+    source: '据 GunsmithExpansion/NightShop.cs:180、GunsmithExpansion/NightShop.cs:302-330、GunsmithExpansion/Production.cs:194-197'
+sources:
+  - source: '维克丝军械库'
+    detail: '芯片货页，库存等级 3，合同 III 与对应资格到位才挂；基准价 480，芯片本体价值 400，成品脉冲手枪价值 210、无违禁。（据 GunsmithExpansion/NightShop.cs:180、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/Production.cs:186-198、GunsmithExpansion/Impulse.cs:65）'
+related:
+  - 'gsx_pulse_pistol'
+  - 'gsx_modchip_impulse_battery'
+  - 'gsx_modchip_voltage_delimiter'
+  - 'gsx_modchip_shock_baton'
+  - 'gsx_chip_pouch'
+notes: '价格 400、图标用金属芯片 printer_chip4；一轮只出 1 把脉冲手枪，批量数控模组只给框架芯片加量，不作用于它（据 GunsmithExpansion/Production.cs:186-198、GunsmithExpansion/Production.cs:250-251）。'
+---

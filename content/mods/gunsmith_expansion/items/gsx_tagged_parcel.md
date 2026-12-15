@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_tagged_parcel'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '激活开箱得到 4 个完美纯度金属锭和 4 个电子元件（普通）；只有已拥有的包裹能激活，开出的物品会直接放进店内存货格（后柜台、后间存货、展示柜，店外还试 afterhourWindow）。'
+    source: '据 GunsmithExpansion/RareMaterials.cs:171-184、GunsmithExpansion/RareMaterials.cs:191-210、GunsmithExpansion/Crates.cs:125-147、GunsmithExpansion/Crates.cs:206-301'
+  - type: 'limit'
+    text: '开包成功会触发追踪器：调用 secData.CommitCrime("FENCING", 300) 记 300 点赃物案底，并弹出“包裹的追踪器响了。治安部给你的店记上一笔非法持有（赃物）。”的确认框。'
+    source: '据 GunsmithExpansion/RareMaterials.cs:253-286、Localization/zh.csv:628'
+  - type: 'limit'
+    text: '店内存货格放不下全部 8 件时整箱保留并回滚内容，包裹不被消耗，也不会走到开包犯罪结算。'
+    source: '据 GunsmithExpansion/Crates.cs:150-204、GunsmithExpansion/Crates.cs:206-301'
+  - type: 'limit'
+    text: '买下并离开军械库后才记录购买日；ParcelForSale 要求当天距购买日满 7 天才再次挂牌，货单同时只挂 1 个，所以手册写“维克丝每周只能弄到一个”。'
+    source: '据 GunsmithExpansion/NightShop.cs:117、GunsmithExpansion/NightShop.cs:588、GunsmithExpansion/NightShop.cs:606-609、GunsmithExpansion/NightShop.cs:637-643、GunsmithExpansion/RareMaterials.cs:31-50、Localization/zh.csv:625'
+  - type: 'sell'
+    text: '军械库 3 级货，基准价 950；本体价值 732，因 950×0.75 低于 732×1.2 的价值线，订单簿和黑市人脉折扣不参与它的定价。'
+    source: '据 GunsmithExpansion/NightShop.cs:117、GunsmithExpansion/NightShop.cs:302-330、GunsmithExpansion/RareMaterials.cs:27'
+sources:
+  - source: '维克丝军械库'
+    detail: '3 级货、基准价 950，合同 III 与对应资格到位才挂板；购买并离店后记录购买日，进入 7 天冷却，冷却期间整件不挂板。手册强调每周只能弄到一个。（据 GunsmithExpansion/NightShop.cs:117、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/NightShop.cs:637-643、GunsmithExpansion/RareMaterials.cs:31-50、Localization/zh.csv:625）'
+    probability: '购买后 7 天冷却（据 GunsmithExpansion/RareMaterials.cs:31、GunsmithExpansion/RareMaterials.cs:43-50）'
+related:
+  - 'gsx_modchip_alloy_liner'
+  - 'gsx_modchip_ballistic_sight'
+  - 'gsx_chip_lancet'
+  - 'gsx_crate_weapon'
+notes: '价格（本体价值）732、占 4×3；容器，只能由已拥有的包裹激活，开箱音 OPEN_CASE_PLASTIC1，开出的 4 个完美纯度金属锭可用于合金枪管内衬、弹道瞄具与柳叶刀/奔牛/堡垒框架芯片；密封武器箱另有 10% 概率附送 1 个完美锭（据 GunsmithExpansion/RareMaterials.cs:27、GunsmithExpansion/RareMaterials.cs:171-184、GunsmithExpansion/Crates.cs:125-147、GunsmithExpansion/Production.cs:264-267、GunsmithExpansion/Printing.cs:218-221、GunsmithExpansion/RareMaterials.cs:225-236、Localization/zh.csv:627）。'
+---

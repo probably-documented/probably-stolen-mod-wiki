@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_alloy_liner'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'drag-target'
+    text: '装进任意一个特殊槽（special1-3）：可靠性 +40、人机工效 −15，火力、风格、后坐力控制、精度不变；没有枪型白名单，有特殊槽的枪都能装，每把枪有 3 个特殊槽，装哪个槽效果一样。'
+    source: '据 GunsmithExpansion/GunMods.cs:71、GunMods.cs:80-118、GunsmithExpansion/Guns.cs:207-209、Guns.cs:268-270'
+  - type: 'limit'
+    text: '它与强化框架（gsx_reinforced_frame）同属 internal_springs 互斥组，两件不能同时装；它不在抛光套筒/金色镶嵌的 gsx_finish 组里，能和后两件并装。'
+    source: '据 GunsmithExpansion/GunMods.cs:76-77'
+  - type: 'sell'
+    text: '把未安装的它放上柜台卖给枪械改装爱好者时，改装等级 3 级会触发 20% 的改装爱好者加价；装到枪上后不再算散装配件，加价不生效。'
+    source: '据 GunsmithExpansion/Workshop.cs:155、Workshop.cs:159-173、Workshop.cs:504-528'
+  - type: 'process'
+    text: '未安装时用螺丝刀拆解回收：按价值 280 的 40% 结算为 112，返 4 个枪械零件（计 100）加 1 块废金属（计 10），合计 110，不超过价值的 67%。'
+    source: '据 GunMods.cs:71、Salvage.cs:31-65、ScrewdriverSalvagePatch.cs:14-23'
+sources:
+  - source: '自行打印'
+    detail: '用合金枪管内衬芯片（gsx_modchip_alloy_liner）在打印机里制作：进度 60，一次消耗 1 个金属锭加 1 块废金属，产出 2 件；芯片带 metal 标记，必须装金属打印模组，且投入格里所有金属锭必须全是完美纯度（GSX_PERFECT_INGOTS），否则不会开工。（据 Production.cs:138-148、Production.cs:248-267、RareMaterials.cs:132-163）'
+  - source: '维克丝军械库（芯片）'
+    detail: '对应的芯片是库存等级 3 的货，签下合同 III 并具备三级资格才挂板，基准价 720；她的板子只卖不收，买下后跟回店里，成品本身不在货板上。（据 NightShop.cs:176、NightShop.cs:510、NightShop.cs:550-615、NightShop.cs:675-686）'
+related:
+  - 'gsx_modchip_alloy_liner'
+  - 'gsx_reinforced_frame'
+  - 'gsx_ballistic_sight'
+  - 'gsx_tagged_parcel'
+  - 'gsx_chip_pouch'
+  - 'gsx_gunsmith_guide'
+notes: '价值 280、占 2×1；GUN_MOD 特殊槽件、无违禁；另登记一份 30% 基础值（可靠性 12、人机工效 −5）；不出现在 Overlays.ModViews，装上后枪身不画贴图（据 GunsmithExpansion/GunMods.cs:71、GunMods.cs:110-111、GunMods.cs:128-131、Overlays.cs:24-90）。'
+---
