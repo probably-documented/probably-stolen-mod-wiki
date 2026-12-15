@@ -1,7 +1,7 @@
 {
   "id": "loyce_lou_romance",
   "name": "卢：可能是结婚？|lou：Probably Wedding",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "author": "loyce",
   "prerequisites": [],
   "description": "原版卢主线成功后解锁的独立恋爱—结婚支线。可完全拒绝，不影响原版剧情与经营。游戏中按 Ctrl+Shift+L 打开面板，可查看进度、继续剧情、补领纪念物。",
@@ -34,7 +34,7 @@
         "icon": "declared:LouRomance/RomanceItems.cs:72 (SetSpriteAndShape(\"Items/items_misc\", \"aug_id_guide\"), 本体图集)",
         "description": "declared:Localization/zh.csv:508 (lr_item_lou_romance_orders_copy_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:73 (SetGameItemType(\"DOCUMENT\"))",
-        "notes": "declared:LouRomance/RomanceItems.cs:173-176,391 (QueueEarned 的 lou_romance_02_orders 分支与 AtLine 映射) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:446 (已有原版 lou_old_orders 时不发) + LouRomance/RomanceItems.cs:454-466 (落在柜台) + LouRomance/RomanceItems.cs:74 (longDescription 拼原版 item_lou_old_orders_desc/_flavor)",
+        "notes": "declared:LouRomance/RomanceItems.cs:173-176,399-409 (QueueEarned 的 lou_romance_02_orders 分支与 AtLine 映射) + LouRomance/RomanceDialogue.cs:228-257 (叙事行触发发放) + LouRomance/RomanceItems.cs:411-426 (已有原版 lou_old_orders 时不发) + LouRomance/RomanceItems.cs:443-488 (落在柜台) + LouRomance/RomanceItems.cs:74 (longDescription 拼原版 item_lou_old_orders_desc/_flavor)",
         "usage": "待补充",
         "sources": "待补充"
       }
@@ -63,13 +63,13 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:509 (lr_item_lou_romance_flowers_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
-        "icon": "declared:LouRomance/RomanceItems.cs:524,528 (CreateSprite 选 flower.png, 逻辑名 LouRomance.Gifts.flower.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "icon": "declared:LouRomance/RomanceItems.cs:536,540 (CreateSprite 选 flower.png, 逻辑名 LouRomance.Gifts.flower.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
         "description": "declared:Localization/zh.csv:510 (lr_item_lou_romance_flowers_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
-        "notes": "declared:LouRomance/RomanceItems.cs:177-180,392 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable 含该 id) + manifest.xml:7 (面板快捷键)",
+        "notes": "declared:LouRomance/RomanceItems.cs:177-180,400 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:228-257 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable 含该 id) + manifest.xml:7 (面板快捷键)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:LouRomance/RomanceItems.cs:486 (CellSize(\"lou_romance_flowers\") = 3x4) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+        "shape": "declared:LouRomance/RomanceItems.cs:498 (CellSize(\"lou_romance_flowers\") = 3x4) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
       }
     },
     {
@@ -96,13 +96,13 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:513 (lr_item_lou_romance_rings_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
-        "icon": "declared:LouRomance/RomanceItems.cs:521,528 (CreateSprite 选 ring.png, 逻辑名 LouRomance.Gifts.ring.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "icon": "declared:LouRomance/RomanceItems.cs:533,540 (CreateSprite 选 ring.png, 逻辑名 LouRomance.Gifts.ring.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
         "description": "declared:Localization/zh.csv:514 (lr_item_lou_romance_rings_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
-        "notes": "declared:LouRomance/RomanceItems.cs:181-184,393 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:216-231 (旧版单戒待发奖励合并) + LouRomance/RomanceItems.cs:33 (Reissuable) + manifest.xml:7",
+        "notes": "declared:LouRomance/RomanceItems.cs:181-184,401 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:228-257 (叙事行触发发放) + LouRomance/RomanceItems.cs:228-243 (旧版单戒待发奖励合并) + LouRomance/RomanceItems.cs:33 (Reissuable) + manifest.xml:7",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+        "shape": "declared:LouRomance/RomanceItems.cs:494,496 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
       }
     },
     {
@@ -129,13 +129,13 @@
       "provenance": {
         "name": "declared:Localization/zh.csv:511 (lr_item_lou_romance_home_key_name) + LouRomance/RomanceItems.cs:67 (SetName 用 \"lr_item_\" + id + \"_name\")",
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
-        "icon": "declared:LouRomance/RomanceItems.cs:518,528 (CreateSprite 的 default 选 lou_keycard.png, 逻辑名 LouRomance.Gifts.lou_keycard.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
+        "icon": "declared:LouRomance/RomanceItems.cs:530,540 (CreateSprite 的 default 选 lou_keycard.png, 逻辑名 LouRomance.Gifts.lou_keycard.png) + LouRomance/RomanceItems.cs:79 (SetSprite(\"loyce_lou_romance\", id))",
         "description": "declared:Localization/zh.csv:512 (lr_item_lou_romance_home_key_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
-        "notes": "declared:LouRomance/RomanceItems.cs:185-188,394 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:230-254 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable) + LouRomance/RomanceHome.cs:207-213,230 (婚礼确认且携带该钥匙卡才能探访) + manifest.xml:7",
+        "notes": "declared:LouRomance/RomanceItems.cs:185-188,402 (QueueEarned 与 AtLine) + LouRomance/RomanceDialogue.cs:228-257 (叙事行触发发放) + LouRomance/RomanceItems.cs:33 (Reissuable) + LouRomance/RomanceHome.cs:181,245-252,254-271 (婚礼确认且携带该钥匙卡才能探访) + manifest.xml:7",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+        "shape": "declared:LouRomance/RomanceItems.cs:494,496 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
       }
     },
     {
@@ -164,10 +164,10 @@
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
         "description": "declared:Localization/zh.csv:516 (lr_item_lou_romance_ring_player_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
-        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:216-231 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:623-671 (贴图在运行时生成, 没有文件)",
+        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:228-243 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:635-683 (贴图在运行时生成, 没有文件)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+        "shape": "declared:LouRomance/RomanceItems.cs:494,496 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
       }
     },
     {
@@ -196,10 +196,10 @@
         "price": "declared:LouRomance/RomanceItems.cs:69 (SetValue(0L))",
         "description": "declared:Localization/zh.csv:518 (lr_item_lou_romance_ring_lou_desc) + LouRomance/RomanceItems.cs:68 (shortDescription 用 \"lr_item_\" + id + \"_desc\")",
         "categories": "declared:LouRomance/RomanceItems.cs:113-123 (MakeOrdinary 去掉 JUNK/ACCESS_CARD/违禁状态后加类型) + LouRomance/RomanceItems.cs:122 (SetGameItemType(\"loyce_lou_romance_memento\")) + LouRomance/MementoTypeName.cs:11-15 (显示名 纪念品; Localization/zh.csv:582 (lr_item_type_memento))",
-        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:216-231 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:623-671 (贴图在运行时生成, 没有文件)",
+        "notes": "declared:LouRomance/RomanceItems.cs:27 (RegisteredItems) + LouRomance/RomanceItems.cs:99-111 (IsMemento) + LouRomance/RomanceItems.cs:228-243 (NormalizeRingRewards 合并成对戒) + LouRomance/RomanceItems.cs:635-683 (贴图在运行时生成, 没有文件)",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:LouRomance/RomanceItems.cs:482,484 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
+        "shape": "declared:LouRomance/RomanceItems.cs:494,496 (CellSize 非花束分支 = 2x2) + LouRomance/RomanceItems.cs:81-86 (按该尺寸铺满格子)"
       }
     }
   ]

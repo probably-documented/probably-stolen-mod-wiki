@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_ring_1'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '在加工台首饰加工区放入 1 颗绿萤芯（1 号宝石）和戒指模具，点「进入切割」后从右侧拖小圆或菱形（小件）、椭圆或水滴（大件）轮廓到晶面排样；轮廓必须完整落在晶面内且彼此留缝，切完消耗绿萤芯与可选金属底托、保留模具，放下几个有效轮廓就得到几枚绿萤芯戒指'
+    source: '据 Fishing.Items.nautilite.json:34-41; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop/GemCutInspectionView.cs:156-169,233-292; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop.Logic.Nautilites/GemCutRules.cs:150-202'
+  - type: 'sell'
+    text: '每件单独估价：绿萤芯小件戒指底价 12、大件底价 25，再乘来源宝石品质与 1.50 四舍五入取整；品质由绿萤芯的螺种、品级与特质决定，绿萤芯在重盐螺、沉毒螺、虹蚀螺中的宝石倍率分别为 120%、90%、90%，成品价写入 GF_GEMCUT_PRICE 并重设物品价格'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:7-9,34-46,72-97; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260; Fishing.Nautilites.json:81-92,112-191'
+  - type: 'craft'
+    text: '加工台装上精度组件后，大件绿萤芯戒指每件再加 3 点底价；若排样后晶面仍放得下一个小圆并留足刀缝，切割额外回收 1 份绿泥石粉；配件格放 1 个金属底托则整批加价 20%、上限 150，成功时消耗底托'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-209; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '成品带 GF_GEMCUT_PRICE 标签，不能与任何物品堆叠；估价超过 500 时额外归类为 LUXURY_ITEM；基础定义价 80，占 1×1 格，类型 HOUSEHOLD_GOOD 并带 GEMSTONE_TAG'
+    source: '据 TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260; Fishing.Items.nautilite.json:277-291; TackleShop/GemProcessingManualView.cs:233-234'
+sources:
+  - source: '螺石加工台首饰加工（绿萤芯 + 戒指模具）'
+    detail: '在加工台首饰加工区放入 1 颗绿萤芯与戒指模具，点进入切割完成排样后产出绿萤芯戒指；配方表对应的输出为 gf_nautilite_ring_1，排样可在一颗宝石晶面上放多个轮廓从而一次切出多件，产出区空间不足时整批失败并保留宝石、模具与排样（据 Fishing.Items.nautilite.json:34-41; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop/GemCutInspectionView.cs:273-292）'
+    probability: '不随机：由排样放下的有效轮廓数量决定，放下几个就出几件'
+related:
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_mold_ring'
+  - 'gf_nautilite_earring_1'
+  - 'gf_nautilite_ring_2'
+  - 'gf_nautilite_ring_3'
+  - 'gf_nautilite_ring_4'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_metal_mount'
+notes: '价格 80，占 1×1 格，类型 HOUSEHOLD_GOOD，带 GEMSTONE_TAG，挂 gemHandCut 与 mineralOrigin；成品价按小件 12 或大件 25 × 宝石品质 × 1.50 动态覆盖，升级大件加 3，估价超过 500 转 LUXURY_ITEM 且不可堆叠（据 Fishing.Items.nautilite.json:277-291; TackleShop.Logic.Nautilites/MineralValueRules.cs:41-48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260）'
+---

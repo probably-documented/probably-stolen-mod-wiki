@@ -1,10 +1,10 @@
 {
   "id": "shepherd.deepspacelove",
   "name": "深空之恋：可能是真爱",
-  "version": "2.0.10",
+  "version": "2.1.2",
   "author": "牧羊人",
   "prerequisites": [],
-  "description": "妮芙与梅杰双角色剧情，包含独立好感、交易、阶段剧情、全身立绘及可入住的夜间房间。",
+  "description": "妮芙、梅杰、爱丽丝三角色剧情与房间功能；爱丽丝夫妻同心：奢侈品售价+25%，每日上层区顾客+2。",
   "itemCount": 2,
   "items": [
     {

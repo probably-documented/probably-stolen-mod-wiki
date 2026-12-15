@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_vchip_shotgun'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'craft'
+    text: '插进 3D 打印机芯片槽并通电：进度 110，一次消耗 3 块金属锭（metal_ingot），产出 1 个“壁垒”双动式霰弹枪打印框架（gsx_vframe_shotgun）；打印机必须装着金属打印模组与计算机数控模组（CNC Module），缺一个都不开工。'
+    source: '据 GunsmithExpansion/VanillaChips.cs:282-290、GunsmithExpansion/VanillaChips.cs:373-390'
+  - type: 'use'
+    text: '产出的是原版霰弹枪“壁垒”的打印框架，价值 190、违禁 3 级；按原版框架机制，在框架上装一个枪械零件（gun_part）即可完成对应的原版枪械。'
+    source: '据 GunsmithExpansion/VanillaChips.cs:282-290、GunsmithExpansion/VanillaChips.cs:363-371、Localization/zh.csv:195'
+  - type: 'use'
+    text: '芯片带 PRINTER_CHIP_TAG 与 PRINTER_FRAME_CHIP_TAG：每多装一枚批量数控模组（gsx_module_cnc_series），同一次打印就多出 1 个框架、金属锭消耗不变；输出槽放不下的框架会先落进店铺，店铺也放不下就留在打印机里等下一晚。'
+    source: '据 GunsmithExpansion/VanillaChips.cs:386-389、GunsmithExpansion/FinishPrintingPatch.cs:35-50、GunsmithExpansion/FinishPrintingPatch.cs:103-132、GunsmithExpansion/Production.cs:507-578'
+  - type: 'limit'
+    text: '它属于金属打印路线的框架芯片，不是压制机或近战武器芯片，弹药批量模组不会追加产物；芯片带 PRINTER_CHIP_TAG，跳过贴价保护，订单簿与黑市人脉折扣生效。'
+    source: '据 GunsmithExpansion/FinishPrintingPatch.cs:58-67、GunsmithExpansion/NightShop.cs:303-330'
+  - type: 'sell'
+    text: '在维克丝军械库出货：库存等级 3，要合同 III 与三级资格，基准价 1020。'
+    source: '据 GunsmithExpansion/NightShop.cs:185'
+sources:
+  - source: '维克丝军械库'
+    detail: '库存等级 3 的货（货板第 2 页），签下合同 III 且具备三级资格才挂板，基准价 1020；板子只卖不收，买下后跟回店里。同页还有“和平使者”与哨兵 3 型两张框架芯片，这是三张里最贵的一张。（据 GunsmithExpansion/NightShop.cs:185-187、GunsmithExpansion/NightShop.cs:550-615、GunsmithExpansion/NightShop.cs:675-686）'
+related:
+  - 'gsx_vframe_shotgun'
+  - 'gsx_vchip_smg'
+  - 'gsx_vchip_glock_receiver'
+  - 'gsx_module_cnc_series'
+  - 'gsx_chip_pouch'
+notes: '价值 850；图标沿用原版 Items/items_tool 的 printer_chip_pistol；成品框架价值 190、占 7×3、违禁 3 级（据 GunsmithExpansion/VanillaChips.cs:282-290、GunsmithExpansion/VanillaChips.cs:363-390、Recipes/sprites.txt:2159）。'
+---

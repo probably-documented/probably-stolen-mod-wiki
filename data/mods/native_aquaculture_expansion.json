@@ -1,10 +1,10 @@
 {
   "id": "native_aquaculture_expansion",
   "name": "Go Fishing! 水产养殖扩展 / Aquaculture Expansion",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "author": "Local Mod",
   "prerequisites": [],
-  "description": "解锁水产养殖后，在王尔德处以基础费用 600 购买水产养殖拓展，开启夜间捕鱼、生态与高压养殖、海贝珍珠、高级鱼子酱精制和肉类腌制。保留普通鱼子酱的原有生产方法。附带 14 页中英文图文手册。 Unlock Aquaculture, then purchase Aquaculture Expansion from Wild for a base price of 600. Adds night fishing, tank ecology, pressure housing, pearls, premium caviar refining and meat curing. Preserves ordinary caviar production. Includes a 14-page Chinese/English manual.",
+  "description": "解锁水产养殖后，在王尔德处以基础费用 600 购买水产养殖拓展，开启夜间捕鱼、生态与高压养殖、海贝珍珠、高级鱼子酱精制和肉类腌制。保留普通鱼子酱的原有生产方法。附带 14 页图文手册，支持简体中文、英文和俄文。 Unlock Aquaculture, then purchase Aquaculture Expansion from Wild for a base price of 600. Adds night fishing, tank ecology, pressure housing, pearls, premium caviar refining and meat curing. Preserves ordinary caviar production. Includes a 14-page manual in Chinese, English and Russian. Ночная рыбалка, разведение рыб, жемчуг, засолка и приготовление отборной икры. Русский интерфейс и руководство на 14 страницах.",
   "itemCount": 24,
   "items": [
     {

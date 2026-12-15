@@ -1,0 +1,32 @@
+---
+item_id: 'gsx_pulse_pistol'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'use'
+    text: '和简易电击刺棒、脉冲警棍同组注册：品类只有 WEAPON 与 MELEE_WEAPON，不算 FIREARM，无需枪械许可证；基础价值 210、无违禁。描述写明它是远距离发射带电飞镖的紧凑型手枪，限压器完好时非致命。'
+    source: '据 Impulse.cs:22-24、Impulse.cs:65、Impulse.cs:68-81、zh.csv:65-66、zh.csv:1035、zh.csv:1037'
+  - type: 'mod'
+    text: '把限压解除器（gsx_voltage_delimiter）拖到脉冲手枪上：得到 GSX_IMPULSE_LETHAL_TAG，价值从 210 加上解除器的 60 变成 270，武器永久成为 2 级违禁品，解除器被消耗；提示行显示“电压限制已解除：致命”。'
+    source: '据 Impulse.cs:40-46、Impulse.cs:62、Impulse.cs:104-123、Impulse.cs:132-146、zh.csv:70-72'
+  - type: 'craft'
+    text: '用脉冲手枪芯片（gsx_modchip_pulse_pistol）在打印机里打：进度 50，吃 4 块废金属加 2 卷 3D 打印耗材，一次出 1 把；配方标了金属件，必须装金属打印模组。'
+    source: '据 Production.cs:186-198、Production.cs:248-263'
+  - type: 'use'
+    text: '原版打印机的近战批量模组每装一个，完成时额外各追加 1 把脉冲手枪；它和另外两件脉冲武器都在 Impulse.WEAPONS 名单里，普通配件芯片没有这条追加。'
+    source: '据 FinishPrintingPatch.cs:58-72、Impulse.cs:24'
+  - type: 'sell'
+    text: '下单后想买近战武器的顾客会收走脉冲武器；未装限压解除器时没有违禁标记，装后按 2 级违禁品计入。'
+    source: '据 zh.csv:1037、Impulse.cs:43-45、Impulse.cs:76-79'
+sources:
+  - source: '维克丝军械库'
+    detail: '货架不卖成品，卖的是脉冲手枪芯片 gsx_modchip_pulse_pistol：3 级货，需合同 III 与对应资格，基准价 480；芯片本体价值 400，成品价值 210。（据 NightShop.cs:180、NightShop.cs:550-609、Production.cs:186-198、Impulse.cs:65）'
+  - source: '自行打印'
+    detail: '买下芯片后放进带金属打印模组的打印机，进度 50、废金属 x4 加耗材 x2 打出成品；限压解除器的芯片另在军械库 3 级货，基准价 310、芯片价值 260。（据 Production.cs:186-198、Production.cs:263、NightShop.cs:182、Production.cs:211-222）'
+related:
+  - 'gsx_voltage_delimiter'
+  - 'gsx_stun_prod'
+  - 'gsx_shock_baton'
+  - 'gsx_modchip_pulse_pistol'
+  - 'gsx_impulse_battery'
+notes: '价格 210、占 4×3；WEAPON + MELEE_WEAPON，无违禁（据 Impulse.cs:65、Impulse.cs:70-80）。只吃限压解除器，不能装警棍专属的大容量能量电池（据 Impulse.cs:34-46、Impulse.cs:104-110）。'
+---

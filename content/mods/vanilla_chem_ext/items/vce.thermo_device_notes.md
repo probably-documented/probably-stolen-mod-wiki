@@ -1,0 +1,32 @@
+---
+item_id: 'vce.thermo_device_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '笔记一、两级结构: 上槽放初级, 下柱为次级 (外惰层、聚变燃料、内火花塞); 辐射通道自带满额 2 倍压缩 (临界质量降为 1/4), 无需雷管与透镜; 总当量 = 初级 + 次级, 次级 K<1 时只响初级。'
+    source: '据 zh.csv:709(tu_notes_1)'
+  - type: 'learn'
+    text: '笔记二、初级: 初级槽放入已装配的内爆或助爆装置; 基准为初级 K≥1.2 且当量≥25 kt, 低于基准时次级受重罚, 高于基准仅微增 (最多 +1%)。'
+    source: '据 zh.csv:710(tu_notes_2)'
+  - type: 'learn'
+    text: '笔记三、四、次级惰层与聚变燃料: 次级惰层同前 (20 块金属锭或 100 kg 贫铀), 建议填满贫铀以压低火花塞临界量并拉长维持时间; 聚变燃料槽倒压缩氘化锂 (10 毫升 = 1 kg, 上限 1.5 T / 15 L), 纯度标准 90%, 低于 90% 重罚, 次级当量与燃料质量成正比。'
+    source: '据 zh.csv:711-712(tu_notes_3, tu_notes_4)'
+  - type: 'learn'
+    text: '笔记五、火花塞与顶配: 火花塞槽放铀或钚 (上限 20 kg), 材料系数同点火器, 理想质量为聚变燃料的 1% (超 3% 无加成); 达标初级 + 满贫铀 + 1.5 T 纯燃料 + 15 kg 低钚-240 钚火花塞可达 100 Mt。'
+    source: '据 zh.csv:713(tu_notes_5)'
+sources:
+  - source: '革命军里程碑奖励'
+    detail: '首次装配出 K>1 的内爆或助爆装置后次日会触发革命军的下一阶段来访, 对话结束后免费送出泰勒–乌拉姆装置装配笔记, 并附 4 块铀矿石与 4 个 energy_credit_dis。(据 RevRadical.cs:287-303,801-851;AssemblyBench.cs:2172-2175)'
+  - source: '调试菜单'
+    detail: '调试菜单「Assembly bench: 3 process notes」可一次领到三篇装置笔记; 核链测试包也会在物品栏塞入三篇。(据 AssemblyBench.cs:439-442,2501-2520;RevRadical.cs:1158-1178)'
+related:
+  - 'vce_device_thermo'
+  - 'vce_device_implosion'
+  - 'vce_assembly_bench'
+  - 'vce_well_fusion'
+  - 'vce_well_sparkplug'
+  - 'vce_well_tamper_sec'
+  - 'vce_isotope_separator'
+  - 'vce.gun_device_notes'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文 5 行 tu_notes_1..5。(据 HandNote.cs:15,36-38;Notes.cs:156-163)'
+---

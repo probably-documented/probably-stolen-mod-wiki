@@ -1,0 +1,33 @@
+---
+item_id: 'vce.implosion_device_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '笔记一、制钚: 分离机用高纯锭推至 2000 MW 以上进入增殖, 按 1.5:1 耗铀产钚 (50 毫升 = 1 kg); 纯度标准 90%, 裸临界 10 kg、满贫铀 6 kg; 20% 铀配 2600 MW 产量最高; 功率越高钚-240 越多 (5%-40%); 把废料旧钚倒入钚-239 会逐渐转化。'
+    source: '据 zh.csv:703(imp_notes_1)'
+  - type: 'learn'
+    text: '笔记二、新炸药: 甲苯与乙酸按 2:1 放进冰箱冷冻区 (-10°C 以下) 得乌洛托品; 再按 1:3 配硝酸, 加 10% 以上酸催化, 50°C 以上得奥克托今 (快炸药), 中和后蒸干。'
+    source: '据 zh.csv:704(imp_notes_2)'
+  - type: 'learn'
+    text: '笔记三、雷管与透镜: 4 个雷管槽全装 100 kJ 以上电池 (装配时消耗); 透镜槽倒奥克托今与 TNT 按 4:6 混合, 需 43.75 毫升/kg 燃料, 品质达 80% 起压, 满额 2 倍压缩 (临界质量降为 1/4)。'
+    source: '据 zh.csv:705(imp_notes_3)'
+  - type: 'learn'
+    text: '笔记四、五、弹芯、点火器与助爆: 弹芯与点火器合计上限 20 kg, 弹芯不因钚-240 受罚; 点火器上限 2 kg, 理想为弹芯质量的 10% (最高 3 倍有效质量, 超 30% 无加成), 低钚-240 钚优于铀。压缩氘化锂用分离机仅放 99% 以上纯水, 4 块极高/完美锭推至 2600 MW 以上制取 (输出到钚槽, 耗水 4 倍); 弹芯混入约 2% 体积可助爆 (0%-5% 有效), 最高 K +0.137 (当量约 3 倍)。'
+    source: '据 zh.csv:706-707(imp_notes_4, imp_notes_5)'
+sources:
+  - source: '革命军里程碑奖励'
+    detail: '首次装配出 K>1 的枪式核装置后次日会触发普里莫·杜鲁蒂的枪式里程碑来访, 对话结束后免费送出内爆-助爆装置装配笔记, 并附 4 块铀矿石与 4 个 energy_credit_dis。(据 RevRadical.cs:270-285,732-784;AssemblyBench.cs:2168-2171)'
+  - source: '调试菜单'
+    detail: '调试菜单「Assembly bench: 3 process notes」可一次领到三篇装置笔记; 核链测试包也会在物品栏塞入三篇。(据 AssemblyBench.cs:439-442,2501-2520;RevRadical.cs:1158-1178)'
+related:
+  - 'vce_device_implosion'
+  - 'vce_device_gun'
+  - 'vce_assembly_bench'
+  - 'vce_well_core'
+  - 'vce_well_initiator'
+  - 'vce_well_lens'
+  - 'vce_well_tamper_ring'
+  - 'vce_isotope_separator'
+  - 'vce.thermo_device_notes'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文 5 行 imp_notes_1..5。(据 HandNote.cs:15,36-38;Notes.cs:147-154)'
+---

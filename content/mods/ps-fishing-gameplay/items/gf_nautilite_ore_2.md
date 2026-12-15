@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_ore_2'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'process'
+    text: '露矿螺石的切口结果为 2 时，在加工台提取矿物会产出蓝晶芯；提取时按 70 基础值 × 宝石品质 × 晶面料量 × 1.50 取整写入价格，并记录产地、品种、品级与特质'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288; TackleShop.Logic.Nautilites/MineralValueRules.cs:50-80; TackleShop.Mod.Nautilites/MineralOriginRuntime.cs:75-85; Fishing.Items.nautilite.json:163-175'
+  - type: 'craft'
+    text: '和三种模具中的任意一种在加工台配成首饰，排样后可切出多件：蓝晶芯小件底价戒指 28、耳环 30、项链 32，大件戒指 58、耳环 62、项链 67，均再乘品质与 1.50；可选金属底托整批加价 20% 但最多加 150 且成功时消耗底托'
+    source: '据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Logic.Nautilites/MineralValueRules.cs:34-46,82-92; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252'
+  - type: 'craft'
+    text: '蓝晶芯在重盐螺与虹蚀螺里都是 110% 宝石倍率，沉毒螺只有 90%；加工台装上精度组件后，大件蓝晶芯首饰每件加 7 点底价，并能把排样剩余的小圆边角回收成 1 份铜蓝粉'
+    source: '据 Fishing.Nautilites.json:112-191; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-200; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '属于 1–4 号首饰宝石，只接受宝石槽，不能投入矿物精制材料格；价格 10，占 1×1，带 GEMSTONE_TAG'
+    source: '据 TackleShop.Logic.Nautilites/NautiliteRules.cs:177-189; TackleShop.Mod.Nautilites/MineralProcessing.cs:55-84; Fishing.Items.nautilite.json:163-175'
+sources:
+  - source: '螺石加工台提取（露矿切口）'
+    detail: '把带露矿切口的螺石放进加工台螺石槽提取，结果 2 的切口各产 1 块蓝晶芯；该结果在劣/常/佳/典品级权重为 400/7000、728/9000、1224/11000、1760/13000，晶面料量和宝石特质也随螺石与切口位置抽取（据 TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:265-288,318-348; Fishing.Nautilites.json:8-49; TackleShop.Logic.Nautilites/MineralValueRules.cs:50-70,99-115; TackleShop.Logic.Nautilites/GemCutRules.cs:19-26）'
+    probability: '每刀按品级权重抽出，劣品约 5.71%、常品约 8.09%、佳品约 11.13%、典藏约 13.54%'
+related:
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_ore_3'
+  - 'gf_nautilite_ore_4'
+  - 'gf_nautilite_ring_2'
+  - 'gf_nautilite_earring_2'
+  - 'gf_nautilite_necklace_2'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_shell'
+notes: '价格 10，占 1×1 格，类型 MATERIAL 并带 GEMSTONE_TAG；GemBaseValues 索引 1 为 70、GemShellPercent 为 10%，料量 38%–285%，特质倍率 80%–125%；升级台切割可回收铜蓝粉，铜蓝粉还能用于精制低级研磨剂、金属底托和精度组件（据 Fishing.Items.nautilite.json:163-175; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:15-32,72-80; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42）'
+---

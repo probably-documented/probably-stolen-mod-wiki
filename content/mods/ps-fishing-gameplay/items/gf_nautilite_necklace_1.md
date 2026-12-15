@@ -1,0 +1,32 @@
+---
+item_id: 'gf_nautilite_necklace_1'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '在加工台首饰加工区放入 1 颗绿萤芯（1 号宝石）和项链模具，点击进入切割后在晶面排样：小圆、菱形属于小件，椭圆、水滴属于大件；轮廓须完整落在晶面内且相互留缝，放下几个有效轮廓就切出几枚绿萤芯项链，结算消耗绿萤芯和可选金属底托，项链模具留下'
+    source: '据 Fishing.Items.nautilite.json:98-105; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop/GemCutInspectionView.cs:156-169,233-292; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop.Logic.Nautilites/GemCutRules.cs:150-202'
+  - type: 'sell'
+    text: '每枚绿萤芯项链独立估价：小件底价 14、大件底价 29，乘以来源品质与 1.50 后向远离零方向取整；品质由绿萤芯的螺种、品级与特质决定，绿萤芯在重盐螺、沉毒螺、虹蚀螺的宝石倍率分别为 120%、90%、90%，成品价写入 GF_GEMCUT_PRICE 并覆盖定义价'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:7-9,34-46,72-97; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260; Fishing.Nautilites.json:81-92,112-191'
+  - type: 'craft'
+    text: '加工台安装精度组件后，大件绿萤芯项链每件底价再加 3；若排样结束后余料仍能放下一个小圆并留足刀缝，升级台会返还 1 份绿泥石粉；配件格放入 1 个金属底托则整批加价 20%、上限 150，成功结算消耗底托'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-209; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '成品带 GF_GEMCUT_PRICE 标签因而不可堆叠；单件估价超过 500 会追加 LUXURY_ITEM 类型；基础定义价 150，占 1×3 格，类型 HOUSEHOLD_GOOD 并带 GEMSTONE_TAG'
+    source: '据 TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260; Fishing.Items.nautilite.json:425-439; TackleShop/GemProcessingManualView.cs:219-236'
+sources:
+  - source: '螺石加工台首饰加工（绿萤芯 + 项链模具）'
+    detail: '在加工台首饰加工区放入 1 颗绿萤芯与项链模具并完成排样切割，配方表对应输出 gf_nautilite_necklace_1；一次排样可产多枚，成品全部放入产出区后才销毁绿萤芯并消耗底托，空间不足时整批回滚并保留原料与排样（据 Fishing.Items.nautilite.json:98-105; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop/GemCutInspectionView.cs:273-292）'
+    probability: '不随机：取决于排样中有效轮廓的件数'
+related:
+  - 'gf_nautilite_ore_1'
+  - 'gf_nautilite_mold_necklace'
+  - 'gf_nautilite_ring_1'
+  - 'gf_nautilite_earring_1'
+  - 'gf_nautilite_necklace_2'
+  - 'gf_nautilite_necklace_3'
+  - 'gf_nautilite_necklace_4'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_chlorite_powder'
+notes: '价格 150，占 1×3 格，类型 HOUSEHOLD_GOOD，带 GEMSTONE_TAG，挂 gemHandCut 与 mineralOrigin；绿萤芯品质参数 GemBaseValues 30、GemShellPercent 5%，项链首饰底价高于同色戒指与耳环，升级后大件工艺加值 3（据 Fishing.Items.nautilite.json:425-439; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:34-48,72-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260）'
+---

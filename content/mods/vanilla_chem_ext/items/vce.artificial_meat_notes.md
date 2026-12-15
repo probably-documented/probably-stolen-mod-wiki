@@ -1,0 +1,30 @@
+---
+item_id: 'vce.artificial_meat_notes'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'learn'
+    text: '第 1-2 步原料与分离: 营养果约含 5 毫升蛋白质、不含油脂, 一颗咖啡豆约含 8 毫升蛋白质和 8 毫升油脂; 把液体容器接到搅拌机上, 放入原料搅拌 (咖啡因加热到 150°C 以上会转成油脂)。用高效液相色谱仪分离时, 蛋白质极性 58、油脂极性 0, 会进入不同收集槽; 也可用分液漏斗把油脂分到油相再放出水相。色谱仪分出的溶质带溶剂, 要放进蒸发器蒸干; 蛋白质遇酸或碱会变性成杂质, 容器要保持中性。'
+    source: '据 zh.csv:635-636(meat_notes_1, meat_notes_2)'
+  - type: 'learn'
+    text: '第 3-4 步配比与制取细胞悬液: 至少准备 25 毫升干燥原料, 蛋白质占蛋白质与油脂合计的 75%-85% (约 4:1), 两者合计占总量的 95% 以上, 例如 20 毫升蛋白质加 5 毫升油脂; 把容器放进化学制剂成型机, 选「冻存管（细胞悬液）」配方并点输出, 每次消耗 25 毫升原料, 产出一支含 5 毫升细胞悬液的冻存管; 比例不对时会提示「蛋白质和油脂的比例不对」。'
+    source: '据 zh.csv:637-638(meat_notes_3, meat_notes_4);ArtificialMeat.cs:29-43'
+  - type: 'learn'
+    text: '第 5 步培养: 把冻存管放进发酵罐的菌种格, 确保发酵罐装有能量电池、饲料分配器里有足够的热量; 两晚一轮, 每 5 毫升细胞悬液长出 1 块人造肉, 每块消耗 1500 千卡饲料热量; 悬液用完后空冻存管留在菌种格。把几支冻存管合并成一满管 (25 毫升), 一轮就能长出 5 块。'
+    source: '据 zh.csv:639(meat_notes_5);Fermenter.cs:467-534'
+  - type: 'learn'
+    text: '附录: 冻存管容量 25 毫升, 只能装细胞悬液; 拖到另一支冻存管上可以合并细胞悬液, 空掉或在发酵罐里用完后会自动消失。人造肉的价值和标签与原版大肉相同, 可以当作大肉出售或食用。'
+    source: '据 zh.csv:640(meat_notes_6);ArtificialMeat.cs:221-238'
+sources:
+  - source: '进阶化学手册'
+    detail: '手册的「人造肉培养笔记」一章收录同一篇正文, 共用 meat_notes_* 键; 手册价 200, 化学家开局自带。(据 GuideBook.cs:532-539,2366-2385,2404-2422;Notes.cs:123-129)'
+  - source: '展示台'
+    detail: '独立笔记物品只在展示台出现, 正常玩法不流通; 手册里有同样的章节。(据 ShowcaseKit.cs:422-435)'
+related:
+  - 'vce_artificial_meat'
+  - 'vce_meat_cells'
+  - 'vce_fermenter'
+  - 'vce_hplc'
+  - 'vce_sep_funnel'
+  - 'vce.advanced_chem_guide'
+notes: '价格 400,DOCUMENT 品类;克隆原版 handnote,正文与手册同名章节共用 meat_notes_* 键,共 6 行。(据 HandNote.cs:15,36-38;Notes.cs:123-129)'
+---

@@ -1,0 +1,32 @@
+---
+item_id: 'vce_device_thermo'
+mod: 'vanilla_chem_ext'
+usage:
+  - type: 'craft'
+    text: '在核装置装配台「泰勒–乌拉姆式」页装配: 初级槽只能放一枚已装配的内爆式核装置(含助爆式); 次级由惰层、聚变燃料、火花塞三槽组成: 聚变燃料槽只能倒压缩氘化锂(10 mL=1 kg, 容量 15 L, 最多 1500 kg), 火花塞槽装低钚-240 钚或浓缩铀(最多 20 kg), 次级惰层最多 20 块金属锭或 100 kg 贫铀; 三槽都有料且初级在场才能装配, 装料全部消耗。'
+    source: '据 AssemblyBench.cs:1149-1164,1211-1212,793-856,2066-2164;zh.csv:709-713'
+  - type: 'process'
+    text: '次级当量取决于初级与次级 K: 初级 K>=1.2 且当量>=25 kt 时系数为 1, 不足时按 min((K-1)/0.2,当量/25) 的立方重罚, 高于基准只微增(最多 +1%); 聚变燃料纯度按氘化锂占槽内液体比例算, 标准 90%, 低于 90% 按 (纯度/0.9)^3 衰减; 火花塞质量为聚变燃料的 1% 最理想, 3% 以上无加成; 次级 K>=1 时次级当量=0.0975×min(1500,聚变燃料kg)×exp(8×(K-1))×维持时间, 维持时间=0.01×(min(1500,聚变燃料kg)+火花塞kg)+0.05×惰层kg; 总当量=初级当量+次级当量, 次级 K<1 时只保留初级当量。'
+    source: '据 AssemblyBench.cs:793-856;zh.csv:709-713'
+  - type: 'limit'
+    text: '次级自带 2 倍压缩(临界质量按 1/4 计); 火花塞材料系数同点火器(铀 0.7, 钚 max(0,1-3×钚-240占比)), 低钚-240 钚在理想比例时有效质量最高 3 倍; 火花塞超过 20 kg 或聚变燃料超过 1500 kg 时拒绝装配; 没有初级或聚变燃料/火花塞任一槽为空也不能装配。'
+    source: '据 AssemblyBench.cs:633-644,802-844;zh.csv:709-713,804-808'
+  - type: 'story'
+    text: '装配出 K>1 且总当量>1000 kt 的泰勒–乌拉姆装置会触发革命军终局: 次日普里莫·杜鲁蒂来访, 接受可得 50,000 信用点并于次日进入「革命万岁」结局, 拒绝则无事; 另外右键「点燃」可直接进入 vce_vive_la_rev 结局。'
+    source: '据 AssemblyBench.cs:2051-2064,2176-2179;RevRadical.cs:305-323,972-1052;RevRadicalEndingTriggerPatch.cs:12-20;zh.csv:749-755'
+  - type: 'use'
+    text: '右键「核试验」同样不消耗成品: 按当量×200/kt 重算价值并发放其 1/10 现金, 全势力声望 -20, 当量>0 时次日起 7 天核恐慌囤货潮(加价按 20+20×log10(当量) 取整并限制在 20%-120%, 当量>20 kt 时议价必成)。'
+    source: '据 AssemblyBench.cs:1933-1949,1994-2049;NuclearPanic.cs:18-29,72-90;NuclearPanicBargainChancePatch.cs:9-14;zh.csv:700'
+sources:
+  - source: '核装置装配台（泰勒–乌拉姆式）'
+    detail: '在装配台「泰勒–乌拉姆式」页放入内爆式初级、聚变燃料、火花塞与次级惰层后按「装配」得到; 聚变燃料与火花塞槽均需装填且初级在场, 装料全部消耗, 当量=初级当量+次级当量。(据 AssemblyBench.cs:793-856,2066-2164)'
+related:
+  - 'vce_assembly_bench'
+  - 'vce_device_implosion'
+  - 'vce_well_fusion'
+  - 'vce_well_sparkplug'
+  - 'vce_well_tamper_sec'
+  - 'vce.thermo_device_notes'
+  - 'vce_isotope_separator'
+notes: 'WEAPON 品类, 占 3×4, 违禁等级 3; 价格按总当量×200/kt 运行时重算(哑火或次级不响时按实际总当量); K>1 且当量>1000 kt 才会触发革命军终局; 是模组最复杂的终局产品。(据 AssemblyBench.cs:1933-1991,2176-2179;zh.csv:770)'
+---

@@ -1,0 +1,31 @@
+---
+item_id: 'gf_nautilite_ring_2'
+mod: 'ps-fishing-gameplay'
+usage:
+  - type: 'craft'
+    text: '把 1 颗蓝晶芯（2 号宝石）和戒指模具放进加工台首饰加工区，点进入切割后在晶面摆放轮廓：小圆、菱形属于小件，椭圆、水滴属于大件；每个有效轮廓产出一枚蓝晶芯戒指，结算时蓝晶芯被消耗，戒指模具留在原槽可继续使用'
+    source: '据 Fishing.Items.nautilite.json:42-49; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop/GemCutInspectionView.cs:156-169,233-292; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235'
+  - type: 'sell'
+    text: '蓝晶芯戒指小件底价 28、大件底价 58，乘蓝晶芯的来源品质与 1.50 后取整；品质按来源螺种的品级价值和宝石倍率计算，蓝晶芯在重盐螺与虹蚀螺为 110%、沉毒螺为 90%，每件成品的最终价写入 GF_GEMCUT_PRICE 覆盖定义价'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:7-9,34-46,72-97; TackleShop.Mod.Nautilites/GemCutRuntime.cs:237-260; Fishing.Nautilites.json:81-92,112-191'
+  - type: 'craft'
+    text: '加工台升级精度组件后大件蓝晶芯戒指每件底价再加 7；排样后若还能完整放下一个小圆并留刀缝，升级台会额外返还 1 份铜蓝粉；配件格放金属底托时整批加价 20% 且最多 150，成功消耗 1 个底托'
+    source: '据 TackleShop.Logic.Nautilites/MineralValueRules.cs:48,82-92; TackleShop.Mod.Nautilites/GemCutRuntime.cs:105-118,187-209; TackleShop.Logic.Nautilites/GemCutRules.cs:15-17,223-252; TackleShop.Mod.Nautilites/MineralProcessing.cs:37-42'
+  - type: 'limit'
+    text: '价格标签 GF_GEMCUT_PRICE 使成品无法与任何物品堆叠；单枚估价超过 500 会被归为 LUXURY_ITEM；基础定义价 80，占 1×1 格，类型 HOUSEHOLD_GOOD 并带 GEMSTONE_TAG'
+    source: '据 TackleShop.Mod.Nautilites/GemCutRuntime.cs:31-35,237-260; Fishing.Items.nautilite.json:292-306'
+sources:
+  - source: '螺石加工台首饰加工（蓝晶芯 + 戒指模具）'
+    detail: '在加工台首饰加工区放入 1 颗蓝晶芯与戒指模具并完成切割排样，配方表输出为 gf_nautilite_ring_2；一枚宝石晶面可放下多个不重叠且不越界的轮廓，因此一次切割能产出与轮廓数相同的戒指，全部成品放入产出区后才结算（据 Fishing.Items.nautilite.json:42-49; TackleShop.Mod.Nautilites/NautiliteWorkbenchSession.cs:358-413; TackleShop.Mod.Nautilites/GemCutRuntime.cs:136-235; TackleShop.Logic.Nautilites/GemCutRules.cs:150-202）'
+    probability: '不随机：取决于排样中有效轮廓的数量'
+related:
+  - 'gf_nautilite_ore_2'
+  - 'gf_nautilite_mold_ring'
+  - 'gf_nautilite_ring_1'
+  - 'gf_nautilite_ring_3'
+  - 'gf_nautilite_ring_4'
+  - 'gf_nautilite_earring_2'
+  - 'gf_nautilite_workbench'
+  - 'gf_nautilite_azurite_powder'
+notes: '价格 80，占 1×1 格，类型 HOUSEHOLD_GOOD，带 GEMSTONE_TAG，挂 gemHandCut 与 mineralOrigin；蓝晶芯对应品质参数 GemBaseValues 70、GemShellPercent 10%，升级后大件工艺加值 7（据 Fishing.Items.nautilite.json:292-306; Fishing.Nautilites.json:81-92; TackleShop.Logic.Nautilites/MineralValueRules.cs:48,72-92; TackleShop/GemProcessingManualView.cs:233-234）'
+---

@@ -1,0 +1,30 @@
+---
+item_id: 'gsx_modchip_stun_prod'
+mod: 'gunsmith_expansion'
+usage:
+  - type: 'craft'
+    text: '插进打印机芯片槽：进度 20，吃 2 块废金属加 1 卷 3D 打印耗材，一次打出 2 根简易电击刺棒；芯片没标金属件，不需要金属打印模组。'
+    source: '据 GunsmithExpansion/Production.cs:161-172、GunsmithExpansion/Production.cs:248-263'
+  - type: 'use'
+    text: '成品是近战武器（WEAPON + MELEE_WEAPON），不算枪械、无需许可证；基础价值 50、无违禁，限压器完好时接触电击不致命。'
+    source: '据 GunsmithExpansion/Impulse.cs:59-65、GunsmithExpansion/Impulse.cs:68-80、Localization/zh.csv:61-62、Localization/zh.csv:1035、Localization/zh.csv:1037'
+  - type: 'mod'
+    text: '可吃限压解除器（gsx_voltage_delimiter）：对刺棒使用后电压限制解除，武器变致命并永久成为违禁品（2 级），价值 +60；只有刺棒和脉冲手枪能吃它。'
+    source: '据 GunsmithExpansion/Impulse.cs:40-46、GunsmithExpansion/Impulse.cs:104-123、Localization/zh.csv:70-71'
+  - type: 'use'
+    text: '原版打印机的近战批量模组（MachinePrinter.CountMeleeBatchModules 统计的模组）每装一个，完成时额外各追加 1 根简易电击刺棒；这条追加只对脉冲三件套生效，普通配件芯片不享受。'
+    source: '据 GunsmithExpansion/FinishPrintingPatch.cs:58-72、GunsmithExpansion/Impulse.cs:24'
+  - type: 'sell'
+    text: '芯片是 1 级货，军械库标价 240，芯片本体价值 200；成品刺棒本体只值 50。'
+    source: '据 GunsmithExpansion/NightShop.cs:178、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/Production.cs:170-171、GunsmithExpansion/Impulse.cs:63'
+sources:
+  - source: '维克丝军械库'
+    detail: '芯片货页，库存等级 1，合同 I 与对应资格到位就挂；基准价 240，芯片本体价值 200，成品简易电击刺棒价值 50。（据 GunsmithExpansion/NightShop.cs:178、GunsmithExpansion/NightShop.cs:580-609、GunsmithExpansion/Production.cs:161-172、GunsmithExpansion/Impulse.cs:63）'
+related:
+  - 'gsx_stun_prod'
+  - 'gsx_shock_baton'
+  - 'gsx_modchip_shock_baton'
+  - 'gsx_voltage_delimiter'
+  - 'gsx_chip_pouch'
+notes: '价格 200、图标用塑料芯片 printer_chip2；成品占 9×2、无违禁，装上解除器后永久变为 2 级违禁（据 GunsmithExpansion/Production.cs:170-171、GunsmithExpansion/Production.cs:250、GunsmithExpansion/Impulse.cs:43-45、Localization/zh.csv:71）。成品吃的是限压解除器，不能装警棍专属的大容量能量电池（据 GunsmithExpansion/Impulse.cs:32-46）。'
+---

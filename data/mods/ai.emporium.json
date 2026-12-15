@@ -1,10 +1,10 @@
 {
   "id": "ai.emporium",
   "name": "AI 商栈：可能是熟客",
-  "version": "1.3.81",
+  "version": "1.3.96",
   "author": "Yuike",
   "prerequisites": [],
-  "description": "新增 DeepSeek 第一章“留着灯的房间”：匿名礼物、家中探索、六幕剧情、四种结局和住房升级。新增 15 位 AI 拟人访客：Claude 请你估价，Grok 拍改枪订单，千问只收没见过的货，豆包边砍价边念客服话术。每人独立立绘、台词、预算与收购偏好，按大类收货；首次见面会递名片，拨名片上的号码可以约人上门。交易照常累加原版派系声望，不需要开新档。模组管理中的齿轮可调每位访客的开关、出现概率、预算、带货数量和货单。",
+  "description": "新增 DeepSeek 第一章“留着灯的房间”：匿名礼物、家中探索、六幕剧情、四种结局和住房升级。新增 15 位 AI 拟人访客：Claude 请你估价，Grok 拍改枪订单，千问只收没见过的货，豆包边砍价边念客服话术。每人独立立绘、台词、预算与收购偏好，按大类收货；首次见面会递名片，拨名片上的号码可以约人上门。交易照常累加原版派系声望，不需要开新档。模组管理中的齿轮可调每位访客的开关、出现概率、预算、带货数量、货单和电话名单。",
   "itemCount": 36,
   "items": [
     {
@@ -182,7 +182,7 @@
         "DOCUMENT"
       ],
       "tags": [],
-      "description": "上层区企业的标准商务名片。出售能量电池、耗材与少量扩容套件；全款买下店铺或还清房贷后，默认货单每次另含一件原版超科技，占用原有带货名额。收购奢侈品、通行卡和零食。",
+      "description": "上层区企业的标准商务名片。出售能量电池、耗材和少量扩容套件。买断店铺或还清房贷后，默认货单每次留一格给超科技商品。收购奢侈品、通行卡、零食和3D打印机芯片。",
       "flavor": null,
       "usage": [],
       "sources": [],
@@ -342,7 +342,7 @@
         "DOCUMENT"
       ],
       "tags": [],
-      "description": "背面记满元件参数的方格纸名片。出售一次性电池、解序器芯片、模块与材料，收购工具和药品。",
+      "description": "背面记满元件参数的方格纸名片。出售一次性电池、解序器芯片、模块和材料，收购工具、药品和3D打印机芯片。",
       "flavor": null,
       "usage": [],
       "sources": [],
@@ -406,7 +406,7 @@
         "DOCUMENT"
       ],
       "tags": [],
-      "description": "带淡淡酒香的压纹名片，来自上层区酒窖侍酒师。出售酒水与加工食品，收购零食、加工食品和奢侈品。",
+      "description": "带淡淡酒香的压纹名片，来自上层区酒窖侍酒师。出售酒水与加工食品，解锁退休酿酒师后偶尔带空酒瓶或酵母。收购零食、加工食品和奢侈品。",
       "flavor": null,
       "usage": [],
       "sources": [],
@@ -541,7 +541,7 @@
       "notes": null,
       "provenance": {
         "name": "declared:Localization/zh.csv:1880 (AiEmporium/GlmFolio.cs:111)",
-        "price": "declared:AiEmporium/GlmFolio.cs:118 (obj.unitValue = 0L)",
+        "price": "declared:AiEmporium/GlmFolio.cs:118 (val.unitValue = 0L)",
         "icon": "declared:AiEmporium/GlmFolio.cs:110 (嵌入贴图 AiEmporium.Textures.Items.glm_card_folio.png)",
         "description": "declared:Localization/zh.csv:1876 (AiEmporium/GlmFolio.cs:112)",
         "categories": "declared:AiEmporium/GlmFolio.cs:113",
@@ -671,10 +671,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "name": "declared:Localization/zh.csv:2019 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/pristine",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:117 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2018,2019",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -702,10 +702,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "name": "declared:Localization/zh.csv:2019 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/damaged",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:117 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2018,2019",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -733,10 +733,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2016 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "name": "declared:Localization/zh.csv:2019 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/corrupted",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:117 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2015,2016",
+        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette5\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2018,2019",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -765,10 +765,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "name": "declared:Localization/zh.csv:2017 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/pristine",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:118 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "icon": "declared:AiEmporium/KimiTapes.cs:122 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2016,2017",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -796,10 +796,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "name": "declared:Localization/zh.csv:2017 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/damaged",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:118 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "icon": "declared:AiEmporium/KimiTapes.cs:122 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2016,2017",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -827,10 +827,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2014 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "name": "declared:Localization/zh.csv:2017 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/corrupted",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:118 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2013,2014",
+        "icon": "declared:AiEmporium/KimiTapes.cs:122 (Tracks 的 Sprite \"cassette8\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2016,2017",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -859,10 +859,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "name": "declared:Localization/zh.csv:2013 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/pristine",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:119 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "icon": "declared:AiEmporium/KimiTapes.cs:123 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2012,2013",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -890,10 +890,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "name": "declared:Localization/zh.csv:2013 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/damaged",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:119 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "icon": "declared:AiEmporium/KimiTapes.cs:123 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2012,2013",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -921,10 +921,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2010 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "name": "declared:Localization/zh.csv:2013 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/corrupted",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:119 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2009,2010",
+        "icon": "declared:AiEmporium/KimiTapes.cs:123 (Tracks 的 Sprite \"cassette6\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2012,2013",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -953,10 +953,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "name": "declared:Localization/zh.csv:2015 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/pristine",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:120 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "icon": "declared:AiEmporium/KimiTapes.cs:124 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2014,2015",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -984,10 +984,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "name": "declared:Localization/zh.csv:2015 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/damaged",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:120 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "icon": "declared:AiEmporium/KimiTapes.cs:124 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2014,2015",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1015,10 +1015,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2012 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "name": "declared:Localization/zh.csv:2015 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/corrupted",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:120 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2011,2012",
+        "icon": "declared:AiEmporium/KimiTapes.cs:124 (Tracks 的 Sprite \"cassette9\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2014,2015",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1047,10 +1047,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/pristine",
+        "name": "declared:Localization/zh.csv:2021 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/pristine",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 0: unitValue 150)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "icon": "declared:AiEmporium/KimiTapes.cs:125 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2020,2021",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART + LUXURY_ITEM)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1078,10 +1078,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/damaged",
+        "name": "declared:Localization/zh.csv:2021 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/damaged",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 1: unitValue 70)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "icon": "declared:AiEmporium/KimiTapes.cs:125 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2020,2021",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1109,10 +1109,10 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Localization/zh.csv:2018 (AiEmporium/KimiTapes.cs:179) + 本体 item_cassette_prefix/corrupted",
+        "name": "declared:Localization/zh.csv:2021 (AiEmporium/KimiTapes.cs:183) + 本体 item_cassette_prefix/corrupted",
         "price": "declared:本体 MiscItemDirectory.cs:1331-1351 (state 2: unitValue 35)",
-        "icon": "declared:AiEmporium/KimiTapes.cs:121 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
-        "flavor": "declared:AiEmporium/KimiTapes.cs:180 + Localization/zh.csv:2017,2018",
+        "icon": "declared:AiEmporium/KimiTapes.cs:125 (Tracks 的 Sprite \"cassette10\", 本体图集 Items/items_amenities)",
+        "flavor": "declared:AiEmporium/KimiTapes.cs:184 + Localization/zh.csv:2020,2021",
         "categories": "declared:本体 MiscItemDirectory.cs:1338-1345 (ART)",
         "usage": "待补充",
         "sources": "待补充"
@@ -1138,8 +1138,8 @@
       "related": [],
       "notes": "241 个产业间储物容器只列第一件: 它们按同一模板生成, id 连续编号, 数值一致",
       "provenance": {
-        "name": "declared:Localization/zh.csv:1502 (AiEmporium/DeepSeekConstruction.cs:4696)",
-        "price": "declared:AiEmporium/DeepSeekConstruction.cs:4697 (obj.unitValue = 0L)",
+        "name": "declared:Localization/zh.csv:1502 (AiEmporium/DeepSeekConstruction.cs:4934)",
+        "price": "declared:AiEmporium/DeepSeekConstruction.cs:4935 (val.unitValue = 0L)",
         "usage": "待补充",
         "sources": "待补充"
       }

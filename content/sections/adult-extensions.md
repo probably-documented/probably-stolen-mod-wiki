@@ -6,6 +6,7 @@ mods:
   - probably_eleanor_followup
   - DailyWearWorkshop
   - red_light_district
+  - PUKEY_GODDESS_SHOT_TRICK
 cards: true
 ---
 

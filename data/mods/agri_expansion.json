@@ -1,11 +1,11 @@
 {
   "id": "agri_expansion",
   "name": "深空当铺／可能是牧场物语 / Probably a Farm Story",
-  "version": "2.0.14",
+  "version": "2.3.11",
   "author": "竹取",
   "prerequisites": [],
-  "description": "可能是牧场物语 2.0.14。修复金属锭无法为酿酒终端扩容，包含料理成品归仓、夜间厨师和物资销毁。 Probably a Farm Story 2.0.14 fixes brewing terminal upgrades with metal ingots and includes warehouse delivery, the overnight chef and stock disposal.",
-  "itemCount": 331,
+  "description": "新增风见幽香的花妖委托与养成（测试），开花后点击花妖或按 F7。包含集成农场、贸易终端、种植养殖、料理、酿酒、香水和缝纫。 Adds a farm, trade terminal, crops, livestock, cooking, brewing, perfumery and tailoring. New Flower Spirit quest and care panel (beta, Simplified Chinese). Press F7 after flowering.",
+  "itemCount": 332,
   "items": [
     {
       "id": "plasma_leaf_s",
@@ -9823,6 +9823,34 @@
       }
     },
     {
+      "id": "agri_dense_plasma",
+      "aliases": [],
+      "name": "致密电浆体",
+      "mod": "agri_expansion",
+      "price": null,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/agri_expansion/agri_dense_plasma.png",
+      "categories": [],
+      "tags": [],
+      "description": "电浆草叶×6＋3D打印耗材×1。六片叶子的总电量决定容量。耗尽前可用叶片补电，耗尽后返还一份打印耗材。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:AgriExpansion/AgriDensePlasma.cs:39",
+        "icon": "declared:AgriExpansion/AgriDensePlasma.cs:39 (SetSpriteAndShapeFromMod)",
+        "description": "declared:AgriExpansion/AgriDensePlasma.cs:12,43 (Recipe)",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:AgriExpansion/AgriDensePlasma.cs:40 (SetDataFill(1, 2, 1))"
+      }
+    },
+    {
       "id": "agri_food_packer",
       "aliases": [],
       "name": "手动食品打包台",
@@ -9869,7 +9897,7 @@
         "DOCUMENT"
       ],
       "tags": [],
-      "description": "开通工业化处理后，选好供料农场并开启从农场补料。制作时优先用机内原料，缺少的从该农场仓库扣除，遵守加工许可和保留量；默认关闭，可随时关回手动。\n\n选择肉、鱼、菜中的一种或多种配方，将原料拖入原料区，点击【立即打包】。\n\n所选配方的每类原料都须至少6格，按实际占格数累计，堆叠物品按数量折算。每批消耗原料区内全部对应类别的食材；其他类别留在原料区。\n\n每批输出一份2×3格餐包。单类价值×1.1，双类×1.3，三类×1.5，向下取整。计价包含原料的美味或难吃特性。成品基础价值超过500时属于奢侈品。热量为原料热量之和。\n\n手工打包，不耗电，不需要额外包装材料，也不需要过夜。输出区空间不足则不消耗原料。\n\n肉类：原版肉块及带肉类标记的食物。鱼类：鱼肉、鳗鱼肉等切块。菜类：荧光莓、填料草、可食用菌、酿酒果实及倭瓜。活鱼、整只动物、种子、化学用途植物和已打包餐包不能投入。",
+      "description": "电浆草叶×6＋3D打印耗材×1。六片叶子的总电量决定容量。耗尽前可用叶片补电，耗尽后返还一份打印耗材。\n\n开通工业化处理后，选好供料农场并开启从农场补料。制作时优先用机内原料，缺少的从该农场仓库扣除，遵守加工许可和保留量；默认关闭，可随时关回手动。\n\n选择肉、鱼、菜中的一种或多种配方，将原料拖入原料区，点击【立即打包】。\n\n所选配方的每类原料都须至少6格，按实际占格数累计，堆叠物品按数量折算。每批消耗原料区内全部对应类别的食材；其他类别留在原料区。\n\n每批输出一份2×3格餐包。单类价值×1.1，双类×1.3，三类×1.5，向下取整。计价包含原料的美味或难吃特性。成品基础价值超过500时属于奢侈品。热量为原料热量之和。\n\n手工打包，不耗电，不需要额外包装材料，也不需要过夜。输出区空间不足则不消耗原料。\n\n肉类：原版肉块及带肉类标记的食物。鱼类：鱼肉、鳗鱼肉等切块。菜类：荧光莓、填料草、可食用菌、酿酒果实及倭瓜。活鱼、整只动物、种子、化学用途植物和已打包餐包不能投入。",
       "flavor": null,
       "usage": [],
       "sources": [],

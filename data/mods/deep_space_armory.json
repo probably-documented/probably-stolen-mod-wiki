@@ -1,11 +1,11 @@
 {
   "id": "deep_space_armory",
   "name": "深空前线：可能是铁血工造 / Probably the Iron Blood Works",
-  "version": "1.5.5",
+  "version": "1.7.7",
   "author": "sumi桃",
   "prerequisites": [],
   "description": "深空前线：新增一批枪械、弹匣、零件、打印机芯片与可携带的制造机器，以及阵营「铁血工造」和上门的商人。",
-  "itemCount": 119,
+  "itemCount": 136,
   "items": [
     {
       "id": "gw_part_precision",
@@ -152,21 +152,21 @@
       "icon": "items/deep_space_armory/gw_mag_9mm.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（15 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -184,22 +184,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（15 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -217,22 +217,55 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（15 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_hp",
+      "aliases": [],
+      "name": "9mm 弹匣（已装填·空尖）",
+      "mod": "deep_space_armory",
+      "price": 75,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_hp.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "1 盒容量，已装填完毕。",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -248,21 +281,21 @@
       "icon": "items/deep_space_armory/gw_mag_9mm_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（15 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -280,22 +313,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（15 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -313,22 +346,55 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（15 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:131",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
+      }
+    },
+    {
+      "id": "gw_mag_9mm_high_hp",
+      "aliases": [],
+      "name": "9mm 加长弹匣（已装填·空尖）",
+      "mod": "deep_space_armory",
+      "price": 170,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_mag_9mm_high_hp.png",
+      "categories": [
+        "AMMUNITION"
+      ],
+      "tags": [],
+      "description": "2 盒容量，已装填完毕。",
+      "flavor": "已装填完毕，可直接装入枪械使用。",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:135",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -344,21 +410,21 @@
       "icon": "items/deep_space_armory/gw_mag_45.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（7 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -376,28 +442,28 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（7 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
       "id": "gw_mag_45_ap",
       "aliases": [],
-      "name": ".45 弹匣（已装填·穿甲）",
+      "name": ".45 弹匣（已装填·空尖）",
       "mod": "deep_space_armory",
       "price": 107,
       "shape": [
@@ -409,22 +475,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（7 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -440,21 +506,21 @@
       "icon": "items/deep_space_armory/gw_mag_45_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（7 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -472,28 +538,28 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（7 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
       "id": "gw_mag_45_high_ap",
       "aliases": [],
-      "name": ".45 加长弹匣（已装填·穿甲）",
+      "name": ".45 加长弹匣（已装填·空尖）",
       "mod": "deep_space_armory",
       "price": 330,
       "shape": [
@@ -505,22 +571,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（7 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:132",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:136",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -536,21 +602,21 @@
       "icon": "items/deep_space_armory/gw_mag_556.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -568,22 +634,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -601,22 +667,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -632,21 +698,21 @@
       "icon": "items/deep_space_armory/gw_mag_556_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -664,22 +730,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -697,22 +763,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:145",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:149",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -728,21 +794,21 @@
       "icon": "items/deep_space_armory/gw_mag_545.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -760,22 +826,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -793,22 +859,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -824,21 +890,21 @@
       "icon": "items/deep_space_armory/gw_mag_545_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -856,22 +922,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -889,22 +955,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:146",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:150",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -920,21 +986,21 @@
       "icon": "items/deep_space_armory/gw_mag_762x39.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -952,22 +1018,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -985,22 +1051,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（30 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1016,21 +1082,21 @@
       "icon": "items/deep_space_armory/gw_mag_762x39_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（30 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1048,22 +1114,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1081,22 +1147,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（30 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:152",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:156",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1112,21 +1178,21 @@
       "icon": "items/deep_space_armory/gw_mag_762x51.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（20 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1144,22 +1210,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（20 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1177,22 +1243,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（20 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1208,21 +1274,21 @@
       "icon": "items/deep_space_armory/gw_mag_762x51_high.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 2 盒（20 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "2 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1240,22 +1306,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（20 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1273,22 +1339,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 2 盒（20 发）",
+      "description": "2 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:153",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:157",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1304,21 +1370,21 @@
       "icon": "items/deep_space_armory/gw_mag_939.png",
       "categories": [],
       "tags": [],
-      "description": "空匣，可灌装 1 盒（20 发）",
-      "flavor": "空弹匣。放进弹药灌装机即可装填，不需要芯片；机器只需通电和材料。",
+      "description": "1 盒容量，空匣。把子弹压进弹匣即可装填。",
+      "flavor": "空弹匣。把子弹压进弹匣即可装填，不需要机器，也不需要芯片。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:159",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:163",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -1336,22 +1402,22 @@
         "AMMUNITION"
       ],
       "tags": [],
-      "description": "已灌装 1 盒（20 发）",
+      "description": "1 盒容量，已装填完毕。",
       "flavor": "已装填完毕，可直接装入枪械使用。",
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MagItems.cs:22",
-        "price": "declared:Gunworks/MagContent.cs:159",
-        "icon": "declared:Gunworks/MagItems.cs:16",
-        "description": "declared:Gunworks/MagItems.cs:23",
-        "flavor": "declared:Gunworks/MagItems.cs:24",
-        "categories": "declared:Gunworks/MagItems.cs:33",
+        "name": "declared:Gunworks/MagItems.cs:30",
+        "price": "declared:Gunworks/MagContent.cs:163",
+        "icon": "declared:Gunworks/MagItems.cs:22",
+        "description": "declared:Gunworks/MagItems.cs:31",
+        "flavor": "declared:Gunworks/MagItems.cs:32",
+        "categories": "declared:Gunworks/MagItems.cs:53",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MagItems.cs:78"
+        "shape": "declared:Gunworks/MagItems.cs:201"
       }
     },
     {
@@ -2536,7 +2602,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:77",
         "price": "declared:Gunworks/EarlyGunsContent.cs:88",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:90",
         "usage": "待补充",
@@ -2571,7 +2637,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:99",
         "price": "declared:Gunworks/EarlyGunsContent.cs:110",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:112",
         "usage": "待补充",
@@ -2606,7 +2672,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:121",
         "price": "declared:Gunworks/EarlyGunsContent.cs:132",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:134",
         "usage": "待补充",
@@ -2641,7 +2707,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:143",
         "price": "declared:Gunworks/EarlyGunsContent.cs:154",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:156",
         "usage": "待补充",
@@ -2676,7 +2742,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:165",
         "price": "declared:Gunworks/EarlyGunsContent.cs:176",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:178",
         "usage": "待补充",
@@ -2711,7 +2777,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:187",
         "price": "declared:Gunworks/EarlyGunsContent.cs:198",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:200",
         "usage": "待补充",
@@ -2746,7 +2812,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:209",
         "price": "declared:Gunworks/EarlyGunsContent.cs:220",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:222",
         "usage": "待补充",
@@ -2781,7 +2847,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:231",
         "price": "declared:Gunworks/EarlyGunsContent.cs:242",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:244",
         "usage": "待补充",
@@ -2816,7 +2882,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:253",
         "price": "declared:Gunworks/EarlyGunsContent.cs:264",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:266",
         "usage": "待补充",
@@ -2851,7 +2917,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:275",
         "price": "declared:Gunworks/EarlyGunsContent.cs:286",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:288",
         "usage": "待补充",
@@ -2886,7 +2952,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:297",
         "price": "declared:Gunworks/EarlyGunsContent.cs:308",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:310",
         "usage": "待补充",
@@ -2921,7 +2987,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:319",
         "price": "declared:Gunworks/EarlyGunsContent.cs:330",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:332",
         "usage": "待补充",
@@ -2956,7 +3022,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:341",
         "price": "declared:Gunworks/EarlyGunsContent.cs:352",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:354",
         "usage": "待补充",
@@ -2991,7 +3057,7 @@
         "name": "declared:Gunworks/EarlyGunsContent.cs:363",
         "price": "declared:Gunworks/EarlyGunsContent.cs:374",
         "icon": "declared:Gunworks/GunItems.cs:121",
-        "description": "declared:Gunworks/GunItems.cs:419",
+        "description": "declared:Gunworks/GunItems.cs:431",
         "flavor": "declared:Gunworks/GunItems.cs:141",
         "categories": "declared:Gunworks/EarlyGunsContent.cs:376",
         "usage": "待补充",
@@ -3230,14 +3296,14 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MachineController.cs:209",
+        "name": "declared:Gunworks/MachineController.cs:219",
         "price": "declared:Gunworks/MachinesContent.cs:18",
-        "icon": "declared:Gunworks/MachineController.cs:203",
-        "description": "declared:Gunworks/MachineController.cs:210",
-        "categories": "declared:Gunworks/MachineController.cs:217",
+        "icon": "declared:Gunworks/MachineController.cs:213",
+        "description": "declared:Gunworks/MachineController.cs:220",
+        "categories": "declared:Gunworks/MachineController.cs:227",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MachineController.cs:208"
+        "shape": "declared:Gunworks/MachineController.cs:218"
       }
     },
     {
@@ -3262,22 +3328,22 @@
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MachineController.cs:209",
+        "name": "declared:Gunworks/MachineController.cs:219",
         "price": "declared:Gunworks/MachinesContent.cs:29",
-        "icon": "declared:Gunworks/MachineController.cs:203",
-        "description": "declared:Gunworks/MachineController.cs:210",
-        "categories": "declared:Gunworks/MachineController.cs:217",
+        "icon": "declared:Gunworks/MachineController.cs:213",
+        "description": "declared:Gunworks/MachineController.cs:220",
+        "categories": "declared:Gunworks/MachineController.cs:227",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MachineController.cs:208"
+        "shape": "declared:Gunworks/MachineController.cs:218"
       }
     },
     {
       "id": "gw_machine_ammo",
       "aliases": [],
-      "name": "灌装机",
+      "name": "弹药压制机",
       "mod": "deep_space_armory",
-      "price": 600,
+      "price": 150,
       "shape": [
         3,
         4
@@ -3287,21 +3353,21 @@
         "MACHINE"
       ],
       "tags": [],
-      "description": "把空弹匣灌装成满匣，每批一匣，一晚最多三匣。芯片决定能灌哪些口径。",
+      "description": "把弹壳、弹头、火药和底火组装成成品子弹，也能清洗用过的弹壳。每晚自动压制。可安装模组：性能提高每晚工作量、效率降低能耗，每 100% 质量额外产出 1 发，并提高清洗转化率。",
       "flavor": null,
       "usage": [],
       "sources": [],
       "related": [],
       "notes": null,
       "provenance": {
-        "name": "declared:Gunworks/MachineController.cs:209",
+        "name": "declared:Gunworks/MachineController.cs:219",
         "price": "declared:Gunworks/MachinesContent.cs:40",
-        "icon": "declared:Gunworks/MachineController.cs:203",
-        "description": "declared:Gunworks/MachineController.cs:210",
-        "categories": "declared:Gunworks/MachineController.cs:217",
+        "icon": "declared:Gunworks/MachineController.cs:213",
+        "description": "declared:Gunworks/MachineController.cs:220",
+        "categories": "declared:Gunworks/MachineController.cs:227",
         "usage": "待补充",
         "sources": "待补充",
-        "shape": "declared:Gunworks/MachineController.cs:208"
+        "shape": "declared:Gunworks/MachineController.cs:218"
       }
     },
     {
@@ -3354,7 +3420,7 @@
       "notes": null,
       "provenance": {
         "name": "declared:Gunworks/CrateItems.cs:49",
-        "price": "declared:Gunworks/CratesContent.cs:52",
+        "price": "declared:Gunworks/CratesContent.cs:51",
         "icon": "declared:Gunworks/CrateItems.cs:43",
         "description": "declared:Gunworks/CrateItems.cs:50",
         "usage": "待补充",
@@ -3383,7 +3449,7 @@
       "notes": null,
       "provenance": {
         "name": "declared:Gunworks/CrateItems.cs:49",
-        "price": "declared:Gunworks/CratesContent.cs:76",
+        "price": "declared:Gunworks/CratesContent.cs:75",
         "icon": "declared:Gunworks/CrateItems.cs:43",
         "description": "declared:Gunworks/CrateItems.cs:50",
         "usage": "待补充",
@@ -3412,7 +3478,7 @@
       "notes": null,
       "provenance": {
         "name": "declared:Gunworks/CrateItems.cs:49",
-        "price": "declared:Gunworks/CratesContent.cs:104",
+        "price": "declared:Gunworks/CratesContent.cs:103",
         "icon": "declared:Gunworks/CrateItems.cs:43",
         "description": "declared:Gunworks/CrateItems.cs:50",
         "usage": "待补充",
@@ -3460,8 +3526,8 @@
       "mod": "deep_space_armory",
       "price": 0,
       "shape": [
-        5,
-        4
+        3,
+        3
       ],
       "icon": "items/deep_space_armory/gw_guard_ant.png",
       "categories": [
@@ -3913,6 +3979,489 @@
         "usage": "待补充",
         "sources": "待补充",
         "shape": "declared:Gunworks/TerminalItem.cs:29"
+      }
+    },
+    {
+      "id": "gw_anti_rad_agent",
+      "aliases": [],
+      "name": "抗坍塌辐射剂",
+      "mod": "deep_space_armory",
+      "price": 200,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_anti_rad_agent.png",
+      "categories": [
+        "CHEMICAL_SUPPLIES"
+      ],
+      "tags": [],
+      "description": "以坍塌结晶研磨的药剂",
+      "flavor": "遭到坍塌辐射24小时内必须服用",
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/AntiRadAgent.cs:32",
+        "price": "declared:Gunworks/AntiRadAgent.cs:13",
+        "icon": "declared:Gunworks/AntiRadAgent.cs:30",
+        "description": "declared:Gunworks/AntiRadAgent.cs:33",
+        "flavor": "declared:Gunworks/AntiRadAgent.cs:34",
+        "categories": "declared:Gunworks/AntiRadAgent.cs:38",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/AntiRadAgent.cs:31"
+      }
+    },
+    {
+      "id": "gw_collapse_compressor",
+      "aliases": [],
+      "name": "坍塌压缩机",
+      "mod": "deep_space_armory",
+      "price": 1200,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_compressor.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "将浓度 99.9% 以上的坍塌液压制为纯坍缩液。压缩每ml坍塌液耗电0.5KJ，单次处理上限 20 mL。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseCompressor.cs:74",
+        "price": "declared:Gunworks/CollapseCompressor.cs:77",
+        "icon": "declared:Gunworks/CollapseCompressor.cs:71",
+        "description": "declared:Gunworks/CollapseCompressor.cs:75",
+        "categories": "declared:Gunworks/CollapseCompressor.cs:82",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseCompressor.cs:73"
+      }
+    },
+    {
+      "id": "gw_collapse_seed_crystal",
+      "aliases": [],
+      "name": "坍塌晶种",
+      "mod": "deep_space_armory",
+      "price": 120,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_seed_crystal.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "结晶核心。投入结晶槽后由生成的坍塌结晶取代。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseCrystal.cs:129",
+        "price": "declared:Gunworks/CollapseCrystal.cs:132",
+        "icon": "declared:Gunworks/CollapseCrystal.cs:127",
+        "description": "declared:Gunworks/CollapseCrystal.cs:130",
+        "categories": "declared:Gunworks/CollapseCrystal.cs:134",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseCrystal.cs:128"
+      }
+    },
+    {
+      "id": "gw_collapse_crystal",
+      "aliases": [],
+      "name": "坍塌结晶",
+      "mod": "deep_space_armory",
+      "price": 1350,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_crystal_m.png",
+      "categories": [
+        "MATERIAL",
+        "REFINED_MATERIAL",
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "在不受外力影响的情况下，坍塌结晶大多表现为类水晶的晶簇状。在使用净化技术除去坍塌辐射后，这种类水晶的硅状物将不再被坍塌辐射影响，表现出对坍塌辐射的完全抗性。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseCrystal.cs:164",
+        "price": "declared:Gunworks/CollapseCrystal.cs:184",
+        "icon": "declared:Gunworks/CollapseCrystal.cs:214",
+        "description": "declared:Gunworks/CollapseCrystal.cs:165",
+        "categories": "declared:Gunworks/CollapseCrystal.cs:168",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseCrystal.cs:213"
+      }
+    },
+    {
+      "id": "gw_collapse_crystallizer",
+      "aliases": [],
+      "name": "坍塌结晶槽",
+      "mod": "deep_space_armory",
+      "price": 1400,
+      "shape": [
+        3,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_crystallizer.png",
+      "categories": [
+        "MACHINE"
+      ],
+      "tags": [],
+      "description": "以纯坍缩液培育坍塌结晶。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseCrystallizer.cs:173",
+        "price": "declared:Gunworks/CollapseCrystallizer.cs:176",
+        "icon": "declared:Gunworks/CollapseCrystallizer.cs:172",
+        "description": "declared:Gunworks/CollapseCrystallizer.cs:174",
+        "categories": "declared:Gunworks/CollapseCrystallizer.cs:181",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseCrystallizer.cs:171"
+      }
+    },
+    {
+      "id": "gw_epiphyllum_seed",
+      "aliases": [],
+      "name": "坍塌昙花种子",
+      "mod": "deep_space_armory",
+      "price": 300,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_epiphyllum_seed.png",
+      "categories": [
+        "SEED"
+      ],
+      "tags": [],
+      "description": "水培植物。每夜由水体中的坍塌液转化耐久，充能后可对机器使用，使其完成一次运转",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseEpiphyllum.cs:64",
+        "price": "declared:Gunworks/CollapseEpiphyllum.cs:68",
+        "icon": "declared:Gunworks/CollapseEpiphyllum.cs:62",
+        "description": "declared:Gunworks/CollapseEpiphyllum.cs:65",
+        "categories": "declared:Gunworks/CollapseEpiphyllum.cs:67",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseEpiphyllum.cs:63"
+      }
+    },
+    {
+      "id": "gw_collapse_filter",
+      "aliases": [],
+      "name": "坍塌净水器",
+      "mod": "deep_space_armory",
+      "price": 400,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_filter.png",
+      "categories": [
+        "HOUSEHOLD_GOOD"
+      ],
+      "tags": [],
+      "description": "以坍塌结晶切削的便携净水装置。将液体容器内的水净化至优质水，每 100 mL 消耗 1 点耐久，耐久上限 600，每夜恢复 60。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapseFilter.cs:36",
+        "price": "declared:Gunworks/CollapseFilter.cs:39",
+        "icon": "declared:Gunworks/CollapseFilter.cs:31",
+        "description": "declared:Gunworks/CollapseFilter.cs:37",
+        "categories": "declared:Gunworks/CollapseFilter.cs:38",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapseFilter.cs:30"
+      }
+    },
+    {
+      "id": "gw_collapse_perfume",
+      "aliases": [],
+      "name": "坍塌液香水",
+      "mod": "deep_space_armory",
+      "price": 1000,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_perfume.png",
+      "categories": [
+        "LUXURY_ITEM"
+      ],
+      "tags": [],
+      "description": "使用时使当前顾客的购买价格降低 50%，可用 5 次。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapsePerfume.cs:24",
+        "price": "declared:Gunworks/CollapsePerfume.cs:26",
+        "icon": "declared:Gunworks/CollapsePerfume.cs:23",
+        "description": "declared:Gunworks/CollapsePerfume.cs:25",
+        "categories": "declared:Gunworks/CollapsePerfume.cs:27",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapsePerfume.cs:22"
+      }
+    },
+    {
+      "id": "gw_collapse_pure",
+      "aliases": [],
+      "name": "纯坍缩液",
+      "mod": "deep_space_armory",
+      "price": 10,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_collapse_pure.png",
+      "categories": [
+        "MATERIAL"
+      ],
+      "tags": [],
+      "description": "坍塌液的压缩态，按毫升计量。可用作多种原料。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/CollapsePure.cs:27",
+        "price": "declared:Gunworks/CollapsePure.cs:30",
+        "icon": "declared:Gunworks/CollapsePure.cs:26",
+        "description": "declared:Gunworks/CollapsePure.cs:28",
+        "categories": "declared:Gunworks/CollapsePure.cs:32",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/CollapsePure.cs:25"
+      }
+    },
+    {
+      "id": "gw_dreamer_note",
+      "aliases": [],
+      "name": "电话号码纸条",
+      "mod": "deep_space_armory",
+      "price": 0,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_dreamer_note.png",
+      "categories": [
+        "DOCUMENT"
+      ],
+      "tags": [],
+      "description": "一张手写便条，上面只写了一串号码。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/DreamerPhone.cs:51",
+        "price": "declared:Gunworks/DreamerPhone.cs:53",
+        "icon": "declared:Gunworks/DreamerPhone.cs:50",
+        "description": "declared:Gunworks/DreamerPhone.cs:52",
+        "categories": "declared:Gunworks/DreamerPhone.cs:56",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/DreamerPhone.cs:50"
+      }
+    },
+    {
+      "id": "gw_module_ogas_core",
+      "aliases": [],
+      "name": "OGAS 主脑模组",
+      "mod": "deep_space_armory",
+      "price": 500,
+      "shape": [
+        1,
+        1
+      ],
+      "icon": "items/deep_space_armory/gw_module_ogas_core.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "位于模组槽正中心时生效：复制其它模组的正面效果，并抵消一半负面效果。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OgasCoreModule.cs:25",
+        "price": "declared:Gunworks/OgasCoreModule.cs:29",
+        "icon": "declared:Gunworks/OgasCoreModule.cs:23",
+        "description": "declared:Gunworks/OgasCoreModule.cs:26",
+        "categories": "declared:Gunworks/OgasCoreModule.cs:27",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OgasCoreModule.cs:24"
+      }
+    },
+    {
+      "id": "gw_module_ogas_edge",
+      "aliases": [],
+      "name": "OGAS 边缘模组",
+      "mod": "deep_space_armory",
+      "price": 210,
+      "shape": [
+        2,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_module_ogas_edge.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "同时贴住模组舱两条边时，自身属性翻倍。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OgasEdgeModule.cs:23",
+        "price": "declared:Gunworks/OgasEdgeModule.cs:27",
+        "icon": "declared:Gunworks/OgasEdgeModule.cs:21",
+        "description": "declared:Gunworks/OgasEdgeModule.cs:24",
+        "categories": "declared:Gunworks/OgasEdgeModule.cs:25",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OgasEdgeModule.cs:22"
+      }
+    },
+    {
+      "id": "gw_module_ogas_resonance",
+      "aliases": [],
+      "name": "OGAS 共振模组",
+      "mod": "deep_space_armory",
+      "price": 180,
+      "shape": [
+        1,
+        2
+      ],
+      "icon": "items/deep_space_armory/gw_module_ogas_resonance.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "吸收相邻模组加成的 25%；相邻三个以上模组时改为 50%。",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OgasResonanceModule.cs:24",
+        "price": "declared:Gunworks/OgasResonanceModule.cs:28",
+        "icon": "declared:Gunworks/OgasResonanceModule.cs:22",
+        "description": "declared:Gunworks/OgasResonanceModule.cs:25",
+        "categories": "declared:Gunworks/OgasResonanceModule.cs:26",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OgasResonanceModule.cs:23"
+      }
+    },
+    {
+      "id": "gw_module_ogas_king",
+      "aliases": [],
+      "name": "OGAS 国王模组",
+      "mod": "deep_space_armory",
+      "price": 360,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_module_ogas_king.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OgasRoyalModules.cs:19",
+        "price": "declared:Gunworks/OgasRoyalModules.cs:23",
+        "icon": "declared:Gunworks/OgasRoyalModules.cs:17",
+        "description": "declared:Gunworks/OgasRoyalModules.cs:20",
+        "categories": "declared:Gunworks/OgasRoyalModules.cs:21",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OgasRoyalModules.cs:18"
+      }
+    },
+    {
+      "id": "gw_module_ogas_queen",
+      "aliases": [],
+      "name": "OGAS 王后模组",
+      "mod": "deep_space_armory",
+      "price": 360,
+      "shape": [
+        2,
+        3
+      ],
+      "icon": "items/deep_space_armory/gw_module_ogas_queen.png",
+      "categories": [
+        "MODULE"
+      ],
+      "tags": [],
+      "description": "",
+      "flavor": null,
+      "usage": [],
+      "sources": [],
+      "related": [],
+      "notes": null,
+      "provenance": {
+        "name": "declared:Gunworks/OgasRoyalModules.cs:41",
+        "price": "declared:Gunworks/OgasRoyalModules.cs:45",
+        "icon": "declared:Gunworks/OgasRoyalModules.cs:39",
+        "description": "declared:Gunworks/OgasRoyalModules.cs:42",
+        "categories": "declared:Gunworks/OgasRoyalModules.cs:43",
+        "usage": "待补充",
+        "sources": "待补充",
+        "shape": "declared:Gunworks/OgasRoyalModules.cs:40"
       }
     }
   ]

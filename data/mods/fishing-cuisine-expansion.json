@@ -1,7 +1,7 @@
 {
   "id": "fishing-cuisine-expansion",
   "name": "Fishing Cuisine Expansion",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "author": "ALR",
   "prerequisites": [
     "ps-fishing-gameplay"
